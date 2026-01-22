@@ -1,0 +1,328 @@
+Grade: 6
+Subject: Science
+Lesson: Magnets
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+A paper clip has fallen into a glass of water (Figure 7.1). Can you suggest a way to get it out without either spilling the water or putting your hand in?
+
+As shown in Figure 7.1, you can get it with the use of a magnet. It is possible to do so because magnets have the special property of attracting things towards its direction.
+
+**Real-world Applications:** There are magnets in many things which we use in our day-to-day life. For instance:
+- Small motors
+- Pencil boxes
+- Some toys
+- Refrigerators
+- Speakers
+- Door latches
+
+[Note: Figure 7.2 shows some examples where magnets are used]
+
+==================================================
+7.1 EFFECTS OF MAGNETS
+==================================================
+
+Let us do the following activity to observe the effect created by magnets on other materials.
+
+## Activity 7.1: Testing Magnetic Attraction
+
+**You will need:**
+- A magnet
+- Some iron nails
+- Some brass nails
+- A piece of copper wire
+- A piece of aluminum sheet
+- A coin
+- A piece of plastic
+- A piece of wood
+- A piece of paper
+- A needle
+
+**Method:**
+1. Keep each of the above items near the magnet and observe the changes
+2. Then list them in the grid given below
+
+### Observation Table
+
+| Things which got attracted towards the magnet | Things which did not get attracted towards the magnet |
+|-----------------------------------------------|------------------------------------------------------|
+| | |
+| | |
+| | |
+| | |
+
+**Conclusion:** Through this activity, we can understand that some materials get attracted towards the magnet while some others do not.
+
+### Materials Attracted by Magnets
+**Magnetic materials (get attracted):**
+- Iron
+- Steel
+- Nickel
+- Cobalt
+
+**Non-magnetic materials (do not get attracted):**
+- Copper
+- Aluminum
+- Plastic
+- Wood
+- Paper
+- Brass
+
+==================================================
+7.2 DIFFERENT TYPES OF MAGNETS
+==================================================
+
+The magnets differ from each other due to their shapes. Also, they are used for different purposes.
+
+### Types of Magnets
+
+1. **Horseshoe magnet** - U-shaped magnet
+2. **Bar magnet** - Rectangular-shaped magnet
+3. **U magnet** - Another U-shaped variant
+4. **Ring magnet** - Circular magnet with hole
+5. **Tabular magnet** - Cylindrical-shaped magnet
+
+[Note: Figure 7.3 shows different types of magnets]
+
+### Uses of Different Magnet Types
+- **Horseshoe magnets:** Used in door catches, magnetic clasps
+- **Bar magnets:** Used in science experiments, compass making
+- **Ring magnets:** Used in jewelry, toys, speakers
+- **Tabular magnets:** Used in industrial applications, motors
+
+==================================================
+7.3 MAGNETIC POLES
+==================================================
+
+Through the activity in 7.1, you have understood that some materials get attracted to magnets. Let's do the following activity to observe whether the materials get attracted equally to each and every spot of a magnet.
+
+## Activity: Testing Magnetic Strength at Different Points
+
+**Observation:** You will observe that there are more paper clips near the two ends of the magnet.
+
+**Conclusion:** So you must understand that the attractive power of the magnet is more at the ends than in the middle. The two ends where the power of attraction is more are called the **magnetic poles**.
+
+[Note: Figure 7.4 shows magnetic poles]
+
+### Key Points About Magnetic Poles
+- Every magnet has two poles: North and South
+- The magnetic force is strongest at the poles
+- The middle of the magnet has the weakest magnetic force
+
+==================================================
+7.4 THE BEHAVIOR OF A MAGNET
+==================================================
+
+## Activity 7.3: Let's identify the poles of a magnet
+
+**You will need:**
+- A wooden stand
+- A compass
+- A string
+- A magnet without poles marked
+
+**Method:**
+1. Use the compass and mark the North and South on the table with the help of the teacher
+2. Then hang the magnet steadily from the string to the stand as shown in the figure
+3. After that let the magnet be still
+4. Now find the direction to which the magnet has stopped according to the marked directions on the table
+5. Do the activity for several times and observe
+
+[Note: Figure 7.5 shows the setup with wood stand, string, compass]
+
+**Observation:** You can see that the magnet lies still between the North and South directions.
+
+## Activity 7.4: Floating magnet experiment
+
+**You will need:**
+- A water bath
+- A piece of styrofoam
+- A bar magnet
+
+**Method:**
+1. Do this activity on the same desk which was used for activity 7.3
+2. Cut the piece of styrofoam as shown in the figure
+3. Then keep the bar magnet on the piece of styrofoam and let it float on the water
+
+[Note: Figure 7.6 shows the styrofoam piece and floating magnet]
+
+### Key Discovery
+
+From these experiments, you can understand that the magnet always stays still between North and South. We can identify that:
+- The North pole of the magnet points toward the North
+- The South pole of the magnet points toward the South
+
+**Standard Notation:** We mark the North pole of a magnet as **"N"** and the South pole as **"S"**.
+
+==================================================
+7.5 INTERACTIONS BETWEEN THE POLES OF MAGNETS
+==================================================
+
+## Activity 7.5: Pole interactions
+
+**You will need:**
+- Two bar magnets with poles marked (Name the magnets as A and B)
+- A wooden stand
+- Strings
+
+**Method:**
+1. Fix the magnet "A" as shown in the figure
+2. After it becomes still, bring the magnet "B" towards it according to the following instructions
+
+[Note: Figure 7.8 shows the wooden stand with string, Figure 7.9 shows bar magnets interaction]
+
+### Magnetic Pole Interactions
+
+**Important Rule:** 
+- **Like poles repel each other** (N-N or S-S)
+- **Unlike poles attract each other** (N-S or S-N)
+
+**Observations:**
+- The same poles do not get attracted but get repelled
+- The different poles get attracted
+
+## Identifying Magnets
+
+**Activity: Let's identify a magnet from different objects**
+
+**You will need:**
+- A small unmarked bar magnet
+- An iron nail
+- A pencil
+- A marked bar magnet
+
+**Method:**
+1. Take the above-mentioned things near the North pole of the marked magnet and observe
+2. Then move them near the South pole of the magnet and note down the observations
+3. Now tabulate your observations in the following grid
+
+### Observation Table
+
+| Substance | When moved near the North pole | When moved near the South pole |
+|-----------|--------------------------------|--------------------------------|
+| Iron nail | | |
+| Pencil | | |
+| Small bar magnet | | |
+
+### Comparison with Expected Results
+
+**Expected observations:**
+
+| Object Type | Near North Pole | Near South Pole |
+|-------------|-----------------|-----------------|
+| **Iron nail** | Only attraction is seen | Only attraction is seen |
+| **Pencil** | Neither attraction nor repulsion | Neither attraction nor repulsion |
+| **Unmarked magnet** | Repulsion (if north pole) | Attraction (if south pole) |
+
+**Key Point:** The power of repulsion of magnets can be used to identify a magnet among some other objects.
+
+==================================================
+7.6 MAGNETIC FORCES
+==================================================
+
+## Demonstrating Magnetic Fields
+
+You will see that the iron filings are arranged according to a pattern. The iron filings fallen a little bit away from the magnet are seen in an irregular manner. Accordingly, we can understand that the **magnetic forces are spread around a limited area of the magnet**.
+
+### Magnetic Field Visualization
+- Iron filings show the pattern of magnetic field lines
+- Field lines are closest together near the poles (strongest force)
+- Field lines spread out and are irregular farther from the magnet
+
+## Measuring Magnetic Strength
+
+**Conclusion:** We can conclude that the magnet which bears the most number of nails has the highest magnetic power.
+
+## Activity 7.9: Let's row a boat
+
+**You will need:**
+- A piece of wooden plank
+- A small magnet
+- A paper clip
+- A water basin
+- A small stick
+- Some clay
+- An iron rod
+- A triangular piece of paper
+
+**Method:**
+1. Make a small boat using the above materials and keep it on water
+2. Fix the magnet to the iron rod
+3. Then move it near the boat
+4. What can you observe now?
+
+**Observation:** The boat will move toward the magnet due to magnetic attraction.
+
+## Assignment 7.7
+
+1. Engage in some other enjoyable activities using magnets
+2. Organize an exhibition with your friends' creations too
+
+### Fun Magnet Activities
+- Magnetic fishing game
+- Magnetic levitation experiments
+- Making a compass
+- Building magnetic sculptures
+
+==================================================
+SUMMARY
+==================================================
+
+• Magnets have the special property of attracting certain materials
+• Magnetic materials include iron, steel, nickel, and cobalt
+• Magnets come in different shapes: horseshoe, bar, ring, U-shaped, and tabular
+• Every magnet has two poles: North and South
+• Magnetic force is strongest at the poles
+• Like poles repel each other, unlike poles attract each other
+• Magnetic forces create a magnetic field around magnets
+• Magnets have many practical applications in daily life
+• The strength of a magnet can be tested by the number of objects it can attract
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Choose which of the given materials will get attracted to a magnet
+
+**Materials:** iron nails, lead wire, marbles, a glass rod, a blade, a gold ring
+
+### 03. Fill in the blanks using the appropriate word from the words given in the brackets
+
+The _____________ is higher at the poles of the magnet. Same types of poles are named as _____________. These type of magnetic poles _____________ each other. The different types of poles are named as _____________. These types of magnetic pole _____________ each other.
+
+**Words to use:** attract, repel, magnetism, like poles, unlike poles
+
+### 04. Suggest a way to find the most powerful magnet out of two given magnets
+
+### 05. What will happen if two toy cars are kept as above? Give reasons
+
+### 06. True or False
+
+a. All metals are attracted to magnets ( )
+b. Magnetic force is strongest at the poles of a magnet ( )
+c. Like poles attract each other ( )
+d. Only iron objects are magnetic ( )
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Magnet** | An object that attracts iron and produces a magnetic field |
+| **Magnetic poles** | The two ends of a magnet where the magnetic force is strongest |
+| **North pole** | The pole of a magnet that points toward Earth's North |
+| **South pole** | The pole of a magnet that points toward Earth's South |
+| **Magnetic force** | The force of attraction or repulsion between magnetic objects |
+| **Magnetic field** | The area around a magnet where magnetic forces can be detected |
+| **Attraction** | Force that pulls objects toward each other |
+| **Repulsion** | Force that pushes objects away from each other |
+| **Like poles** | Two poles that are the same (N-N or S-S) |
+| **Unlike poles** | Two poles that are different (N-S or S-N) |
+
+==================================================
+END OF LESSON
+==================================================

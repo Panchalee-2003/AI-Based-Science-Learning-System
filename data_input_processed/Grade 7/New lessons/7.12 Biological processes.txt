@@ -1,0 +1,500 @@
+Grade: 7
+Subject: Science
+Lesson: Biological Processes
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Living organisms exhibit remarkable organization at multiple levels, from simple single-celled organisms to complex multicellular beings. Understanding this organizational hierarchy is fundamental to comprehending how biological processes work in living systems.
+
+**Key Concept:** The living body contains a large number of small building units, with the basic building unit being the cell, which serves as the structural unit of living organisms.
+
+**Learning Objectives:**
+- Understand the organizational levels of life
+- Explore different types of tissues and their functions
+- Study the human digestive system in detail
+- Examine the human respiratory system
+- Understand how different systems work together
+
+## Historical Context
+
+**Assignment 12.1:** Collect historical information regarding the discovery of cells and present them to the classroom.
+
+The discovery of cells was a milestone in biology, revealing the fundamental unit of life that forms the basis of all living organisms.
+
+==================================================
+ORGANIZATIONAL LEVELS OF LIFE
+==================================================
+
+## Understanding Biological Organization
+
+Just as a brick wall is made up of numerous bricks and a beehive is composed of numerous hexagonal units, living organisms are built from organized structural units.
+
+[Note: Figure 12.1 shows wall made of bricks and Figure 12.2 shows beehive]
+
+**Key Insight:** The organizational levels in living organisms range from simple to complex, creating a hierarchy of biological structure and function.
+
+## The Cellular Basis of Life
+
+### Basic Structural Unit
+
+**Definition:** The basic building unit of living organisms is called the **cell**. The cell is the structural unit of living organisms.
+
+**Types of Cells:**
+- **Plant cell** - Structural unit of plants
+- **Animal cell** - Structural unit of animals
+
+[Note: Figure 12.3 shows animal cell and Figure 12.4 shows plant cell]
+
+**Recall:** The plant and animal cells observed in previous lessons demonstrate the fundamental similarities and differences between these basic units of life.
+
+### Microscopic Evidence
+
+**Plant Tissue:** [Note: Figure 12.5 shows the microscopic view of cells in lower epidermis of a plant leaf]
+
+**Animal Tissue:** [Note: Figure 12.6 shows the microscopic view of stained human cheek cells]
+
+### Unicellular vs. Multicellular Organisms
+
+**Unicellular Organisms:** Some organisms are represented by a single cell and therefore show simple organization. The basic functional unit of an organism is called the cell.
+
+**Examples of Unicellular Organisms:**
+- **Amoeba** - Simple single-celled organism
+- **Euglena** - Single-celled organism with plant-like characteristics
+- **Paramecium** - Complex single-celled organism
+
+[Note: Figure 12.7 shows unicellular organisms]
+
+**Multicellular Organisms:** Except unicellular organisms, all other organisms are made up of a few cells or a large number of cells. They are called multicellular organisms and show variations in levels of organization.
+
+==================================================
+LEVELS OF ORGANIZATIONAL HIERARCHY
+==================================================
+
+## The Organizational Hierarchy
+
+The level of organization from simple level 'cell' to complex level 'organism' is as follows:
+
+**Cell → Tissue → Organ → System → Organism**
+
+Each and every organizational level above is discussed in this chapter.
+
+## 1. CELL
+
+**Definition:** The cell is the basic structural and functional unit of life. The cell is the building unit of living organisms and the simple functioning unit too.
+
+**Key Characteristics:**
+- Smallest unit of life
+- Contains genetic material (DNA)
+- Performs basic life functions
+- Can exist independently (unicellular) or as part of larger organisms
+
+## 2. TISSUE
+
+**Definition:** A tissue is a group of cells organized for specific functions.
+
+### Characteristics of Tissues:
+- **Cellular composition:** Contain same-shaped cells or different-shaped cells
+- **Specialized function:** Perform a common function
+- **Organization:** Cells work together to achieve specific tasks
+
+### Types of Tissues
+
+#### Animal Tissues
+**Cardiac Muscle Tissue:** [Note: Figure 12.8 shows cardiac muscle tissue]
+- **Location:** Heart muscle
+- **Function:** Pumps blood throughout the body
+- **Characteristics:** Involuntary muscle, rhythmic contractions
+
+**Blood Tissue:** [Note: Figure 12.9 shows blood tissue]
+- **Function:** Transport of oxygen, nutrients, and waste products
+- **Components:** Red blood cells, white blood cells, platelets, plasma
+- **Key Role:** Circulatory system function
+
+#### Plant Tissues
+**Lower Epidermal Tissue:** [Note: Figure 12.10 shows lower epidermal tissue of plant leaf]
+- **Function:** Protection and gas exchange
+- **Location:** Outer layer of plant leaves
+- **Special Features:** Contains stomata for gas exchange
+
+**Vascular Tissues:**
+- **Xylem tissue** (colored in red): Transports water and minerals
+- **Phloem tissue**: Located outside xylem, transports food in the plant body
+
+[Note: Figure 12.12 shows tissue which transports water (xylem tissue)]
+
+## 3. ORGAN
+
+**Definition:** A collection of different tissues working together to perform a specific function or functions is called an organ.
+
+### Human Stomach Example
+
+**Structure:** Human stomach is an organ made up of different types of tissues.
+
+**Components:**
+- **Muscle tissue** - For churning food
+- **Glandular tissue** - For producing digestive juices
+- **Connective tissue** - For structure and support
+- **Nerve tissue** - For control and coordination
+
+[Note: Figure 12.11 shows different types of tissues in human stomach]
+
+### Plant Stem Example
+
+**Composition:** The plant stem is composed of many tissues including:
+- **Xylem tissue** - Transports water
+- **Phloem tissue** - Transports food
+- **Other supporting tissues**
+
+[Note: Figure 12.13 shows stem of plant with different tissues]
+
+## 4. SYSTEM
+
+**Definition:** A group of organs that perform a special function or functions is called the system.
+
+### Human Digestive System
+
+[Note: Figure 12.14 shows the arrangement of digestive system of man]
+
+**Function:** Breaks down food into simple substances that can be absorbed and used by the body.
+
+### Plant Systems
+
+[Note: Figure 12.15 shows organs and systems in the plant body]
+
+**Two Main Systems in Plant Body:**
+1. **Root system**
+2. **Shoot system**
+
+[Note: Figure 12.17 shows systems which make the plant]
+
+## 5. ORGANISM
+
+**Definition:** All systems of the body join together and form the body of an organism.
+
+**Integration:** The way of forming an organism by combination of all systems in the body is clearly displayed.
+
+[Note: Figure 12.16 shows organism consists of organ system]
+
+### Examples of Complete Organisms
+
+**Human Body Systems:**
+- Digestive system
+- Respiratory system
+- Circulatory system
+- Nervous system
+- Excretory system
+- Muscular system
+- Skeletal system
+
+[Note: Figure 12.16 shows excretory system as part of the complete organism]
+
+**Plant Body:**
+- Root system + Shoot system = Complete plant organism
+
+[Note: Figure 12.17 shows Root system, Plant, and Shoot system]
+
+==================================================
+HUMAN BIOLOGICAL SYSTEMS
+==================================================
+
+## Energy Requirements for Life
+
+There are various biological processes like respiration, food digestion, movement, and excretion that take place in the human body. Energy is needed for all these functions.
+
+### Energy Production Process
+
+**Source:** Several reactions take place in our body when we are active (playing, dancing) and even when we are not doing anything.
+
+**Energy Source:** Energy needed for such activities is obtained by burning or reacting the food we take with oxygen in the cells.
+
+**Key Question:** How are oxygen and simple food supplied to humans for obtaining energy?
+
+**Answer:** 
+- **Complex food** are broken into simple components by the **digestive system**
+- **Respiratory system** supplies oxygen for our body
+
+Let us study these systems further.
+
+==================================================
+HUMAN DIGESTIVE SYSTEM
+==================================================
+
+## Understanding Digestion
+
+**Problem:** The food we eat are normally big pieces and complex. Therefore, that cannot be absorbed by the body directly.
+
+**Solution:** The breaking down of food into simple substances is called **digestion**. Then it can be absorbed easily.
+
+## Two Main Functions of Human Digestive System
+
+1. **Conversion** of complex food into simple substances
+2. **Absorption** of simple food to the body
+
+## The Digestion Process
+
+### Step-by-Step Digestion
+
+**Process Flow:**
+1. **Food particle** (large, complex)
+2. **Mechanical digestion** by teeth (smaller particles)
+3. **Chemical digestion** by digestive juices (simple food particles)
+4. **Absorption** into the body
+
+**Key Principle:** It is not easy to digest all types of food that we take in a single organ. Therefore, digestion takes place step-by-step in several organs.
+
+## Digestive System Organs and Functions
+
+[Note: Figure 12.19 shows digestive system of man (three-dimensional structure) and Figure 12.20 shows digestive system of man (line diagram)]
+
+### Table 12.1: Functions of Various Organs of the Human Digestive System
+
+| Organ | Structural Features & Functions |
+|-------|--------------------------------|
+| **Mouth cavity** | • Breakdown of food particles into small pieces by teeth (mechanical digestion)<br>• Secretion of saliva by salivary glands to aid digestion of food<br>• Beginning the chemical digestion of food by saliva<br>• Mix food with saliva by tongue (chemical digestion) |
+| **Pharynx** | • It is the common cavity of the digestive tract and the larynx<br>• Push the food in the mouth cavity into esophagus |
+| **Esophagus** | • Push the food from mouth cavity to the stomach |
+| **Stomach** | • It is a muscular sac<br>• Digestion is efficient due to acidic nature of digestive juices<br>• Food is stored in the stomach for about three hours<br>• Food is digested further by mixing of digestive juices in the stomach |
+| **Small intestine** | • It is about 6m long folded tube<br>• Different types of food digest with digestive juices<br>• Digestion is completed and absorbed into the body<br>• There are finger-like projections called villi in the small intestine to increase the surface for efficient digestion |
+| **Large intestine** | • It is shorter than the small intestine, but considerably broad<br>• Absorption of water |
+| **Anus** | • It is the terminal end in the digestive system<br>• Semi-solid feces is released through anus |
+
+### Additional Organs
+
+**Liver:**
+- Produces bile for fat digestion
+- Stores vitamins and minerals
+- Detoxifies harmful substances
+
+**Gall Bladder:**
+- Stores and concentrates bile
+- Releases bile when needed for digestion
+
+**Pancreas:**
+- Produces digestive enzymes
+- Produces insulin for blood sugar regulation
+
+**Appendix:**
+- Part of the immune system
+- No major digestive function in humans
+
+**Rectum:**
+- Stores feces before elimination
+- Controls bowel movements
+
+==================================================
+HUMAN RESPIRATORY SYSTEM
+==================================================
+
+## Understanding Respiration
+
+**Question:** Why do animals breathe?
+
+**Answer:** The process where energy is produced by reacting or burning simple foods with oxygen is called **respiration**.
+
+### Respiration Equation
+
+**Simple Food + Oxygen → Energy + Carbon Dioxide + Water**
+
+## Key Respiratory Terms
+
+**Inspiration (Inhalation/Breathing In):** The intake of air needed for respiration
+
+**Expiration (Exhalation/Breathing Out):** During respiration, carbon dioxide and water vapor are formed and the elimination of these byproducts is called expiration
+
+**Definition:** The air exchanging system in the body is called the **respiratory system**.
+
+## Human Respiratory System Structure
+
+[Note: Figure 12.21 shows respiratory system of human]
+
+### Major Parts of the Respiratory System
+
+**Upper Respiratory Tract:**
+- **Nasal cavity** - Filters, warms, and moistens air
+- **Pharynx** - Common pathway for air and food
+- **Larynx** - Contains vocal cords (voice box)
+
+**Lower Respiratory Tract:**
+- **Trachea** (Windpipe) - Main airway tube
+- **Bronchi** - Two tubes that branch from trachea
+- **Bronchioles** - Smaller branches of bronchi
+- **Lungs** - Two organs where gas exchange occurs
+
+**Supporting Structures:**
+- **Ribs** - Protect the lungs
+- **Diaphragm** - Main muscle for breathing
+
+## Respiratory System Function Flow
+
+**Activity 12.11:** Make a suitable model to demonstrate the human respiratory system and present it to the class.
+
+[Note: Figure 12.22 shows the model of human respiratory system]
+
+### Breathing Process
+
+**Inhalation (Inspiration):**
+1. Diaphragm contracts and moves down
+2. Ribs move up and out
+3. Lungs expand and fill with air
+4. Oxygen enters the lungs
+
+**Exhalation (Expiration):**
+1. Diaphragm relaxes and moves up
+2. Ribs move down and in
+3. Lungs contract and push air out
+4. Carbon dioxide leaves the body
+
+## Safety Feature: Epiglottis
+
+**Extra Knowledge:** The food bolus that comes to the pharynx passes to the esophagus without going into the trachea because the door of the trachea (epiglottis) is closed during swallowing.
+
+**Mechanism:** When we swallow, the epiglottis covers the trachea opening, preventing food from entering the airway.
+
+## Gas Exchange Process
+
+**Purpose:** To supply oxygen to cells and remove carbon dioxide from the body
+
+**Location:** Occurs in the alveoli (tiny air sacs in the lungs)
+
+**Process:**
+1. Oxygen from inhaled air enters bloodstream
+2. Carbon dioxide from bloodstream enters alveoli
+3. Carbon dioxide is exhaled from the body
+
+==================================================
+SYSTEM INTEGRATION
+==================================================
+
+## How Systems Work Together
+
+The digestive and respiratory systems work together to provide energy:
+
+1. **Digestive System** breaks down food into simple substances
+2. **Respiratory System** provides oxygen
+3. **Cells** use both to produce energy through cellular respiration
+4. **Energy** is used for all body functions
+
+**Real-Life Example:** When you exercise:
+- Digestive system provides energy from food
+- Respiratory system increases oxygen intake
+- Cells produce more energy
+- Energy powers muscle movement
+
+==================================================
+PRACTICAL ACTIVITIES
+==================================================
+
+## Activity 12.10: Respiratory System Identification
+
+**Objective:** Identify the major parts of the respiratory system
+
+**Method:** Use the following diagram to identify the parts and compare your findings with Figure 12.21.
+
+## Activity 12.11: Respiratory System Model
+
+**Objective:** Create a suitable model to demonstrate the human respiratory system
+
+**Materials:**
+- Plastic bottles
+- Balloons
+- Tubes
+- Glue/tape
+
+**Instructions:**
+1. Create a model showing the main respiratory organs
+2. Demonstrate how breathing works
+3. Present the model to the class
+4. Explain the function of each part
+
+## Assignment 12.1: Cell Discovery Research
+
+**Objective:** Research the historical discovery of cells
+
+**Task:** Collect historical information regarding the discovery of cells and present them to the classroom
+
+**Research Areas:**
+- Who discovered cells?
+- When were cells first observed?
+- What tools were used?
+- How did this discovery change biology?
+
+==================================================
+SUMMARY
+==================================================
+
+• **Organizational Levels:** Living organisms are organized from simple to complex: Cell → Tissue → Organ → System → Organism
+
+• **Cell:** Basic structural and functional unit of life
+
+• **Tissue:** Group of cells organized for specific functions (e.g., cardiac muscle, blood, plant epidermal tissue)
+
+• **Organ:** Collection of different tissues working together (e.g., stomach, plant stem)
+
+• **System:** Group of organs performing special functions (e.g., digestive system, respiratory system)
+
+• **Organism:** Complete living being formed by integration of all systems
+
+• **Digestive System:** Breaks down complex food into simple substances and absorbs nutrients
+
+• **Respiratory System:** Provides oxygen for energy production and removes carbon dioxide
+
+• **Integration:** Different body systems work together to maintain life and perform biological processes
+
+• **Energy Production:** Food + Oxygen → Energy + Carbon Dioxide + Water
+
+• **Unicellular vs. Multicellular:** Some organisms (Amoeba, Euglena, Paramecium) consist of single cells, while others have multiple organized levels
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Multiple Choice Questions
+
+1. **The structural and functional unit of living beings is called:**
+   - a) Cell
+   - b) Tissue
+   - c) Organ
+   - d) System
+
+2. **The tissue responsible for transporting water and minerals through the plant body is:**
+   - a) Xylem
+   - b) Phloem
+   - c) Cortex
+   - d) Pith
+
+3. **The organ that does not belong to the digestive system is:**
+   - a) Liver
+   - b) Trachea
+   - c) Large intestine
+   - d) Anus
+
+4. **The organ common to the respiratory system and the food digestive system is:**
+   - a) Larynx
+   - b) Bronchioles
+   - c) Esophagus
+   - d) Pharynx
+
+5. **Which of the following processes does not occur in the small intestine?**
+   - a) Collection of pancreatic juice and bile
+   - b) Completion of digestion
+   - c) Absorption of digested food
+   - d) Food is broken down to small pieces by teeth
+
+### 02. Complete the Following Table
+
+| Organ | Function |
+|-------|----------|
+| 1. Stomach | |
+| 2. Small intestine | |
+| 3. Large intestine | |
+| 4. Nasal cavity | |
+| 5. Larynx | |
+
+### 03. Short Answer Questions
+
+1. **Explain the difference between unicellular and multicellular organisms. Give examples of each.**
+
+2. **Describe the hierarchy of organization in living organisms from simplest to most complex.**

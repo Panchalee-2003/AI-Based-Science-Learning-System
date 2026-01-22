@@ -1,0 +1,504 @@
+Grade: 7
+Subject: Science
+Lesson: Soil
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Soil, the topmost layer of the Earth's crust, is one of the most important resources that we have been gifted from nature. It plays a very important role in maintaining life on Earth. The nature of soil is different from place to place on Earth.
+
+**Key Observation:** Soil characteristics vary significantly across different locations, creating diverse ecosystems and supporting various forms of life.
+
+**Learning Objectives:**
+- Understand different types of soil and their properties
+- Learn about soil composition and its components
+- Explore soil profile and layer structure
+- Study soil erosion and conservation methods
+- Understand the importance of soil for plant growth and agriculture
+- Identify soil organisms and their functions
+
+## Activity 15.1: Soil Observation and Analysis
+
+**Objective:** Observe the nature of soil in different locations
+
+**Materials Needed:**
+- Samples of soil taken from different locations:
+  - Close to a big tree
+  - From a flower bed
+  - From your compound
+  - Under a rock
+- White sheet of paper
+- Hand lens
+
+**Method:**
+1. Spread the soil sample on the white paper
+2. Observe components using a hand lens
+3. Take a sample of soil between thumb and forefinger and feel the texture of soil
+4. Use the following table to record your observations
+
+**Important:** After doing this activity, wash your hands well.
+
+### Table 15.1: Soil Observation Data
+
+| Place where soil is collected | Observed components | Texture (soft/hard) | Other facts |
+|-------------------------------|-------------------|-------------------|-------------|
+| 1. | | | |
+| 2. | | | |
+| 3. | | | |
+| 4. | | | |
+
+[Note: Figure 15.1 shows testing the texture of soil]
+
+**Key Learning:** From Activity 15.1, you may have learned that soil consists of different particles and their texture is also different.
+
+==================================================
+TYPES OF SOIL
+==================================================
+
+## Soil Particles Classification
+
+Mineral particles in soil can be divided into 3 groups according to their size:
+
+### 1. Clay
+- Contains very small particles with a soft texture
+- Fine-grained soil particles
+- High water retention capacity
+
+### 2. Sand
+- Particles are bigger than clay with a hard texture
+- Coarse-grained soil particles
+- Good drainage properties
+
+### 3. Silt
+- Medium-sized particles with a soft texture
+- Intermediate between sand and clay
+- Moderate water retention
+
+[Note: Figure 15.2 shows relative size of different particles in the soil]
+
+**Size Comparison:** Sand > Silt > Clay (from largest to smallest particles)
+
+## Types of Soil
+
+There are three types of soil which can be identified according to the abundance of those particles in the soil:
+
+### 1. Clay Soil
+
+**Characteristics:**
+- Clay is more abundant
+- Sticky texture
+- Retains water and minerals well
+- Retention of air is less
+
+**Uses:**
+- Used to make bricks, tiles, and ceramics
+- Suitable for pottery and construction
+
+### 2. Sandy Soil
+
+**Characteristics:**
+- Sand is more abundant
+- Particles are arranged loosely
+- High retention of air
+- Retention of water is less
+
+**Uses:**
+- Used in building industries
+- Used to make glass items
+- Good for drainage-sensitive crops
+
+### 3. Loamy Soil
+
+**Characteristics:**
+- Contains sand, silt, and clay in balanced proportions
+- Organic materials are abundant
+- Water and air retained sufficiently
+- Soil is rich in soil organisms and plant nutrients
+
+**Uses:**
+- **Most suitable for agriculture**
+- Ideal for flower pots and gardens
+- Best for most plant cultivation
+
+**Key Point:** Loamy soil is more suitable for the growth of plants. Therefore, a flower pot should be filled with loamy soil.
+
+## Soil Particle Separation
+
+**Method:** Sieves are used to separate different sized particles in soil. These sieves are prepared in sets.
+
+**Process:**
+- The topmost sieve has the biggest holes
+- The size of the holes decreases from top to bottom
+- A soil mixture is put into the topmost sieve
+- The set of sieves is shaken fast
+- Different sized soil particles remain in each sieve
+
+**Soil Improvement:** Sandy soil or clay soil can be converted to loamy soil by adding organic materials (decayed animal and plant parts) in suitable amounts.
+
+==================================================
+SOIL COMPOSITION
+==================================================
+
+## Understanding Soil as a Mixture
+
+Soil is a mixture of different components. The ratio of these mixtures is different in various types of soil.
+
+### Figure 15.5: Composition of Different Types of Soil
+
+**Sandy Soil Composition:**
+- 0-10% Clay
+- 0-10% Silt
+- 80-100% Sand
+
+**Loamy Soil Composition:**
+- 10-30% Clay
+- 30-50% Silt
+- 25-50% Sand
+
+**Clay Soil Composition:**
+- 50-100% Clay
+- 0-45% Silt
+- 0-45% Sand
+
+## Components of Soil
+
+Soil components can be listed as follows:
+
+1. **Solid components**
+   - Soil minerals
+   - Soil organic materials (humus)
+
+2. **Soil air**
+3. **Soil water**
+4. **Soil organisms**
+
+## Soil Minerals
+
+**Definition:** Solid components in soil such as clay, silt, and sand are considered as soil minerals.
+
+### Functions of Soil Minerals:
+- Minerals obtained from soil by plants are provided by soil minerals
+- Water and minerals are retained by the clay particles in soil
+- Provide essential nutrients for plant growth
+
+## Soil Organic Materials (Humus)
+
+**Definition:** Decayed parts of animals and plants in soil are called soil organic materials or **humus**.
+
+### Functions of Soil Organic Materials (Humus):
+- Acts as storage for nutrients needed for plant growth
+- Increases the capacity of retaining air and soil
+- Prevents cracks in soil during dry seasons
+- Increases retention of water in soil
+- Improves soil structure and fertility
+
+**Key Insight:** You may have understood the mineral components and organic materials in soil through the above activities.
+
+==================================================
+SOIL AIR
+==================================================
+
+## Evidence of Soil Air
+
+**Simple Test:** What happens when a soil clod is put into a water beaker?
+
+**Observation:** You can observe air bubbles emitting from the soil clod. It is clear that air in the soil is coming out as bubbles.
+
+[Note: Figure 15.6 shows releasing of water bubbles when a soil clod is put into water]
+
+## Activity 15.5: Proving Soil Contains Air
+
+**Objective:** Demonstrate that soil contains air
+
+**Materials Needed:**
+- Two glass vessels of the same size
+- Soil
+- Water
+
+**Method:**
+1. Put soil into one vessel up to 4 cm
+2. Put water into the other vessel up to 4 cm
+3. Add water from the water vessel into the vessel with soil
+4. Then, measure the height from the bottom to the water level
+5. Repeat the above experiment using soil samples collected from different locations
+
+[Note: Figure 15.7 shows method to learn about air in soil]
+
+**Observations and Analysis:**
+- When water and soil are mixed, the height to the water level appears to be less than 8 cm
+- Imagine the height after water and soil are mixed is 7 cm
+- We can assume that the height of 4 cm of soil contains about 1 cm of air
+- That means about ¼ of the volume of soil contains air
+- The soil air amount in different soil samples is different
+
+**Scientific Explanation:** In the above activity, water has moved into the space among soil particles. When water moves into those spaces, air present in them is released. Air which retains in soil particles is called **soil air**.
+
+## Functions of Soil Air:
+- Provides air needed for the respiration of soil organisms and plant roots
+- Essential for germination of seeds
+- Creates porosity in soil
+- Supports aerobic soil processes
+
+==================================================
+SOIL WATER
+==================================================
+
+## Understanding Soil Water
+
+**Key Fact:** Though we think that soil is dry, there is water in it.
+
+## Activity 15.6: Proving Soil Contains Water
+
+**Objective:** Identify that soil contains water
+
+**Materials Needed:**
+- A sample of dry soil
+- A test tube
+- A Bunsen burner or a spirit lamp
+
+**Method:**
+1. Put the sample of soil into the test tube and heat it
+2. Write down your observations
+3. Identify whether the liquid droplets deposited on the walls of the test tube are water
+
+[Note: Figure 15.8 shows heating dry soil]
+
+**Observations:** Liquid droplets appear on the walls of the test tube when soil is heated.
+
+## Identifying Water
+
+**Question:** How can we identify that liquid droplets formed inside the test tube are water?
+
+**Answer:** A blue-colored chemical called copper sulphate is present in the laboratory. When it is heated, it turns white. White-colored copper sulphate is called **anhydrous copper sulphate**. When water is added to anhydrous copper sulphate, it turns again into blue color.
+
+**Chemical Test:**
+- Heat copper sulphate → turns white (anhydrous)
+- Add water → turns blue (hydrated)
+- This confirms the presence of water
+
+## Functions of Soil Water:
+- Helps soil organisms to maintain their function
+- Helps plants to absorb nutrients from soil
+- Controls the temperature of soil
+- Acts as a raw material for the photosynthesis of plants
+- Facilitates nutrient transport in soil
+
+==================================================
+SOIL ORGANISMS
+==================================================
+
+## Visible Soil Organisms
+
+**Activity 15.7:** Do the Activity 15.7 to identify organisms in soil.
+
+**Observable Organisms:** Several soil organisms observed by a student are shown in Figure 15.9.
+
+**Examples of Visible Soil Organisms:**
+- **Ants** - Social insects that aerate soil
+- **Centipedes** - Predatory arthropods
+- **Locusts** - Herbivorous insects
+- **Millipedes** - Detritivores that decompose organic matter
+
+[Note: Figure 15.9 shows linear figures of several soil organisms]
+
+## Microscopic Soil Organisms
+
+**Key Point:** But organisms who are not visible to our naked eye also may be present in soil. They are called **soil microorganisms**.
+
+**Examples:**
+- Bacteria
+- Fungi
+- Protozoa
+- Algae
+- Nematodes
+
+## Activity 15.8: Observing Soil Microorganisms
+
+**Objective:** Observe whether microorganisms are present in the soil
+
+**Materials Needed:**
+- Two test tubes
+- Milk
+- Cotton
+- A soil sample
+
+**Method:**
+1. Sterilize the two test tubes in boiling water (Microorganisms in them will be destroyed)
+2. Put equal amounts of boiled milk into the test tubes and let them cool
+3. Take a soil sample and divide it into two equal portions
+4. Take one sample and heat it for about five minutes keeping on a metal plate
+5. Add heated soil sample to one test tube with milk and add the non-heated soil sample into the other test tube
+6. Fix cotton stoppers to both test tubes. Both test tubes will gain air but microorganisms cannot enter them
+7. Observe the tube hourly
+8. Record your observations
+
+**Observations:**
+- Milk in the test tube with unheated soil will coagulate faster than the other one
+- Coagulation of milk is a microbial activity
+- Milk in the test tube with heated soil will coagulate slowly
+
+**Conclusion:** When cotton stoppers are fixed to the test tubes, air enters but not microorganisms. Accordingly, the above experiment shows that microorganisms are present in the soil.
+
+[Note: Figure 15.11 shows different organisms who live in soil]
+
+## Functions of Soil Organisms:
+
+### Macroscopic Organisms:
+- **Earthworms:** When earthworms dig holes, soil gets loosened and it gets air
+- **Ants:** Create tunnels that improve soil aeration and drainage
+- **Beetles:** Break down organic matter
+
+### Microscopic Organisms:
+- **Bacteria:** Decay plants and dead bodies so that minerals get into soil
+- **Fungi:** Decompose complex organic compounds
+- **Protozoa:** Regulate bacterial populations
+- **Nematodes:** Help in nutrient cycling
+
+**Ecological Role:** These organisms work together to maintain soil health and fertility.
+
+==================================================
+SOIL PROFILE
+==================================================
+
+## Understanding Soil Profile
+
+**Definition:** A vertical section of the different layers of the soil from the Earth's crust is called **soil profile**. It spreads from top layer to the bedrock.
+
+**Key Feature:** There are mainly three layers that can be identified in the soil profile:
+
+### 1. Top Soil
+- Uppermost layer
+- Rich in organic matter
+- Dark in color
+- Contains most plant roots
+
+### 2. Sub Soil
+- Middle layer
+- Formed by weathering of bedrock
+- Lighter in color than top soil
+- Contains some roots of large plants
+
+### 3. Bedrock
+- Bottom layer
+- Solid rock foundation
+- Parent material for soil formation
+
+## Soil Formation Process
+
+**Particle Size Variation:** When moving from top to bottom in the soil profile, the size of the particles gradually increases.
+
+**Formation Sequence:**
+1. **Bedrock** - Bottom of the profile
+2. **Sub Soil** - Formed by weathering of bedrock and forming small particles
+3. **Top Soil** - Formed by further weathering of the particles in the sub soil
+
+## Root Distribution
+
+**Plant Roots:** Roots of most plants are spread in the top soil. But roots of some large plants can penetrate into the sub soil layer.
+
+**Importance:** The soil profile is very important in studying about soil.
+
+[Note: Figure 15.12 shows a soil profile]
+
+## Activity 15.9: Making a Soil Profile Model
+
+**Objective:** Create a model of a soil profile
+
+**Materials Needed:**
+- A set of soil sieves
+- Cardboard
+- Soil
+- Glue
+
+**Method:**
+1. Dig a hole of 30 cm deep in your home garden and collect a soil sample from it
+2. Separate the soil sample by using the set of sieves (Follow the instructions from your teacher)
+3. Get a piece of cardboard (similar in size to a file cover) and separate it into three areas by drawing two horizontal lines
+4. Paste the soil particles remaining in the second sieve from top to bottom on the lowest region on the cardboard
+5. Then, paste the soil particles remaining in the second sieve from the top on the lower area
+6. Paste the soil particles in the third sieve from the top
+7. Paste the sieved soil particles from all the sieves on the topmost area
+
+**Result:** Now you have created a model of a soil profile.
+
+==================================================
+SOIL EROSION
+==================================================
+
+## Understanding Soil Erosion
+
+**Key Question:** What is the color of water flowing above the soil during a rainy day?
+
+**Observation:** You have observed that the color of water changes based on the fact of soil being covered with a covering or being exposed. The reason is that soil particles flow into another location with water.
+
+**Definition:** **Soil erosion** is the removal of the top soil layer of a certain location by water, wind, and animals.
+
+[Note: Figure 15.13 shows sites of soil erosion]
+
+## Why Top Soil is Important
+
+The most fertile part of soil is the top layer of soil. The removal of the top soil layer can happen in the following manner:
+
+### Natural Causes:
+- **Water Erosion:** Top soil is washed away mainly by rain and flowing water
+- **Wind Erosion:** It is carried away by wind during the dry season as dust
+- **Coastal Erosion:** Sand in coastal areas are washed away by sea waves
+
+### Human Activities:
+- **Agricultural Activities:** Soil erosion mainly occurs during agricultural and development activities
+- **Animal Trampling:** Removal of soil by legs, hooves and horns of animals is also a type of soil erosion
+
+## Factors Affecting Soil Erosion
+
+**Slope Effect:** Soil erosion takes place often in lands with slopes. When there is no plant covering in such land, soil erosion takes place fast.
+
+## Activity 15.10: Effect of Soil Covering on Erosion
+
+**Objective:** Find how the covering of
+
+**Materials Needed earth affects soil erosion:**
+- A tin with holes at the bottom
+- Three large plastic bottles
+- Three small plastic bottles
+- Soil
+- Grass clod
+- Dried/decayed leaves
+
+**Method:**
+1. Cut three large bottles as shown in Figure 15.14. Remove their lids
+2. Cut three small bottles as shown in the figure. Do not remove the lids
+3. Add the same type of soil in equal amounts to each large bottle. Then press them well
+4. Plant the grass clod in one bottle and keep dried/decayed leaves on the surface of the other bottle. Keep the soil in the third bottle open
+5. Make holes in small bottles and tie them to the mouth of the large bottles, as shown in the figure
+6. Keep those bottles on the edge of the table in a manner that the bottom of the large bottles is slightly tilted up
+7. After the grass grows well, pour water to the soil samples by using three taps. The speed of flowing should be equal. Or else, pour equal amounts of water onto the soil samples from the same height. Use the tin with holes at the bottom to pour water
+8. Observe the color of water collected in small bottles
+
+[Note: Figure 15.15 shows comparing soil erosion]
+
+**Observations:**
+- The water flowing from the open bottle is darker than the other two bottles
+- The water flowing from the bottle containing water with decaying dried leaves is less darker than the above
+- The water flowing from the grass grown bottle is the clearest
+
+**Conclusion:** This activity reveals that when there is a cover on soil, soil erosion is less.
+
+## Soil Conservation Methods
+
+Let us see the devices used to minimize soil erosion in slopy land.
+
+### Methods to Minimize Soil Erosion:
+
+1. **Make stone ridges against the slope**
+   - Stone barriers slow down water flow
+   - Trap soil particles effectively
+
+2. **Make drains according to contours**
+   - Follow natural land contours
+   - Prevent water concentration
+
+3. **Cultivate according to the contour method**
+   - Plant along contour lines
+   - Reduce water runoff

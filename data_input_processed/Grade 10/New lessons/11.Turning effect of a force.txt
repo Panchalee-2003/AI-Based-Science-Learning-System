@@ -1,0 +1,230 @@
+Grade: 10
+Subject: Science
+Lesson: Turning effect of a force
+Source: Sri Lanka Government Textbook
+
+## 11.1 Introduction to Moment
+
+When forces act on objects, they can cause:
+- Linear motion (push/pull)
+- Rotational motion (turning/rotating)
+
+**Moment** is the turning effect of a force around a fixed point or axis.
+
+### Everyday Examples:
+- Opening a door (force applied at handle)
+- Using a wrench to turn a nut
+- Pedaling a bicycle
+- Steering a car
+
+## 11.2 Definition of Moment
+
+**Moment (M) = Force × Perpendicular Distance**
+
+```
+M = F × d
+```
+
+Where:
+- M = Moment (Newton-meter, N·m)
+- F = Force (Newtons, N)
+- d = Perpendicular distance from pivot to line of action of force (meters, m)
+
+### Key Points:
+- Force must be perpendicular to the line joining the point to the pivot
+- Larger force = larger moment
+- Greater distance = larger moment
+- Distance is measured perpendicular to the force direction
+
+## 11.3 Factors Affecting Moment
+
+### Factor 1: Magnitude of Force
+- **Directly proportional:** Double the force = double the moment
+- Example: Harder push on door = easier to open
+
+### Factor 2: Perpendicular Distance
+- **Directly proportional:** Double the distance = double the moment
+- Example: Push door near hinges = difficult; push at handle = easy
+
+### Experimental Verification
+Using a door and Newton balance:
+- Apply force at different distances from hinges
+- Measure force required to start door moving
+- **Result:** Greater distance = less force needed for same moment
+
+## 11.4 Direction of Moment
+
+### Clockwise Moment
+- Force causes rotation in clockwise direction
+- Example: Clock hands, door closing
+
+### Anticlockwise Moment
+- Force causes rotation in anticlockwise direction
+- Example: Door opening, see-saw lifting
+
+### Net Moment
+- Sum of all moments acting on object
+- Determines direction of rotation
+- If net moment = 0, object doesn't rotate
+
+## 11.5 Equilibrium of Moments
+
+### Principle of Moments
+For an object in rotational equilibrium:
+**Sum of clockwise moments = Sum of anticlockwise moments**
+
+**ΣM_clockwise = ΣM_anticlockwise**
+
+### Conditions for Equilibrium:
+1. Net force = 0 (no linear acceleration)
+2. Net moment = 0 (no rotational acceleration)
+
+## 11.6 Problem Solving
+
+### Steps to Solve Moment Problems:
+1. Identify the pivot point
+2. Identify all forces acting
+3. Calculate perpendicular distances
+4. Determine direction of each moment
+5. Apply principle of moments
+6. Solve for unknown
+
+### Example Problem:
+A uniform rod 2m long is balanced at its center. A 10N weight is hung 0.6m from the center. What weight should be hung 0.4m from the center on the other side to balance it?
+
+**Solution:**
+- Pivot = center of rod
+- Clockwise moment = 10N × 0.6m = 6 N·m
+- Anticlockwise moment = W × 0.4m
+- For equilibrium: W × 0.4 = 6
+- W = 6 ÷ 0.4 = 15N
+
+## 11.7 Couple of Forces
+
+### Definition
+A **couple** consists of two equal, parallel forces acting in opposite directions, separated by a distance.
+
+### Characteristics of Couples:
+1. Two equal forces (F₁ = F₂ = F)
+2. Forces are parallel
+3. Forces act in opposite directions
+4. Forces do not act along same line
+5. Net force = 0, but net moment ≠ 0
+
+### Moment of a Couple
+**M = F × d**
+
+Where:
+- M = Moment of couple
+- F = Magnitude of either force
+- d = Perpendicular distance between forces
+
+### Examples of Couples:
+1. **Steering wheel:** Two hands applying opposite forces
+2. **Turning a tap:** Force applied on opposite sides
+3. **Scissors:** Blades applying forces on paper
+
+## 11.8 Applications of Moments
+
+### Daily Life Applications:
+1. **Door handles:** Placed far from hinges for easy opening
+2. **Wrenches:** Long handle provides greater moment
+3. **See-saws:** Balanced when moments are equal
+4. **Wheelbarrows:** Load positioned for optimal moment
+
+### Mechanical Applications:
+1. **Cranes:** Long arms for lifting heavy loads
+2. **Ships:** Rudder systems use moment principles
+3. **Aircraft:** Control surfaces use moment effects
+
+## 11.9 Centre of Gravity
+
+### Definition
+The point where the total weight of an object appears to act.
+
+### Importance for Moments:
+- Object rotates around its center of gravity
+- For stable equilibrium, center of gravity must be above base of support
+- Lower center of gravity = greater stability
+
+### Examples:
+1. **Tall building:** Wide base for stability
+2. **Racing car:** Low center of gravity for cornering
+3. **Tree:** Center of gravity determines falling direction
+
+## 11.10 Types of Equilibrium
+
+### Stable Equilibrium
+- Object returns to original position after disturbance
+- Center of gravity rises when tilted
+- Example: Ball in bowl
+
+### Unstable Equilibrium
+- Object moves away from original position after disturbance
+- Center of gravity falls when tilted
+- Example: Ball on top of hill
+
+### Neutral Equilibrium
+- Object remains in new position after disturbance
+- Center of gravity remains at same height
+- Example: Ball on flat surface
+
+## 11.11 Calculations and Units
+
+### Moment Units
+- **SI unit:** Newton-meter (N·m)
+- **Alternative:** Joule (J) - for work done by moment
+
+### Conversion Factors
+- 1 N·m = 1 J
+- 1 kg·m²/s² = 1 N·m
+
+## 11.12 Safety Considerations
+
+### Moment Effects in Engineering:
+1. **Buildings:** Must resist moments from wind, earthquakes
+2. **Bridges:** Design to handle moments from traffic, wind
+3. **Vehicles:** Center of gravity affects stability and safety
+
+### Safety Rules:
+- Always consider moment effects when lifting objects
+- Use proper techniques to avoid injury
+- Ensure equipment is properly balanced
+
+## Exercise
+
+**1.** A force of 20N acts at a perpendicular distance of 0.3m from a pivot. Calculate the moment.
+
+**2.** A door is 0.8m wide. What force must be applied at the handle to produce the same moment as a 50N force applied 0.2m from the hinges?
+
+**3.** Explain why door handles are placed far from the hinges.
+
+**4.** What is meant by a couple of forces? Give two examples.
+
+**5.** A see-saw is 4m long and balanced when a 40kg child sits 1.5m from the center. Where should a 30kg child sit to balance it?
+
+**6.** Draw diagrams showing:
+   a) A clockwise moment
+   b) An anticlockwise moment
+   c) A couple of forces
+
+## Summary
+
+• Moment is the turning effect of a force (M = F × d)
+• Moment depends on force magnitude and perpendicular distance
+• Clockwise and anticlockwise moments determine rotation
+• For equilibrium, sum of clockwise moments = sum of anticlockwise moments
+• A couple produces rotation without linear motion
+• Center of gravity affects stability and equilibrium
+• Understanding moments is essential for engineering and daily life
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Moment | මොමන්තය | momanthaya |
+| Turning effect | හැරවීමේ බලපෑම | hara vemi balapama |
+| Pivot | කේන්ද්‍රය | kendra |
+| Couple | කුට්ටම | kuttama |
+| Center of gravity | ගුරුත්ව මධ්‍යස්ථානය | guruva madyasthana |
+| Equilibrium | සමතුලිතභාවය | samathulitha bhavaya |

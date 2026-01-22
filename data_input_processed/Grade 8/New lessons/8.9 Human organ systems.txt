@@ -1,0 +1,436 @@
+Grade: 8
+Subject: Science
+Lesson: Human organ systems
+Source: Sri Lanka Government Textbook
+
+# 8.9 Human Organ Systems
+
+## Introduction
+
+The human body is composed of multiple organ systems that work together to maintain life. This lesson focuses on several key systems: the excretory system, urinary system, nervous system, and skin as an organ.
+
+## Human Excretory System and Excretory Products
+
+### What are Excretory Products?
+
+**Definition:** The useless products that are produced during chemical reactions within the cells are known as excretory products.
+
+**Example - Respiration Reaction:**
+- Glucose + Oxygen → Energy + Carbon dioxide + Water
+- **Useful product:** Energy (used for biological processes)
+- **Excretory products:** Carbon dioxide and water (may become harmful in excess)
+
+### Importance of Excretion
+
+**Problem:** Excretory products can damage cells when accumulated in excess amount
+- Some products may be toxic
+- It is very important to remove excretory products from the body
+
+**Definition:** The process that removes excretory products from the body is known as excretion.
+
+### Important Distinction
+
+**Faeces vs Excretory Products:**
+- **Faeces:** Waste matter remaining after food has been digested
+- **Not an excretory product:** Not produced by chemical reactions within cells in the digestive system
+
+### Excretory Organs and Products
+
+| Excretory Organ | Excretory Products | Form of Excretion |
+|-----------------|-------------------|-------------------|
+| Lungs | Carbon dioxide, water | As exhaled air |
+| Kidneys | Urea, uric acid, salts, water | As urine |
+| Skin | Small amount of urea, uric acid, salts, water | As sweat |
+
+## Human Urinary System
+
+### Function
+
+During chemical reactions in human body cells, nitrogenous by-products are produced. These are excreted through kidneys as urine. Therefore, the urinary system is considered the main nitrogenous excretory system of the human body.
+
+### Activity 9.1: Identifying Parts of Urinary System
+
+The urinary system consists of four main parts:
+
+1. **Kidneys**
+2. **Ureter**
+3. **Bladder**
+4. **Urethra**
+
+### Location of Kidneys
+
+**External Location Method:**
+1. Place hands on hips
+2. Thumb tips indicate lower end of kidneys
+
+**Internal Position:**
+- Kidneys reside against back muscle in upper abdominal cavity
+- Sit opposite each other on either side of spine
+- Right kidney is slightly lower than left (to accommodate liver)
+
+### Structure of Kidneys
+
+**Size:** In adults, each kidney is about 13 cm long and 6 cm wide
+**Shape:** Bean-shaped organs
+
+**Blood Supply:**
+- **Renal artery:** Supplies blood to kidney
+- **Renal vein:** Carries blood away from kidneys
+
+### Internal Structure
+
+A kidney consists of two major parts:
+
+1. **Renal Cortex**
+   - Consists of many blood capillaries
+   - Dark in color due to capillaries
+
+2. **Renal Medulla**
+   - Contains triangular structures called renal pyramids
+   - Tips of pyramids directed toward renal pelvis
+
+**Process:**
+- Blood with excretory products transported by renal arteries is filtered in kidneys
+- Filtered excretory products carried by ureter to bladder
+- Fluid temporarily stored in bladder is known as urine
+
+### Components of Urine
+
+- **Water**
+- **Urea**
+- **Salts** (more sodium chloride)
+- **Uric acid**
+
+### Urination Process
+
+When the bladder is full, a person urinates through the urethra to eliminate waste.
+
+## Kidney Diseases and Prevention
+
+### Kidney Stones
+
+**Definition:** Salts such as calcium oxalate deposit in kidneys and form crystalline structures.
+
+**Causes:**
+- Not drinking enough water
+- Taking salty diets regularly
+- Not passing urine at proper time (when wanted)
+
+### Kidney Failure
+
+**Definition:** Functioning of kidneys gets disordered
+
+**Causes:**
+- Entering of heavy metals and toxic chemicals into body
+- Suffering from diabetes for a long time
+- Using drugs for long time period for certain diseases
+- Smoking and taking liquor
+
+### Kidney Infection
+
+**Cause:** Urethra can be infected by microorganisms, causing kidney damage
+
+### Tips for Maintaining Healthy Kidneys
+
+1. **Drink enough pure water daily**
+2. **Limit consuming too much salty and sour food** (pickle, lime pickle, food with vinegar)
+3. **Quit smoking and liquor**
+4. **Control blood sugar levels** (important for diabetics)
+5. **Follow prescribed medication dosages** and have regular kidney function tests
+6. **Maintain cleanliness** around urethra area
+
+## Nervous System
+
+### Coordination Process
+
+**Example - Cricketer Hitting a Ball:**
+- Coordinates eyes, hands, legs, and neck
+- If organs don't coordinate properly, hit won't be successful
+
+**Coordination Definition:** Very good interaction between receptors (eye, ear, nose, tongue, skin) and effectors (muscles and glands)
+
+### Types of Coordination
+
+1. **Nervous coordination:** Coordinating and controlling body functions using nervous system
+2. **Endocrine coordination:** Coordinating body organs using hormones
+
+### Activity 9.3: Testing Nerve Impulse Speed
+
+**Process:** Eye sees falling ruler → Message transmitted to brain → Returned to effector (muscles of right hand) → Response
+
+**Finding:** Speed of impulses differs from person to person
+
+### Central Nervous System (CNS)
+
+**Main Organs:** Brain and spinal cord
+
+**Protection:**
+- **Skull:** Bones around brain
+- **Spinal column:** Bones protecting spinal cord
+- **Meninges:** Layers of special connective tissues
+- **Cerebrospinal fluid:** Special fluid with functions:
+  - Absorb shocks
+  - Supply nutrients
+  - Prevent central nervous system from microbial infections
+
+### Functions of CNS Parts
+
+#### Cerebrum/Cortex
+- Controls higher brain functions (thought, intelligence)
+- Recognition of senses
+- Controls voluntary muscle movements
+
+#### Cerebellum
+- Regulation and coordination of body balance
+
+#### Medulla
+- Controls automatic functions (non-voluntary):
+  - Heart beat
+  - Breathing
+
+#### Spinal Cord
+- Relays messages from brain to different parts of body
+
+### Peripheral Nervous System (PNS)
+
+**Definition:** All nerves that lie outside the spinal cord and brain
+
+**Types:**
+- **Cranial nerves:** 12 pairs leading directly from brain
+- **Spinal nerves:** 31 pairs arising from spinal cord
+
+### Functions of PNS
+
+- Transmitting impulses from receptors to central nervous system
+- Transmitting impulses from central nervous system to effectors
+
+**Impulse:** An electrical signal that travels along a nerve
+
+### Protecting the Nervous System
+
+**Importance:** Brain and spinal cord are most important body parts, very fragile
+
+**Protective Measures:**
+1. **Balanced nutrition** from childhood
+2. **Prevent accidents** in children
+3. **Proper maternal nourishment** during pregnancy
+4. **Correct posture** during sports, exercises, and lifting
+5. **Control mental stress**
+6. **Avoid excessive sleeplessness**
+7. **Intelligence development activities**
+
+**Emergency Protocol for Spinal Injuries:**
+- Never move someone with potential spinal injury unless absolutely necessary
+- Keep person absolutely still and safe
+- Don't allow body to bend or twist
+- Keep on wooden flat surface
+- Rush to nearest hospital
+
+## Human Skin
+
+### Overview
+
+**Skin Facts:**
+- Largest organ in human body
+- Weight: about 4.5 kg in adults
+- Thickness: about 1-2 mm in adults
+- Two main layers:
+  1. **Epidermis**
+  2. **Dermis**
+
+### Activity 9.4: Studying Skin Structure
+
+#### Epidermis
+
+**Characteristics:**
+- Outermost layer of skin
+- Made up of several layers of cells
+- Contains thousands of dead cells and replenishing daily
+- **Skin color:** Due to melanin pigment produced to protect from sun's ultraviolet rays
+
+#### Dermis
+
+**Location:** Beneath the epidermis
+**Contents:**
+- Hair
+- Sweat glands
+- Sebaceous glands
+- Muscles
+- Nerve endings
+- Blood vessels (capillaries)
+- **Thickness:** Thicker than epidermis
+
+**Below Dermis:** Hypodermis
+
+### Functions of Human Skin
+
+#### 1. Protective Layer of Body
+
+**Water Conservation:**
+- Layers of epidermis minimize water loss
+- Prevent dehydration
+
+**UV Protection:**
+- Melanin pigments protect from ultraviolet rays
+
+**Infection Prevention:**
+- Secretion from sebaceous glands acts as barrier against microorganisms
+- Natural defense mechanism
+
+#### 2. Regulation of Body Temperature
+
+**When Temperature Increases:**
+- Sweat glands secrete sweat to release heat
+
+**When Temperature Decreases:**
+- Blood supply to skin surface is prevented
+- Body temperature is regulated
+- Sweat secretion minimized
+
+#### 3. Sensory Organ
+
+**Function:** Nerve endings in dermis detect:
+- Pressure
+- Touch
+- Temperature
+
+#### 4. Synthesis of Vitamin D
+
+**Process:** Using energy of sunlight, vitamin D is synthesized in skin cells
+
+#### 5. Excretion
+
+**Function:** Sweat glands secrete sweat containing:
+- Urea
+- Uric acid
+- Ammonium salts
+
+**Conclusion:** Skin can be considered an excretory organ
+
+### Maintaining Healthy Skin
+
+Since skin is exposed to environment, it's susceptible to infections and damage.
+
+**Daily Cleaning:**
+Wipe face with tissue paper → Notice dust collected → Shows importance of cleanliness
+
+#### Tips for Healthy Skin
+
+##### 1. Eat Nutritive Diet
+
+**Essential Vitamins:**
+- **Vitamin A and E:** Essential for healthy skin
+- **Sources:** Fresh fruits and vegetables
+- **Water:** Drink adequate amount daily
+
+##### 2. Be Gentle to Skin
+
+**Hygiene:**
+- Bath daily (if person is not sick)
+- Use mild soap that doesn't remove skin oils
+- After washing, gently blot skin with towel (don't rub)
+
+##### 3. Protection from Sun
+
+**Method:** If exposing to sun for long periods, wear clothes that cover skin well
+
+##### 4. Avoid Smoking and Smokers
+
+**Effects of Smoking:**
+- Narrows blood vessels in skin
+- Reduces blood circulation
+- Skin cells starved of oxygen and nutrients
+- Skin loses strength and elasticity
+- Develops wrinkles
+- Looks older
+
+##### 5. Other Factors
+
+- Wear cotton dresses
+- Don't exchange dresses with others
+- Get medical advice for skin disorders (pimples, warts)
+- Manage stress and maintain good mental health
+
+## Summary
+
+### Key Concepts
+
+1. **Excretory Products:** Harmful products from cellular chemical reactions
+2. **Excretion:** Process removing excretory products from body
+3. **Main Excretory Organs:** Kidneys (main), lungs, skin
+4. **Urinary System:** Main nitrogenous excretory system
+5. **Coordination:** Interconnecting receptors and effectors
+6. **Nervous System Parts:** Central (brain, spinal cord) and Peripheral
+7. **Skin Functions:** Protection, temperature regulation, sensation, vitamin D synthesis, excretion
+
+### Important Distinctions
+
+- **Faeces vs Excretory Products:** Faeces not produced by cellular chemical reactions
+- **Nervous vs Endocrine Coordination:** Using nerves vs hormones
+- **Voluntary vs Involuntary Functions:** Cerebrum vs Medulla control
+
+### Health Maintenance
+
+**General Principle:** Lead healthy life to maintain proper functioning of body organs
+
+**Specific Recommendations:**
+- Drink adequate water
+- Maintain proper nutrition
+- Exercise regularly
+- Avoid harmful substances
+- Practice good hygiene
+- Protect from environmental hazards
+
+## Exercise
+
+### Part A: Short Answers
+
+1. What do you mean by excretion?
+2. What are the main excretory organs in the human body?
+3. Why is faeces not considered as an excretory product?
+4. What is the main component in urine?
+5. Write three instances that can damage the kidneys.
+
+### Part B: Multiple Choice
+
+1. The nerve endings are in (epidermis/dermis).
+2. Inter-connection between the receptors and effectors is known as (homeostasis/coordination).
+3. There are (meninges layers/pleura) for the protection of central nervous system.
+4. The cerebrum/cortex (controls higher brain functions/regulates and coordinates body balance).
+5. All the nerves in the body that lie outside the brain and spinal cord are called (central nerves/peripheral nerves).
+
+### Part C: Matching
+
+Match the correct function:
+
+A | B
+---|---
+i) Cerebrum | Controlling the heart beat
+ii) Cerebellum | Controlling movements of muscles with intent to perform action
+iii) Medulla | Transmitting messages between body and brain
+iv) Cerebrospinal fluid | Absorbing shocks
+v) Spinal cord | Balancing the body
+
+### Part D: Fill in the Blanks
+
+Skin is the _____________ organ in the human body. It consists of two layers called _____________ and _____________. There are _____________ cells in the epidermis. In some cells there is a special pigment called _____________ that determines skin color. It protects the skin from sun's _____________ rays. There are _____________ glands and _____________ glands within the dermis. When there is sunlight skin synthesizes vitamin _____________. In the skin there are _____________ that detect pressure, touch and temperature.
+
+## Key Terms
+
+- **Excretion:** Process of removing waste products from the body
+- **Excretory products:** Waste products from cellular chemical reactions
+- **Urinary system:** System responsible for nitrogenous excretion
+- **Kidney:** Main excretory organ for filtering blood
+- **Nervous system:** System for coordination and control
+- **Nervous coordination:** Coordination using nervous system
+- **Central nervous system:** Brain and spinal cord
+- **Peripheral nervous system:** Nerves outside brain and spinal cord
+- **Brain:** Control center of nervous system
+- **Spinal cord:** Relay system for nerve messages
+- **Impulse:** Electrical signal along nerves
+- **Dermis:** Inner layer of skin
+- **Epidermis:** Outer layer of skin
+- **Hypodermis:** Layer beneath dermis
+- **Sweat gland:** Gland that produces sweat for cooling and excretion
+- **Sebaceous gland:** Gland that produces oil for skin protection
+- **Hair follicle:** Structure from which hair grows

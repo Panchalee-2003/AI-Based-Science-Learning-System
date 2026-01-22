@@ -1,0 +1,533 @@
+Grade: 11
+Subject: Science
+Lesson: Acids, Bases and Salts
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Acids, bases and salts are used for various activities in our day-to-day life. These chemical compounds play important roles in many biological, industrial, and domestic processes. Understanding their properties, behavior, and applications is essential for both scientific knowledge and practical applications.
+
+## 7.1 Acids
+
+### Definition of Acids
+
+**What is an acid?**
+An acid is a compound that releases hydrogen ions (H⁺) in an aqueous medium.
+
+**Example:** Hydrochloric acid ionizes as follows in aqueous medium:
+```
+HCl (aq) → H⁺ (aq) + Cl⁻ (aq)
+```
+
+### Classification of Acids
+
+Based on the strength of releasing H⁺ ions in aqueous medium, acids are classified as:
+
+#### Strong Acids
+The acids that release H⁺ ions by complete ionization in aqueous medium are strong acids. This means that all acid molecules are dissociated into H⁺ ions and the corresponding negative ions in water.
+
+**Examples of strong acids and their ionization:**
+
+1. **Hydrochloric acid (HCl):**
+   ```
+   HCl (aq) → H⁺ (aq) + Cl⁻ (aq)
+   ```
+
+2. **Sulphuric acid (H₂SO₄):**
+   ```
+   H₂SO₄ (aq) → 2H⁺ (aq) + SO₄²⁻ (aq)
+   ```
+
+3. **Nitric acid (HNO₃):**
+   ```
+   HNO₃ (aq) → H⁺ (aq) + NO₃⁻ (aq)
+   ```
+
+4. **Perchloric acid (HClO₄):**
+   ```
+   HClO₄ (aq) → H⁺ (aq) + ClO₄⁻ (aq)
+   ```
+
+5. **Hydrobromic acid (HBr):**
+   ```
+   HBr (aq) → H⁺ (aq) + Br⁻ (aq)
+   ```
+
+6. **Hydroiodic acid (HI):**
+   ```
+   HI (aq) → H⁺ (aq) + I⁻ (aq)
+   ```
+
+#### Weak Acids
+The acids which release H⁺ ions in aqueous medium by incomplete or partial ionization are called weak acids. This means that only a fraction of acid molecules are dissociated into H⁺ ions and relevant negative ions.
+
+**Examples of weak acids:**
+- Acetic acid (CH₃COOH)
+- Carbonic acid (H₂CO₃)
+- Phosphoric acid (H₃PO₄)
+- Formic acid (HCOOH)
+- Benzoic acid (C₆H₅COOH)
+
+**Example of weak acid ionization:**
+```
+CH₃COOH (aq) ⇌ H⁺ (aq) + CH₃COO⁻ (aq)
+```
+(The double arrow indicates partial ionization)
+
+### Acid Concentrations
+
+**Concentrated acids:** Acids with high concentration, typically used in laboratories
+**Dilute acids:** Acids of low concentration prepared by mixing concentrated acids with water
+
+### Properties of Acids
+
+#### 1. Corrosive Properties
+- Acids have corrosive properties
+- Warning symbols are found on bottles containing concentrated acids
+- When they come into contact with substances like wood, metals, or cloth, they corrode them
+- If spilled on skin, they cause severe burns
+
+#### 2. Sour Taste
+- Acids have a characteristic sour taste
+- **Caution:** Do not taste laboratory acids
+
+**Examples:**
+- Lime juice (citric acid)
+- Vinegar (acetic acid)
+
+#### 3. Reaction with Metals
+- Dilute acids react with metals above hydrogen in the reactivity series
+- Forms salt of the metal and hydrogen gas
+
+**Example:**
+```
+Mg (s) + 2HCl (aq) → MgCl₂ (aq) + H₂ (g)
+```
+
+**Reactivity series (most to least reactive):**
+K > Na > Ca > Mg > Al > Zn > Fe > Sn > Pb > H > Cu > Hg > Ag > Au
+
+#### 4. Reaction with Carbonates/Bicarbonates
+- Production of carbon dioxide is a characteristic feature of acids
+- Used to prepare CO₂ gas in laboratory
+
+**Examples:**
+```
+CaCO₃ (s) + 2HCl (aq) → CaCl₂ (aq) + H₂O (l) + CO₂ (g)
+NaHCO₃ (aq) + HCl (aq) → NaCl (aq) + H₂O (l) + CO₂ (g)
+```
+
+#### 5. Reaction with Bases
+- Acids react with bases to form salts and water
+- This is called neutralization reaction
+
+**Example:**
+```
+H₂SO₄ (aq) + 2NaOH (aq) → Na₂SO₄ (aq) + 2H₂O (l)
+```
+
+#### 6. Effect on Indicators
+- Acids turn blue litmus red
+- This is a simple test to identify acids
+
+### Uses of Some Acids
+
+#### Hydrochloric Acid (HCl)
+- Removal of rust in steel objects
+- Making gelatin from bony materials in food technology
+- Making aqua regia (mixture of concentrated HNO₃ and concentrated HCl in 1:3 proportion)
+- Used to dissolve gold and platinum
+- Production of chlorine and hydrochloric acid
+
+#### Sulphuric Acid (H₂SO₄)
+- Production of fertilizers (ammonium sulphate, triple superphosphate)
+- Making battery acid (diluted H₂SO₄)
+- Production of paints, plastics and detergents
+- Concentrated H₂SO₄ used as dehydrating agent
+- Drying gases (bubbling gas through concentrated H₂SO₄)
+- Production of synthetic fibers
+- Oil refining
+
+#### Acetic Acid (CH₃COOH)
+- Processing food (vinegar production)
+- Coagulation of rubber latex
+- Production of photographic films
+- Used in paper industry
+- Production of synthetic threads in textile industry
+- Production of cellulose acetate
+
+#### Nitric Acid (HNO₃)
+- Production of fertilizers
+- Manufacturing explosives
+- Production of dyes and drugs
+- Metal etching and cleaning
+
+## 7.2 Bases
+
+### Definition of Bases
+
+**What is a base?**
+A base is a chemical compound that increases the hydroxyl ion (OH⁻) concentration of an aqueous solution.
+
+**Example:** Sodium hydroxide ionizes as follows:
+```
+NaOH (aq) → Na⁺ (aq) + OH⁻ (aq)
+```
+
+### Classification of Bases
+
+#### Strong Bases
+The bases that completely ionize in aqueous solution are called strong bases.
+
+**Examples of strong bases and their ionization:**
+
+1. **Sodium hydroxide:**
+   ```
+   NaOH (aq) → Na⁺ (aq) + OH⁻ (aq)
+   ```
+
+2. **Potassium hydroxide:**
+   ```
+   KOH (aq) → K⁺ (aq) + OH⁻ (aq)
+   ```
+
+3. **Calcium hydroxide:**
+   ```
+   Ca(OH)₂ (aq) → Ca²⁺ (aq) + 2OH⁻ (aq)
+   ```
+
+4. **Barium hydroxide:**
+   ```
+   Ba(OH)₂ (aq) → Ba²⁺ (aq) + 2OH⁻ (aq)
+   ```
+
+#### Weak Bases
+The bases which partially ionize in aqueous solution are known as weak bases.
+
+**Examples:**
+- Ammonia solution (NH₄OH)
+- Magnesium hydroxide [Mg(OH)₂]
+- Aluminum hydroxide [Al(OH)₃]
+
+**Example of weak base ionization:**
+```
+NH₄OH (aq) ⇌ NH₄⁺ (aq) + OH⁻ (aq)
+```
+
+### Alkalis
+
+Of the bases, those that readily dissolve in water are called alkalis.
+
+**Examples:**
+- Sodium hydroxide (NaOH)
+- Potassium hydroxide (KOH)
+- Ammonia solution (NH₄OH)
+- Calcium hydroxide [Ca(OH)₂]
+
+### Properties of Bases
+
+#### 1. Physical Properties
+- They have a slimy texture (as in soap)
+- Many bases are encountered as solids
+- **Caution:** Do not touch bases in the laboratory
+
+#### 2. Reaction with Acids
+- Bases react with acids to give salts and water
+- This is the neutralization reaction
+
+**Example:**
+```
+2NaOH (aq) + H₂SO₄ (aq) → Na₂SO₄ (aq) + 2H₂O (l)
+```
+
+#### 3. Effect on Indicators
+- Bases turn red litmus blue
+- This is a simple test to identify bases
+
+#### 4. Solubility
+- Strong bases are generally soluble in water
+- Weak bases have limited solubility
+
+### Uses of Some Bases
+
+#### Sodium Hydroxide (NaOH)
+- Production of soap, paper, artificial silk and paints
+- Used in laboratory as a strong base
+- Refining petroleum products
+- Manufacturing of rayon
+- Production of sodium hypochlorite (bleach)
+- Textile processing
+
+#### Magnesium Hydroxide [Mg(OH)₂]
+- Magnesium hydroxide suspension (milk of magnesia) used as antacid
+- Relieves gastritis (acidity in stomach)
+- Purification of molasses in sugar industry
+- Fire retardant applications
+
+#### Ammonia (NH₃)
+- Production of fertilizers (urea, ammonium nitrate)
+- Manufacturing of nitric acid
+- Production of plastics and synthetic fibers
+- Refrigeration systems
+- Cleaning agents
+
+#### Calcium Hydroxide [Ca(OH)₂]
+- Construction industry (mortar, cement)
+- Water treatment
+- pH control in various industries
+- Sugar refining
+
+## 7.3 Identification of Acids and Bases
+
+### Using Indicators
+
+**Indicators** are substances that change color in acidic or basic solutions.
+
+#### Common Indicators
+
+**Table 7.1 - Indicator Colors**
+
+| Indicator | Acid Color | Base Color |
+|-----------|------------|------------|
+| Litmus | Red | Blue |
+| Phenolphthalein | Colorless | Pink |
+| Methyl orange | Red | Yellow |
+| Bromothymol blue | Yellow | Blue |
+| Methyl red | Red | Yellow |
+
+#### Testing with Litmus Paper
+
+**Procedure:**
+1. Place a small piece of blue litmus paper in the solution
+2. Place a small piece of red litmus paper in the solution
+3. Observe color changes
+
+**Results:**
+- If solution turns blue litmus red → Acid
+- If solution turns red litmus blue → Base
+- If no change in either → Neutral
+
+### pH Scale
+
+The pH scale is used to indicate how acidic or basic a given solution is.
+
+**Scale:** 0 to 14
+- **pH = 7:** Neutral (e.g., pure water)
+- **pH < 7:** Acidic (stronger acid = lower pH)
+- **pH > 7:** Basic (stronger base = higher pH)
+
+**pH Color Code:**
+- **0-3:** Strong acid (red)
+- **4-6:** Weak acid (orange/yellow)
+- **7:** Neutral (green)
+- **8-10:** Weak base (blue)
+- **11-14:** Strong base (purple)
+
+### pH Papers
+
+- Prepared by mixing several indicators
+- Available in books or rolls
+- **Method:** Dip pH paper in solution and compare color with color code
+- Provides approximate pH value and strength of acid/base
+
+### Limitations of Indicators
+
+- Not very accurate method
+- Cannot obtain exact values for strength of acids or bases
+- Helps identify substance as acid or base approximately
+- Multiple indicators needed for accurate pH determination
+
+## 7.4 Salts
+
+### Definition and Formation
+
+**What is a salt?**
+Salts are ionic compounds formed when acids react with bases.
+
+**General reaction:**
+```
+Acid + Base → Salt + Water
+```
+
+**Examples of salt formation:**
+
+1. **Hydrochloric acid + Sodium hydroxide:**
+   ```
+   HCl (aq) + NaOH (aq) → NaCl (aq) + H₂O (l)
+   ```
+
+2. **Hydrochloric acid + Potassium hydroxide:**
+   ```
+   HCl (aq) + KOH (aq) → KCl (aq) + H₂O (l)
+   ```
+
+3. **Nitric acid + Magnesium hydroxide:**
+   ```
+   2HNO₃ (aq) + Mg(OH)₂ (aq) → Mg(NO₃)₂ (aq) + 2H₂O (l)
+   ```
+
+### Properties of Salts
+
+#### 1. Physical Properties
+- Salts are crystalline, solid compounds
+- Most salts dissolve in water
+- Generally have high melting points and boiling points
+- Conduct electricity when dissolved in water or molten
+
+#### 2. Chemical Properties
+- Depending on the strength of acid or base reacting, the salt shows:
+  - **Acidic properties** (formed from weak base + strong acid)
+  - **Basic properties** (formed from strong base + weak acid)
+  - **Neutral properties** (formed from strong acid + strong base)
+
+**Examples:**
+- **Neutral salt:** NaCl (strong acid HCl + strong base NaOH)
+- **Acidic salt:** NH₄Cl (strong acid HCl + weak base NH₄OH)
+- **Basic salt:** Na₂CO₃ (weak acid H₂CO₃ + strong base NaOH)
+
+### Uses of Some Salts
+
+#### Sodium Chloride (NaCl)
+- Used to flavor food during preparation
+- Used as food preservative
+- Production of chemicals:
+  - Chlorine and hydrochloric acid
+  - Sodium hydroxide (Solvay process)
+  - Sodium carbonate
+- Glazing earthenware
+- Making soap
+- Tanning leather
+- Water softening
+- De-icing roads
+
+#### Copper Sulphate (CuSO₄)
+- Used as fungicide in agriculture
+- Making chemical reagents (Benedict solution, Fehling solution)
+- Used in electroplating
+- Paint industry
+- Preparation of other copper compounds
+- Swimming pool treatment
+
+#### Other Important Salts
+
+**Calcium carbonate (CaCO₃):**
+- Production of lime and cement
+- Antacid tablets
+- Construction material
+
+**Sodium bicarbonate (NaHCO₃):**
+- Baking soda
+- Fire extinguisher
+- Cleaning agent
+
+**Potassium nitrate (KNO₃):**
+- Fertilizer
+- Gunpowder component
+
+**Ammonium nitrate (NH₄NO₃):**
+- Fertilizer
+- Explosives
+
+## 7.5 Neutralization
+
+### Definition of Neutralization
+
+**What is neutralization?**
+Neutralization is the combination of H⁺ ions released by an acid with OH⁻ ions released by a base to form water molecules.
+
+**General equation:**
+```
+H⁺ (aq) + OH⁻ (aq) → H₂O (l)
+```
+
+In all acid-base reactions, the acidic properties as well as the basic properties disappear.
+
+### Mechanism of Neutralization
+
+**Example reaction:**
+```
+HCl (aq) + NaOH (aq) → NaCl (aq) + H₂O (l)
+```
+
+**Ionic equation:**
+```
+H⁺ (aq) + Cl⁻ (aq) + Na⁺ (aq) + OH⁻ (aq) → Na⁺ (aq) + Cl⁻ (aq) + H₂O (l)
+```
+
+**Net ionic equation:**
+```
+H⁺ (aq) + OH⁻ (aq) → H₂O (l)
+```
+
+### Applications of Neutralization
+
+#### 1. Medical Applications
+- **Antacids:** Milk of magnesia or other weak bases neutralize stomach acidity
+- **Bee stings:** Apply baking soda (NaHCO₃) or calcium carbonate (CaCO₃)
+- **Wasp stings:** Apply weak acids like lime juice or vinegar
+
+#### 2. Agricultural Applications
+- **Soil treatment:** Basic substances (ash, quicklime) added to reduce soil acidity
+- **pH adjustment:** Farmers adjust soil pH for optimal plant growth
+
+#### 3. Industrial Applications
+- **Water treatment:** Neutralization of acidic or basic wastewater
+- **Chemical manufacturing:** Production of salts
+- **Environmental protection:** Neutralization of acid rain
+
+#### 4. Everyday Applications
+- **Household cleaning:** Using baking soda to clean acidic spills
+- **Personal care:** Antacids for indigestion
+- **Food preservation:** pH control in food products
+
+## Summary
+
+### Key Concepts
+
+- **Acids:** Release H⁺ ions in aqueous solution
+- **Bases:** Increase OH⁻ ion concentration in aqueous solution
+- **Salt formation:** Acid + Base → Salt + Water
+- **Strong vs. Weak:** Based on degree of ionization
+- **Neutralization:** H⁺ + OH⁻ → H₂O
+- **pH scale:** 0-14 (acidic < 7 < basic)
+
+### Acid Classifications
+
+| Type | Examples | Properties |
+|------|----------|------------|
+| Strong acids | HCl, H₂SO₄, HNO₃ | Complete ionization |
+| Weak acids | CH₃COOH, H₂CO₃ | Partial ionization |
+| Concentrated | High concentration | Laboratory use |
+| Dilute | Low concentration | Safe handling |
+
+### Base Classifications
+
+| Type | Examples | Properties |
+|------|----------|------------|
+| Strong bases | NaOH, KOH, Ca(OH)₂ | Complete ionization |
+| Weak bases | NH₄OH, Mg(OH)₂ | Partial ionization |
+| Alkalis | NaOH, KOH | Soluble in water |
+
+### Indicator Properties
+
+- **Litmus:** Red in acid, Blue in base
+- **Phenolphthalein:** Colorless in acid, Pink in base
+- **pH paper:** Color comparison gives pH value
+
+### Neutralization Applications
+
+- Medical treatments (antacids)
+- Agricultural soil management
+- Industrial processes
+- Environmental protection
+- Everyday cleaning
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Acid | Compound that releases H⁺ ions in aqueous solution |
+| Base | Compound that increases OH⁻ ion concentration |
+| Salt | Ionic compound formed from acid-base reaction |
+| Strong acid | Acid with complete ionization in water |
+| Weak acid |

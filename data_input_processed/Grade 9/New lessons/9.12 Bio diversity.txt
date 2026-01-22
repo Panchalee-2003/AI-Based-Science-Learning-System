@@ -1,0 +1,443 @@
+Grade: 9
+Subject: Science
+Lesson: Bio Diversity
+Source: Sri Lanka Government Textbook
+
+# 9.12 Bio Diversity
+
+## Introduction to Bio-diversity
+
+Recall the field visits you attended to study about the environment. During those field visits you would have experienced different types of environments. They can be beaches, mangrove environments, forests, monsoon forests and grasslands.
+
+**Definition:** A system that includes all living organisms (biotic factors) in an area as well as its physical environment (abiotic factors) interacting with one another as a unit is known as an ecosystem.
+
+**Figure 12.1:** Some ecosystems showing:
+- A forest
+- A mangrove environment
+- A grassland
+- A beach
+
+## Types of Diversity
+
+### Ecosystem Diversity
+
+When different ecosystems are considered, the animals and plants in these systems are varied. The physical environment and climatic factors of those ecosystems are also different. **The diversity among these ecosystems is known as ecosystem diversity.**
+
+### Species Diversity
+
+Think about the living organisms in ecosystems. In ecosystems there are many species of animals and plants as well as many species of micro-organisms. With regard to these species, there is a great variety of characteristics in the body shape, size, nutritional patterns and reproduction. **The diversity among the species is known as species diversity.**
+
+**Figure 12.2:** Some species of living organisms showing:
+- Bacterium (enlarged)
+- Grass
+- Coconut tree
+- Ulva
+- Snail
+- Parrot
+
+## Assignment 12.1: Identifying Diversity in Ecosystems
+
+Let us do Assignment 12.1 to identify the diversity of plants and animals in an ecosystem.
+
+### Table 12.1: Ecosystem Diversity
+
+| Plant species | Animal species | Micro-organisms |
+|---------------|----------------|------------------|
+|               |                |                  |
+|               |                |                  |
+|               |                |                  |
+
+## Genetic Diversity
+
+### Activity 12.1: Variations Within Species
+
+Are there any differences in living organisms of the same species? Let us do Activity 12.1 to find out about it.
+
+### Table 12.2: Human Genetic Variations
+
+| Feature | Number of students |
+|---------|-------------------|
+| **1. Tongue Rolling Ability** | |
+| a) Have the ability to roll the tongue | |
+| b) No ability to roll the tongue | |
+| **2. Ear Lobes** | |
+| a) With free ear lobes | |
+| b) With attached ear lobes | |
+| **3. Eye Color** | |
+| a) With black eyes | |
+| b) With brown eyes | |
+| **4. Hair Type** | |
+| a) With straight hair | |
+| b) With curly hair | |
+| **5. Hand Preference** | |
+| a) Right handed | |
+| b) Left handed | |
+
+### Key Observation
+
+**Modern man belongs to the species Homo sapiens sapiens. Through the above activity you would have understood that even within the same species there are differences among the individuals.**
+
+**Figure 12.3:** Humans of Homo sapiens sapiens with different features
+
+**Genetic Explanation:** The reason for these differences of a certain species is genetic diversity. You will learn about genes in Grade 10 & 11.
+
+## Complete Definition of Bio-diversity
+
+**There is a diversity among the ecosystems that organisms live and there is a diversity among the living species. Not only that, there is a diversity among the organisms of the same species. Bio-diversity is a combination of ecosystem diversity, species diversity and genetic diversity.**
+
+## Importance of Bio-diversity
+
+### Ecosystem Stability
+
+**Both large and small creatures in an ecosystem play a significant role in maintaining the equilibrium of the certain ecosystem. Higher bio-diversity in an ecosystem also increases the wellbeing and the stability of that ecosystem.**
+
+### Environmental Beauty
+
+**The beauty of the environment increases due to bio-diversity. We know that Sri Lanka is a country with a rich bio-diversity. Sri Lanka has been named as the country with the highest density of flowering plants, reptiles, amphibians, and mammals in the Asian region. Rich bio-diversity is a strong reason for tourist attraction.**
+
+### Competition Reduction
+
+**Bio-diversity has reduced the competition between the species. Organisms are always in a competition for their needs. When considering the plant world, they are competing for the needs that should be used from the environment such as light, space, water and air. When considering the animal world, animals are competing for requirements such as habitat, food, security and choice of partners. Bio-diversity helps to minimize this competition among living organisms.**
+
+### Adaptation Examples
+
+#### Plant Adaptations for Water Competition
+
+**Let us see how bio-diversity acts to minimize the competition for water. The roots of different trees are adapted to take water from different levels in the soil.**
+
+**Figure 12.4:** Roots adapted to minimize the competition for water showing:
+- Deeply rooted plants
+- Plants with roots on the surface of the Earth
+- A plant with roots that can absorb water from the atmosphere
+
+#### Animal Adaptations for Food Competition
+
+**We know that the beaks of different bird species are of different shapes. This is important to reduce the competition for food. Various birds depend on various foods and their beaks are shaped according to their diet.**
+
+**Figure 12.5:** Diversity of beaks among birds showing:
+- Hummingbird
+- Duck
+- Hawk
+- Parrot
+
+### Agricultural Benefits
+
+**"The wild types" of most plants and animals used in agriculture are found in natural ecosystems. Genes that are resistant to pests, adverse environmental conditions and illnesses, are available in these "wild types". Because of bio-diversity it is possible to use this genetic material in a favorable manner in agriculture.**
+
+### Endemic Species
+
+**Due to bio-diversity some species are endemic to each region. Species that can be seen only in one geographical region or country are known as endemic species. Humans conserve these endemic species due to this rich bio-diversity.**
+
+**Figure 12.6:** Some species endemic to Sri Lanka showing:
+- Blue magpie
+- Green pit viper
+- 'Ashoka pethiya'
+
+### Environmental Protection
+
+**This bio-diversity helps to protect the water resources and soil to maintain favorable climatic conditions and minimize environmental pollution. Bio-diversity is very important for entertainment, various research works and educational activities.**
+
+## Threats to Bio-diversity
+
+### Introduction
+
+**There are many threats for bio-diversity. These threats have caused deterioration in bio-diversity. The reasons for bio-degradation can be discussed under two topics:**
+
+1. Natural reasons
+2. Human activities
+
+## Natural Reasons
+
+### Historical Natural Disasters
+
+**Since ancient times, bio-diversity has been affected by the impact of various natural activities. Collapsing meteors, volcanic explosions, tsunami, earth slides and floods are some of these natural reasons.**
+
+**Examples:**
+- It is considered that a meteor collapse caused the extinction of dinosaurs
+- There is an argument that natural global warming was the reason for the extinction of mammoth
+
+**Figure 12.7:** Some extinct animals showing:
+- Mammoth
+- Dinosaurs
+
+## Human Activities
+
+### Deforestation and Habitat Destruction
+
+**With the rapid increase in the human population, forests are destroyed extensively to meet their needs. Rapid deforestation destruct the habitats of living organisms. Also the construction of various buildings, streets and reservoirs splits the habitats of living organisms.**
+
+### Environmental Pollution
+
+**The increase in human population causes many environmental issues. Over use of resources and addition of pollutants to the environment are often caused by human activities. Soil, aquatic and airy ecosystems get so polluted and these ecosystems become unsuitable for survival of organisms. These reasons have a strong impact on bio-diversity.**
+
+### Invasive Species
+
+**Spreading of invasive organisms in an ecosystem too, make a strong impact on its bio-diversity.**
+
+**Figure 12.8:** Some species of invasive organisms showing:
+- 'Gandapana'/'Napunni'
+- Parthenium
+- Tank cleaner fish
+- 'Mannawa' fish
+
+### Genetic Modification
+
+**The introduction of genetically modified new organisms into the environment cause adverse impact on bio-diversity. Although, it is not yet possible to specify this, these organisms can be considered as a threat to bio-diversity in the future.**
+
+### Climate Change
+
+**Climatic changes due to environmental problems such as ozone layer depletion and global warming will affect the bio-diversity.**
+
+## Biodiversity Hotspots
+
+**These threats have caused bio-diversity degradation worldwide. Hence, some species of organisms are in a threat of extinction from the Earth. Therefore, bio-diversity should be conserved. The regions of higher density of living organisms are called hotspots. To be considered as a bio-diversity hotspot, a country or a region should be rich with high proportion of indigenous species and species with more threats. As Sri Lanka belongs to a hotspot region, it is our duty to contribute for the conservation of bio-diversity.**
+
+## Important Features of Ecosystems
+
+### Assignment 12.3
+
+**Do the Assignment 12.3 to get an idea about the living organisms and non-living organisms in an environment.**
+
+**Figure 12.8** shows some pictures of a similar assignment carried out around a pond.
+
+**Figure 12.9:** Pond ecosystem showing living and non-living components
+
+**You will understand that the environment contains living organisms (animals and plants) and non-living components.**
+
+**Definition:** All living organisms in a community and the physical environment interacting with them considered together as an ecosystem.
+
+**Examples:** A pond, a forest, decaying log, coral reef environment, a grassland
+
+## Features of an Ecosystem
+
+### 1. Interactions
+
+**Interaction occur between living components as well as between non-living components:**
+- Living - living relationships
+- Living - non living relationships
+- Non living - non living relationships
+
+### 2. Energy Flow
+
+**The energy flows through one way stream:**
+The solar energy which is used by green plants in photosynthesis, is stored in the food produced during this process. The energy flows from lower consumer levels to the higher consumer levels through food chains or food webs.
+
+### 3. Recycling of Materials
+
+**The materials that the organisms receive from the environment continue to be back to the environment. The continuous exchange of materials between the organisms and the environment is an important feature of an ecosystem.**
+
+### 4. Independent Unit
+
+**Since there are constant interactions within the ecosystem it has ensured the existence in biosphere.**
+
+## Types of Relationships in Ecosystems
+
+### Living - Living Relationships
+
+**The interactions between the living organisms are known as living-living relationships. These interactions are to meet the following needs:**
+- Food
+- Security
+- Reproduction
+
+**Following are some such interactions:**
+- Animals consuming plants as food
+- Some predators consuming other animals
+- Certain micro-organisms depending on other living organisms
+- Some animals use trees as their habitat
+- Animals hiding among plants for protection
+- Some plants use animals to spread their species
+- Some plants fulfill their nitrogenous requirements from insects (insectivorous plants)
+- Producing new creatures through reproduction for the continuous existence of life
+
+**Figure 12.10:** Living-living relationships
+
+### Living - Non Living Relationships
+
+**The interactions between the living organisms and non-living components are known living-non living relationships. The organisms interact with their habitat to get non-living components such as water, air and light.**
+
+**Examples:**
+- The plants use solar energy for photosynthesis
+- Plants absorb water from soil
+- Plants and animals use atmospheric oxygen for respiration
+- Plants use atmospheric atmospheric carbon dioxide for photosynthesis
+- Plants release oxygen to the atmosphere as a result of photosynthesis
+
+**Figure 12.11:** Photosynthesis
+
+**Adaptation:** The living creatures are also adjusted to match the specific environmental conditions of their habitats. This is known as adaptation.
+
+**Example:** Adaptations of plants to minimize transpiration in dry environment
+
+### Non Living - Non Living Relationships
+
+**The interactions between non living components are known as non living - non living relationships.**
+
+**Examples:**
+- Soil erosion by water
+- Rock weathering due to water and solar heat
+
+**Figure 12.12:** An environment subjected to soil erosion
+
+## Natural Ecosystems and Built Environment
+
+**Sri Lanka is a country with a rich bio-diversity. Various ecosystems are found due to the location of Sri Lanka as an island and the location of the central hill country. The location of different ecosystems is a major cause for a higher bio-diversity.**
+
+**A sketch of the ecosystem classification in Sri Lanka is given below.**
+
+**Figure 12.29:** Natural ecosystems in Sri Lanka map
+
+### Source
+**The National Map Collection of Sri Lanka, School Edition, Survey Department**
+
+## Natural Aquatic Environments
+
+**Natural aquatic environments can be categorized into three groups as fresh water, marine ecosystems and brackish water environments. A vast number of living organisms live in these environments. Information about some aquatic ecosystems are given below.**
+
+### Rivers
+
+**Characteristics:**
+- They are fresh water aquatic ecosystems
+- Most rivers start from the catchment areas of the central highlands and flow to the sea
+- The water level of rivers fluctuate with the rainfall in the regions
+- Some rivers confine to a small stream during the dry season
+
+**Figure 12.14:** A river
+
+**Biodiversity:** Different species of plants and animals are living from the head wall ('Ismaththa') up to the estuary.
+
+**Examples:** 'Mahaweli' river, 'Kelani' river
+
+**Importance:**
+- Fulfill the water needs for agriculture
+- Generating hydro power
+- For transportation
+
+### Estuary
+
+**Definition:** A place where a river falls to the sea is known as an estuary.
+
+**Characteristics:**
+- As marine water and fresh water are mixed at estuary, water becomes brackish
+- Various organisms live in brackish water
+- The deposition of mud and sand in river water cause triangular islands known as a Delta
+
+**Figure 12.15:** A river mouth
+
+**Examples:** Estuary of 'Mahaweli' – opens to 'Koddiyar' Bay and 'Thambalagam' Bay
+
+**Importance:**
+- Prevents the mixing of marine water and fresh water
+- Abundance of fish species with economic importance
+- Rich in bio-diversity
+
+### Lagoon
+
+**Definition:** A lagoon is a shallow body of brackish water permanently separated from the sea by barriers of sand or reefs, but connected with the sea at one time during the year.
+
+**Figure 12.16:** Lagoon
+
+**Examples:** Negombo lagoon, Batticaloa lagoon, Puttalam lagoon
+
+**Importance:**
+- Used for fishing purposes because prawns, crabs, oysters are available in these places
+- The mangrove plants common on lagoons prevent sea erosion
+- A place of tourist attraction
+
+### Riverine Environment
+
+**Definition:** The environment on either sides of the river from starting point of the river to the point where it flows to the sea is known as the riverine environment.
+
+**Components:** Flood plains, sandy lands, marshy lands belong to this environment. 'Villu' is a wet land in riverine environment.
+
+**Formation:** Due to overflow of a river during the rainy season flood plains are created.
+
+**Figure 12.17:** River side environment
+
+**Examples:** 'Mahaweli' flood plain at East
+
+**Importance:**
+- Used for inland fishing industry
+- The soil is very fertile in flood plains as silt flowing along the river is deposited in these areas
+- So, this soil is used for agriculture as well as for tile and brick industry
+
+### Inland Water Reservoirs
+
+**Definition:** Naturally formed lakes and ponds belong to inland water reservoirs. Man-made tanks are also considered inland water reservoirs. They can be seen in both wet zone and dry zone and are fresh water environments.
+
+**Figure 12.18:** Inland water reservoirs
+
+**Biodiversity:** Plants such as Lotus, Lilly, 'Kekatiya'/'Kotti' and animals such as fish, frogs, snakes, otters and aquatic birds can be seen in this environment
+
+**Examples:** 'Parakrama samudraya', 'Kala wewa'
+
+**Importance:**
+- Used for inland fishery industry
+- Provides water for agriculture
+
+### Ocean
+
+**Definition:** Marine areas that covers most of the Earth's surface is known as ocean.
+
+**Figure 12.19:** Ocean
+
+**Biodiversity:** A large living community such as algae, polyps, oysters and fish live in the oceans.
+
+**Examples:** Indian ocean, Atlantic ocean
+
+**Importance:**
+- Rich bio-diversity
+- Ocean water is used to produce salt
+- For fishing industry
+- Generates electricity by ocean waves
+- A place of tourist attraction
+
+### Wet Lands
+
+**Definition:** Marshy lands that are covered with water during a long period of time in the year are known as wet lands.
+
+**Types:** There are fresh water wet lands, marine wet lands and man-made wet lands.
+
+**Examples:** Anawilundawa, Muthurajawela
+
+**Figure 12.20:** A wet land
+
+**Importance:**
+- Wet lands are important to control flood, maintain the stability of reservoirs, minimize climatic changes, make ground water nutritious and maintain the bio-diversity
+- Used for different industries and tourism industry
+
+## Natural Terrestrial Environments
+
+**A vast bio-diversity can be observed in natural terrestrial environments in Sri Lanka. Some information about diversity in some terrestrial environments are given below.**
+
+## Forests
+
+### Tropical Rain Forests (Tropical Lowland Rain Forests/Wet Evergreen Forests)
+
+**Characteristics:**
+- There is a warm-wet climate with a rainfall throughout the year
+- Receives over 2000 mm of annual rainfall
+- Mineral cycling
+- Located in areas with an elevation up to 900 m
+- The trees with a higher economic value such as 'Hora'/'Ennai', 'Keena'/'Punnai', 'Milla'/'Kattamanakku', 'Halmilla'/'Chavandalai' and Teak are common in these forests
+- Vegetation reach about 40 m of height and grow densely
+- A canopy structure can be seen
+- Epiphytes and climbers are common on trees
+
+**Figure 12.21:** Tropical rain forests
+
+**Examples:** 'Sinharaja', 'Kanneliya', 'Dediyagala', 'Nakiadeniya' forests
+
+**Importance:**
+- Endemic plants and animal species are very common
+- Can be considered as a special environment that protects the water resources of a country
+- Acts as a catchment area
+
+### Montane Forests
+
+**Characteristics:**
+- Located in areas above 900 m from the sea level
+- Annual rainfall is about 4000 mm
+- As there is heavy wind the trees are stunted
+- They are with twisted stems and smaller leaves
+- The tops of the trees have become flat
+- Plant species such as '

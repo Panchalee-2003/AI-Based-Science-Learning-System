@@ -1,0 +1,86 @@
+Lesson Name: 8.15 Natural Disasters
+
+--------------------------------------------------------------------------------
+Section A: Multiple Choice Questions (MCQs)
+1. Which phenomenon is caused by an increase in the temperature of surface water in the Pacific Ocean, leading to global air and water current changes?
+    ◦ A) Cyclone
+    ◦ B) Tsunami
+    ◦ C) EL-NINO
+    ◦ D) Monsoon
+    ◦ Answer: C
+2. What is the primary natural force that causes a lump of soil to slip down a slope during a landslide?
+    ◦ A) Wind
+    ◦ B) Gravity
+    ◦ C) Magnetism
+    ◦ D) Friction
+    ◦ Answer: B
+3. "Instantaneous floods" in urban areas are most commonly caused by:
+    ◦ A) Rising tides
+    ◦ B) Blockage of water drainage systems
+    ◦ C) Melting glaciers
+    ◦ D) Earthquakes
+    ◦ Answer: B
+4. Which type of lightning involves an electrical discharge transferring through a cloud or between two clouds?
+    ◦ A) Earth-lightning
+    ◦ B) Cloud-lightning
+    ◦ C) Air-lightning
+    ◦ D) Ground-lightning
+    ◦ Answer: B
+5. During a lightning storm, which of the following is considered a safe place of security?
+    ◦ A) Under a tall tree
+    ◦ B) In an open field
+    ◦ C) Inside a vehicle
+    ◦ D) On a bicycle
+    ◦ Answer: C
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define a natural disaster.
+    ◦ Answer: Natural disasters are naturally occurring destructive incidents, without the mediation of man, causing harm to human lives, property, environment, and economy.
+2. Name the three main types of electrical discharge in clouds.
+    ◦ Answer: Earth-lightning, cloud-lightning, and air-lightning.
+3. List two human activities that contribute to the occurrence or intensification of droughts.
+    ◦ Answer: Deforestation and the wastage of water through irregular or over-use.
+4. What is the specific rainfall threshold over 24 hours that often indicates a close-by landslide?
+    ◦ Answer: Receiving more than 100 mm of rainfall within 24 hours.
+5. What are the three main steps in disaster management?
+    ◦ Answer: Readiness to face the disaster, mitigation of the damages, and adaptation to live with the disaster.
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Explain the causes and socio-economic influences of droughts as detailed in the sources.
+    ◦ Answer: Droughts are caused by natural factors like the lack of timely monsoon winds, dry air currents, and the EL-NINO phenomenon. Human activities, such as deforestation, irregular construction that prevents water seepage, and the release of greenhouse gases leading to global warming, also play a significant role. The socio-economic influences include the drying up of water sources, failure of crops, death of animals, and health problems arising from the scarcity of water and food.
+2. Describe the management of flood disasters, including preparation and safety measures.
+    ◦ Answer: Flood management involves building houses on pillars in flood-prone areas or refraining from construction there altogether. Preparation includes identifying elevated safe ground, securing goods, and preparing a "disaster kit" with drinking water and dry food. During a flood, electricity should be disconnected, and individuals should avoid walking through running water (even 6 inches deep can push a person down) or driving across flooded areas.
+3. Discuss the mechanisms of landslides and identify at least five environmental pre-signs.
+    ◦ Answer: Landslides occur when soil layers in slopy regions slip down due to heavy rain soaking the soil, making it heavy and weakening its bond with the bedrock. Gravity then pulls the soil down, converting potential energy to kinetic energy. Pre-signs include: (1) New cracks appearing on the slope or buildings, (2) depressions on the earth, (3) slanting trees, (4) sudden leaking of muddy water on slopes, and (5) animals showing abnormal behavior.
+4. Explain the formation of lightning and how buildings can be protected from its hazards.
+    ◦ Answer: Lightning is formed in cumulonimbus clouds when water droplets and ice crystals rub together due to air currents, becoming charged. Positive charges collect at the top and negative at the bottom, creating a discharge when they reach a certain level. Buildings can be protected by fitting lightning conductors according to required standards. Additionally, keeping electrical appliances disconnected and avoiding metallic wires connected to nearby trees are vital protective measures.
+5. Detail the steps for reforestation and agricultural adaptation in drought-affected regions.
+    ◦ Answer: Reforestation involves growing forests to replace those that have been cleared, which helps maintain the water cycle. Agricultural adaptations include practicing economic water supply methods (like drip irrigation), cultivating drought-resistant crops like corn, and using mulching to conserve soil moisture. These measures help mitigate the impact of water scarcity on food production.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. Case Study: A person is caught in an open field during a lightning storm and cannot reach a building. What should they do to minimize risk?
+    ◦ Answer: They should avoid standing near tall trees or elevated places. They should keep their legs close together and crouch to the ground to minimize their height and exposure, as tall objects provide the shortest path for electrical discharge.
+2. Problem Solving: If you see a flash of lightning and hear the thunder less than 15 seconds later, what does this indicate about your safety?
+    ◦ Answer: This indicates that the lightning is very close, and you should immediately go to a place of security, such as a building or a vehicle.
+3. Case Study: A homeowner in the central hills notices new cracks in their walls and muddy water leaking from the slope behind their house after two days of heavy rain. What should they do?
+    ◦ Answer: These are significant pre-signs of a landslide. The homeowner should evacuate the area immediately and inform relevant authorities, as the bedrock may no longer be able to hold the heavy, water-soaked soil.
+4. Problem Solving: A school is located in an area with frequent landslides. What measures should the administration take regarding new construction?
+    ◦ Answer: They must consult the National Building Research Organisation (NBRO) for directions. They should ensure slopes are cut in a "cascade manner," install proper drainage systems, and grow cover crops like lavender to stabilize the soil.
+5. Case Study: During a flood, a driver’s vehicle becomes stalled in rising water. What is the safest course of action according to the sources?
+    ◦ Answer: The driver should leave the vehicle immediately and reach a higher land area. They should not attempt to drive through the flooded area, as they can lose control or the vehicle can be swept away.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied
+1. How can a student demonstrate the discharging of electrical charges using simple materials?
+    ◦ Answer: By using plastic strips that shift apart when electrically charged; if the strips are dragged apart, a sound can be observed, which mimics the discharge of electricity.
+2. List four essential items that should be included in a household "disaster kit" prepared for floods.
+    ◦ Answer: The kit should contain drinking water, dry food stuffs, essential medications, and a battery-powered radio.
+3. What is the correct first aid procedure for a person subjected to a lightning hazard whose breathing has stopped?
+    ◦ Answer: Artificial breathing should be given immediately and continued until breathing starts. It is explicitly noted that it is not dangerous to touch a person who has been struck by lightning.
+4. Describe a method for collecting rain water domestically to mitigate drought conditions.
+    ◦ Answer: One can use rain-water harvesting systems where rain from rooftops is collected via gutters and stored in large tanks or reservoirs for later use.
+5. How can you identify if a slope has been stabilized correctly to prevent landslides?
+    ◦ Answer: Look for "cascade" (terraced) cutting of the hill, the presence of contour ditches to drain water without soaking the soil, and the growth of cover crops like lavender.

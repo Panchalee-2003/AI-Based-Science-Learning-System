@@ -1,0 +1,372 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+                 Lesson 9.1: Applications of Micro-organisms
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+Answer all questions. Select the most appropriate answer.
+
+1. A group of autotrophic micro-organisms is:
+   A) Virus
+   B) Fungi
+   C) Algae
+   D) Protozoa
+
+2. The technology used to remove environmental pollutants using micro-organisms is known as:
+   A) Bio-control
+   B) Bio-degradation
+   C) Bio-remediation
+   D) Bio-leaching
+
+3. Which bacteria is used in producing yoghurt?
+   A) Bacillus anthracis
+   B) Lactobacillus bulgaricus
+   C) Acetobacter aceti
+   D) Rhizobium
+
+4. Which of the following is NOT a characteristic of viruses?
+   A) No cellular organization
+   B) Multiply only in living cells
+   C) Show respiration and growth
+   D) Display both living and non-living characteristics
+
+5. The process by which Rhizobium bacteria convert atmospheric nitrogen into usable form is called:
+   A) Nitrification
+   B) Nitrogen fixation
+   C) Denitrification
+   D) Ammonification
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION A:
+1. C) Algae
+2. C) Bio-remediation
+3. B) Lactobacillus bulgaricus
+4. C) Show respiration and growth
+5. B) Nitrogen fixation
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+Answer all questions briefly (2-3 sentences each).
+
+1. What are pathogens? Give one example.
+
+2. Define bio-fertilizers and give one example.
+
+3. What is the difference between unicellular and multicellular micro-organisms?
+
+4. Name two diseases caused by viruses and their method of spread.
+
+5. What are antibiotics? Name two examples.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION B:
+
+1. Pathogens are micro-organisms that have the potential to cause diseases. Example: Vibrio cholerae (causes Cholera) or Plasmodium (causes Malaria).
+
+2. Bio-fertilizers are substances which make the soil rich with nutrients by using micro-organisms. Example: Azotobacter, a free-living nitrogen-fixing bacteria that is directly added to cultivation lands.
+
+3. Unicellular micro-organisms consist of only one cell (e.g., bacteria, yeast), while multicellular micro-organisms consist of many cells organized together (e.g., some fungi, some algae like Spirogyra).
+
+4. Two diseases caused by viruses:
+   - Cold: Spreads through air via respiratory system
+   - Dengue: Spreads through mosquito vectors via skin by mosquito bites
+
+5. Antibiotics are chemicals produced in the body of a microbe to destroy or sabotage another micro-organism. Examples: Penicillin, Amoxicillin, Tetracycline.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+Answer all questions in detail.
+
+1. Describe the applications of micro-organisms in agriculture with suitable examples.
+
+2. Explain how micro-organisms are used in the production of dairy products like yoghurt.
+
+3. Discuss the beneficial and adverse effects of micro-organisms on human life.
+
+4. Explain the different categories of micro-organisms with their characteristics and examples.
+
+5. Describe the role of micro-organisms in environmental conservation.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION C:
+
+1. Applications of micro-organisms in agriculture:
+
+   a) Gene Technology: Micro-organisms are used to produce drought-resistant and pest-resistant crops with high nutrients. Example: Golden Rice enriched with Vitamin A was developed using genes from bacterium Erwinia uredovora.
+
+   b) Nitrogen Fixation: Rhizobium bacteria living in root nodules of legumes can fix atmospheric nitrogen. This increases soil fertility and crop yield.
+
+   c) Bio-fertilizers: Azotobacter, a free-living nitrogen-fixing bacteria, is added directly to soil to enrich it with nutrients.
+
+   d) Producing Compost: Bacteria and fungi decompose organic matter rapidly to produce compost, which adds minerals to the soil.
+
+   e) Bio-pesticides: Micro-organisms like the fungus Alternaria are used to control pests. Example: Alternaria is used to combat the aquatic weed Salvinia.
+
+2. Production of yoghurt using micro-organisms:
+
+   Step 1: Pure cow's milk is heated for 15-30 minutes at 88-95°C to destroy unfavorable bacteria.
+   
+   Step 2: Cream is removed and sugar and gelatin are added as required.
+   
+   Step 3: Culture yoghurt sample containing Lactobacillus bulgaricus and Streptococcus thermophilus is added at 60°C and mixed well.
+   
+   Step 4: The mixture is put into cups and incubated for 6-7 hours at 40-45°C.
+   
+   Step 5: Cups are covered and refrigerated below 4°C.
+
+   The bacteria convert Lactose into Lactic acid, creating an acidic medium that retards growth of other micro-organisms and enhances preservation.
+
+3. Beneficial and adverse effects of micro-organisms:
+
+   Beneficial Effects:
+   - Production of antibiotics (Penicillin from fungi)
+   - Production of vaccines
+   - Food production (yoghurt, cheese, bread, vinegar)
+   - Biogas production for energy
+   - Nitrogen fixation in agriculture
+   - Environmental conservation through bio-remediation
+   - Metal extraction through bio-leaching
+
+   Adverse Effects:
+   - Cause diseases in humans (Tuberculosis, Dengue, Malaria)
+   - Cause diseases in plants (Powdery mildew, Late blight)
+   - Food spoilage through fermentation, putrefaction, and rancidification
+   - Used as biological weapons (Bacillus anthracis for Anthrax)
+
+4. Categories of micro-organisms:
+
+   a) Bacteria: Unicellular and microscopic, different body shapes, widely spread in every environment. Examples: Lactobacillus, Bacillus anthracis, Vibrio cholerae.
+
+   b) Fungi: Unicellular or multicellular, thrive on moist surfaces. Examples: Mucor (bread mold), Saccharomyces (yeast), Mushrooms.
+
+   c) Protozoa: Unicellular and microscopic, use cilia, pseudopodia, or flagella for locomotion. Examples: Amoeba, Paramecium, Plasmodium.
+
+   d) Algae: Unicellular or multicellular, possess chlorophyll and can photosynthesize. Examples: Chlamydomonas, Spirogyra, Diatoms.
+
+   e) Viruses: Electron microscopic, display both living and non-living characteristics, multiply only in living cells. Examples: Influenza virus, HIV, Dengue virus.
+
+5. Role of micro-organisms in environmental conservation:
+
+   Bio-remediation is the technology used to remove environmental pollutants using micro-organisms:
+
+   a) Decomposition of organic waste: Microbes decompose organic waste matter in polluted water.
+
+   b) Oil spill cleanup: Pseudomonas bacteria are released onto ocean water to decompose oil layers. These bacteria release enzymes that break down hydrocarbons in oil.
+
+   c) Heavy metal removal: Polluted water containing heavy metals like Chromium, Lead, and Mercury is passed through towers containing bacteria to remove these toxic metals.
+
+   d) Bio-degradable plastics: Micro-organisms are used to produce plastics that can be decomposed by bacteria, reducing environmental pollution.
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+
+1. Case Study: A farmer notices that his legume crop is not growing well despite proper watering and sunlight. Suggest how micro-organisms can help improve the crop yield.
+
+2. Case Study: A village experiences an outbreak of waterborne disease. Identify possible pathogenic micro-organisms and suggest preventive measures.
+
+3. Problem: In a biogas plant, the production of gas has decreased significantly. What factors related to micro-organisms might be responsible and how can they be addressed?
+
+4. Case Study: A food processing company finds that their dairy products are spoiling faster than expected. Explain the role of micro-organisms in food spoilage and suggest solutions.
+
+5. Problem: An agricultural field has been contaminated with chemical pesticides. How can bio-remediation help restore the field?
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION D:
+
+1. Solution for improving legume crop yield:
+   - The farmer can introduce Rhizobium bacteria to the soil, which forms nodules on legume roots and fixes atmospheric nitrogen.
+   - Commercial Rhizobium inoculants can be applied to seeds before planting.
+   - Azotobacter (bio-fertilizer) can be added to the soil to increase nitrogen availability.
+   - Using compost made by bacterial and fungal decomposition will add essential minerals to the soil.
+   - This biological approach is more sustainable and cost-effective than chemical fertilizers.
+
+2. Waterborne disease outbreak:
+   Possible Pathogens:
+   - Vibrio cholerae (Cholera) - bacteria
+   - Salmonella typhi (Typhoid) - bacteria
+   - Entamoeba histolytica (Amoebic dysentery) - protozoa
+
+   Preventive Measures:
+   - Boil drinking water to kill pathogens
+   - Ensure proper sanitation and sewage treatment
+   - Chlorinate water supplies
+   - Maintain personal hygiene
+   - Get vaccinated (for Cholera, Typhoid)
+   - Avoid eating raw food washed with contaminated water
+
+3. Decreased biogas production:
+   Possible causes related to micro-organisms:
+   - Temperature fluctuation affecting Methanococcus and Methanobacterium bacteria
+   - Incorrect pH level inhibiting bacterial activity
+   - Lack of proper organic matter for bacteria to decompose
+   - Introduction of antibiotics or chemicals that kill beneficial bacteria
+
+   Solutions:
+   - Maintain optimal temperature (35-37°C)
+   - Ensure proper pH (6.8-7.2)
+   - Add fresh organic matter (cow dung, plant waste)
+   - Avoid introducing antibiotics or chemical contaminants
+   - Re-inoculate with active bacterial culture if needed
+
+4. Food spoilage in dairy products:
+   Role of micro-organisms:
+   - Bacteria and fungi multiply on food using its nutrients
+   - They convert food components into unfavorable materials
+   - They may add toxic materials to food
+   - Fermentation of carbohydrates, putrefaction of proteins, and rancidification of lipids occur
+
+   Solutions:
+   - Ensure proper pasteurization of milk at correct temperatures
+   - Use pure bacterial cultures (Lactobacillus) in controlled amounts
+   - Maintain cold chain (refrigeration below 4°C)
+   - Ensure hygienic production environment
+   - Use proper packaging to prevent contamination
+
+5. Bio-remediation for contaminated field:
+   - Specific bacteria and fungi can be introduced to break down pesticide compounds
+   - Pseudomonas and other bacteria can degrade many organic pollutants
+   - The microbes produce enzymes that decompose toxic chemicals into harmless substances
+   - Process: Identify contaminants → Select appropriate micro-organisms → Apply to soil → Monitor degradation → Verify soil quality
+   - This method is environmentally friendly and cost-effective compared to chemical treatments
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+
+1. Design an experiment to demonstrate the production of yoghurt using micro-organisms. List the materials needed and procedure.
+
+2. How would you set up a simple biogas plant at home using micro-organisms? What precautions should be taken?
+
+3. Describe a practical method to demonstrate nitrogen fixation by Rhizobium bacteria in legume plants.
+
+4. Explain how you would culture and observe bacteria under a microscope safely.
+
+5. Design a practical activity to show the effect of temperature on the growth of micro-organisms in milk.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION E:
+
+1. Experiment: Yoghurt Production
+
+   Materials:
+   - Pure cow's milk (500 ml)
+   - Yoghurt sample for culture (2 tablespoons)
+   - Sugar, gelatin
+   - Pan for boiling milk
+   - Plastic cups
+   - Thermometer
+   - Refrigerator
+
+   Procedure:
+   1. Heat cow's milk for 15-30 minutes at 88-95°C
+   2. Remove cream from the surface
+   3. Add sugar and gelatin as required
+   4. Cool milk to 60°C
+   5. Add culture yoghurt sample and mix well
+   6. Pour mixture into plastic cups
+   7. Keep cups at 40-45°C for 6-7 hours (wrap in cloth/newspaper to maintain temperature)
+   8. Cover cups and refrigerate below 4°C
+
+   Expected Result: Milk will thicken and become yoghurt due to Lactobacillus converting lactose to lactic acid.
+
+2. Simple Biogas Plant Setup:
+
+   Materials:
+   - Large plastic drum with lid (50-100 liters)
+   - Inlet and outlet pipes
+   - Gas collection tube
+   - Cow dung, water, organic waste
+
+   Procedure:
+   1. Mix cow dung with water in 1:1 ratio
+   2. Add chopped organic waste (vegetable peels, straw)
+   3. Pour mixture into drum, filling 3/4 capacity
+   4. Seal lid tightly with outlet pipe leading to gas collection
+   5. Keep in warm place (35-37°C)
+   6. Wait 15-20 days for gas production
+
+   Precautions:
+   - Keep away from fire/sparks (methane is flammable)
+   - Ensure airtight seal
+   - Maintain proper temperature
+   - Add fresh organic matter regularly
+   - Never open container near flames
+
+3. Demonstrating Nitrogen Fixation:
+
+   Materials:
+   - Bean or pea seeds
+   - Two pots with soil
+   - Rhizobium inoculant
+   - Water
+
+   Procedure:
+   1. Label pots A and B
+   2. Treat seeds for pot A with Rhizobium inoculant
+   3. Plant untreated seeds in pot B (control)
+   4. Water both pots equally and keep in same conditions
+   5. After 4-6 weeks, carefully uproot plants
+   6. Compare root nodules in both plants
+
+   Expected Result: Plants in pot A will have more and larger root nodules and better growth due to nitrogen fixation by Rhizobium.
+
+4. Culturing and Observing Bacteria:
+
+   Materials:
+   - Agar plates (sterile)
+   - Inoculating loop
+   - Bunsen burner
+   - Microscope
+   - Glass slides
+   - Staining solution (methylene blue)
+
+   Procedure:
+   1. Sterilize inoculating loop by heating in flame
+   2. Take sample from yoghurt or soil
+   3. Streak sample on agar plate using sterile technique
+   4. Incubate at 37°C for 24-48 hours
+   5. Observe colonies formed
+   6. Take sample from colony, make smear on glass slide
+   7. Heat fix and stain with methylene blue
+   8. Observe under microscope
+
+   Safety Precautions:
+   - Always sterilize equipment before and after use
+   - Work near flame to create sterile zone
+   - Dispose of cultures properly (autoclave)
+   - Wash hands thoroughly after handling
+
+5. Effect of Temperature on Microbial Growth:
+
+   Materials:
+   - Fresh milk (4 samples of 100 ml each)
+   - 4 identical containers
+   - Thermometer
+   - Refrigerator, room temperature area, incubator, hot water bath
+
+   Procedure:
+   1. Pour 100 ml milk into each container
+   2. Place containers at different temperatures:
+      - Container A: Refrigerator (4°C)
+      - Container B: Room temperature (25°C)
+      - Container C: Incubator (37°C)
+      - Container D: Hot water bath (60°C)
+   3. Observe daily for 5 days
+   4. Note changes in smell, appearance, and thickness
+
+   Expected Results:
+   - Container A: Minimal spoilage (cold inhibits growth)
+   - Container B: Moderate spoilage after 2-3 days
+   - Container C: Rapid spoilage within 1-2 days (optimal bacterial growth)
+   - Container D: Initial delay, then spoilage (heat kills some but not all microbes)
+
+   Conclusion: Temperature significantly affects microbial growth. Refrigeration slows growth while warm temperatures accelerate it.
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

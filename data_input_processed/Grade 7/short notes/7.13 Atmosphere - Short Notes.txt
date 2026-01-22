@@ -1,0 +1,80 @@
+# Grade 7 Science - Short Notes
+## 7.13 Atmosphere
+
+### **Main Concept Definition**
+
+The atmosphere is a thin layer of gases that surrounds Earth, extending nearly 700 km from the surface. This is important in science because the atmosphere protects life on Earth by providing essential gases for respiration, filtering harmful radiation, regulating temperature, and enabling weather patterns. Understanding the atmosphere helps us appreciate how Earth maintains conditions suitable for life and how human activities can affect this vital protective layer.
+
+### **Key Components and Principles**
+
+**Five Layers of Atmosphere:**
+1. **Troposphere** (0-15 km near equator, 0-8 km near poles)
+   - Contains 75% of atmospheric air
+   - Where weather occurs and most life exists
+   - Contains water vapor and dust particles
+   - Temperature decreases with altitude
+
+2. **Stratosphere** (15-50 km altitude)
+   - Dry air with little water vapor
+   - Contains ozone layer that blocks UV radiation
+   - No storms or turbulence - jets fly here
+   - Temperature increases with altitude
+
+3. **Mesosphere** (50-80 km altitude)
+   - Coldest layer with ice clouds
+   - Visible as night clouds after sunset
+   - Temperature continues decreasing
+
+4. **Thermosphere** (80-120 km altitude)
+   - Highest temperatures due to solar radiation absorption
+   - Location of International Space Station
+   - Where aurora borealis and aurora australis occur
+
+5. **Exosphere** (120-700 km altitude)
+   - Thinnest layer transitioning to space
+   - No clear boundary with space
+
+**Atmospheric Composition:**
+- **Nitrogen (78%)**: Most abundant gas, essential for plant growth
+- **Oxygen (21%)**: Essential for respiration and combustion
+- **Argon (1%)**: Inert gas used in lighting
+- **Carbon Dioxide (0.03%)**: Essential for photosynthesis
+- **Other gases**: Trace amounts of various gases
+
+### **Real-Life Applications and Natural Systems**
+
+In natural systems, the atmosphere creates weather patterns that distribute heat and moisture around the planet. The ozone layer protects life from harmful UV radiation while allowing beneficial sunlight to reach Earth's surface. Atmospheric pressure changes with altitude affect how we breathe and experience temperature. In our daily lives, we depend on the atmosphere for oxygen, weather patterns that provide rain for agriculture, and the protection that allows life to flourish on Earth's surface.
+
+**Atmospheric Functions:**
+- **Gas Exchange**: Provides oxygen for respiration, carbon dioxide for photosynthesis
+- **Climate Regulation**: Maintains Earth's temperature through greenhouse effect
+- **Weather System**: Creates rain, wind, and seasonal patterns
+- **Protection**: Shields Earth from meteors and harmful radiation
+
+### **Important Examples and Applications**
+
+**Temperature and Pressure Changes:**
+- **Altitude Effects**: As altitude increases, temperature and pressure decrease
+- **Sri Lanka Example**: Colombo (1m, 27.4°C) → Nuwara Eliya (1868m, 15.9°C)
+- **Pressure Measurement**: Measured in millibars (mb) for weather forecasting
+
+**Atmospheric Protection:**
+- **UV Protection**: Ozone layer blocks harmful ultraviolet rays
+- **Meteor Defense**: Burning meteors before they reach Earth's surface
+- **Temperature Regulation**: Traps Earth's heat, preventing extreme temperature changes
+
+**Air Quality and Pollution:**
+- **Gaseous Pollutants**: Carbon monoxide, sulphur dioxide, nitrogen dioxide
+- **Particulate Pollutants**: Carbon particles, lead, cement dust, fuel droplets
+- **Pollution Sources**: Vehicle emissions, factory exhaust, burning waste, volcanic eruptions
+
+**Pollution Effects and Solutions:**
+- **Health Problems**: Respiratory system damage
+- **Environmental Impact**: Acid rain, climate change, reduced air clarity
+- **Prevention**: Engine tuning, eco-friendly energy, factory filters, reforestation
+
+### **Summary of Significance**
+
+The atmosphere is Earth's vital protective envelope that makes life possible. Its carefully balanced composition and layered structure provide the conditions necessary for all living organisms. Understanding atmospheric science helps us appreciate our planet's delicate balance and the importance of protecting this essential resource from pollution and human interference.
+
+In everyday life, atmospheric knowledge helps us understand weather patterns, appreciate clean air, and make environmentally conscious choices. For future scientific study, atmospheric science is crucial for meteorology, environmental science, climate research, and space exploration. As we face challenges like air pollution and climate change, understanding the atmosphere becomes increasingly important for developing solutions that protect our planet's life-supporting systems.

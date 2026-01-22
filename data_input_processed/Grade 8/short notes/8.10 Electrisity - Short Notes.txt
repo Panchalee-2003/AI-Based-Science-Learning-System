@@ -1,0 +1,40 @@
+# 8 Science - Short Notes
+## Electrisity
+
+### **Key Concepts**
+
+#### **Main Topic Overview**
+- •	Series cell system
+- •	Parallel cell system
+- •	First, connect one dry cell with a bulb and a switch
+- •	Close the switch and observe the brightness of the
+- •	Then, connect the cells to bulbs and switches as
+- •	At the same time compare the brightness of the bulbs.
+- 10.10 (a and b) below.
+- 10.10 (b) it is a parallel connection.
+
+### **Important Definitions**
+- You can use a line of bulbs to illuminate the environment in ceremonial occasions. In such occasions, colour bulbs can be used to increase the attraction. The bulbs illuminate because an electric source sends a flow of electrical charges through them. Such a flow of electrical charges is known as an electric current. The path of an electric current is called an electric circuit. A voltage should be supplied to a circuit for the flow of current. Voltage is supplied by an electric source.
+- When two or more cells are connected one after the other it is called series connection.
+- In this connection, positive terminals of all the cells are connected to one point and the negative terminals of them are connected to an another point. A connection like this is called a parallel connection. Such a cell system is known as a parallel cell system.
+- 10.10 (a) it is called a series connection.
+- This is called one-way tap key because it is used to let the current to flow one direction.
+
+### **Key Facts & Processes**
+- Switches or keys are used to let an electric current flow through a circuit when necessary, and to stop it when unnecessary. There are various types of keys. Some simple keys are mentioned below.
+- Have you ever constructed an electrical circuit? In those instances what is the method you used to connect the components to the circuit. Most probably you may have used a type of adhesive tape. Sometimes the joints are not properly contacted when adhesive tapes are used. Then, the circuit does not work properly. As a solution to those problems, the joints are soldered when componets of circuits are assembled.
+- Some examples are given below.
+- There is a high demand for lamps made of LEDs than for other types of electric lamps and bulbs because of the prevailing energy crisis. The reason for this is the higher efficiency of LED lamps, than the other types of lamps.
+- •	The type of core in the coil
+- •	Bulbs can be connected in series type or in parallel type in circuits.
+- •	Cells can be connected in series or in parallel type to supply electricity to the
+- •	Tap key and plug key are two types of switches.
+
+### **Quick Revision Points**
+✓ Review all main concepts listed above
+✓ Remember key definitions and their meanings
+✓ Focus on important processes and functions
+✓ Understand the relationships between different topics
+
+---
+*Study Tip: Create mind maps connecting related concepts for better retention*

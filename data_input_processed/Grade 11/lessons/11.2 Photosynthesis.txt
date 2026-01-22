@@ -1,0 +1,241 @@
+Grade: 11
+Subject: Science
+Lesson: Photosynthesis
+Source: Sri Lanka Government Textbook
+ 
+
+Food is essential for the survival of all organisms. Food is obtained by many ways, Using the knowledge about modes of nutrition of living beings, try to do the assignment given below.
+
+
+As you know the food of cow and stork you can state easily how the cow and the stork obtain their food. They depend on other organisms for their food. It is known as heterotrophic mode of nutrition.
+
+How do green plants obtain their nutrition? These plants produce their food within them. Therefore, it is called autotrophic mode of nutrition. Living organisms depend on that food directly or indirectly for their existence. Figure 2.2 shows a diagramatic representation of the process of photosynthesis. Try to understand the
+phenomenon of photosynthesis by studying it.
+ 
+
+
+
+
+O2
+
+
+Glucose
+
+
+
+
+
+ 
+
+H2O
+Absorbed by
+root hairs
+ 
+CO2
+Enters through stomata
+ 
+Figure. 2.2 - Factors necessary for photosynthesis and its products
+Utilizing the energy from sunlight, the cells containing chlorophyll in green plants synthesize food using carbondioxide and water as raw materials. This process is called photosynthesis.
+2.1	Factors that affect photosynthesis
+Let us study how green plants obtain water and carbondioxide for photosynthesis. Terrestrial plants obtain water from soil for photosynthesis. Water in the soil is absorbed through root hairs by osmosis. The absorbed water then travels into root xylem through cortex and endodermis. From there water is transported into mesophyll cells of leaves via the xylem of stem and the veins of leaves. The network of veins in the leaves distributes water throughout the leaf.
+CO2 is obtained from the atmosphere for photosynthesis. CO2 diffuses into leaf through stomata. Then it reaches the mesophyll cells via inter cellular spaces.
+
+The special green pigment called chlorophyll found in the chloroplasts in plant cells, absorb energy from sunlight.
+Accordingly, the factors that affect photosynthesis are,
+ 
+Figure. 2.3 - Electron microscopic view of a chloroplast
+ 
+•	Chlorophyll
+•	Sunlight
+ 
+•	Water
+•	Carbon dioxide
+ 
+
+ 
+2.2	Products of photosynthesis
+The glucose (C6 H12O6 ) produced during photosynthesis will be temporarily stored as starch in leaves. Later, part of that starch is converted into sucrose (C12H22O11) and transport into other tissues, via phloem. The sucrose that is transported to storing organs are again stored as starch.
+E.g :- Fruits, Vegetables, Yams, Leaves, Roots
+The byproduct of photosynthesis is O2 and it is diffused into the atmosphere through stomata.
+
+Photosynthesis can be expressed by a word equation as given below.
+
+
+The balanced chemical equation for photosynthesis is,
+
+
+
+
+
+
+As glucose produced during photosynthesis is stored temporarily as starch in leaves,it could be tested whether the photosynthesis has taken place or not by doing a test for starch.
+ 
+Carry out the activity below to identify starch produced during photosynthesis.
+
+
+As chlorophyll dissolve in alcohol the leaf is boiled in an alcohol solution. Then the solution becomes green in colour and leaf turns to pale colour. As alcohol is highly inflammable, it is boiled in a water bath.
+If the leaf turns to blue or dark purple, once Iodeine is added, we can conclude that starch is present in the leaf.
+2.3	Testing of factors required for photosynthesis
+The plant should be kept in dark for 48 hours before the experiment to show that sunlight and carbon dioxide is needed for photosynthesis. When the plant is in the dark the stored starch completely removes from the leaves.
+ 
+We will conduct the activity 2.3 to show that sunlight is required for photosynthesis.
+Activity - 2.3
+Experiment to show that sunlight is required for photosynthesis
+
+
+ 
+
+Black
+polythene	B
+A
+
+
+
+
+
+
+
+
+Figure. 2.5
+ 
+colourless polythene
+ 
+Materials required :- Potted plant kept in dark for 48 hrs, materials needed for starch test, black and colourless polythene strips
+Method :-
+●	Select two leaves almost similar to each other (A and B leaves) of the plant kept in dark for 48hrs
+●	Cover a part of leaf A with black polythene and part of leaf B with colourless polythene
+●	Keep it under sunlight for 3-5 hours
+●	Prepare the leaves for starch test as in activity 2.2
+ 
+
+There is no colour change in the covered area of the leaf A but the covered area of leaf B turns to purple or blue.
+A	B
+
+ 
+
+No colour change
+Figure. 2.6
+ 
+Dark Purple or Blue colour
+ 
+The covered area of leaf A has not received sunlight. Therefore photosynthesis has not taken place. Hence, there was no colour change with Iodine solution. The covered area of leaf B with colourless polythene has received sunlight. Therefore photosynthesis has taken place and showed a colour change to dark purple or blue indicating starch has been produced.
+Accordingly, we can conclude that sunlight is necessary for photosynthesis.
+ 
+Let's conduct the activity 2.4 to show that CO2 is required for photosynthesis.
+
+Activity - 2.4
+Experiment to show CO2 is required for photosynthesis
+Materials required :- Potted plant, materials required for starch test, two polythene bags of same size KOH solution, water
+ 
+D
+C	KOH
+ 
+Method:-
+●	Select two similar leaves of the above
+ 
+Water
+ 
+
+
+
+
+
+Figure. 2.7
+ 
+solution
+ 
+plant. C and D
+●	Add potassium hydroxide (KOH) and water to transparent polythene bags separately. Then insert leaf D into the polythene bag with KOH and leaf C into the bag with water and make them air tight.
+ 
+●	Place the plant in sunlight for 3-5 hrs.
+●	Then detach leaves C and D and carry out starch test separately
+
+
+You can observe that there is no colour change in leaf D and there is a colour change in leaf C after adding Iodine solution.
+
+KOH present in bag D absorbs CO2. Therefore leaf D does not photosynthesise as it does not recieve CO2. Therefore there is no colour change.
+
+Leaf C recieves CO2, so it photosynthesises. Therefore a colour change can be observed. Leaf D has not produced starch but leaf C has produced starch.
+
+Accordingly it can be concluded that CO2 is necessary for photosynthesis.
+ 
+Let's do the activity 2.5 to show that chlorophyll is required for photosynthesis.
+
+
+There is no color change in the white regions but a colour change can be observed in green colour regions.
+
+
+ 
+Green coloured areas
+white coloured areas
+
+Before starch test
+ 
+
+
+
+
+
+
+
+
+After starch test
+Figure. 2.9
+ 
+
+
+white coloured areas with no colour change
+Green coloured areas with Dark purple or blue colour
+ 
+
+
+The white colour regions lack chlorophyll, so photosynthesis has not taken place. Therefore starch has not been produced. So it can be concluded that chlorophyll is essential for photosynthesis.
+
+An experiment cannot be designed in the laboratory to test the need of water for photosynthesis, because without water, the plant in the control experiment will die.
+Scientists have shown the need of water for photosynthesis using water with 18
+isotope.
+
+Let's conduct the experiment below (Activity 2.6) to show that O2 is produced as a by product of photosynthesis.
+ 
+
+ 
+Gas bubbles are released from the aquatic plant and the gas gets collected at the top of the boiling tube. After the accumulation of gas about 3/4 th of its volume, the tube will be taken out and a glowing splinter is inserted to test whether it is oxygen.
+The splinter will burn with a bright flame. So we can conclude that the gas given
+out in photosynthesis is oxygen.
+ 
+2.4	Importance of photosynthesis
+•	Solar energy is converted to chemical energy during photosynthesis. Plants produce food and all organisms live on earth depend directly or indirectly on that food. Photosynthesis cannot be done artificially. Therefore this process carried out by green plants is essential for the maintenance of life on earth
+•	The oxygen gas which is required for the survival of aerobic organisms and combustion of materials is released mainly by photosynthesis
+•	Carbondioxide that is accumulated due to respiration and combustion is removed from the environment by photosynthesis. Thereby it helps to maintain O2 and CO2 balance in the atmosphere
+•	Photosynthesis helps to maintain the carbon cycle
+
+
+ 
+Exercise
+1.	Underline the correct answer.
+i.	What is the main product of photosynthesis?
+1. Glucose	2. Starch	3. Sucrose	4. Oxygen
+ii.	What is the tisssue inolved in transporting products in photosynthesis to storing organs?
+1. Xylem	2. Phloem	3. Parenchyma 4. Collenchyma
+iii.	What is the food type that translocates to storing oragans?
+1. Sucrose	2. Glucose	3. Starch	4. Cellulose
+iv.	What is the gas emitted as a byproduct during photosynthesis?
+1. Carbondioxide	2. Nitrogen	3. Oxygen
+4. Carbonmonoxide
+v.	Into which energy that solar energy is converted to, during photosynthesis?
+1.	Heat energy	2. Light energy
+3. Chemical energy	4. Potential energy
+2.	Put “” or “” for the given statements.
+i.	Colour change with the starch test can be seen in a leaf after keeping it in dark for 48 hours. ( )
+ii.	Leaf should be boiled in water to dissolve chlorophyll for the stach test (  )
+iii.	Photosynthesis takes place in leaves only. ( )
+iv.	When leaves are boiled in water the permeability of them increases. (  )
+v.	Photosynthesis takes place only in green plants. (  )
+3.	"When grass is covered for three days, it becomes yellow in colour. Design an experiment to prove this phenomenon. State observations and conclusions.
+
+	Technical terms	
+Photosynthesis	m.Wce◦YªfçªbKe	J6z6uNSώy
+Chloroplasts	π&açj	Haø\NpцDo
+Chlorophyll	π&am.o	Haø\ND
+Aquatic plants	DçOeπ Yca	9uaNp uNapṁPÒ
+

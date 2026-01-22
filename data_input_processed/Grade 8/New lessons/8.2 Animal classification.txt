@@ -1,0 +1,209 @@
+Grade: 8
+Subject: Science
+Lesson: Animal classification
+Source: Sri Lanka Government Textbook
+
+# 8.2 Animal Classification
+
+## Introduction
+
+There is a vast diversity among animals that live in our environment. It is easy to study about them by classifying organisms based on different criteria. Categorizing animals in a systematic way by considering their common features is known as animal classification.
+
+Animals can be classified on different criteria. In Grade 7, you learned how to classify animals based on the presence or absence of a vertebral column (backbone).
+
+## Basic Classification: Vertebrates vs Invertebrates
+
+**Key Examples:**
+- **With backbone:** Yellow fin tuna, dog, cock, python, lion
+- **Without backbone:** Snail, crab, butterfly, spider
+
+### Definition:
+- **Invertebrates:** Animals without a backbone/vertebral column
+- **Vertebrates:** Animals with a backbone/vertebral column
+
+Therefore, animals can be classified into two main groups:
+1. **Invertebrates**
+2. **Vertebrates**
+
+## Main Invertebrate Groups
+
+Invertebrates are scientifically classified using their common features. The main groups are:
+
+### 1. Cnidaria
+
+**Examples:** Hydra, sea anemone, jellyfish
+
+**Key Features:**
+- **Habitat:** Water-dwelling predators
+- **Body symmetry:** Radially symmetrical body
+  - *Definition:* A basic body plan where the organism can be divided into similar halves by passing a plane at any angle along a central axis
+- **Body forms:** Two forms exist:
+  - **Polyps:** Fixed to the substrate and lead a sedentary life
+  - **Medusa:** Free-swimming organisms
+- **Feeding:** Capture small creatures with special tentacles containing cnidocytes and use them as food
+
+### 2. Annelida
+
+**Examples:** Earthworm, leech, Nereis
+
+**Common Features:**
+- **Habitat:** Marine and freshwater environments as well as wet terrestrial environments
+- **Body symmetry:** Bilaterally symmetrical
+  - *Definition:* A basic body plan where the left and right sides of the organism can be divided into approximate mirror images of each other along the midline
+- **Body shape:** Vermiform (worm-like body shape)
+- **Body structure:** Body consists of segments, therefore known as segmented worms
+
+### 3. Mollusca
+
+**Examples:** Snail, bivalve, chiton, slug, cuttle fish, octopus
+
+**Common Features:**
+- **Habitat:** Terrestrial, marine and freshwater environments
+- **Body symmetry:** Bilaterally symmetrical
+- **Body type:** Soft-bodied animals
+- **Body parts:**
+  - Possess a muscular foot
+  - Possess a skin moistened with mucus
+  - Some molluscs bear shells
+
+### 4. Arthropoda
+
+**Examples:** Insects, spiders, scorpions, millipedes, centipedes, prawns, crabs
+
+**Important Note:** Arthropoda is the group to which the highest number of animals belongs.
+
+**Common Features:**
+- **Habitat:** Terrestrial as well as aquatic environments
+- **Body symmetry:** Bilaterally symmetrical
+- **Body covering:** Possess an external skeleton/exoskeleton
+- **Wings:** Some species possess wings
+- **Body structure:** Externally segmented body
+- **Appendages:** All arthropods have jointed appendages
+
+## Main Vertebrate Groups
+
+Vertebrates can be scientifically classified depending on their common features. The main groups are:
+
+### 1. Pisces (Fish)
+
+**Examples:** Tilapia, skate, shark, blue fin tuna, sear, gold stripped sardine, sprat
+
+**Key Features:**
+- **Adaptation:** Well-adapted to live in water
+- **Body shape:** Streamlined body (helps them swim through water)
+- **Body covering:** Covered with scales
+- **Locomotion:** Has fins to swim through water and to balance while swimming
+- **Respiration:** Breathe using gills
+- **Eyes:** Possess eyes without eyelids
+
+### 2. Amphibia
+
+**Examples:** Frogs, toads, salamanders, ichthyophis
+
+**Key Features:**
+- **Life cycle:** Spend part of their life cycle in water
+- **Development:** Undergo metamorphosis
+- **Skin:** Thin, moist and glandular skin with no scales
+- **Locomotion:** Some species use limbs for locomotion
+- **Respiration:** Carried out by lungs, through wet skin or mouth
+
+### 3. Reptilia (Reptiles)
+
+**Examples:** Tortoise, turtle, cobra, python, viper, krait, lizard, monitor, iguana, crocodile
+
+**Key Features:**
+- **Adaptation:** Well-adapted for the terrestrial environment
+- **Skin:** Possess a dry skin with scales; no glands are present in the skin
+- **Locomotion:** Use limbs for locomotion, but some reptiles are limbless and are adapted for crawling
+- **Respiration:** Breathe using lungs
+
+### 4. Aves (Birds)
+
+**Examples:** Blue magpie, swan, owl, parrot
+
+**Key Features:**
+- **Adaptation:** Well-adapted for flying
+- **Body shape:** Streamlined body designed for flying
+- **Body covering:** Body is covered with feathers
+- **Limbs:** Possess limbs for locomotion; forelimbs are adapted as wings
+- **Feeding:** Do not have teeth but the beak is adapted for feeding
+- **Respiration:** Breathe using lungs
+
+### 5. Mammalia (Mammals)
+
+**Examples:** Man, rat, loris, orangutan, gorilla, chimpanzee, bat, whale, dolphin, stag, deer
+
+**Key Features:**
+- **Feeding:** Feed on mother's milk
+- **Glands:** Have mammary glands
+- **Skin:** Skin has sweat glands, sebaceous glands and hair
+- **Ears:** Possess an external ear
+- **Respiration:** Have lungs to breathe
+
+## Environmental Importance
+
+By studying this lesson, you have identified that there is a wide diversity among animals. All animals contribute immensely to maintain the balance of the environment. You can further study about them by visiting zoological gardens and wildlife parks.
+
+## Exercise
+
+### Part A: Multiple Choice
+
+1. **The group of animals that does NOT belong to invertebrates is:**
+   a) Annelida
+   b) Cnidaria
+   c) Amphibia
+   d) Arthropoda
+
+2. **The group with the most number of animals is:**
+   a) Aves
+   b) Arthropoda
+   c) Mollusca
+   d) Mammalia
+
+3. **An animal belonging to Reptilia group is:**
+   a) Shark
+   b) Salamander
+   c) Whale
+   d) Turtle
+
+### Part B: Fill in the Blanks
+
+1. Sea anemone belongs to __________ group.
+
+2. Possessing segmented appendages is a feature of __________ group.
+
+3. __________ breathe using lungs, wet skin and the mouth.
+
+## Summary
+
+Animal classification helps us understand the vast diversity of animals in our environment:
+
+**Two Main Categories:**
+- **Invertebrates:** Without backbone (4 main groups)
+- **Vertebrates:** With backbone (5 main groups)
+
+**Invertebrate Groups:**
+1. **Cnidaria:** Water-dwelling predators with radial symmetry
+2. **Annelida:** Segmented worms with bilateral symmetry
+3. **Mollusca:** Soft-bodied animals, some with shells
+4. **Arthropoda:** Largest group with exoskeletons and jointed appendages
+
+**Vertebrate Groups:**
+1. **Pisces:** Fish with streamlined bodies and gills
+2. **Amphibia:** Animals that undergo metamorphosis
+3. **Reptilia:** Terrestrial-adapted animals with scales
+4. **Aves:** Flying animals with feathers
+5. **Mammalia:** Animals that produce milk for their young
+
+Each group has distinct characteristics that help scientists classify and study animals systematically.
+
+## Key Terms
+
+- **Animal classification:** Systematic categorization of animals based on common features
+- **Invertebrates:** Animals without a backbone
+- **Vertebrates:** Animals with a backbone
+- **Radial symmetry:** Body plan that can be divided into similar halves from any angle
+- **Bilateral symmetry:** Body plan with left and right mirror images
+- **Metamorphosis:** Developmental process involving major changes in body structure
+- **Exoskeleton:** External skeleton that supports and protects the body
+- **Mammary glands:** Milk-producing glands in mammals

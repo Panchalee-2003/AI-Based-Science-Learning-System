@@ -1,0 +1,483 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+           Lesson 9.3: Nature and Properties of Matter
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+Answer all questions. Select the most appropriate answer.
+
+1. A unique property for a certain atom is:
+   A) Its atomic number
+   B) The number of neutrons in the nucleus
+   C) Its mass number
+   D) The sum of the number of neutrons and protons
+
+2. Which of the following contains matter belonging to the same set?
+   A) Sodium, carbon, oxygen
+   B) Oxygen, water, air
+   C) Water, carbon, sodium
+   D) Air, carbon, oxygen
+
+3. The subatomic particles found in the nucleus of an atom are:
+   A) Electrons and protons
+   B) Protons and neutrons
+   C) Electrons and neutrons
+   D) Only protons
+
+4. A homogeneous mixture is:
+   A) Ice cream
+   B) Fruit salad
+   C) Salt solution
+   D) Muddy water
+
+5. The symbol for the element Sodium originates from its Latin name. What is that Latin name?
+   A) Natrium
+   B) Cuprum
+   C) Plumbum
+   D) Aurum
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION A:
+1. A) Its atomic number
+2. A) Sodium, carbon, oxygen
+3. B) Protons and neutrons
+4. C) Salt solution
+5. A) Natrium
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+Answer all questions briefly (2-3 sentences each).
+
+1. What is the difference between an atom and a molecule?
+
+2. Define atomic number and mass number.
+
+3. What is the difference between a homogeneous mixture and a heterogeneous mixture?
+
+4. What are homo-atomic molecules? Give two examples.
+
+5. Why are electrons, protons, and neutrons called subatomic particles?
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION B:
+
+1. An atom is the smallest, indivisible particle from which matter is made. A molecule is a unit formed by the combination of one or more atoms of the same type or different types. For example, an oxygen molecule is formed by combining two oxygen atoms.
+
+2. Atomic number (Z) is the number of protons present in the nucleus of an atom of an element. Mass number (A) is the sum of the number of protons and neutrons in the nucleus of an atom.
+
+3. Homogeneous mixtures have a uniform composition throughout the mixture (e.g., salt solution). Heterogeneous mixtures have a non-uniform composition, with properties varying from place to place (e.g., muddy water).
+
+4. Homo-atomic molecules are molecules formed by the combination of two or more atoms of the same element. Examples: Oxygen molecule (O₂) - formed by two oxygen atoms, Hydrogen molecule (H₂) - formed by two hydrogen atoms.
+
+5. They are called subatomic particles because they are smaller than an atom and together they make up an atom. These particles (electrons, protons, and neutrons) are the basic building blocks that constitute all atoms.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+Answer all questions in detail.
+
+1. Describe the structure of an atom including the location and properties of subatomic particles.
+
+2. Explain the difference between elements and compounds with suitable examples.
+
+3. Describe how matter can be classified. Give examples for each category.
+
+4. Explain the methods used for writing symbols of elements with examples.
+
+5. Describe what mixtures are and explain physical methods used to separate constituents of mixtures.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION C:
+
+1. Structure of an atom:
+
+   The atom consists of a large empty space and a positively charged central core called the nucleus. Ernest Rutherford discovered this structure.
+
+   Subatomic Particles:
+
+   a) Protons:
+   - Location: In the nucleus
+   - Relative mass: 1 (relative to proton mass)
+   - Relative charge: +1
+   - The number of protons determines the atomic number of the element
+
+   b) Neutrons:
+   - Location: In the nucleus
+   - Relative mass: 1 (same as proton)
+   - Relative charge: 0 (neutral)
+   - Along with protons, they contribute to the mass number
+
+   c) Electrons:
+   - Location: Move around the nucleus in the empty space
+   - Relative mass: 1/1840 (much lighter than protons)
+   - Relative charge: -1
+   - In a neutral atom, the number of electrons equals the number of protons
+
+   The nucleus is extremely small compared to the volume of the entire atom. Almost the entire mass of the atom is concentrated in the nucleus.
+
+2. Difference between elements and compounds:
+
+   ELEMENTS:
+   - Definition: Pure substances with specific properties that cannot be further divided into substances with different properties by physical or chemical methods.
+   - Composition: Made of atoms of the same kind only.
+   - Examples: Iron (Fe), Sulphur (S), Chlorine (Cl), Silver (Ag), Copper (Cu), Zinc (Zn)
+   - About 120 elements have been discovered.
+   - Building units: Atoms or molecules of the same type of atoms (homo-atomic molecules)
+
+   COMPOUNDS:
+   - Definition: Pure substances with specific properties formed by the chemical combination of two or more elements in a fixed ratio.
+   - Composition: Made of atoms belonging to two or more different elements.
+   - Examples: 
+     * Water (H₂O) - Hydrogen and Oxygen
+     * Sodium chloride (NaCl) - Sodium and Chlorine
+     * Glucose (C₆H₁₂O₆) - Carbon, Hydrogen, and Oxygen
+     * Copper sulphate (CuSO₄) - Copper, Sulphur, and Oxygen
+   - Building units: Hetero-atomic molecules (molecules containing different types of atoms)
+
+   Key Difference: Elements are composed of atoms of the same kind, while compounds are formed from atoms belonging to two or more elements combined in a fixed ratio.
+
+3. Classification of matter:
+
+   MATTER can be classified into:
+
+   I. PURE SUBSTANCES - Matter containing only one constituent with specific properties
+      
+      A) Elements - Cannot be divided further
+         Examples: Iron, Copper, Sulphur, Oxygen, Carbon, Silver
+      
+      B) Compounds - Formed by chemical combination of elements
+         Examples: Water, Sodium chloride, Glucose, Copper sulphate
+
+   II. NON-PURE SUBSTANCES (MIXTURES) - Matter containing two or more constituents
+      
+      A) Homogeneous Mixtures - Uniform composition throughout
+         Examples: Salt solution, Sugar solution, Sea water
+      
+      B) Heterogeneous Mixtures - Non-uniform composition
+         Examples: Muddy water, Fruit salad, Ice cream, Mortar mixture
+
+   Examples of common mixtures and their constituents:
+   - Air: Nitrogen, oxygen, argon, carbon dioxide, water vapor
+   - Sea water: Water, salts, dissolved oxygen, dissolved carbon dioxide
+   - Crude oil: Diesel, petrol, kerosene, tar
+
+4. Methods for writing symbols of elements:
+
+   Symbols are internationally accepted abbreviations used to indicate elements.
+
+   Method 1: Single letter symbol
+   - The first letter of the English name is used as the symbol.
+   - This letter must be a capital letter.
+   - Examples:
+     * Carbon → C
+     * Oxygen → O
+     * Sulphur → S
+
+   Method 2: Two-letter symbol (when multiple elements start with same letter)
+   - The first letter plus another letter from the name is used.
+   - First letter is capital, second letter is lowercase.
+   - Examples:
+     * Chlorine → Cl
+     * Calcium → Ca
+     * Magnesium → Mg
+     * Aluminium → Al
+
+   Method 3: Symbol from Latin name
+   - Some elements have symbols derived from their Latin names.
+   - Examples:
+     * Sodium (Latin: Natrium) → Na
+     * Copper (Latin: Cuprum) → Cu
+     * Lead (Latin: Plumbum) → Pb
+     * Gold (Latin: Aurum) → Au
+     * Mercury (Latin: Hydrargyrum) → Hg
+     * Iron (Latin: Ferrum) → Fe
+     * Silver (Latin: Argentum) → Ag
+
+5. Mixtures and physical methods of separation:
+
+   MIXTURES:
+   - Definition: Matter consisting of two or more constituents that can be separated by physical methods.
+   - The pure substances in a mixture are called constituents.
+   - Specific feature: Constituents can be separated by physical methods.
+
+   PHYSICAL METHODS OF SEPARATION:
+
+   1. Panning
+      - Use: Separating sand from rice, separating gems from ores
+
+   2. Winnowing
+      - Use: Separating chaff from rice using air currents
+
+   3. Floating on water
+      - Use: Separating sterile seeds from seed paddy
+
+   4. Sifting
+      - Use: Separating gravel from sand using a sieve
+
+   5. Vaporization
+      - Use: Obtaining salt from sea water (water evaporates, salt remains)
+
+   6. Fractional distillation
+      - Use: Separating various fuels from crude oil based on different boiling points
+
+   7. Steam distillation
+      - Use: Separating cinnamon oil from cinnamon leaves
+
+   8. Crystallization
+      - Use: Separating sugar from cane sugar syrup
+
+   9. Use of magnets
+      - Use: Separating magnetic minerals from mineral sands
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+
+1. Problem: An element has 11 protons and 12 neutrons. Calculate its atomic number and mass number. Identify the element.
+
+2. Case Study: A farmer needs to separate good paddy seeds from sterile seeds before planting. What physical method would you recommend and why?
+
+3. Problem: Complete the following table:
+   Element | Protons | Neutrons | Atomic Number | Mass Number
+   Calcium |    ?    |    20    |      20       |      ?
+
+4. Case Study: In a science experiment, a student mixed salt with sand. Describe the step-by-step procedure to separate them.
+
+5. Problem: Classify the following as elements, compounds, or mixtures: Iron, Sea water, Glucose, Air, Copper, Water, Salt solution.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION D:
+
+1. Calculation of atomic number and mass number:
+   Given: Protons = 11, Neutrons = 12
+   
+   Atomic Number (Z) = Number of protons = 11
+   Mass Number (A) = Protons + Neutrons = 11 + 12 = 23
+   
+   Element identification: The element with atomic number 11 is Sodium (Na)
+   Notation: ²³₁₁Na
+
+2. Separating good seeds from sterile seeds:
+   
+   Recommended Method: Floating on water
+   
+   Procedure:
+   1. Fill a large container with water.
+   2. Pour the paddy seeds into the water.
+   3. Stir gently and wait for a few minutes.
+   4. Good, viable seeds will sink to the bottom (they are denser).
+   5. Sterile/empty seeds will float on the surface (they contain air pockets).
+   6. Skim off the floating sterile seeds.
+   7. Collect the good seeds from the bottom.
+   8. Dry the good seeds before planting.
+   
+   Reason: This method works because good seeds have more mass (starch content) and sink, while sterile seeds have air spaces and float.
+
+3. Completing the table:
+   
+   Element | Protons | Neutrons | Atomic Number | Mass Number
+   Calcium |   20    |    20    |      20       |     40
+   
+   Explanation:
+   - Atomic Number = Number of Protons = 20
+   - Mass Number = Protons + Neutrons = 20 + 20 = 40
+
+4. Separating salt from sand:
+
+   Procedure:
+   Step 1: Add water to the salt-sand mixture
+   - Pour the mixture into a beaker
+   - Add sufficient water and stir
+   - Salt will dissolve in water, sand will not
+
+   Step 2: Filter the mixture
+   - Pour the mixture through filter paper in a funnel
+   - Sand (insoluble) will remain on the filter paper
+   - Salt solution will pass through as filtrate
+
+   Step 3: Dry the sand
+   - Remove the filter paper with sand
+   - Allow it to dry
+
+   Step 4: Evaporate to obtain salt
+   - Heat the salt solution in an evaporating dish
+   - Water will evaporate
+   - Salt crystals will remain
+
+   Result: Sand and salt are successfully separated.
+
+5. Classification:
+
+   ELEMENTS (Pure substances - single type of atom):
+   - Iron (Fe)
+   - Copper (Cu)
+
+   COMPOUNDS (Pure substances - chemical combination of elements):
+   - Glucose (C₆H₁₂O₆) - contains C, H, O
+   - Water (H₂O) - contains H, O
+
+   MIXTURES (Non-pure substances - multiple constituents):
+   - Sea water - contains water, salts, dissolved gases
+   - Air - contains nitrogen, oxygen, carbon dioxide, etc.
+   - Salt solution - contains salt dissolved in water
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+
+1. Design an experiment to demonstrate that air is a mixture of gases.
+
+2. Describe a practical activity to separate iron filings from sand using a physical method.
+
+3. Explain how you would prepare a homogeneous mixture and a heterogeneous mixture in the laboratory.
+
+4. Describe an experiment to show that water is a compound containing hydrogen and oxygen.
+
+5. Design a practical to demonstrate the separation of colored compounds using paper chromatography.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION E:
+
+1. Experiment: Demonstrating that air is a mixture
+
+   Materials:
+   - A glass jar
+   - A candle
+   - Matches
+   - Water trough
+   - Colored water
+
+   Procedure:
+   1. Place a lit candle in a water trough.
+   2. Pour some colored water around the candle.
+   3. Cover the candle with an inverted glass jar.
+   4. Observe what happens.
+
+   Observations:
+   - The candle flame gradually dims and goes out.
+   - Water level rises inside the jar (about 1/5 of the volume).
+
+   Explanation:
+   - The candle uses oxygen from the air for burning.
+   - When oxygen is used up (about 20% of air), the flame goes out.
+   - The water rises to fill the space left by the consumed oxygen.
+   - This proves air contains multiple gases (oxygen being about 20%).
+
+   Conclusion: Air is a mixture of gases, with oxygen being one of the constituents.
+
+2. Separating iron filings from sand:
+
+   Materials:
+   - Mixture of iron filings and sand
+   - Bar magnet
+   - Paper
+   - Watch glass or petri dish
+
+   Procedure:
+   1. Spread the mixture of iron filings and sand on a paper.
+   2. Wrap the bar magnet in paper (to prevent filings from sticking directly).
+   3. Move the wrapped magnet slowly over the mixture.
+   4. Iron filings will be attracted to the magnet and stick to the paper.
+   5. Move the magnet with attached filings over a separate container.
+   6. Remove the paper wrapper to release the iron filings.
+   7. Repeat the process until all iron filings are separated.
+
+   Result: Iron filings are collected separately from sand.
+
+   Principle: Iron is magnetic while sand is non-magnetic. Magnets attract only magnetic materials.
+
+3. Preparing homogeneous and heterogeneous mixtures:
+
+   A) HOMOGENEOUS MIXTURE - Salt Solution
+   
+   Materials: Salt, distilled water, beaker, stirring rod
+   
+   Procedure:
+   1. Take 100 ml of distilled water in a beaker.
+   2. Add 5 grams of common salt (NaCl).
+   3. Stir with a stirring rod until salt completely dissolves.
+   4. Observe the solution.
+
+   Result: A clear, transparent solution is formed with uniform composition throughout - a homogeneous mixture.
+
+   B) HETEROGENEOUS MIXTURE - Sand and Water
+   
+   Materials: Sand, water, beaker
+   
+   Procedure:
+   1. Take 100 ml of water in a beaker.
+   2. Add a spoonful of sand.
+   3. Stir the mixture.
+   4. Observe the mixture.
+
+   Result: Sand settles at the bottom, creating layers. The mixture has non-uniform composition - a heterogeneous mixture.
+
+4. Experiment: Water as a compound of hydrogen and oxygen
+
+   Method: Electrolysis of water
+
+   Materials:
+   - Electrolysis apparatus (Hoffman voltameter)
+   - Dilute sulfuric acid
+   - Distilled water
+   - DC power source
+   - Electrodes (platinum or graphite)
+   - Test tubes
+   - Wooden splint
+   - Glowing splint
+
+   Procedure:
+   1. Fill the apparatus with water containing a few drops of dilute sulfuric acid.
+   2. Connect to a DC power source.
+   3. Pass electric current through the water.
+   4. Observe gas bubbles forming at both electrodes.
+   5. Collect the gases in separate test tubes.
+
+   Tests and Observations:
+   - Gas at negative electrode (cathode): 
+     * Volume is twice that at anode
+     * Burns with a "pop" sound when a burning splint is brought near
+     * This is HYDROGEN
+   
+   - Gas at positive electrode (anode):
+     * Volume is half that at cathode
+     * Relights a glowing splint
+     * This is OXYGEN
+
+   Conclusion: Water is a compound containing hydrogen and oxygen in the ratio 2:1 by volume.
+
+5. Paper chromatography experiment:
+
+   Materials:
+   - Chromatography paper or filter paper
+   - Colored marker ink or plant extract
+   - Water or suitable solvent
+   - Beaker or glass jar
+   - Pencil
+   - Paper clips
+
+   Procedure:
+   1. Cut a strip of chromatography paper (15 cm × 3 cm).
+   2. Draw a pencil line 2 cm from the bottom edge.
+   3. Place a small spot of colored ink on the pencil line.
+   4. Allow the spot to dry.
+   5. Pour solvent (water) into a beaker to a depth of 1 cm.
+   6. Suspend the paper strip in the beaker with the spot above the solvent level.
+   7. Allow the solvent to rise up the paper.
+   8. Remove when solvent reaches near the top.
+   9. Mark the solvent front and allow to dry.
+
+   Observations:
+   - Different colored compounds in the ink separate and travel different distances.
+   - Each component appears as a separate spot at different heights.
+
+   Explanation: Different compounds have different solubilities in the solvent and different attractions to the paper, causing them to travel at different rates.
+
+   Application: This method is used to identify colored compounds in mixtures, test food colors, and analyze plant pigments.
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

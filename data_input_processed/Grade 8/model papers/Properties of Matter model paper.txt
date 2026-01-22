@@ -1,0 +1,85 @@
+Lesson Name: 8.4 Properties of Matter
+
+--------------------------------------------------------------------------------
+Section A: Multiple Choice Questions (MCQs)
+1. Which of the following is considered energy and does not occupy space or have a mass?
+    ◦ A) Air
+    ◦ B) Light
+    ◦ C) Soil
+    ◦ D) Water
+    ◦ Answer: B
+2. The idea that "matter is made of very small particles with spaces among them" is known as:
+    ◦ A) Continuous nature
+    ◦ B) Discontinuous nature
+    ◦ C) Sublimation
+    ◦ D) Density
+    ◦ Answer: B
+3. Which state of matter has no definite shape and can be compressed easily?
+    ◦ A) Solid
+    ◦ B) Liquid
+    ◦ C) Gas
+    ◦ D) Metal
+    ◦ Answer: C
+4. A pure substance that cannot be divided further into simpler substances by physical or chemical methods is a/an:
+    ◦ A) Element
+    ◦ B) Compound
+    ◦ C) Mixture
+    ◦ D) Alloy
+    ◦ Answer: A
+5. What is the boiling point of pure water at standard atmospheric pressure?
+    ◦ A) 0 °C
+    ◦ B) 30 °C
+    ◦ C) 77 °C
+    ◦ D) 100 °C
+    ◦ Answer: D
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define "Density" as a physical property of matter.
+    ◦ Answer: Density is the mass of a unit volume of a given substance.
+2. What is the difference between an element and a compound?
+    ◦ Answer: Elements are pure substances that cannot be divided into simpler substances, while compounds are pure substances formed by the chemical combination of two or more elements in a fixed ratio.
+3. Name two elements that exist in a liquid state at room temperature.
+    ◦ Answer: Mercury (metal) and Bromine (non-metal).
+4. Define "Malleability."
+    ◦ Answer: Malleability is the ability of a material to be hammered into sheets without breaking into pieces.
+5. Why do solids have a definite shape while liquids do not?
+    ◦ Answer: Solids have a regular pattern of particles that are strongly bonded, whereas liquid particles are not arranged orderly and their binding forces are not as strong.
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Compare the organization and movement of particles in solids, liquids, and gases.
+    ◦ Answer: In solids, particles are orderly arranged, strongly bound, and only vibrate in fixed positions with very little space between them. In liquids, particles are not orderly arranged but remain close; the binding forces are weaker than in solids, allowing particles to move within the liquid. In gases, particles are not orderly arranged, have very weak binding forces, move freely and randomly, and have much space between them.
+2. Discuss the diverse physical properties of metals compared to non-metals.
+    ◦ Answer: Metals generally have metallic lustre, are sonorous, and are good conductors of heat and electricity. They are also malleable (can be hammered into sheets) and ductile (can be drawn into wires). Non-metals are usually not lustrous, are brittle (break into pieces when struck), and are poor conductors of heat and electricity, with the exception of carbon.
+3. Explain how boiling point and melting point can be used to determine the purity of a substance.
+    ◦ Answer: Pure substances have constant and fixed melting and boiling points at standard atmospheric pressure. If a substance is not pure due to foreign substances, its boiling point may be elevated or lowered, and its melting point will deviate from the standard value. For example, pure water melts at 0 °C and boils at 100 °C; variations in these temperatures indicate impurities.
+4. Describe the formation of a compound using the example of iron and sulphur.
+    ◦ Answer: Iron powder (greyish black) and sulphur powder (yellow) are elements. When mixed and heated, they combine chemically to form a new substance, iron sulphide, which is a black solid. The properties of this compound are entirely different from the initial iron and sulphur elements, demonstrating that a chemical reaction has occurred to form a pure compound.
+5. List five physical properties of matter and provide a day-to-day application for each.
+    ◦ Answer:
+        ▪ Metallic lustre: Making jewellery from gold and silver.
+        ▪ Hardness: Using diamonds for cutting glass.
+        ▪ Compressibility: Storing oxygen or LP gas in cylinders.
+        ▪ Thermal conductivity: Making cooking pans out of aluminium.
+        ▪ Electrical conductivity: Using copper or aluminium cables for power lines.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. A student has two syringes: one filled with water and one filled with air. He can push the piston of the air-filled syringe but not the water-filled one. Explain this observation.
+    ◦ Answer: This occurs because gases (air) have wide spaces between particles, allowing them to be brought closer by force (compressed). In liquids (water), particles are already closely packed, so they cannot be pushed closer together easily.
+2. Case: A piece of iron sinks in water, but a candle floats. Why?
+    ◦ Answer: This is due to density. The density of iron is greater than that of water, causing it to sink, whereas the density of candle wax is less than that of water, allowing it to float.
+3. Problem: A gold ring turns white after coming into contact with mercury. Based on the discontinuous nature of matter, why did this happen?
+    ◦ Answer: Gold is discontinuous, meaning it has spaces between its particles. Mercury particles are able to move through these spaces and enter the gold item, causing damage and a change in appearance.
+4. Case: Water on a high mountain boils at 95 °C instead of 100 °C. Is the water impure?
+    ◦ Answer: No, the water is not necessarily impure. The boiling point of a liquid depends on the surrounding pressure; if the atmospheric pressure falls (as it does on a mountain), the boiling point also falls.
+5. Problem: If a gas is transferred from a 1-liter bottle to a 2-liter bottle, what happens to its volume? Justify your answer.
+    ◦ Answer: Its volume becomes 2 liters. Gases have no fixed volume and will spread to occupy the entire volume of whatever container they are in because the binding forces between their particles are very weak.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied Science
+1. Describe the "Chalk Experiment" used to demonstrate the discontinuous nature of solid matter.
+    ◦ Answer: Breaking a piece of chalk into smaller and smaller pieces shows that it is a collection of particles. When placed in ink, the colour soaks up through the chalk because it is discontinuous, allowing ink particles to move through the spaces between the chalk particles.
+2. Outline an experiment to prove liquid matter is particulate in nature.
+    ◦ Answer: Add a crystal of potassium permanganate or a drop of

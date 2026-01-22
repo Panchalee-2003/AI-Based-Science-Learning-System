@@ -1,0 +1,302 @@
+Lesson 11. 11 Electronics Quiz
+
+1. What advanced scientific principle is discussed: Now turn off (open) switch S1...?
+A) Now turn off (open) switch S1
+B) Advanced concept related to materials such
+C) Advanced concept related to such as
+D) Advanced concept related to is known
+Correct Answer: A
+Explanation: This is directly stated in the advanced lesson: Now turn off (open) switch S1
+
+2. What advanced scientific principle is discussed: Y
+•	Now connect the terminals of the
+bicycle dynamo or the alternating...?
+A) Advanced concept related to materials such
+B) Y
+•	Now connect the terminals of the
+bicycle dynamo or the alternating power source to the terminals X and Y and rotate the generator slowly
+C) Advanced concept related to is known
+D) Advanced concept related to such as
+Correct Answer: B
+Explanation: This is directly stated in the advanced lesson: Y
+•	Now connect the terminals of the
+bicycle dynamo or the alternating power source to the terminals X and Y and rotate the generator slowly
+
+3. What is therefore th in advanced scientific terms?
+A) potential difference is known as a “potential barrier”
+B) Advanced concept related to materials such
+C) Advanced concept related to such as
+D) This is not supported by current research
+Correct Answer: A
+Explanation: This is directly stated in the advanced lesson: Therefore this potential difference is known as a “potential barrier”
+
+4. What advanced scientific principle is discussed: Now turn off (open) switch S1...?
+A) Advanced concept related to materials such
+B) Now turn off (open) switch S1
+C) Advanced concept related to is known
+D) Advanced concept related to such as
+Correct Answer: B
+Explanation: This is directly stated in the advanced lesson: Now turn off (open) switch S1
+
+5. What advanced scientific principle is discussed: Then, the base (B) - collector (C) junction becomes reverse biased...?
+A) Advanced concept related to such as
+B) Advanced concept related to materials such
+C) Then, the base (B) - collector (C) junction becomes reverse biased
+D) Advanced concept related to is known
+Correct Answer: C
+Explanation: This is directly stated in the advanced lesson: Then, the base (B) - collector (C) junction becomes reverse biased
+
+6. What key advanced principle is discussed: A student plans to modify the above circuit to open the garage door au...?
+A) A student plans to modify the above circuit to open the garage door automatically when the head lights of a car falls on it
+B) Advanced concept related to is known
+C) Advanced concept related to materials such
+D) Advanced concept related to such as
+Correct Answer: A
+Explanation: This is explained in the sophisticated content: A student plans to modify the above circuit to open the garage door automatically when the head lights of a car falls on it
+
+7. What key advanced principle is discussed: D
+L
+
+R
+
+
+ 
+
+current/voltage
+
+ 
+(a)	Half wave rectification circuit
+cu...?
+A) Advanced concept related to is known
+B) Advanced concept related to materials such
+C) D
+L
+
+R
+
+
+ 
+
+current/voltage
+
+ 
+(a)	Half wave rectification circuit
+current/voltage
+
+ 
+
+ 
+0	t
+
+(b)	Output before smoothing
+ 
+0	t
+
+(c)	Output after smoothing
+ 
+Figure 11
+D) Advanced concept related to such as
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: D
+L
+
+R
+
+
+ 
+
+current/voltage
+
+ 
+(a)	Half wave rectification circuit
+current/voltage
+
+ 
+
+ 
+0	t
+
+(b)	Output before smoothing
+ 
+0	t
+
+(c)	Output after smoothing
+ 
+Figure 11
+
+8. What key advanced principle is discussed: Time variations of the voltage outputs from a battery, the half wave r...?
+A) Advanced concept related to materials such
+B) Advanced concept related to is known
+C) Time variations of the voltage outputs from a battery, the half wave rectified output and the full wave rectified output from an alternating current are shown in Figure
+11
+D) Advanced concept related to such as
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: Time variations of the voltage outputs from a battery, the half wave rectified output and the full wave rectified output from an alternating current are shown in Figure
+11
+
+9. What key advanced principle is discussed: 5 V bulb, A 3 V battery cover, Circuit board and connecting wires
+
+ 
+●...?
+A) Advanced concept related to materials such
+B) Advanced concept related to such as
+C) 5 V bulb, A 3 V battery cover, Circuit board and connecting wires
+
+ 
+●	Cover the top surface of the LDR
+(from light) with your finger tip and 2 adjust the resistance of the VR until
+the bulb lights up
+D) Advanced concept related to is known
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: 5 V bulb, A 3 V battery cover, Circuit board and connecting wires
+
+ 
+●	Cover the top surface of the LDR
+(from light) with your finger tip and 2 adjust the resistance of the VR until
+the bulb lights up
+
+10. What key advanced principle is discussed: I
+ 
+V  0
+ 
+V  R I
+ 
+V  R    3	
+B	2	R1  R
+●	By keeping R1 constant...?
+A) Advanced concept related to such as
+B) Advanced concept related to materials such
+C) I
+ 
+V  0
+ 
+V  R I
+ 
+V  R    3	
+B	2	R1  R
+●	By keeping R1 constant and varying R2, any potential from 0 to 3 V can be given to that point
+D) Advanced concept related to is known
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: I
+ 
+V  0
+ 
+V  R I
+ 
+V  R    3	
+B	2	R1  R
+●	By keeping R1 constant and varying R2, any potential from 0 to 3 V can be given to that point
+
+11. What key advanced principle is discussed: ●	Since a hole is formed in a semiconductor when a bond breaks releasi...?
+A) Advanced concept related to is known
+B) Advanced concept related to materials such
+C) Advanced concept related to such as
+D) ●	Since a hole is formed in a semiconductor when a bond breaks releasing an electron, the number of free carrier electrons in the semiconductor is equal the number of holes in it
+Correct Answer: D
+Explanation: This is explained in the sophisticated content: ●	Since a hole is formed in a semiconductor when a bond breaks releasing an electron, the number of free carrier electrons in the semiconductor is equal the number of holes in it
+
+12. What key advanced principle is discussed: Y
+•	Now connect the terminals of the
+bicycle dynamo or the alternating...?
+A) Advanced concept related to is known
+B) Advanced concept related to such as
+C) Y
+•	Now connect the terminals of the
+bicycle dynamo or the alternating power source to the terminals X and Y and rotate the generator slowly
+D) Advanced concept related to materials such
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: Y
+•	Now connect the terminals of the
+bicycle dynamo or the alternating power source to the terminals X and Y and rotate the generator slowly
+
+13. What key advanced principle is discussed: The depletion region narrows down due to this and if the externally su...?
+A) Advanced concept related to is known
+B) Advanced concept related to such as
+C) Advanced concept related to materials such
+D) The depletion region narrows down due to this and if the externally supplied potential difference exceeds the potential barrier across the junction, carriers flow across the junction
+Correct Answer: D
+Explanation: This is explained in the sophisticated content: The depletion region narrows down due to this and if the externally supplied potential difference exceeds the potential barrier across the junction, carriers flow across the junction
+
+14. What key advanced principle is discussed: You may assume that the
+ 
+current flow is small if the brightness of t...?
+A) Advanced concept related to materials such
+B) Advanced concept related to is known
+C) You may assume that the
+ 
+current flow is small if the brightness of the bulbs are low and that the current flow
+is large if the brightness of the bulbs are high
+D) Advanced concept related to such as
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: You may assume that the
+ 
+current flow is small if the brightness of the bulbs are low and that the current flow
+is large if the brightness of the bulbs are high
+
+15. Explain significance of this advanced concept: If four diodes are used in the form of a bridge in an appropriate mann...?
+A) If four diodes are used in the form of a bridge in an appropriate manner and an alternating current is passed through it instead of the single diode used earlier, both half cycles of the alternating current can be made to flow in the same direction
+B) Advanced concept related to materials such
+C) Advanced concept related to is known
+D) Advanced concept related to such as
+Correct Answer: A
+Explanation: The lesson provides this detailed advanced explanation: If four diodes are used in the form of a bridge in an appropriate manner and an alternating current is passed through it instead of the single diode used earlier, both half cycles of the alternating current can be made to flow in the same direction
+
+16. Explain significance of this advanced concept: 26
+ 
+Switch S1, the 3 V battery, the volume controller VR, and the bul...?
+A) Advanced concept related to materials such
+B) Advanced concept related to such as
+C) Advanced concept related to is known
+D) 26
+ 
+Switch S1, the 3 V battery, the volume controller VR, and the bulb L1 are in the input circuit while the second 6 V battery, switch S2, and the bulb L2 are in the
+output circuit
+Correct Answer: D
+Explanation: The lesson provides this detailed advanced explanation: 26
+ 
+Switch S1, the 3 V battery, the volume controller VR, and the bulb L1 are in the input circuit while the second 6 V battery, switch S2, and the bulb L2 are in the
+output circuit
+
+17. Explain significance of this advanced concept: 17 – Difference between voltage outputs from a battery and rectificati...?
+A) Advanced concept related to such as
+B) Advanced concept related to is known
+C) Advanced concept related to materials such
+D) 17 – Difference between voltage outputs from a battery and rectification
+ 
+By connecting a capacitor with a large capacitance in parallel to the output terminals of the rectifier circuit, the variation in rectified voltage can be reduced
+Correct Answer: D
+Explanation: The lesson provides this detailed advanced explanation: 17 – Difference between voltage outputs from a battery and rectification
+ 
+By connecting a capacitor with a large capacitance in parallel to the output terminals of the rectifier circuit, the variation in rectified voltage can be reduced
+
+18. Explain significance of this advanced concept: If four diodes are used in the form of a bridge in an appropriate mann...?
+A) Advanced concept related to is known
+B) If four diodes are used in the form of a bridge in an appropriate manner and an alternating current is passed through it instead of the single diode used earlier, both half cycles of the alternating current can be made to flow in the same direction
+C) Advanced concept related to materials such
+D) Advanced concept related to such as
+Correct Answer: B
+Explanation: The lesson provides this detailed advanced explanation: If four diodes are used in the form of a bridge in an appropriate manner and an alternating current is passed through it instead of the single diode used earlier, both half cycles of the alternating current can be made to flow in the same direction
+
+19. Explain significance of this advanced concept: 5 V dry cells, Two switches (button switches are more suitable), A 10 ...?
+A) Advanced concept related to materials such
+B) Advanced concept related to such as
+C) 5 V dry cells, Two switches (button switches are more suitable), A 10 kΩ volume controller, A circuit board
+•	Construct the circuit given in the figure
+on the circuit board
+D) Advanced concept related to is known
+Correct Answer: C
+Explanation: The lesson provides this detailed advanced explanation: 5 V dry cells, Two switches (button switches are more suitable), A 10 kΩ volume controller, A circuit board
+•	Construct the circuit given in the figure
+on the circuit board
+
+20. Explain significance of this advanced concept: 8 – Reverse biased p-n junction
+In this case, the free electrons in th...?
+A) Advanced concept related to is known
+B) Advanced concept related to such as
+C) 8 – Reverse biased p-n junction
+In this case, the free electrons in the n-region are attracted towards the positive potential while the holes are attracted towards the negative potential, broadening the depletion layer
+D) Advanced concept related to materials such
+Correct Answer: C
+Explanation: The lesson provides this detailed advanced explanation: 8 – Reverse biased p-n junction
+In this case, the free electrons in the n-region are attracted towards the positive potential while the holes are attracted towards the negative potential, broadening the depletion layer
+

@@ -1,0 +1,261 @@
+Grade: 10
+Subject: Science
+Lesson: Chemical bonds
+Source: Sri Lanka Government Textbook
+
+## 10.1 Introduction
+
+The English alphabet has only 26 letters, yet they form millions of words. Similarly, with a limited number of elements, millions of compounds are formed through chemical combination.
+
+### Noble Gases
+Some elements don't form compounds under normal conditions:
+- Helium (He)
+- Neon (Ne) 
+- Argon (Ar)
+
+These exist as single atoms and are called noble gases.
+
+### Reason for Bond Formation
+Elements form compounds to achieve stable electronic configuration (like noble gases).
+
+## 10.2 Electronic Configuration and Stability
+
+### Valence Shell
+The outermost shell carrying electrons in an atom is called the valence shell.
+
+### Stable Configuration
+- **Noble gases:** Have 8 electrons in valence shell (except He which has 2)
+- **Other elements:** Try to achieve noble gas configuration
+- **Methods:** Loss, gain, or sharing of electrons
+
+### Chemical Bond Definition
+The attractive forces between atoms or ions resulting from electron rearrangement for stabilization are called chemical bonds.
+
+### Types of Chemical Bonds
+1. **Ionic bonds**
+2. **Covalent bonds**
+
+## 10.3 Ionic Bonds
+
+### Formation Process
+Ionic bonds form through electron transfer between atoms.
+
+### Example: Sodium Chloride (NaCl)
+
+#### Sodium Atom (Na):
+- Electronic configuration: 2, 8, 1
+- Loses 1 electron to achieve stable configuration
+- Forms Na⁺ ion
+- **Equation:** Na → Na⁺ + e⁻
+
+#### Chlorine Atom (Cl):
+- Electronic configuration: 2, 8, 7
+- Gains 1 electron to achieve stable configuration
+- Forms Cl⁻ ion
+- **Equation:** Cl + e⁻ → Cl⁻
+
+#### Formation of NaCl:
+- Na⁺ and Cl⁻ ions attract each other
+- Form ionic bond
+- **Equation:** Na⁺ + Cl⁻ → NaCl
+
+### Characteristics of Ionic Compounds
+1. **High melting and boiling points**
+2. **Conduct electricity when molten or dissolved**
+3. **Soluble in water**
+4. **Exist as crystal lattices**
+5. **Form between metals and non-metals**
+
+### Examples of Ionic Compounds
+| Compound | Formula |
+|----------|---------|
+| Sodium chloride | NaCl |
+| Magnesium oxide | MgO |
+| Calcium chloride | CaCl₂ |
+| Potassium fluoride | KF |
+
+## 10.4 Covalent Bonds
+
+### Formation Process
+Covalent bonds form through electron sharing between atoms.
+
+### Types of Covalent Bonds
+
+#### Single Bond
+**Example: Hydrogen molecule (H₂)**
+- Each H atom has 1 electron
+- Share 1 pair of electrons
+- Both atoms achieve noble gas configuration
+
+#### Double Bond
+**Example: Oxygen molecule (O₂)**
+- Each O atom has 6 valence electrons
+- Share 2 pairs of electrons
+- **Equation:** O + O → O₂
+
+#### Triple Bond
+**Example: Nitrogen molecule (N₂)**
+- Each N atom has 5 valence electrons
+- Share 3 pairs of electrons
+- **Equation:** N + N → N₂
+
+### Examples of Covalent Molecules
+
+#### Water (H₂O):
+- Oxygen atom shares electrons with 2 hydrogen atoms
+- Each H atom shares 1 electron with O
+- Forms 2 single bonds
+
+#### Ammonia (NH₃):
+- Nitrogen atom shares electrons with 3 hydrogen atoms
+- Forms 3 single bonds
+
+#### Methane (CH₄):
+- Carbon atom shares electrons with 4 hydrogen atoms
+- Forms 4 single bonds
+
+### Lewis Structures
+Lewis structures show how electrons are arranged in molecules:
+
+```
+H    H
+ |    |
+H - C - H    (Methane)
+ |    |
+ H    H
+
+H - O - H    (Water)
+```
+
+### Characteristics of Covalent Compounds
+1. **Low melting and boiling points**
+2. **Do not conduct electricity**
+3. **May be gases or liquids at room temperature**
+4. **Exist as molecules**
+
+## 10.5 Polarity of Bonds
+
+### Electronegativity
+The ability of an atom to attract electrons in a bond.
+
+### Non-polar Covalent Bonds
+- **Similar electronegativities**
+- **Electrons shared equally**
+- **Example:** H₂, Cl₂, O₂
+
+### Polar Covalent Bonds
+- **Different electronegativities**
+- **Electrons shared unequally**
+- **Example:** H₂O, HCl
+
+### Water Molecule (H₂O)
+- Oxygen is more electronegative than hydrogen
+- Electrons pulled closer to oxygen
+- Creates partial charges: δ⁺H - δ⁻O - δ⁺H
+- Water is a polar molecule
+
+## 10.6 Intermolecular Forces
+
+### Hydrogen Bonding
+Special type of attraction between water molecules:
+- Hydrogen of one molecule attracts oxygen of another
+- Stronger than other intermolecular forces
+- Gives water special properties:
+  - High boiling point
+  - High specific heat capacity
+  - Ice less dense than water
+
+## 10.7 Properties Comparison
+
+### Ionic vs Covalent Compounds
+
+| Property | Ionic Compounds | Covalent Compounds |
+|----------|----------------|-------------------|
+| Bonding | Electron transfer | Electron sharing |
+| Melting point | High | Low |
+| Electrical conductivity | Conduct when molten/dissolved | Do not conduct |
+| State at room temperature | Usually solid | Gas, liquid, or solid |
+| Solubility | Soluble in water | Varies |
+
+## 10.8 Metallic Bonding
+
+### Metals
+- Have 1-3 valence electrons
+- Lose electrons easily
+- Form positive ions
+- Electrons delocalized throughout structure
+
+### Properties of Metals
+1. **Good conductors of electricity**
+2. **Malleable and ductile**
+3. **High melting points (except mercury)**
+4. **Lustrous appearance**
+
+## 10.9 Bond Strength
+
+### Factors Affecting Bond Strength
+1. **Number of bonds:** Triple > Double > Single
+2. **Electronegativity difference**
+3. **Size of atoms:** Smaller atoms form stronger bonds
+
+### Bond Energy
+Energy required to break a bond:
+- **Single bond:** Lowest energy
+- **Double bond:** Medium energy
+- **Triple bond:** Highest energy
+
+## 10.10 Applications
+
+### Daily Life Applications
+1. **Salt (NaCl):** Food seasoning, preservation
+2. **Water (H₂O):** Universal solvent, life essential
+3. **Diamond (C):** Jewelry, cutting tools
+4. **Graphite (C):** Pencils, lubricants
+
+### Industrial Applications
+1. **Steel:** Construction, tools
+2. **Silicon:** Computer chips
+3. **Polymers:** Plastics, synthetic materials
+
+## Exercise
+
+**1.** What type of bond is formed between:
+   a) Sodium and chlorine?
+   b) Two hydrogen atoms?
+   c) Carbon and hydrogen?
+
+**2.** Draw Lewis structures for:
+   a) H₂O
+   b) NH₃
+   c) CH₄
+
+**3.** Explain why ionic compounds conduct electricity when molten but not when solid.
+
+**4.** What is the difference between polar and non-polar covalent bonds?
+
+**5.** Give two examples of compounds with each type of bond:
+   a) Ionic
+   b) Covalent
+
+**6.** Why do elements form chemical bonds?
+
+## Summary
+
+• Chemical bonds form to achieve stable electronic configuration
+• Ionic bonds involve electron transfer (metals + non-metals)
+• Covalent bonds involve electron sharing (non-metals + non-metals)
+• Bond type determines properties of compounds
+• Electronegativity difference creates bond polarity
+• Intermolecular forces affect physical properties
+• Understanding bonds helps explain compound behavior
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Chemical bond | රසායනික බන්ධනය | rasayaniki bandhana |
+| Ionic bond | අයනික බන්ධනය | ianiki bandhana |
+| Covalent bond | සංක්‍රාන්ති බන්ධනය | samkranti bandhana |
+| Electronegativity | ඉලෙක්ට්‍රොනිගේත්වය | electronegativaya |
+| Polar bond | ධ්‍රැවීය බන්ධනය | dharveeya bandhana |
+| Lewis structure | ලිවිස් ව්‍යුහය | levis vuytha |

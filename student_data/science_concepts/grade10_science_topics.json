@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "grade": "Grade 10",
+    "subject": "Science",
+    "syllabus": "Sri Lankan Science Curriculum",
+    "last_updated": "2025-12-30",
+    "validation_status": "verified"
+  },
+  "topics": {
+    "1.Chemical basis of life": {
+      "lesson_number": 1,
+      "concepts": [
+        {
+          "concept": "Organic compounds",
+          "definition": "Chemical compounds containing carbon atoms",
+          "correct_examples": ["Carbohydrates", "Proteins", "Lipids", "Nucleic acids"],
+          "common_misconceptions": ["Water is organic", "All carbon compounds are organic"],
+          "difficulty_level": "medium",
+          "grade_level": "10"
+        },
+        {
+          "concept": "Macromolecules",
+          "definition": "Large molecules formed by joining smaller molecules",
+          "correct_examples": ["Proteins", "DNA", "Starch", "Glycogen"],
+          "common_misconceptions": ["All large molecules are macromolecules"],
+          "difficulty_level": "medium",
+          "grade_level": "10"
+        }
+      ],
+      "practical_activities": [
+        "Testing for carbohydrates using Benedict's test",
+        "Testing for proteins using Biuret test"
+      ],
+      "quiz_patterns": {
+        "multiple_choice": [
+          {
+            "question_template": "Which of the following is an organic compound?",
+            "options": ["H2O", "CO2", "C6H12O6", "NaCl"],
+            "correct_answer": "C",
+            "explanation": "C6H12O6 contains carbon atoms"
+          }
+        ]
+      }
+    },
+    "2.Motion in a straight": {
+      "lesson_number": 2,
+      "concepts": [
+        {
+          "concept": "Speed and velocity",
+          "definition": "Speed is distance per time, velocity includes direction",
+          "correct_examples": ["30 km/h North", "5 m/s"],
+          "common_misconceptions": ["Speed and velocity are the same"],
+          "difficulty_level": "easy",
+          "grade_level": "10"
+        },
+        {
+          "concept": "Acceleration",
+          "definition": "Rate of change of velocity",
+          "correct_examples": ["9.8 m/s² (gravity)", "Car accelerating from rest"],
+          "common_misconceptions": ["Acceleration only means speeding up"],
+          "difficulty_level": "medium",
+          "grade_level": "10"
+        }
+      ],
+      "practical_activities": [
+        "Measuring speed using ticker timer",
+        "Plotting distance-time graphs"
+      ],
+      "quiz_patterns": {
+        "multiple_choice": [
+          {
+            "question_template": "What is the acceleration due to gravity?",
+            "options": ["9.8 m/s", "9.8 m/s²", "9.8 m/s³", "9.8 m"],
+            "correct_answer": "B",
+            "explanation": "Acceleration due to gravity is 9.8 m/s²"
+          }
+        ]
+      }
+    },
+    "3.Structure of matter": {
+      "lesson_number": 3,
+      "concepts": [
+        {
+          "concept": "Atoms and molecules",
+          "definition": "Atoms are the smallest units of matter, molecules are groups of atoms",
+          "correct_examples": ["H2O molecule", "O2 gas", "NaCl crystal"],
+          "common_misconceptions": ["Atoms are the smallest particles"],
+          "difficulty_level": "easy",
+          "grade_level": "10"
+        },
+        {
+          "concept": "States of matter",
+          "definition": "Solid, liquid, gas - determined by particle arrangement",
+          "correct_examples": ["Ice (solid)", "Water (liquid)", "Steam (gas)"],
+          "common_misconceptions": ["Gases have no particles"],
+          "difficulty_level": "easy",
+          "grade_level": "10"
+        }
+      ],
+      "practical_activities": [
+        "Observing Brownian motion",
+        "Demonstrating diffusion"
+      ],
+      "quiz_patterns": {
+        "multiple_choice": [
+          {
+            "question_template": "Which state of matter has the most ordered arrangement?",
+            "options": ["Solid", "Liquid", "Gas", "Plasma"],
+            "correct_answer": "A",
+            "explanation": "Solids have particles arranged in a regular pattern"
+          }
+        ]
+      }
+    },
+    "4.Newton's laws of motion": {
+      "lesson_number": 4,
+      "concepts": [
+        {
+          "concept": "First Law (Inertia)",
+          "definition": "An object at rest stays at rest, an object in motion stays in motion unless acted upon by a force",
+          "correct_examples": ["Seatbelts in cars", "Objects in space"],
+          "common_misconceptions": ["Objects naturally come to rest"],
+          "difficulty_level": "medium",
+          "grade_level": "10"
+        },
+        {
+          "concept": "Second Law (F=ma)",
+          "definition": "Force equals mass times acceleration",
+          "correct_examples": ["Heavier objects need more force to accelerate"],
+          "common_misconceptions": ["Mass and weight are the same"],
+          "difficulty_level": "medium",
+          "grade_level": "10"
+        }
+      ],
+      "practical_activities": [
+        "Demonstrating inertia with coins",
+        "Measuring force using spring balance"
+      ],
+      "quiz_patterns": {
+        "multiple_choice": [
+          {
+            "question_template": "If mass doubles and force stays the same, what happens to acceleration?",
+            "options": ["Doubles", "Halves", "Stays the same", "Quadruples"],
+            "correct_answer": "B",
+            "explanation": "From F=ma, if mass doubles and F is constant, acceleration halves"
+          }
+        ]
+      }
+    },
+    "5.Friction": {
+      "lesson_number": 5,
+      "concepts": [
+        {
+          "concept": "Types of friction",
+          "definition": "Static friction (at rest), kinetic friction (moving), rolling friction",
+          "correct_examples": ["Static friction when pushing a heavy object", "Kinetic friction sliding a book"],
+          "common_misconceptions": ["Friction always opposes motion"],
+          "difficulty_level": "medium",
+          "grade_level": "10"
+        }
+      ],
+      "practical_activities": [
+        "Measuring friction using spring balance",
+        "Comparing friction on different surfaces"
+      ],
+      "quiz_patterns": {
+        "multiple_choice": [
+          {
+            "question_template": "Which type of friction is usually the greatest?",
+            "options": ["Static", "Kinetic", "Rolling", "Fluid"],
+            "correct_answer": "A",
+            "explanation": "Static friction is usually greater than kinetic friction"
+          }
+        ]
+      }
+    }
+  },
+  "learning_difficulty_mapping": {
+    "easy": {
+      "basic_facts": 0.7,
+      "simple_applications": 0.5,
+      "word_problems": 0.3
+    },
+    "medium": {
+      "basic_facts": 0.4,
+      "simple_applications": 0.7,
+      "word_problems": 0.6
+    },
+    "hard": {
+      "basic_facts": 0.2,
+      "simple_applications": 0.4,
+      "word_problems": 0.8
+    }
+  }
+}

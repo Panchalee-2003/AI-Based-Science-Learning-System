@@ -1,0 +1,83 @@
+Section A: Multiple Choice Questions (MCQs)
+1. What is the primary cause of food spoilage?
+    ◦ A) High nutritional value
+    ◦ B) Growth and action of microorganisms
+    ◦ C) Natural color changes
+    ◦ D) Storage in a refrigerator
+    ◦ Answer: B
+2. Which preservation method prevents microbial growth by removing water from the food?
+    ◦ A) Freezing
+    ◦ B) Pasteurization
+    ◦ C) Drying
+    ◦ D) Adding antioxidants
+    ◦ Answer: C
+3. What is the required temperature for deep-freezing to prevent the growth of most microorganisms?
+    ◦ A) Below 4 °C
+    ◦ B) Exactly 0 °C
+    ◦ C) Below -18 °C
+    ◦ D) 72 °C
+    ◦ Answer: C
+4. The "E number" on a food label indicates that an additive is:
+    ◦ A) Expired
+    ◦ B) Approved for use and experimentally confirmed as safe
+    ◦ C) Made of organic material
+    ◦ D) Highly toxic
+    ◦ Answer: B
+5. Which of the following is an example of "self-degradation" in food?
+    ◦ A) Weevils eating grain
+    ◦ B) Ripening and putrefaction of fruits due to internal enzymes
+    ◦ C) Growth of mould on bread
+    ◦ D) Bruising during transport
+    ◦ Answer: B
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define "food preservation."
+    ◦ Answer: Food preservation is the process of making food stay longer by artificially controlling the factors that cause food spoilage, while attempting to maintain its nutritional value and characteristics.
+2. Name two traditional methods used to preserve food.
+    ◦ Answer: Salting and smoking.
+3. What are the main aims of food preservation?
+    ◦ Answer: To reduce food spoilage, prevent food poisoning, and allow for the usage of excess food during off-seasons.
+4. What is the specific temperature and time required for standard pasteurization of milk?
+    ◦ Answer: Heating milk to 72 °C for approximately 15 seconds.
+5. What are "processed" or "pre-cooked" foods?
+    ◦ Answer: These are food types packed after undergoing a complex process and the addition of preservatives, intended for instant preparation (e.g., sausages, noodles).
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Discuss the various ways microorganisms can be controlled to preserve food.
+    ◦ Answer: Microorganisms can be controlled by preventing them from reaching the food (sealing), or by creating an environment unfavorable for their growth. This includes lowering the temperature (freezing), removing water content (drying or salting), and adding chemical preservatives that suppress microbial activity.
+2. Compare and contrast Freezing, Deep-freezing, and Pasteurization.
+    ◦ Answer: Freezing keeps food below 4 °C to slow microbial growth; Deep-freezing uses temperatures below -18 °C to stop most growth while protecting natural color and taste. Pasteurization is a heat-treatment process (e.g., 72 °C for 15 seconds) specifically designed to destroy pathogenic bacteria in liquids like milk, allowing them to be kept for about two weeks in a refrigerator.
+3. Explain the role of food additives and the importance of "E numbers."
+    ◦ Answer: Additives are chemical substances added to packaged food to perform specific roles: preservatives prevent spoilage, antioxidants prevent reaction with oxygen, and others add color or flavor. The European Union uses E numbers (from E 200 to E 299 for preservatives) to symbolize that an additive has been approved and confirmed as safe for consumption.
+4. Describe the advantages and disadvantages of food preservation.
+    ◦ Answer: Advantages include preventing food poisoning, utilizing surplus food, making food attractive, and increasing the nutritional value of items like cheese or yoghurt. Disadvantages include the risk of diseases (like cancer or heart disease) from non-permitted or excessive additives, the potential destruction of vitamins, and a reduced desire for natural food.
+5. Detail the information a customer should check on a food label to ensure quality and safety.
+    ◦ Answer: Customers should check the date of manufacture and expiry, the net weight, the manufacturer's details, and standard certification logos (like SLS or ISO). They should also note any additives used and whether the packaging is environmentally/consumer-friendly.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. Case Study: A farmer has an excess of mangoes that he cannot sell immediately. Suggest one traditional and one modern method he could use to save his crop.
+    ◦ Answer: He could use salting (traditional) to preserve them or use a solar heat drier or stove drying (modern) to turn them into dried fruit.
+2. Problem: Why do bruised or cut fruits spoil faster than whole, undamaged fruits?
+    ◦ Answer: Bruises, cuts, and lacerations damage the protective surface of the fruit, allowing microorganisms to readily act on the exposed tissues and accelerate spoilage.
+3. Case Study: A consumer buys "Kalkiri" (sterilized milk) and leaves it on the counter unopened. Will it spoil? What happens once they open it?
+    ◦ Answer: Unopened sterilized milk does not need to be refrigerated because all microorganisms were destroyed during processing (120 °C for 15-20 minutes). However, once opened, it must be kept in a refrigerator to prevent new microbial growth.
+4. Problem: If a food package lacks an SLS or ISO logo, what does this imply to the consumer?
+    ◦ Answer: It implies the food item may not have been prepared according to the specific quality standards prescribed by the Sri Lanka Standard Institute or International standards; certified items are generally considered higher in quality.
+5. Case Study: A child frequently consumes snacks with high levels of artificial flavors and colors. Based on the sources, what health risks does this child face?
+    ◦ Answer: There is an increased risk of being prone to diseases such as diabetes, heart diseases, or even cancer due to the long-term consumption of artificial additives.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied
+1. Observation Task: How can you distinguish between fresh fish and preserved fish using sensory properties?
+    ◦ Answer: Fresh fish will change in color, odour, and texture within a few hours at room temperature, whereas preserved fish (like dried fish) will show no observable change in these properties over the same period.
+2. Practical Application: Describe how a solar heat drier works to produce higher quality dried food.
+    ◦ Answer: It uses a glass or plastic cover to trap solar heat in a closed condition. This allows food to dry faster and keeps it pure by preventing mixing with wastes or damage from rain and animals.
+3. Procedure: Outline the basic ingredients needed to prepare jam as a preserved food type.
+    ◦ Answer: According to the sources, you need 500g of fruit, 500g of sugar, citric acid, pectin, and a small amount of a preservative like sodium metabisulphite.
+4. Experiment: How can you verify if the droplets in a bag around a plant are water?
+    ◦ Answer: Place white anhydrous copper sulphate crystals on the droplets; if they turn blue, it confirms the liquid is water (Note: This is applied science from Lesson 11 but relevant to identifying moisture in preservation).
+5. Applied Safety: What should you do if you find a food item in the market where the date of expiry has passed?
+    ◦ Answer: You should not consume it, as physical and chemical changes occur over time, and the food may have spoiled due to microbial activity, losing its nutritional quality and becoming unsafe.

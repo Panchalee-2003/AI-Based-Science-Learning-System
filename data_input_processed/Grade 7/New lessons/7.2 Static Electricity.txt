@@ -1,0 +1,351 @@
+Grade: 7
+Subject: Science
+Lesson: Static Electricity
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Static electricity is a fascinating phenomenon that we encounter in our daily lives. From the attraction of small pieces of paper to a rubbed pen, to lightning during storms, static electricity plays an important role in many natural and technological processes.
+
+==================================================
+CHARGING AN OBJECT
+==================================================
+
+## Simple Observation Activity
+
+Cut several small pieces of dry paper and place them on a table. Rub a plastic pen against your dry hair and hold the pen close to the pieces of paper. What can you observe?
+
+**Observation:** You can observe how the pieces of paper are attracted to the pen.
+
+**Question:** Are there any other objects that can be used instead of a pen to attract pieces of paper?
+
+[Note: Figure 2.1 shows how the pieces of dry paper are attracted to the pen]
+
+## Historical Background
+
+Do you know the reason for the attraction of light things towards an object which is rubbed against some other material?
+
+Let's do Activity 2.1 to find the reason.
+
+## Activity 2.1: Testing Different Materials
+
+**You will need:**
+- A glass rod
+- A piece of PVC pipe
+- An ebonite rod
+- A sheet of polythene
+- A piece of silk cloth
+- A piece of woolen cloth
+- Some small pieces of paper
+
+**Method:**
+Hold the objects given in Table 2.1 close to the tiny pieces of paper. Observe what happens before and after rubbing them and complete the column of the table according to your observations.
+
+### Table 2.1: Testing Materials Before and After Rubbing
+
+| Instance | Object | Observation when held close to the pieces of paper |
+|----------|--------|---------------------------------------------------|
+| **Before rubbing** | • Glass rod<br/>• PVC pipe<br/>• Ebonite rod | .........................<br/>.........................<br/>......................... |
+| **After rubbing** | • Glass rod rubbed with the silk cloth<br/>• PVC pipe rubbed with the polythene sheet<br/>• Ebonite rod rubbed with the woolen cloth | .........................<br/>.........................<br/>......................... |
+
+## Key Discovery
+
+**Observation:** It is observed that the objects mentioned in Table 2.1 do not attract the pieces of paper before rubbing. But they do attract them after rubbing.
+
+**Conclusion:** Accordingly, it is clear that rubbing an object can make a certain change on it.
+
+**Historical Note:** The scientist William Gilbert (1600 AD) was the first to reveal that light things are attracted to rubbed objects.
+
+## Understanding Static Charges
+
+### Basic Principle
+
+- When some objects are rubbed, electric charges are generated on them
+- Electric charges generated on the surface of objects by rubbing are called **static electrical charges**
+
+==================================================
+TYPES OF STATIC ELECTRICAL CHARGES
+==================================================
+
+Let's do Activity 2.2 to study further about the static electrical charges.
+
+## Activity 2.2: Understanding Charge Interactions
+
+**Method:**
+1. Hang one ebonite rod rubbed with the woolen cloth on one stand
+2. Rub the other glass rod with the silk cloth to charge it
+3. Then bring the charged glass rod separately towards the hanging rods
+4. Record the observations
+
+[Note: Figure 2.2 shows attractions and repulsions between charged rods]
+
+5. Rub the other ebonite rod with the woolen cloth and charge it
+6. Then bring it separately towards the rods hung
+7. Tabulate your observations
+
+### Table 2.2: Charge Interaction Observations
+
+| Hanging rod | Rod brought towards | Observations |
+|-------------|---------------------|--------------|
+| Glass | Glass | Repelled |
+| Ebonite | Glass | |
+| Glass | Ebonite | |
+| Ebonite | Ebonite | |
+
+**Discussion:** Compare the observations of your group with those of the other groups. Discuss the reasons for the observations.
+
+## Discovery of Two Types of Charges
+
+**Key Observation:** It is observed that there are attractions as well as repulsions between charged rods.
+
+**Explanation:** Attractions and repulsions between charged rods are illustrated in Figures 2.3 and 2.4.
+
+**Conclusion:** The reason for the attraction and the repulsion between charged rods is the existence of two types of static electrical charges.
+
+## Types of Static Electrical Charges
+
+They are as follows:
+
+1. **Positive (+) static electrical charges**
+2. **Negative (-) static electrical charges**
+
+**Charge Assignment:**
+- Therefore, a glass rod rubbed with silk gains **positive (+)** static electric charges
+- An ebonite rod rubbed with wool gains **negative (-)** static electric charges
+
+## Charge Interaction Rules
+
+### Fundamental Principles
+- **Like charges repel each other** (positive-positive or negative-negative)
+- **Unlike charges attract each other** (positive-negative)
+
+## Exercise Application
+
+**Problem:** A PVC rod, rubbed with a polythene sheet is hung with a thread. When a glass rod rubbed with silk is brought towards the PVC rod, it is attracted. What is the type of static electrical charge on PVC rod?
+
+**Solution:** Since the PVC rod is attracted to the positively charged glass rod, the PVC rod must be negatively charged.
+
+### For Extra Knowledge
+
+**Detection Equipment:** There are various equipments to identify static electrical charges. One of them is the **gold leaf electroscope**.
+
+**Principle:** When a charged object is brought towards the metal plate of this electroscope, the gold leaf departs.
+
+Let us do Activity 2.3 to summarize what we have learnt so far.
+
+==================================================
+GENERATION OF STATIC ELECTRICAL CHARGES
+==================================================
+
+## Understanding Charge Generation
+
+**Initial State:** The amounts of positive and negative particles are equally distributed on an object before it is rubbed. Therefore, the object does not show any net charge.
+
+**Rubbing Process:** When the objects are rubbed against each other, negatively charged particles (electrons) are removed from one object and transferred to the other object.
+
+**Result:**
+- The object from which negatively (-) charged particles are removed is charged **positively**
+- The object that gained negatively (-) charged particles is charged **negatively**
+
+## Electron Transfer Process
+
+The process that takes place when a pair of objects are rubbed against each other can be illustrated as follows:
+
+**Key Insight:** It is clear to you that when two objects are rubbed with each other, one object is positively charged while the other is negatively charged.
+
+## Charge Neutralization
+
+**Observation:** It is observed that positively (+) and negatively (-) charged rods attract at the first time when they are brought close to each other. But they neither attract nor repel when they are brought together repeatedly.
+
+**Explanation:** The reason for this is that they are neutralized because of exchange of charges at the first attraction.
+
+==================================================
+PHENOMENA ASSOCIATED WITH STATIC ELECTRICITY
+==================================================
+
+There are many occasions in our day-to-day life when we experience incidents associated with static electricity. Let us consider some of them.
+
+## 1. Lightning
+
+You can recall instances of lightning with or without rain. Sometimes lightning can damage property as well as lives.
+
+### Formation Process
+
+**Cloud Charging:** Lightning occurs because of the generation of static electric charges on clouds. Static electric charges occur on tiny droplets of water on clouds because of their collision with each other.
+
+**Charge Accumulation:** Thus, static electric charges collect on the cloud and the cloud becomes charged.
+
+**Discharge Process:** The sudden discharge of electric charges, accumulated on a cloud, to another cloud or to the earth, as a spark is known as **lightning**.
+
+[Note: Figure 2.11 shows lightning]
+
+## 2. Emitting 'Tic' Sound When Ironing Clothes
+
+**Observation:** Sometimes you may have observed that the hair on your arm is attracted to silk clothes giving a "tic" sound, when you iron them.
+
+**Explanation:** The reason for this phenomenon is the generation of static electric charges when iron comes into contact with the silk clothes.
+
+## 3. Attraction of Hair on the Arm Towards the TV Screen
+
+**Experience:** Sometimes you may have experienced that hair on your arm attracts to the TV screen when TV is switched off.
+
+**Explanation:** The reason for this is the accumulated static electric charges on the TV screen.
+
+## 4. Other Instances Associated with Static Electricity
+
+**Applications:** Static electricity is used in the electronic circuits in equipment like:
+- Photocopy machines
+- Radio
+- Television
+
+==================================================
+CAPACITORS
+==================================================
+
+## Understanding Capacitors
+
+**Definition:** The appliance that can store static electric charges is known as the **capacitor**.
+
+## Activity 2.5: Making a Simple Capacitor
+
+**You will need:**
+- Two aluminum sheets approximately of 15 cm × 15 cm
+- Two pieces of copper wire
+- A galvanometer
+- A polythene sheet
+- Two dry cells
+- A few crocodile clips
+- Cellotape or rubber bands
+
+**Method:**
+1. Connect the two pieces of wire to each aluminum sheet using crocodile clips
+2. Place the polythene sheet between the aluminum sheets
+3. Then hold aluminum sheets securely without letting them touch each other, using cellotape or rubber bands
+4. Connect the free ends of the wires to dry cells and keep for some time
+5. Remove the cells, connect the wires to the galvanometer and observe instantly
+6. Discuss reasons for your observations
+
+[Note: Figure 2.12 shows simple capacitor and circuit with capacitors]
+
+## How Capacitors Work
+
+**Construction:** What you made in Activity 2.5 is a simple capacitor.
+
+**Charging Process:** When connected to dry cells, static electric charges are stored in the capacitor.
+
+**Discharging Process:** When it is connected to the galvanometer, releasing of charges can be observed.
+
+### Definitions
+- **Charging:** Storage of static electric charges in the capacitor
+- **Discharging:** Releasing the charges from the capacitor
+
+**Observation:** When discharging occurs through the galvanometer, it gets deflected.
+
+## Capacitor Specifications
+
+**Measurement:** The amount of electrical charges that can be stored in a capacitor is measured in **Farads (F)**. **Microfarad (µF)** is used as a subunit.
+
+**Variety:** There are more efficient types of capacitors made in various sizes.
+
+[Note: Figure 2.13 shows a capacitor]
+
+**Markings:** Details like chargeable voltage, positive terminals and negative terminals, maximum capacity that can be stored are mentioned on most of them.
+
+**Symbol:** [Note: Figure 2.14 shows symbol of capacitor]
+
+## Practical Application
+
+**LED Circuit:** The reason for the lighting of the LED is the discharging of charges stored in the capacitor through LED.
+
+**Recharging:** The capacitor can be recharged by connecting it correctly to the dry cells. Repeat the above activity several times.
+
+### Real-World Applications of Capacitors
+- **Energy storage** in electronic devices
+- **Power factor correction** in electrical systems
+- **Camera flash units**
+- **Motor starting** in single-phase motors
+- **Filtering** in power supplies
+
+==================================================
+SUMMARY
+==================================================
+
+• Static electrical charges are generated when objects are rubbed against each other
+• There are two types of static electrical charges: positive (+) and negative (-)
+• Like charges repel each other while unlike charges attract each other
+• Static electricity is involved in many natural phenomena like lightning
+• Static electricity has practical applications in various electronic devices
+• Capacitors are devices that can store static electric charges
+• The process of storing charge in a capacitor is called charging
+• The process of releasing charge from a capacitor is called discharging
+
+==================================================
+EXERCISE
+==================================================
+
+### 1. Applications of Static Electricity
+
+**Question:** Mention two instances where static electric charges are used.
+
+**Answer:** 
+- Photocopy machines
+- Air purifiers
+- Paint sprayers
+- Lightning rods
+
+### 2. Charge Identification Problem
+
+**Scenario:** A student hanged a PVC rod charged by rubbing with a piece of thread. He brought a glass rod rubbed with silk towards the PVC rod. The PVC rod was repelled.
+
+**Questions:**
+I. What is the reason for the repulsion of the PVC rod?
+II. What is the type of static electrical charges on the PVC rod?
+
+**Analysis:**
+I. **Reason for repulsion:** Like charges repel each other
+II. **Type of charge on PVC rod:** Since it repels a glass rod (which is positively charged when rubbed with silk), the PVC rod must also be positively charged
+
+### 3. Circuit Analysis
+
+**Scenario:** An electrical circuit prepared by a student is given in Figure 2.16. The indicator of the galvanometer moved when terminal X is connected to point A. When X is connected to B, the indicator moved again.
+
+**Questions:**
+- Clarify the above observation
+- Mention another observation that can be made in this occasion
+
+[Note: Figure 2.16 shows the electrical circuit diagram]
+
+**Analysis:**
+- **Explanation:** When X is connected to A or B, the capacitor discharges through the galvanometer, causing deflection
+- **Additional observation:** The galvanometer deflection would be in opposite directions when connected to A versus B due to opposite polarities
+
+### 4. Concept Questions
+
+a) What happens when a positively charged rod is brought near a neutral object?
+b) Why do clothes sometimes stick together when removed from a dryer?
+c) How does a lightning rod protect buildings?
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Static electricity** | Electric charges that remain on the surface of objects |
+| **Positive charge (+) | Charge acquired by losing electrons |
+| **Negative charge (-) | Charge acquired by gaining electrons |
+| **Electron** | Negatively charged particle that can be transferred |
+| **Charging** | Process of giving objects static electric charges |
+| **Discharging** | Process of removing static electric charges |
+| **Capacitor** | Device that stores static electric charges |
+| **Electroscope** | Device used to detect electric charges |
+| **Lightning** | Sudden discharge of static electricity in the atmosphere |
+| **Electron transfer** | Movement of electrons from one object to another |
+| **Like charges** | Charges of the same type (both positive or both negative) |
+| **Unlike charges** | Charges of different types (one positive, one negative) |
+
+==================================================
+END OF LESSON
+==================================================

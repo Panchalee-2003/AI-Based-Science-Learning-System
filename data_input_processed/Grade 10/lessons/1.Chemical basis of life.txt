@@ -1,0 +1,512 @@
+Grade: 10
+Subject: Science
+Lesson: Chemical basis of life
+Source: Sri Lanka Government Textbook
+
+The bodies of all organisms are composed of variety of chemical compounds. These chemical compounds are formed by the bonding of naturally existing elements in different ways.
+There are only about 25 elements in the living body out of the 92 elements present in nature. They are present at different locations in the body in different forms.
+The most common 4 elements in the living body are Carbon, Hydrogen, Oxygen & Nitrogen. Other than above Sulphur, Phosphorous, Sodium, Potassium, Calcium, Magnesium, Iron and Chlorine are essential for the survival of organisms.
+The below diagram 1.1 shows the percentages of main elements in the human body.
+
+
+
+Oxygen	a
+Carbon
+Hydrogenka Nitrogen Others
+
+
+
+Fig. 1.1- percentages of 4 common elements in the human body (mass basis)
+Chemical compounds that build up living matter can be divided into two categories as orgonic compounds and inorganic compounds. Compounds which contain Carbon are known as organic compounds and compounds which do not contain Carbon are known as inorganic compounds. Those organic compounds that build up the living body or living matter are known as biological molecules.There are four types of biological molecules. They are:
+² Carbohydrates
+² Proteins
+² Lipids
+² Nucleic acids
+ 
+Water, minerals and gasses are some of the inorganic molecules that are essential for the maintenance of life.
+
+
+
+
+Element	Percentage	Locations present in human body based on
+mass%
+O	65	All fluids,tissues, bones, proteins
+C	18	everywhere in the body
+H	10	All fluids,tissues,bones,proteins
+N	3	All fluids,tissues,proteins
+Ca	1.5	Brain, lungs, kidneys, liver,heart,tyroid gland,muscles,bones
+P	1.0	Urine,bones
+K	0.35	Enzymes
+S	0.25	Proteins
+Na	0.15	All fluids,tissues
+Mg	0.05	Brain, lungs, kidneys, liver,heart,tyroid gland,muscles
+Cl  š	
+Micro elements	
+Fe		
+I		
+
+1'1 Carbohydrates
+
+This is the most abundant organic compound on earth. They are produced during the photosynthesis of green plants. Potato, sweet potato, grains, sugar, flour are examples for foods which contain carbohydrates.
+The main elemental composition of carbohydrates is Carbon (C), Hydrogen
+(H) and Oxygen (O).
+Hydrogen and oxygen combine in 2:1 ratio in carbohydrates.
+
+ 
+
+ 
+
+²	Monosaccharides
+
+
+
+Type of monosaccharide	Location it's present	
+Other facts
+		
+		
+		
+ 
+²    Disaccharides
+Two Monosaccharides join to form a Disaccharide. During this process a water molecule is released. In the same way relevant Monosaccharides can be obtained by hydrolyzing Disaccharides. Disaccharides are sweet, water soluble crystals.
+
+Maltose,Sucrose and Lactose are examples for disaccharides. The characters of disaccharides are discussed in the table below.
+Table 1.2 Characters of different types of disaccharides
+Type of disaccharide	Location it's Present	Other Facts
+Maltose	Germinating seeds	•	Union	of	two	glucose	molecules forms		a		Maltose	molecule	.
+Glucose ¬ Glucose	Maltose ¬Water
+•	An intermediate product of starch hydrolysis
+Sucrose	White & brown Sugar
+Sugar cane & Beet
+Some fruits Phloem sap	•	Union of a Glucose molecule with a Fructose molecule forms a Sucrose molecule
+Glucose ¬ Fructose	Sucrose¬Water
+Lactose	In dairy products	•	Union of a Glucose molecule with a Galactose molecule forms a Lactose molecule
+Galactose ¬ Glucose	Lactose¬Water
+•	The only sugar that is absent in plants
+•	Not sweet as Sucrose
+•	The percentage of Lactose in cows milk according to the composition is 4% - 6%
+•	The percentage of Lactose in human milk according to the composition is 6% - 7%
+ 
+²    Polysaccharides
+Polymerisation of a large number of monosaccharides form a polysaccharide molecule. Hydrolysis of Polysaccharide results relevant monosaccharides. Insoluble in normal water. They are not crystals. Cellulose, Starch and Glycogen are examples for polysaccharides. The structural unit of Cellulose, Starch and Glycogen is Glucose , but their properties are different according to the number of Glucose molecules and how they are bound with each other.
+
+The characters of polysaccharides are discussed in the table below.
+
+Table 1.3 - Characters of different types of polysaccharides
+
+Type of polysaccharide	Location it's Present	Other Facts
+Cellulose	Cell	wall	of plant cells
+In fibers	•	No nutritional value, as it is not digested in the human digestive system. Therefore it helps to avoid constipation
+Starch	Grains, Yams, Jak, Bread Fruit	•	The type of carbohydrate that stores in plants is starch
+Glycogen	Animal liver & muscles		The type of carbohydrate that stores in animal body is Glycogen
+ 
+²	Significance of Carbohydrates
+❺	As an energy Source
+The main source to obtain energy for the activities of organisms is the carbohydrate.The Monosaccharides (Glucose) produced due to hydrolysis of those compounds release energy during oxidation.
+❺	As storage compound
+❺	As a structural component in organism
+❺	As a constituent of Nucleic acid
+
+Tests to identify Carbohydrates
+The below mentioned tests can be conducted to test Starch, Monosaccharides & Disaccharides which are some of the identified Carbohydrates.
+Starch test
+	Obtain small amount of food & grind well with water.
+	Add a drop of Iodine solution to the above solution.
+Observation (- Purplish blue colour appears
+Test for Monosaccharides & some Disaccharides
+	Obtain a solution of Gluscose, into a test tube.
+	Add few drops of Benedict solution to the above solution.
+	Immerse the above solution in a water bath and heat.
+	Can observe colour change as below.
+Observation (- Blue	Green	Green	Orange	Brick red
+yellow	precipitate
+Disaccharides (Sucrose)
+	Obtain a sucrose solution into a test tube.
+	Add few drops of Benedict solution to it.
+	Immerse the test tube in a water bath & heat it.
+	No colour change.
+	Then add few drops of diluted Sulphuric acid (H2SO4) & heat.
+Observation (- Blue	Green	Green	Orange	Brick red
+yellow	precipitate
+ 
+1.2 Proteins
+Protein is an essential constituent in all living cells. Carbon(C) Hydrogen (H), Oxygen (O) & Nitrogen (N) are always present in proteins. Sometimes Sulphur can also be present.
+
+17% of the mature human body is composed of proteins. Protein is a complex molecule made up of polymerized amino acid molecules. Meat,fish,egg white cereals are some of the foods rich with proteins.
+
+
+
+❺	Amino acids
+Below is the structure of a typical amino acid molecule.
+
+
+
+
+
+
+
+R-represents a group containing both Carbon (C) and Hydrogen (H). Due to the change in R group, 20 different amino acids are present. All proteins present in organisms from bacteria to human are made up of these 20 different amino acids combined in different sequences.
+The simplest Amino acid is Glycine. Here Hydrogen (H) is present as the R group.
+
+
+
+
+
+
+
+Some amino acids cannot be synthesized within the body. So they have to be taken from outside with food. Therefore they are known as essential amino acids.
+,
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+•	Significance of Proteins
+	As an energy source
+When energy supply from Lipids and Carbohydrates is not sufficient protein is used in energy generation.
+	To make structural components
+Proteins are important components in making cell membrane. Other than that collagen protein is a component of connective tissues in animals. Hairs & feathers also contain keratin protein.
+	As enzymes
+All the bio-chemical reactions take place in organisms are catalyzed by enzymes. The enzymes are proteins.
+	As hormones
+Some hormones are proteins which involve in homeostasis & coordination of organisms.
+Eg : Insulin, Growth hormone
+	As antibodies
+The antibodies that are produced in the body to protect the body against microorganisms that enter into the body are proteins.
+ 
+ 
+■	Enzymes
+The special proteins (organic catalysts) that are produced within the organism to increase the rate of bio- chemical reactions are known as enzymes.
+For example to convert Sucrose into Glucose, Sucrose has to be heated with a dilute acid. But the enzymes present in the digestive system do the same reaction at a low temperature.
+Therefore the activity of enzyme is to catalyze the bio- chemical reactions.
+
+That is due to Moltose produced in Starch hydrolysis with Amylase enzyme. Starch gives black blue colour with Iodine but it does not give colour change with Iodine after 20 minutes as there is no Starch there.That is because Starch is changed into another compound by Amylase.
+ 
+1'3  Lipids
+Fats & oils belong to this group. (Lipids which are solid at room temperature are called fats and liquids are called oils.)
+Similar to carbohydrates, fats also contain Carbon, Hydrogen & Oxygen as constituent elements. But the ratio of Hydrogen to Oxygen in fats are very much higher than carbohydrates. Lipids are insoluble in polar solvents including water. They are soluble in organic solvents.
+Ground nut, coconut, gingelly, butter and margarine are examples for foods which contain lipids.
+Fatty acids & glycerol react to form Lipids.
+
+•	Significance of Lipids
+	As an energy source
+Lipids act as an energy source as carbohydrates & proteins. More energy is produced during burning of lipids.
+	To form different structural components
+Lipid is one of the most important compounds in cell membrane. (Specially phospho lipids & cholesterol)
+	For conservation of water
+The wax known as cutin present on the surface of the plant body conserve water. Most animals' body covering also contains wax which helps to avoid desiccation as it is impermeable to water.
+	To maintain the body temperature
+Warm blooded animals such as birds and mammals possess a hypodermal fat layer which acts as a thermal insulator. It helps to maintain their body temperature.
+	To protect internal body organs
+The fat layer surrounds the organs & structures in the body and absorbs external shocks. Thereby provides protection.
+	To synthesize some hormones
+Some Hormones of vertebrates (Oestrogen, Testosterone, Cortisol) are lipid compounds.
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1'4  Nucleic Acids
+Nucleic acid is the most important molecule out of the main biological molecules in living matter in genetical aspect. It is a linear polymer made up of large number of nucleotides. It contains Carbon (C), Hydrogen (H), Oxygen (O), Nitrogen (N) and Phosphorous (P).
+ 
+Each nucleotide is made up of 3 components.They are;
+1.	Nitrogenous base
+2.	Pentose sugar group
+3.	Phosphate group
+
+ 
+
+Nucleic acids are mainly of two types.
+•	DNA - Deoxy ribo Nucleic Acid
+•	RNA - Ribo Nucleic Acid
+
+•	DNA
+The structural unit of DNA is Deoxy ribo Nucleotide. DNA transfers genetic chracteristics from generation to generation
+•	RNA
+Except DNA, the other nucleic acid present in organisms is RNA.
+The structural unit of RNA is Ribonucleotide.
+Protein synthesis is the function of RNA.
+
+•	Significance of Nucleic acid
+ 
+Fig. 1.3 - A nucleotide
+
+
+
+
+
+
+
+
+
+Fig.1.4- The structure of a DNA molecule
+ 
+❺	Important in storage of genetic information of organisms.
+❺	Important in transferring genetic information from generation to generation.
+❺	Important in protein synthesis process.
+❺	Important in controlling all cellular activities in a cell. The information to control cellular activities is present in DNA.
+❺	RNA is important in storing genetic information of some viruses.
+❺	The variations occur in DNA due to mutations are important in evolution.
+ 
+The above biological molecules contain mainly Carbon (C), Hydrogen (H),Oxygen
+(O) & Nitrogen (N). We will conduct below mentioned activities to confirm the presence of those elements.
+
+Can confirm that water is formed on the glass sheet. Therefore the food that is used for the experiment contains water as a constituent.
+
+Can confirm the food that is used for the experiment contains Carbon (C).
+ 
+ 
+
+The above observation confirms the presence of protein in food. As Nitrogen is a constituent of proteins,it is confirmed that the above tissues contain Nitrogen.
+
+
+
+1'5 Water
+The highest proportion of the body mass of living organisms is composed of water which is an inorganic compound. 2/3 rd of the body weight of most of oranisms is by water. Water is an essential medium for the maintenance of living matter. The table below, shows the specific properties of water and contribution of them to the maintenance of life.
+
+ 
+Table 1.4 - Specific properties of water and its contribution
+for the maintenance of life
+Specific Property	The contribution for the maintenance of life
+•	A good solvent		Provides	a	medium	for	bio-chemical reactions in the cells of organisms.
+	The main constituent in the extra-cellular fluids of organisms.
+	Facilitates removal of excretory material & fecal matter of animals.
+•	Act as a respiratory medium		Important in respiration of aquatic organisms as Oxygen (O2) is soluble in water.
+•	Helps to regulate body temperature.		Due to high specific heat capacity the body temperature does not fluctuate quickly with changes in the environment.
+•	As a transport medium		Being the main constituent of blood,it helps to transport nutrients, vitamins & hormones to relevant locations.
+	Transports water to the upper parts of the plant due to high cohesive & adhesive force of water molecules
+•	As a living environment for organisms			Density of water is higher than density of ice. When ice is formed they come to top layers of water keeping water as it is in the bottom. This provides living environment for aquatic organisms.
+
+
+1'6 Minerals
+Minerals are important as a nutrient constituent to maintain the life processes of organisms. They are absorbed as trace or macro elements into the body. The elements needed in higher amounts are known as macro elements and the elements needed in small amounts are known as trace elements.
+ 
+7% of the body weight is by minerals. ¾ th of the above amount is by Calcium and Phosphorous. Other than that Potassium, Iron, Magnesium, Copper & Chlorine are also included.
+The elements are required in small amounts. But when they are not present in correct amounts, plants and animals show deficiency symptoms.
+
+Table 1.5 - Functions of minarals in human body and deficency symptoms of them
+
+Element	Functions	Deficiency Symptoms
+
+
+
+•	Potassium	•	Controls the ionic balance of the fluid in the cell
+•	For the activity of heart and muscles
+•	Transmission of nerve impulses	
+
+•	Weakening of muscles
+•	Psychological disorders
+
+
+
+•	Sodium	•	Activates enzymes
+•	Constituent of digestive juice
+•	To maintain constant osmotic pressure in cells
+•	Transmission of nerve impulses	
+•	Respiratory disorders
+•	Cramps
+•	Nausea
+•	Diarrhoea
+•	Magnesium	•	Constituent of bones and teeth
+•	To control nerve activity in skeletal muscles
+•	Help in metabolic activities	•	High heart beat
+•	Nerve irritability
+•	Calcium	•	Growth of bones & teeth
+•	Blood clotting
+•	Proper function of nerves
+•	Milk production
+•	Absorption of Vitamin B	•	Rickets
+•	Weakening of bones & teeth
+•	Growth disorders
+ 
+•	Phosphorous	•	Growth of bones & teeth
+•	As a constituent of nucleic acid
+•	For carbohydrate & fat metabolism
+•	Instant release of energy in muscles & nerves	•	Weakening of bones & become fragile
+•	Iron	•	Synthesis of haemoglobin
+•	Storage of oxygen in muscles
+•	As a constituent of enzymes	•	Anaemia
+•	Sleepiness
+•	Hypoactive nature
+•	Weakness in psychological development
+•	Iodine	•	Synthesis of Thyroxin hormone	•	Affects development of intelligence
+•	Lethargic attitude towards studies
+•	Limits body height
+Functions of minerals in plants & deficiency symptoms of them are mentioned in the following table.
+Table 1'6 - Functions of minerals in plants & deficiency symptoms of them
+Element	Functions	Deficiency Symptoms
+
+•	Nitrogen	•	As a constituent of amino acid, proteins, nucleic   acid   and
+chlorophyll	•	Retardation in growth
+•	Chlorosis in leaves
+•	Phosphorous	•	As	a	constituent	of nucleic acid & ATP	•	Retarded growth of roots
+•	Red and purple patches on leaves
+
+•	Potassium	•	Protein synthesis
+•		Opening & closing of stomata	•	Chlorosis in leaves
+•	Yellow or brown patches in leaves
+•	Sulphur	•	As	a	constituent	of
+amino acids & proteins	•	Chlorosis in veins & areas
+between veins.
+ 
+
+
+•	Iron	•	Synthesis of chlorophylls
+•	Synthesis	of	respiratory enzymes	
+•	Chlorosis in tender leaves
+
+
+•	Calcium	•	Component of cell wall To maintain the structure & functions of plasma
+membrane For the Activity
+of enzymes	
+•	Death of tissues and tips of the leaves
+
+•	Zinc	•	For the activity of most enzymes Synthesis of
+chlorophyll	•	Dead	cells	&	tissues throughout  the  plant.  Extra
+thickness in leaves
+
+
+
+
+
+
+
+
+
+ 
+Nitrogen deficiency symptoms  Zinc deficiency symptoms
+ 
+Phosphrous deficiency symptoms
+ 
+
+ 
+ 
+Potassium deficiency symptoms
+ 
+Calcium deficiency symptoms
+ 
+Fig 1.5 - Deficiency symptoms in plants
+
+ 
+1'7  Vitamins
+They are organic compounds important in bio chemical reaction. Vitamins can be classified into 2 groups according to the solubility in water. Vitamin B & C are water soluble and A, D, E, & K are insoluble in water. But these are fat soluble.
+The vitamins are needed for activities of human body, Their uses and deficiency symptoms are given in the table below.
+Table 1.7 - Uses of vitamins and their deficency symptoms
+Type of
+Use	Deficiency Symptoms
+Vitamin
+Vitamin A	•	Formation of visual pigments
+•	important in eye vision
+•	To keep skin healthy & fair	•	Night blindness
+•	Bito patches in the eye
+•	Dryness in the skin
+•	Blisters on knees & elbow
+•	Diseases associated with respiratory tract
+Vitamin B	•	Maintenance of nerves
+•	To maintain a healthy skin
+•	Formation	of	bone marrow
+•	Maturation	of	RBC Antibody production	•	Beri beri
+•	Anaemia
+•	Dryness in skin
+•	Change in complexion
+•	Reduction in antibody production
+Vitamin C	•	To keep skin healthy
+•	To form enamel.
+•	To synthesize collagen fibers.	•	Weakening of gum
+•	Internal bleeding
+•	Delays recovery from diseases
+•	Scurvy
+Vitamin D	•	Controls absorption of calcium & phosphorous	•	Tooth decay
+•	Osteoporosis
+Vitamin E	•	Growth of tissues & cells	•	Premature births
+•	Increase rate of breaking down of red blood cells
+•	Weaknesses in cell division
+•	Weaknesses in reproduction
+ 
+Vitamin K	•	To produce components needed for blood clotting	•	Delays blood clotting
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+ 
+Vitamin A deficiency symptoms
+
+Vitamin C deficiency symptoms
+ 
+Vitamin B deficiency symptoms
+
+
+
+
+
+
+
+
+
+
+Vitamin D deficiency symptoms
+ 
+
+
+Fig 1.6 - Deficiency symptoms of vitamins
+ 
+ 
+
+Exercises
+
+
+01.	Select the most appropriate answer.
+(1)	The food that contains highest amount of starch is
+1. Potato	2. Peanut	3. Cucumber	4. Gotukola (Centella)
+(2)	Which belongs to monosaccharide?
+1. Fructose	2. Sucrose	3. Maltose	4. Lactose
+(3)	A carbohydrate specially found in plants is
+1. Glycogen	2. Lactose	3. Pectin	4. Cellulose
+(4)	A Vitamin that helps in blood clotting is
+1. Vitamin A	2. Vitamin D  3. Vitamin C	4. Vitamin K
+(5)	Not an organic compound present in living body,
+1. Proteins	2. Water	3. Carbohydrates 4. Lipids
+ 
+ 
+
+
+
+
+
+
+
+Biological molecules	-	ffcj wKq	-	E°›¯À ‰»UTÖ
+Enzymes	-	tkaihsu	-	ö|õv¯®
+Catalysts	-	W;afm%arl	-	FUQ
+

@@ -1,0 +1,83 @@
+Section A: Multiple Choice Questions (MCQs)
+1. What are the primary products of photosynthesis?
+    ◦ A) Carbon dioxide and Water
+    ◦ B) Glucose and Oxygen
+    ◦ C) Starch and Chlorophyll
+    ◦ D) Sunlight and Sucrose
+    ◦ Answer: B
+2. Which process involves the movement of a substance from an area of higher concentration to an area of lower concentration?
+    ◦ A) Osmosis
+    ◦ B) Diffusion
+    ◦ C) Mass flow
+    ◦ D) Guttation
+    ◦ Answer: B
+3. A membrane that allows only selected molecules (like water) to pass through it is called a:
+    ◦ A) Fully permeable membrane
+    ◦ B) Opaque membrane
+    ◦ C) Semipermeable membrane
+    ◦ D) Fibrous membrane
+    ◦ Answer: C
+4. Xerophytic plants (those in dry environments) show which of the following adaptations to minimize transpiration?
+    ◦ A) Large, thin leaves
+    ◦ B) Leaves reduced to spines
+    ◦ C) High number of stomata
+    ◦ D) Thin epidermis
+    ◦ Answer: B
+5. In what form is water released during the process of guttation?
+    ◦ A) Water vapour
+    ◦ B) Ice crystals
+    ◦ C) Liquid drops
+    ◦ D) Steam
+    ◦ Answer: C
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define "Photosynthesis."
+    ◦ Answer: It is the process of producing food in chlorophyll-containing cells using carbon dioxide and water by absorbing light energy from sunlight.
+2. What is the role of chlorophyll in a plant cell?
+    ◦ Answer: Chlorophyll is a green pigment that absorbs light energy required for the food production process.
+3. Name the three main methods of transportation used by plants.
+    ◦ Answer: The methods are diffusion, osmosis, and mass flow.
+4. How do aquatic plants in a fish tank contribute to the survival of the fish?
+    ◦ Answer: They undergo photosynthesis and release oxygen bubbles into the water, which fish need for respiration.
+5. Where does guttation primarily occur in small plants like grass or anthurium?
+    ◦ Answer: It occurs at the tips and margins of the leaves through specialized openings called hydathodes.
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Describe the global importance of photosynthesis for the environment and living beings.
+    ◦ Answer: Photosynthesis is vital because it is the main process that supplies food for all living beings. It produces oxygen necessary for the respiration of living organisms and helps control global warming by absorbing carbon dioxide from the atmosphere, thereby minimizing the greenhouse effect.
+2. Explain the mechanism of Osmosis and its specific role in how roots absorb water.
+    ◦ Answer: Osmosis is the diffusion of water molecules through a semipermeable membrane from an area of higher water potential to one of lower water potential. Root hairs absorb water from the soil because the concentration of water is higher in the soil than in the root cells; the water then travels from cell to cell via osmosis until it reaches the xylem.
+3. Compare and contrast the processes of Transpiration and Guttation.
+    ◦ Answer: Transpiration releases water as vapour, occurs mainly through the stomata, and releases only water. It happens during both day and night, and its rate decreases when humidity is high. In contrast, guttation releases water as liquid drops, occurs through hydathodes, and releases both water and salts. It occurs mostly at night, and its rate increases when atmospheric humidity is high.
+4. Discuss the various adaptations of plants in xeric (dry) environments to conserve water.
+    ◦ Answer: Plants in dry conditions minimize transpiration through several adaptations: a thick waxy cuticle or epidermis (e.g., temple trees), leaves reduced to spines (e.g., cactus), sunken stomata (e.g., oleander), fleshy leaves for water storage (e.g., aloe), and shedding leaves during the dry season (e.g., rubber).
+5. Explain the process of "Mass Flow" in the context of plant transportation.
+    ◦ Answer: While water is moved by osmosis and gases by diffusion, the food (starch/sucrose) produced in the leaves is transported to other parts of the plant as a unit through the phloem tissues; this specific mechanism is known as mass flow.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. Case Study: A student places a plant in a dark room with plenty of water and CO2. After a week, the iodine test on its leaves is negative. Why?
+    ◦ Answer: Photosynthesis requires light energy as an essential factor to convert carbon dioxide and water into glucose/starch; without light, the plant cannot produce food.
+2. Problem: Why do the tips of "habarala" plant leaves sometimes appear "burnt" after a night of high humidity?
+    ◦ Answer: This is due to guttation. When water is exuded as liquid, it contains dissolved salts. When the water evaporates during the day, the salts are left behind, which can "burn" the delicate tips of the leaves.
+3. Case Study: A gardener notices that when he peels an orange, a person at the other end of the garden can smell it. Relate this to a plant transportation process.
+    ◦ Answer: This is an example of diffusion. Volatile materials move randomly from the area of high concentration (the orange) to the area of lower concentration (the other end of the garden) through the air.
+4. Problem: If a semipermeable membrane is placed between a sugar solution and pure water, in which direction will the liquid level rise? Justify.
+    ◦ Answer: The level of the sugar solution will rise. Water molecules will move from the area of higher water concentration (pure water) to the lower concentration (sugar solution) through the membrane via osmosis.
+5. Case Study: Why is it advised to cut a leafy shoot under water when preparing an experiment to measure transpiration?
+    ◦ Answer: This prevents air bubbles from entering the xylem, which would break the transpiration pull (the continuous ascent of water and nutrients from roots to the top).
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied Science
+1. Describe the procedure to test a leaf for the presence of starch.
+    ◦ Answer: First, boil the leaf in water, then boil it in alcohol using a water bath until it becomes colourless. Wash the leaf and add iodine solution; if it turns dark blue, starch is present, indicating photosynthesis occurred.
+2. How can you experimentally prove that oxygen is produced during photosynthesis?
+    ◦ Answer: Place aquatic plants like Hydrilla under a funnel in a jar of water and invert a water-filled test tube over the funnel. Expose it to sunlight; bubbles will collect in the tube. If a glowing splinter inserted into the tube reignites, it proves the gas is oxygen.
+3. Outline an experiment to observe transpiration using a simple polythene bag.
+    ◦ Answer: Tie a clear polythene bag around a leafy branch of a living plant. After some time, droplets will appear inside the bag. To verify they are water, add white anhydrous copper sulphate, which will turn blue in the presence of the droplets.
+4. Describe how to demonstrate the spreading of particles (diffusion) in a liquid.
+    ◦ Answer: Add a crystal of potassium permanganate (condis) or a drop of coloured ink into a beaker of water. Observe how the colour gradually spreads as particles move randomly from the high-concentration crystal to the rest of the water.
+5. What practical application does "transpiration pull" have for a tall tree?
+    ◦ Answer: It acts as a suction force responsible for the continuous ascent of water and dissolved minerals from the roots up to the topmost leaves of the plant.

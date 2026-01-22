@@ -1,0 +1,474 @@
+Grade: 10
+Subject: Science
+Lesson: Current electricity
+Source: Sri Lanka Government Textbook
+
+## 19.1 Introduction to Electricity
+
+Electricity is a fundamental form of energy that powers our modern world. It is essential for:
+- Lighting and heating
+- Electronic devices and computers
+- Industrial processes
+- Transportation systems
+
+### Types of Electricity:
+1. **Static electricity:** Stationary charges
+2. **Current electricity:** Flowing charges
+
+## 19.2 Static Electricity
+
+### Definition:
+Static electricity is the buildup of electric charge on the surface of objects.
+
+### Charge Transfer:
+- **Positive charge:** Loss of electrons
+- **Negative charge:** Gain of electrons
+
+### Examples:
+- **Rubbing a balloon on hair:** Balloon gains electrons, becomes negatively charged
+- **Lightning:** Massive discharge of static electricity
+- **Shocking door handle:** Charge transfer through contact
+
+### Applications:
+- **Electrostatic precipitators:** Remove particles from industrial gases
+- **Photocopiers:** Use static charge to transfer toner
+- **Air purifiers:** Remove dust using static charge
+
+## 19.3 Electric Current
+
+### Definition:
+**Electric current is the flow of electric charge through a conductor.**
+
+### Formula:
+```
+I = Q/t
+```
+
+Where:
+- I = Current (Amperes, A)
+- Q = Charge (Coulombs, C)
+- t = Time (seconds, s)
+
+### Units:
+- **SI unit:** Ampere (A)
+- **1 A = 1 C/s**
+
+### Direction of Current:
+- **Conventional current:** Flows from positive to negative terminal
+- **Electron flow:** Actually moves from negative to positive terminal
+
+### Conductors and Insulators:
+
+#### Conductors:
+- **Definition:** Materials that allow electric current to flow easily
+- **Examples:** Copper, aluminum, silver, gold
+- **Reason:** Free electrons available for conduction
+
+#### Insulators:
+- **Definition:** Materials that resist the flow of electric current
+- **Examples:** Rubber, plastic, glass, wood (when dry)
+- **Reason:** No free electrons for conduction
+
+## 19.4 Electric Circuit
+
+### Definition:
+**An electric circuit is a closed path through which electric current can flow.**
+
+### Basic Components:
+
+#### 1. **Source (Battery/Cell):**
+- Provides electrical energy
+- Creates potential difference
+
+#### 2. **Conductor:**
+- Wires that carry current
+- Usually made of copper
+
+#### 3. **Load (Resistor):**
+- Device that uses electrical energy
+- Examples: Bulb, motor, heater
+
+#### 4. **Switch:**
+- Controls the flow of current
+- Opens or closes the circuit
+
+#### 5. **Ammeter:**
+- Measures current
+- Connected in series
+
+#### 6. **Voltmeter:**
+- Measures voltage
+- Connected in parallel
+
+### Circuit Symbols:
+
+| Component | Symbol | Function |
+|-----------|--------|----------|
+| Battery |  | Provides energy |
+| Resistor |  | Opposes current |
+| Bulb |  | Converts electrical to light energy |
+| Switch |  | Controls current flow |
+| Ammeter |  | Measures current |
+| Voltmeter |  | Measures voltage |
+
+## 19.5 Potential Difference (Voltage)
+
+### Definition:
+**Potential difference is the work done to move a charge between two points.**
+
+### Formula:
+```
+V = W/Q
+```
+
+Where:
+- V = Voltage (Volts, V)
+- W = Work done (Joules, J)
+- Q = Charge (Coulombs, C)
+
+### Units:
+- **SI unit:** Volt (V)
+- **1 V = 1 J/C**
+
+### Relationship with Current:
+- **Higher voltage:** Drives more current (for same resistance)
+- **Lower voltage:** Drives less current
+
+## 19.6 Ohm's Law
+
+### Statement:
+**At constant temperature, the current through a conductor is directly proportional to the potential difference across it.**
+
+### Formula:
+```
+V = IR
+```
+
+Or rearranged:
+```
+I = V/R
+R = V/I
+```
+
+Where:
+- V = Voltage (V)
+- I = Current (A)
+- R = Resistance (Ω)
+
+### Units of Resistance:
+- **SI unit:** Ohm (Ω)
+- **1 Ω = 1 V/A**
+
+### Conditions for Ohm's Law:
+1. **Constant temperature**
+2. **Ohmic conductor** (linear V-I relationship)
+3. **No significant heating effects**
+
+### Example Problems:
+
+#### Example 1: Finding Current
+**Question:** A 12 V battery is connected to a 6 Ω resistor. Find the current.
+**Solution:**
+- I = V/R = 12 V / 6 Ω = 2 A
+
+#### Example 2: Finding Voltage
+**Question:** A 3 A current flows through a 4 Ω resistor. Find the voltage.
+**Solution:**
+- V = IR = 3 A × 4 Ω = 12 V
+
+#### Example 3: Finding Resistance
+**Question:** A 9 V battery causes 1.5 A current. Find the resistance.
+**Solution:**
+- R = V/I = 9 V / 1.5 A = 6 Ω
+
+## 19.7 Resistance
+
+### Definition:
+**Resistance is the opposition to the flow of electric current.**
+
+### Factors Affecting Resistance:
+
+#### 1. **Length:**
+- **Directly proportional:** Longer wire = higher resistance
+- **Formula:** R ∝ l
+
+#### 2. **Cross-sectional Area:**
+- **Inversely proportional:** Larger area = lower resistance
+- **Formula:** R ∝ 1/A
+
+#### 3. **Material:**
+- **Different materials have different resistivities**
+- **Good conductors:** Low resistance
+- **Poor conductors:** High resistance
+
+#### 4. **Temperature:**
+- **Metals:** Resistance increases with temperature
+- **Semiconductors:** Resistance decreases with temperature
+
+### Resistivity:
+```
+ρ = RA/l
+```
+
+Where:
+- ρ = Resistivity (Ω·m)
+- R = Resistance (Ω)
+- A = Cross-sectional area (m²)
+- l = Length (m)
+
+### Common Resistances:
+- **Copper wire:** Very low resistance
+- **Filament of bulb:** High resistance (heats up)
+- **Human body:** About 1000 Ω (when dry)
+
+## 19.8 Series and Parallel Circuits
+
+### Series Circuit:
+**Components connected end-to-end in a single path.**
+
+#### Characteristics:
+1. **Same current through all components**
+2. **Voltage divides across components**
+3. **Total resistance = Sum of individual resistances**
+4. **If one component fails, entire circuit stops working**
+
+#### Formulas:
+```
+I_total = I₁ = I₂ = I₃
+V_total = V₁ + V₂ + V₃
+R_total = R₁ + R₂ + R₃
+```
+
+### Parallel Circuit:
+**Components connected side-by-side with common endpoints.**
+
+#### Characteristics:
+1. **Same voltage across all components**
+2. **Current divides among branches**
+3. **Total resistance is less than smallest individual resistance**
+4. **If one component fails, others continue working**
+
+#### Formulas:
+```
+V_total = V₁ = V₂ = V₃
+I_total = I₁ + I₂ + I₃
+1/R_total = 1/R₁ + 1/R₂ + 1/R₃
+```
+
+### Comparison:
+
+| Feature | Series | Parallel |
+|---------|--------|----------|
+| Current | Same through all components | Divides among branches |
+| Voltage | Divides across components | Same across all components |
+| Total Resistance | Sum of individual resistances | Less than smallest individual resistance |
+| Failure Effect | All components stop working | Other branches continue working |
+| Applications | Christmas lights (older), sensors | Household wiring, car wiring |
+
+## 19.9 Electrical Power
+
+### Definition:
+**Electrical power is the rate at which electrical energy is consumed or transferred.**
+
+### Formula:
+```
+P = VI
+```
+
+Using Ohm's law, power can also be expressed as:
+```
+P = I²R
+P = V²/R
+```
+
+### Units:
+- **SI unit:** Watt (W)
+- **1 W = 1 J/s**
+
+### Energy Consumption:
+```
+E = Pt = VIt
+```
+
+Where:
+- E = Energy (Joules, J)
+- P = Power (Watts, W)
+- t = Time (seconds, s)
+
+### Practical Units:
+- **Watt-hour (Wh):** 1 W for 1 hour
+- **Kilowatt-hour (kWh):** 1000 W for 1 hour
+- **1 kWh = 3,600,000 J**
+
+### Example: Electricity Bill
+If you use 1000 W (1 kW) for 5 hours:
+- Energy consumed = 1 kW × 5 h = 5 kWh
+- Cost = 5 kWh × rate per kWh
+
+## 19.10 Household Electrical Safety
+
+### Electrical Hazards:
+
+#### 1. **Electric Shock:**
+- **Cause:** Current passing through human body
+- **Prevention:** Insulation, proper wiring, safety devices
+
+#### 2. **Fire:**
+- **Cause:** Overheating of wires or appliances
+- **Prevention:** Proper circuit breakers, fuse protection
+
+#### 3. **Burns:**
+- **Cause:** Direct contact with heated conductors
+- **Prevention:** Proper insulation and safety measures
+
+### Safety Devices:
+
+#### 1. **Fuses:**
+- **Function:** Melt when current is too high
+- **Types:** Cartridge fuses, plug fuses
+
+#### 2. **Circuit Breakers:**
+- **Function:** Trip when current exceeds safe level
+- **Advantage:** Can be reset
+
+#### 3. **Earth Leakage Circuit Breaker (ELCB):**
+- **Function:** Detects current leakage to earth
+- **Response:** Cuts off supply immediately
+
+### Safety Practices:
+
+#### 1. **Proper Wiring:**
+- Use appropriate wire sizes
+- Follow electrical codes
+- Regular inspection and maintenance
+
+#### 2. **Safe Practices:**
+- Never touch electrical equipment with wet hands
+- Use insulated tools
+- Keep electrical appliances away from water
+
+#### 3. **Emergency Response:**
+- Turn off power source
+- Use non-conductive materials to separate victim
+- Seek medical attention
+
+## 19.11 Heating Effect of Electric Current
+
+### Principle:
+**When current flows through a conductor, electrical energy is converted to heat energy.**
+
+### Formula for Heat Generated:
+```
+H = I²Rt
+```
+
+Where:
+- H = Heat energy (Joules, J)
+- I = Current (Amperes, A)
+- R = Resistance (Ohms, Ω)
+- t = Time (seconds, s)
+
+### Applications:
+
+#### 1. **Electric Heaters:**
+- **High resistance elements** convert electricity to heat
+- **Examples:** Room heaters, water heaters
+
+#### 2. **Electric Kettles:**
+- **High power heating elements** boil water quickly
+- **Typical power:** 1500-3000 W
+
+#### 3. **Electric Irons:**
+- **Temperature controlled heating** for clothes pressing
+- **Power rating:** 1000-2000 W
+
+#### 4. **Incandescent Bulbs:**
+- **Filament heating** produces light (but mostly heat)
+- **Low efficiency:** ~5% light, 95% heat
+
+## 19.12 Electrical Measurements
+
+### Current Measurement (Ammeter):
+- **Connection:** In series with the circuit
+- **Ideal resistance:** Zero (doesn't affect circuit)
+- **Types:** Analog, digital, clamp-on
+
+### Voltage Measurement (Voltmeter):
+- **Connection:** In parallel with component
+- **Ideal resistance:** Infinite (doesn't draw current)
+- **Types:** Analog, digital, multimeter
+
+### Resistance Measurement:
+- **Ohmmeter:** Direct resistance measurement
+- **Multimeter:** Combines multiple measurement functions
+
+### Power Measurement:
+- **Wattmeter:** Measures power directly
+- **Energy meter:** Measures energy consumption over time
+
+## 19.13 Practical Applications
+
+### 1. **Domestic Wiring:**
+- **Parallel circuits:** Each appliance gets full voltage
+- **Switching:** Individual control of appliances
+- **Safety devices:** Circuit breakers and fuses
+
+### 2. **Automotive Electrical System:**
+- **12V system:** Battery and alternator
+- **Parallel wiring:** Each device gets full battery voltage
+- **Fuses:** Protect against short circuits
+
+### 3. **Electronic Devices:**
+- **Power supplies:** Convert AC to DC
+- **Voltage regulation:** Maintain constant voltage
+- **Circuit protection:** Fuses and current limiters
+
+### 4. **Industrial Applications:**
+- **Motor control:** Variable speed drives
+- **Power distribution:** High voltage transmission
+- **Automation:** Programmable logic controllers
+
+## Exercise
+
+**1.** Calculate the current when a 12 V battery is connected to a 4 Ω resistor.
+
+**2.** Three resistors (2 Ω, 3 Ω, 6 Ω) are connected in series. Find the total resistance.
+
+**3.** The same three resistors are connected in parallel. Find the total resistance.
+
+**4.** A 60 W bulb operates at 240 V. Calculate the current and resistance.
+
+**5.** Explain the difference between series and parallel circuits with examples.
+
+**6.** Why is parallel wiring preferred for household circuits?
+
+**7.** What safety devices are used in electrical circuits?
+
+**8.** Calculate the energy consumed by a 1500 W heater used for 3 hours.
+
+## Summary
+
+• Electric current is the flow of electric charge (I = Q/t)
+• Voltage is the potential difference that drives current (V = W/Q)
+• Ohm's law relates voltage, current, and resistance (V = IR)
+• Series circuits have same current, parallel circuits have same voltage
+• Electrical power is P = VI and energy is E = Pt
+• Resistance depends on length, area, material, and temperature
+• Safety devices protect against electric shock and fire
+• Heating effect of current is used in various appliances
+• Understanding electrical principles is essential for safe and effective use
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Electric current | විදුරුව ධාරාව | viduru dharavaya |
+| Voltage | වෝල්ටීයතාව | voltiyathvaya |
+| Resistance | ප්‍රතික්‍රියාශීලිත්වය | prathikriyaasilithvaya |
+| Ohm's law | ඕම් නියමය | om niyamaya |
+| Circuit | මාර්ග පද්ධතිය | marga padhathiya |
+| Power | බලය | balaya |
+| Energy | ශක්තිය | shakthiya |
+| Series circuit | ශ්‍රේණි මාර්ගය | sreni margaya |
+| Parallel circuit | සමාන්තර මාර්ගය | samana thara margaya |
+| Electrical safety | විදුරු ආරක්‍ෂාව | viduru arakshaava |

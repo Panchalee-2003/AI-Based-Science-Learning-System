@@ -1,0 +1,219 @@
+Grade: 9
+Subject: Science
+Lesson: Plant Growth Substances
+Source: Sri Lanka Government Textbook
+
+# 9.7 Plant Growth Substances
+
+## Introduction
+
+You know that air, water, light and minerals are essential for plant growth. It has been discovered that some chemical substances also affect plant growth.
+
+**Key Question:** Have you ever thought how does a stem of a plant grows upwards and its roots grow downwards after seed germination? Observe the figures 7.1a and 7.1b.
+
+**Further Question:** Have you ever thought how does a stem of a plant grows upwards and its roots grow downwards even when the plant pot falls down?
+
+Let us do Activity 7.1 to study about it.
+
+## Activities Demonstrating Plant Growth
+
+### Activity 7.1: Effect of Plant Apex
+
+**Observation:** You will observe that the plant with the apex grows and its height increases while the height of the plant without the apex does not change.
+
+**Conclusion:** So, we can guess that there is an effect of the apex on plants to increase their height.
+
+### Activity 7.2: Light Response and Apex Function
+
+**Observation:** You will observe that the plant with the apex grows towards the direction of the light and the plant without the apex does not turn towards light.
+
+**Conclusion:** Therefore, we can come to a conclusion that there is an effect of the apex on the growth of a plant. The reason is the chemical compounds synthesized in plant apex.
+
+## Definition of Plant Growth Substances
+
+**The chemical compounds which regulate the growth of a plant are known as plant growth substances.**
+
+**Types of Growth Substances:**
+- Some growth substances **promote** the growth of a plant
+- Some growth substances **inhibit** the growth of a plant
+
+### Growth-Promoting Substances
+
+Some plant growth substances that promote the growth of plants are:
+- **Auxins**
+- **Gibberellins**
+- **Cytokinins**
+
+## Types of Plant Growth Substances
+
+### Auxins
+
+**Definition:** Auxin is a growth promoting hormone in plants which is produced in the tips of the shoots and roots.
+
+**Primary Function:** Auxins stimulate cell elongation in stem and root.
+
+**Mechanism:** Stem apex turns towards light due to dissimilar cell elongation of stem.
+
+#### How Auxins Work
+
+1. **Downward Diffusion:** Auxins, produced in the apex, diffuse downwards
+2. **Cell Growth:** It speeds up the growth of new cells and the shoot of the plant grows upwards
+3. **Natural Auxin:** IAA (Indoleacetic Acid) is a natural growth substance found in plants
+
+#### Phototropic Response
+
+**Process:**
+- When light falls, auxins diffuse downwards
+- Auxins concentrate more in the side of plant where intensity of light is low
+- Auxin concentration is less in the other side of the plant
+- Auxin moves to the darker side of the plant
+- This causes the cells there to grow longer than corresponding cells on the other side of the plant
+- This causes a curving of the plant stem tip towards the light
+
+**Result:** This is known as **positive phototropic movement**.
+
+#### Additional Functions of Auxins
+
+- **Lateral Bud Inhibition:** Auxin also inhibits the growth of lateral buds
+- **Horticultural Application:** Pruning of plant apex is practiced in horticulture to maintain bushy plants
+
+### Gibberellins
+
+**Primary Function:** Gibberellin promotes mainly the elongation of the stem and growth of the fruits.
+
+**Example:** Growth of Cabbage plant due to gibberellin shows significant stem elongation.
+
+### Cytokinins
+
+**Primary Function:** Cytokinin accelerates cell division.
+
+**Effects:**
+- Growth of flowers, leaves, fruits and roots get accelerated
+- They stimulate seed germination
+- Delay plant ageing
+
+**Application:** Increase the rate of rooting in plants using Cytokinin.
+
+## Abscission Layer and Natural Leaf/Fruit Drop
+
+### Why Do Leaves and Fruits Fall When Matured?
+
+**Observation:** When you observe a stalk of naturally fallen leaf and a stalk of broken leaf, it would be clear to you that the naturally fallen leaf stalk has a clear abscission layer.
+
+**Cause:** The reason for making abscission layer is that when matured, the amount of growth substances reduces in fruits and leaves. Then, fruit fall and leaf fall take place in plants.
+
+## Uses of Artificial Growth Substances
+
+Artificial growth substances are widely used in horticulture and growing ornamental plants.
+
+**Table 7.1: Artificial Growth Substances and Their Uses**
+
+| Artificial Growth Substances | Uses |
+|-----------------------------|------|
+| **2,4 DPA** (2,4 Dichloro Phenoxyacetic Acid) | As a broad leaf weedicide for paddy fields |
+| **2,4,5 TPA** (2,4,5 Trichloro Phenoxyacetic Acid) | |
+| **(IAA) Indoleacetic Acid** | To induce root formation of stem cuttings<br>To grow fruits quickly |
+| **(IBA) Indolebutric Acid** | |
+| **(NAA) Naphthaleneacetic Acid** | To prevent pre-mature fruit drop<br>To induce flowering in pineapple in off-seasons |
+| **Cytocell** | To get mango fruits in the off-season |
+
+### Practical Applications
+
+1. **Root Formation:** IAA and IBA are used to induce root formation in stem cuttings
+2. **Fruit Development:** Used to grow fruits quickly
+3. **Weed Control:** 2,4 DPA is used as a broad leaf weedicide
+4. **Seasonal Control:** NAA prevents premature fruit drop and induces off-season flowering
+5. **Crop Timing:** Cytocell helps get mango fruits in off-season
+
+## Summary
+
+### Key Concepts
+
+1. **Definition:** Plant growth substances are chemical compounds that regulate plant growth
+2. **Types:** Growth promoters and growth inhibitors
+3. **Natural Types:** Auxins, Gibberellins, Cytokinins
+4. **Auxin Functions:** 
+   - Cell elongation
+   - Phototropic response
+   - Lateral bud inhibition
+5. **Gibberellin Functions:** Stem elongation and fruit growth
+6. **Cytokinin Functions:** Cell division acceleration and delay aging
+7. **Artificial Applications:** Horticulture, weed control, root formation, fruit development
+
+### Important Processes
+
+- **Phototropism:** Plant growth towards light due to unequal auxin distribution
+- **Abscission:** Natural dropping of leaves and fruits when growth substances reduce
+- **Apical Dominance:** Main stem growth over lateral branches due to auxin
+
+## Exercise
+
+### Question 1
+The figure shows the growth of a plant close to a window. What can be seen in the side to which its apex has grown?
+
+1. light
+2. water
+3. soil
+4. air
+
+### Question 2
+An artificial growth substance that is used to encourage root formation of a stem cutting is:
+
+1. Indoleacetic Acid
+2. 2,4 Dichloro Phenoxyacetic Acid
+3. Naphthaleneacetic Acid
+4. 2,4,5 Trichloro Phenoxyacetic Acid
+
+### Question 3
+Select the incorrect statement regarding growth substances:
+
+1. organic substances which control physiological activities in plants
+2. growth substances can be artificially synthesized for use
+3. some are used for inducing fruit formation
+4. stimulate plant growth only
+
+### Question 4
+Three artificially synthesized growth hormones are given below:
+- a. Indoleacetic Acid
+- b. Indolebutric Acid
+- c. Naphthaleneacetic Acid
+
+Which of these are useful in initiating rooting?
+
+1. a and b only
+2. a and c only
+3. b and c only
+4. a, b and c
+
+### Question 5
+What is the hormone used to prevent premature fruit drop and to induce flowering in pineapple in off seasons?
+
+1. 2,4 DPA
+2. IAA
+3. IBA
+4. NAA
+
+### Question 6
+**Matching Exercise:** Chemical substances and their effect for plant growth is mentioned in A and B columns. Match A and B correctly.
+
+| A | B |
+|---|---|
+| a. Auxins | cell division |
+| b. Cytokinins | cell elongation |
+| c. Gibberellins | stem elongation |
+
+### Question 7
+State three instances where artificial growth substances are used in agriculture. Give one example for each.
+
+## Technical Terms
+
+| English | Sinhala | Tamil |
+|---------|---------|-------|
+| Plant growth substances | පැලවල වර්ධන ද්‍රව්‍ය | uNap aÍuaBa^pNUBώ |
+| Growth promoters | වර්ධනය ප්‍රෝඩාත ද්‍රව්‍ය | aÍuaB yspPÒ |
+| Growth inhibitors | වර්ධනය නාශක ද්‍රව්‍ය | aÍuaB {8pN$PÒ |
+| Seed germination | බීග පැලසීම | 6zx gøÍzud |
+| Plant ageing | පැලවල වැය වීම | uNapṁPÒ aNuNud |
+| Phototropic movements | ආලෝක දිශානත චලිත | J6z$цώHaø\p |
+| Stem elongation | පැලවල කඳ දිග වැඩීම | usk 9iBNøLud |
+| Artificial growth substances | කෘතිම වර්ධන ද්‍රව්‍ය | 6\NjøP aÍuaBώ |

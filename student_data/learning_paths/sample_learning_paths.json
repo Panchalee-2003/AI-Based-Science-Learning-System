@@ -1,0 +1,180 @@
+{
+  "adaptive_learning_paths": {
+    "Grade_10_Chemistry_Foundation": {
+      "path_id": "chem_foundation_grade10",
+      "student_profile": {
+        "grade": "Grade 10",
+        "learning_style": "visual_sequential",
+        "current_level": "intermediate",
+        "learning_goals": ["Master organic chemistry basics", "Understand chemical bonding"]
+      },
+      "learning_sequence": [
+        {
+          "step": 1,
+          "topic": "Chemical basis of life",
+          "estimated_time": "2 hours",
+          "prerequisites": [],
+          "learning_objectives": [
+            "Identify organic vs inorganic compounds",
+            "Understand carbon's role in organic molecules",
+            "Recognize major biological macromolecules"
+          ],
+          "recommended_resources": [
+            "Grade 10 Lesson 1 - Chemical basis of life",
+            "Interactive molecular models",
+            "Organic compound identification quiz"
+          ],
+          "assessment_criteria": {
+            "minimum_score": 70,
+            "key_concepts": ["Carbon compounds", "Macromolecules", "Organic vs inorganic"]
+          }
+        },
+        {
+          "step": 2,
+          "topic": "Chemical bonds",
+          "estimated_time": "1.5 hours",
+          "prerequisites": ["Chemical basis of life"],
+          "learning_objectives": [
+            "Understand ionic and covalent bonding",
+            "Distinguish between different bond types",
+            "Apply bonding concepts to molecular structure"
+          ],
+          "recommended_resources": [
+            "Grade 10 Lesson 10 - Chemical bonds",
+            "Bonding simulation software",
+            "Molecular geometry models"
+          ],
+          "assessment_criteria": {
+            "minimum_score": 75,
+            "key_concepts": ["Ionic bonding", "Covalent bonding", "Molecular geometry"]
+          }
+        }
+      ],
+      "adaptive_features": {
+        "difficulty_adjustment": "automatic",
+        "content_recommendations": "performance_based",
+        "remediation_triggers": {
+          "low_accuracy": "< 60%",
+          "high_time_spent": "> 200% of estimated",
+          "repeated_misconceptions": "> 3 occurrences"
+        }
+      }
+    },
+    "Grade_10_Physics_Mechanics": {
+      "path_id": "physics_mechanics_grade10",
+      "student_profile": {
+        "grade": "Grade 10",
+        "learning_style": "kinesthetic",
+        "current_level": "beginner",
+        "learning_goals": ["Master basic mechanics", "Apply Newton's laws"]
+      },
+      "learning_sequence": [
+        {
+          "step": 1,
+          "topic": "Motion in a straight",
+          "estimated_time": "3 hours",
+          "prerequisites": [],
+          "learning_objectives": [
+            "Calculate speed and velocity",
+            "Understand acceleration concepts",
+            "Plot and interpret motion graphs"
+          ],
+          "recommended_resources": [
+            "Grade 10 Lesson 2 - Motion in a straight",
+            "Motion simulation experiments",
+            "Graph plotting worksheets"
+          ],
+          "assessment_criteria": {
+            "minimum_score": 65,
+            "key_concepts": ["Speed vs velocity", "Acceleration", "Graph interpretation"]
+          }
+        },
+        {
+          "step": 2,
+          "topic": "Newton's laws of motion",
+          "estimated_time": "4 hours",
+          "prerequisites": ["Motion in a straight"],
+          "learning_objectives": [
+            "Apply Newton's first law to real situations",
+            "Calculate forces using F=ma",
+            "Understand action-reaction pairs"
+          ],
+          "recommended_resources": [
+            "Grade 10 Lesson 4 - Newton's laws of motion",
+            "Force demonstration kit",
+            "Interactive physics simulations"
+          ],
+          "assessment_criteria": {
+            "minimum_score": 70,
+            "key_concepts": ["Inertia", "F=ma", "Action-reaction"]
+          }
+        }
+      ],
+      "adaptive_features": {
+        "difficulty_adjustment": "manual_override_available",
+        "content_recommendations": "mistake_pattern_based",
+        "remediation_triggers": {
+          "low_accuracy": "< 65%",
+          "concept_confusion": "frequent",
+          "practical_application_difficulty": "high"
+        }
+      }
+    }
+  },
+  "personalization_rules": {
+    "high_performers": {
+      "criteria": {
+        "accuracy_threshold": 85,
+        "time_efficiency": "fast",
+        "consistent_performance": true
+      },
+      "modifications": [
+        "Skip basic review activities",
+        "Introduce advanced concepts early",
+        "Provide challenging extension problems",
+        "Enable peer tutoring opportunities"
+      ]
+    },
+    "struggling_learners": {
+      "criteria": {
+        "accuracy_threshold": 60,
+        "time_efficiency": "slow",
+        "repeated_misconceptions": true
+      },
+      "modifications": [
+        "Add prerequisite concept reviews",
+        "Provide more visual aids",
+        "Increase practice problem quantity",
+        "Enable hint systems",
+        "Schedule frequent check-ins"
+      ]
+    },
+    "typical_learners": {
+      "criteria": {
+        "accuracy_threshold": 70,
+        "time_efficiency": "average",
+        "steady_progression": true
+      },
+      "modifications": [
+        "Standard progression path",
+        "Balanced theory and practice",
+        "Regular milestone assessments",
+        "Optional enrichment activities"
+      ]
+    }
+  },
+  "learning_path_metrics": {
+    "success_indicators": [
+      "Completion rate within estimated time",
+      "Assessment score achievement",
+      "Concept retention in follow-up quizzes",
+      "Application to new problems"
+    ],
+    "adaptation_triggers": [
+      "Consistently low performance (< 60%)",
+      "Excessive time consumption (> 150% estimated)",
+      "Specific misconception patterns",
+      "Learning style mismatch indicators"
+    ]
+  }
+}

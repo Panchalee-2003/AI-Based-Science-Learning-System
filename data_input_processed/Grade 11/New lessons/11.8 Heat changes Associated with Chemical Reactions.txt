@@ -1,0 +1,530 @@
+Grade: 11
+Subject: Science
+Lesson: Heat changes Associated with Chemical Reactions
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Chemical reactions are accompanied by energy changes, primarily in the form of heat. These heat changes play a crucial role in understanding reaction mechanisms, predicting reaction feasibility, and controlling industrial processes. This lesson explores the different types of heat changes associated with chemical reactions and their applications.
+
+## 8.1 Energy Changes in Chemical Reactions
+
+### What are Energy Changes?
+
+All chemical reactions involve energy changes. When chemical bonds are broken and new bonds are formed, energy is either absorbed or released. This energy change is primarily manifested as heat.
+
+### Classification of Chemical Reactions Based on Heat Changes
+
+#### Exothermic Reactions
+
+**Definition:** Chemical reactions that release energy (usually as heat) to the surroundings.
+
+**Characteristics:**
+- Heat is released to the surroundings
+- Temperature of the surroundings increases
+- Products have less energy than reactants
+- Generally spontaneous
+
+**General form:**
+```
+Reactants → Products + Energy
+```
+
+**Examples:**
+1. **Combustion of methane:**
+   ```
+   CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) + Energy
+   ```
+
+2. **Neutralization reaction:**
+   ```
+   HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) + Energy
+   ```
+
+3. **Respiration:**
+   ```
+   C₆H₁₂O₆(aq) + 6O₂(g) → 6CO₂(g) + 6H₂O(l) + Energy
+   ```
+
+4. **Decomposition of hydrogen peroxide:**
+   ```
+   2H₂O₂(l) → 2H₂O(l) + O₂(g) + Energy
+   ```
+
+#### Endothermic Reactions
+
+**Definition:** Chemical reactions that absorb energy (usually as heat) from the surroundings.
+
+**Characteristics:**
+- Heat is absorbed from the surroundings
+- Temperature of the surroundings decreases
+- Products have more energy than reactants
+- Generally require continuous energy input
+
+**General form:**
+```
+Reactants + Energy → Products
+```
+
+**Examples:**
+1. **Decomposition of calcium carbonate:**
+   ```
+   CaCO₃(s) + Energy → CaO(s) + CO₂(g)
+   ```
+
+2. **Photosynthesis:**
+   ```
+   6CO₂(g) + 6H₂O(l) + Energy → C₆H₁₂O₆(aq) + 6O₂(g)
+   ```
+
+3. **Dissolution of ammonium nitrate:**
+   ```
+   NH₄NO₃(s) + Energy → NH₄⁺(aq) + NO₃⁻(aq)
+   ```
+
+4. **Thermal decomposition of potassium chlorate:**
+   ```
+   2KClO₃(s) + Energy → 2KCl(s) + 3O₂(g)
+   ```
+
+## 8.2 Measurement of Heat Changes
+
+### Calorimetry
+
+**Definition:** The experimental technique used to measure heat changes in chemical reactions.
+
+**Calorimeter:** An apparatus designed to measure heat changes under constant pressure conditions.
+
+### Principle of Calorimetry
+
+**Basic principle:** The heat lost by the system equals the heat gained by the surroundings (and vice versa).
+
+**Formula:**
+```
+q = mcΔT
+```
+
+Where:
+- q = heat energy (J or kJ)
+- m = mass of substance (g)
+- c = specific heat capacity (J g⁻¹ K⁻¹)
+- ΔT = change in temperature (K)
+
+### Types of Calorimeters
+
+#### 1. Simple Calorimeter
+- Used for measuring heat changes in solution reactions
+- Consists of insulated container, thermometer, and stirrer
+- Assumes no heat loss to surroundings
+
+#### 2. Bomb Calorimeter
+- Used for measuring heat changes in combustion reactions
+- Operates at constant volume
+- Provides more accurate measurements
+
+#### 3. Differential Scanning Calorimeter (DSC)
+- Modern automated instrument
+- Measures heat flow as a function of temperature
+- Used for precise thermodynamic measurements
+
+### Experimental Procedure
+
+**Steps for measuring heat of reaction:**
+
+1. **Preparation:**
+   - Measure masses of reactants
+   - Record initial temperatures
+   - Set up calorimeter
+
+2. **Reaction:**
+   - Mix reactants in calorimeter
+   - Stir mixture continuously
+   - Record final temperature
+
+3. **Calculation:**
+   - Use heat capacity of calorimeter
+   - Apply conservation of energy principle
+   - Calculate heat change per mole
+
+## 8.3 Enthalpy Changes
+
+### Definition of Enthalpy
+
+**Enthalpy (H):** A thermodynamic quantity that represents the total heat content of a system at constant pressure.
+
+**Enthalpy change (ΔH):** The heat change that occurs during a chemical reaction at constant pressure.
+
+### Standard Enthalpy Change (ΔH°)
+
+**Standard conditions:**
+- Temperature: 298 K (25°C)
+- Pressure: 1 atm (101.325 kPa)
+- Concentrations: 1 M for solutions
+
+### Types of Enthalpy Changes
+
+#### 1. Enthalpy of Reaction (ΔHᵣₑₐction)
+
+**Definition:** The enthalpy change when reactants are converted to products under standard conditions.
+
+**Equation:**
+```
+ΔHᵣₑₐction = Hₚᵣₒdᵤcₜₛ - Hᵣₑₐcₜₐₙₜₛ
+```
+
+**Sign conventions:**
+- ΔH < 0: Exothermic reaction
+- ΔH > 0: Endothermic reaction
+
+#### 2. Enthalpy of Combustion (ΔH₍comb₎)
+
+**Definition:** The enthalpy change when one mole of a substance is completely burned in oxygen.
+
+**Examples:**
+- **Methane combustion:**
+  ```
+  CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)  ΔH = -890 kJ mol⁻¹
+  ```
+
+- **Ethanol combustion:**
+  ```
+  C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l)  ΔH = -1367 kJ mol⁻¹
+  ```
+
+#### 3. Enthalpy of Formation (ΔH₍f₎)
+
+**Definition:** The enthalpy change when one mole of a compound is formed from its elements in their standard states.
+
+**Example:**
+- **Formation of water:**
+  ```
+  H₂(g) + ½O₂(g) → H₂O(l)  ΔH = -286 kJ mol⁻¹
+  ```
+
+#### 4. Enthalpy of Neutralization (ΔH₍neutralization₎)
+
+**Definition:** The enthalpy change when one mole of water is formed from an acid and base.
+
+**General reaction:**
+```
+H⁺(aq) + OH⁻(aq) → H₂O(l)  ΔH = -57.1 kJ mol⁻¹
+```
+
+**Note:** This value is approximately constant for strong acid-strong base reactions.
+
+#### 5. Enthalpy of Decomposition (ΔH₍decomp₎)
+
+**Definition:** The enthalpy change when one mole of a compound decomposes into its elements.
+
+**Relationship:**
+```
+ΔH₍decomp₎ = -ΔH₍f₎
+```
+
+#### 6. Enthalpy of Solution (ΔH₍solution₎)
+
+**Definition:** The enthalpy change when one mole of a solute dissolves in a solvent.
+
+**Example:**
+- **Dissolution of NaCl:**
+  ```
+  NaCl(s) → Na⁺(aq) + Cl⁻(aq)  ΔH = +3.9 kJ mol⁻¹
+  ```
+
+## 8.4 Hess's Law
+
+### Statement of Hess's Law
+
+**Hess's Law:** The total enthalpy change of a reaction is independent of the pathway taken and depends only on the initial and final states.
+
+**Implication:** Enthalpy is a state function.
+
+### Application of Hess's Law
+
+**Method 1: Using known enthalpy changes**
+
+**Example:** Calculate enthalpy change for:
+```
+C(s) + 2H₂(g) → CH₄(g)
+```
+
+**Given reactions:**
+1. C(s) + O₂(g) → CO₂(g)  ΔH₁ = -393.5 kJ
+2. 2H₂(g) + O₂(g) → 2H₂O(l)  ΔH₂ = -571.6 kJ
+3. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)  ΔH₃ = -890.3 kJ
+
+**Solution:**
+```
+Step 1: Reverse reaction 3
+CO₂(g) + 2H₂O(l) → CH₄(g) + 2O₂(g)  ΔH = +890.3 kJ
+
+Step 2: Add reactions 1 and 2
+C(s) + O₂(g) → CO₂(g)  ΔH₁ = -393.5 kJ
+2H₂(g) + O₂(g) → 2H₂O(l)  ΔH₂ = -571.6 kJ
+C(s) + 2H₂(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)  ΔH = -965.1 kJ
+
+Step 3: Add to reversed reaction 3
+C(s) + 2H₂(g) → CH₄(g)  ΔH = -965.1 + 890.3 = -74.8 kJ
+```
+
+### Method 2: Using standard enthalpies of formation
+
+**Formula:**
+```
+ΔHᵣₑₐction = ΣnΔH₍f₎(products) - ΣmΔH₍f₎(reactants)
+```
+
+Where n and m are stoichiometric coefficients.
+
+## 8.5 Bond Energy
+
+### Definition of Bond Energy
+
+**Bond Energy:** The energy required to break one mole of a particular bond in a gaseous molecule.
+
+**Units:** kJ mol⁻¹
+
+### Types of Bond Energy
+
+#### 1. Bond Dissociation Energy
+- Energy required to break a specific bond
+- Measured for individual molecules
+
+#### 2. Average Bond Energy
+- Average value for a particular type of bond
+- Used in calculations for larger molecules
+
+### Calculation of Enthalpy Change Using Bond Energies
+
+**Formula:**
+```
+ΔHᵣₑₐction = Σ(bond energies of bonds broken) - Σ(bond energies of bonds formed)
+```
+
+**Example:**
+Calculate ΔH for: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)
+
+**Bond energies (kJ mol⁻¹):**
+- C-H: 413
+- O=O: 498
+- C=O: 799
+- O-H: 463
+
+**Calculation:**
+```
+Bonds broken:
+4 × C-H = 4 × 413 = 1652 kJ
+2 × O=O = 2 × 498 = 996 kJ
+Total = 2648 kJ
+
+Bonds formed:
+2 × C=O = 2 × 799 = 1598 kJ
+4 × O-H = 4 × 463 = 1852 kJ
+Total = 3450 kJ
+
+ΔH = 2648 - 3450 = -802 kJ
+```
+
+## 8.6 Factors Affecting Heat Changes
+
+### 1. Temperature
+- Higher temperature generally increases reaction rate
+- Affects equilibrium position for reversible reactions
+
+### 2. Pressure (for gaseous reactions)
+- Affects reactions involving gases
+- Higher pressure favors reactions with fewer gas molecules
+
+### 3. Concentration
+- Higher concentration increases reaction rate
+- May affect heat of reaction for non-standard conditions
+
+### 4. Physical State
+- Different phases have different enthalpies
+- Phase changes involve heat absorption or release
+
+### 5. Catalysts
+- Lower activation energy
+- Do not affect ΔH (thermodynamic property)
+- Affect only reaction rate (kinetic property)
+
+## 8.7 Applications of Heat Changes
+
+### Industrial Applications
+
+#### 1. Combustion Processes
+- **Power generation:** Burning fossil fuels for electricity
+- **Transportation:** Internal combustion engines
+- **Heating:** Residential and industrial heating
+
+#### 2. Chemical Manufacturing
+- **Haber process:** Ammonia synthesis (exothermic)
+- **Contact process:** Sulphuric acid production (exothermic)
+- **Cement production:** Highly endothermic process
+
+#### 3. Metallurgy
+- **Blast furnaces:** Iron extraction (exothermic)
+- **Aluminum extraction:** Electrolysis (endothermic)
+
+### Biological Applications
+
+#### 1. Metabolic Processes
+- **Cellular respiration:** Energy production
+- **Photosynthesis:** Energy storage
+- **Heat generation:** Maintaining body temperature
+
+#### 2. Food Processing
+- **Cooking:** Protein denaturation, starch gelatinization
+- **Fermentation:** Alcohol production, bread making
+- **Preservation:** Thermal processing
+
+### Environmental Applications
+
+#### 1. Climate Change
+- **Greenhouse effect:** Heat absorption and release
+- **Global warming:** Fossil fuel combustion
+- **Carbon cycle:** Photosynthesis and respiration
+
+#### 2. Renewable Energy
+- **Solar energy:** Heat from sun
+- **Geothermal energy:** Heat from earth
+- **Biomass energy:** Combustion of organic matter
+
+## 8.8 Energy Sources
+
+### Classification of Energy Sources
+
+#### Renewable Energy Sources
+1. **Solar energy**
+   - Photovoltaic cells
+   - Solar thermal collectors
+   - Photosynthesis
+
+2. **Wind energy**
+   - Wind turbines
+   - Wind farms
+
+3. **Hydroelectric energy**
+   - Dams and reservoirs
+   - Run-of-river systems
+
+4. **Geothermal energy**
+   - Hot springs
+   - Underground steam
+
+5. **Biomass energy**
+   - Wood combustion
+   - Biogas production
+   - Biofuels
+
+#### Non-renewable Energy Sources
+1. **Fossil fuels**
+   - Coal
+   - Petroleum
+   - Natural gas
+
+2. **Nuclear energy**
+   - Fission reactors
+   - Fusion research
+
+### Energy Efficiency
+
+**Definition:** Ratio of useful energy output to total energy input.
+
+**Methods to improve efficiency:**
+- Better insulation
+- More efficient engines
+- Waste heat recovery
+- Cogeneration systems
+
+## 8.9 Experimental Determinations
+
+### Determination of Enthalpy of Combustion
+
+#### Bomb Calorimeter Method
+
+**Procedure:**
+1. **Setup:**
+   - Weigh known mass of substance
+   - Place in bomb calorimeter with excess oxygen
+   - Add water of known mass
+
+2. **Ignition:**
+   - Electrically ignite the sample
+   - Allow complete combustion
+
+3. **Measurement:**
+   - Record initial and final temperatures
+   - Calculate heat released
+
+4. **Calculation:**
+   ```
+   ΔH₍comb₎ = - (q₍water₎ + q₍calorimeter₎) / n
+   ```
+
+### Determination of Enthalpy of Neutralization
+
+#### Simple Calorimeter Method
+
+**Procedure:**
+1. **Preparation:**
+   - Measure equal volumes of acid and base
+   - Record initial temperatures
+
+2. **Reaction:**
+   - Mix solutions in calorimeter
+   - Stir and record maximum temperature
+
+3. **Calculation:**
+   ```
+   ΔH₍neutralization₎ = - (mcΔT) / n(H₂O)
+   ```
+
+## 8.10 Safety Considerations
+
+### Handling Exothermic Reactions
+- **Risk:** Rapid temperature increase
+- **Precautions:** Controlled addition, cooling systems
+- **Examples:** Neutralization, combustion
+
+### Handling Endothermic Reactions
+- **Risk:** Temperature decrease
+- **Precautions:** External heating, insulation
+- **Examples:** Dissolution, decomposition
+
+### Laboratory Safety
+- **Personal protective equipment**
+- **Proper ventilation**
+- **Emergency procedures**
+- **Waste disposal**
+
+## Summary
+
+### Key Concepts
+
+- **Exothermic reactions:** Release heat (ΔH < 0)
+- **Endothermic reactions:** Absorb heat (ΔH > 0)
+- **Calorimetry:** Measurement of heat changes
+- **Hess's Law:** Enthalpy is a state function
+- **Bond energy:** Energy to break chemical bonds
+
+### Important Equations
+
+- **Heat transfer:** q = mcΔT
+- **Enthalpy change:** ΔH = Hₚᵣₒdᵤcₜₛ - Hᵣₑₐcₜₐₙₜₛ
+- **Hess's Law:** ΔHᵣₑₐction = ΣnΔH₍f₎(products) - ΣmΔH₍f₎(reactants)
+- **Bond energy:** ΔHᵣₑₐction = Σ(bonds broken) - Σ(bonds formed)
+
+### Applications
+
+- **Industrial processes:** Manufacturing, energy production
+- **Biological systems:** Metabolism, thermoregulation
+- **Environmental science:** Climate, renewable energy
+- **Laboratory analysis:** Calorimetric determinations
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Exothermic reaction | Reaction that releases heat to surroundings |
+| Endothermic reaction | Reaction that absorbs heat from

@@ -1,0 +1,518 @@
+Grade: 7
+Subject: Science
+Lesson: Plant Diversity
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Plants show remarkable diversity in our environment. From towering trees to tiny herbs, from flowering plants to non-flowering ones, the plant kingdom exhibits an incredible variety of forms, structures, and functions.
+
+==================================================
+MORPHOLOGICAL FEATURES OF FLOWERING PLANTS
+==================================================
+
+Flowers and fruits naturally come to our mind when we speak about trees. Do all varieties of trees produce flowers? Pay your attention to the ornamental plants in the garden given in Figure 1.1.
+
+You can observe plants with flowers and without flowers. There are different varieties of plants in our environment. Engage in Activity 1.1 to find out whether all the trees bear flowers.
+
+## Activity 1.1: Identifying Flowering vs Non-Flowering Plants
+
+**Observation Task:** Classify the following plants into those that bear flowers and those that do not bear flowers:
+
+### Plant Classification
+
+**Plants which bear flowers:**
+- Rose
+- 'Idda' (Jasmine)
+- Gardenia
+- Balsam
+- Water lily
+- 'Sal' (Shorea)
+- Lotus
+- Shoe flower
+- Curry leaves
+- 'Katarolu Z'
+- Jasmine
+- Coconut
+- Long bean
+
+**Plants which do not bear flowers:**
+- Cycas
+- Turpentine
+- Salvinia
+- Cyperus
+- Drynaria
+- Ferns
+
+**Key Understanding:** Now, it is clear to you that there are plants which produce flowers and that do not produce flowers in our environment.
+
+### Plant Classification
+
+**Flowering plants:** Plants which produce flowers are called flowering plants
+
+**Non-flowering plants:** Plants which do not produce flowers are called non-flowering plants
+
+==================================================
+MAIN PARTS OF A FLOWERING PLANT
+==================================================
+
+Observe the flowering plants in your surroundings. They are of different sizes. When you look at the trees, you can observe small plants as well as big trees among them. Their stems, roots, flowers and fruits are also different from each other.
+
+**Key Principle:** Therefore, plants show a great diversity in their size and morphological features, but all flowering plants have some common parts.
+
+Let's do Activity 1.2 to identify the main parts of a flowering plant.
+
+### Common Parts of Flowering Plants
+- **Roots** - Underground plant parts
+- **Stems** - Main plant structure above ground
+- **Leaves** - Food-producing organs
+- **Flowers** - Reproductive structures
+- **Fruits** - Seed-containing structures
+
+==================================================
+DIVERSITY OF THE PARTS OF FLOWERING PLANTS
+==================================================
+
+The characteristic feature of the flowering plant is formation of flowers. Almost all parts such as stem, leaves, roots, buds, flowers and fruits can be seen in most of the plants. Plants show a great diversity among these parts.
+
+## Diversity Among Roots
+
+Normally, root system remains underground in the soil. There are two types of root systems.
+
+### 1. Tap Root System
+
+**Definition:** Some plants have a single large root which originates from the base of the stem. It is called the **tap root**. Large number of roots are originated from the tap root. They are called **lateral roots**. This type of root system is called a **tap root system**.
+
+**Examples:**
+- 'Kuppameniya'/'Kuppaimani' (China rose)
+- Mango
+- Cashew
+
+[Note: Figure 1.4 shows tap root system with tap root and lateral roots]
+
+### 2. Fibrous Root System
+
+**Definition:** Some plants have a large number of small roots which are originated from base of the plant stem. This type of root system is called a **fibrous root system**.
+
+**Examples:**
+- Coconut
+- Arecanut
+- Bamboo
+- Grass
+- 'Kitul' (Palmyrah)
+
+**Observation:** You will notice that 'kuppameniya', mango, cashew like plants have a tap root system whereas grass, coconut, arecanut, and bamboo trees have a fibrous root system.
+
+### Functions of Plant Roots
+
+**Primary Functions:**
+- **Fix the plant to the soil** (anchorage)
+- **Absorb water and minerals** dissolved in water (absorption)
+- **Involve in vegetative propagation** (vegetative reproduction)
+
+**Examples for vegetative propagation:**
+- Curry leaves
+- 'Beli'/'Vilvam' (Aegle marmelos)
+- Bread fruit
+
+## Specialized Root Types
+
+### Root Nodules
+
+Small nodules-like structures can be seen in the root system of Mimosa plant. Such nodules are known as **root nodules**. There are micro organisms called bacteria that live inside them.
+
+**Mutualistic Relationship:**
+- Bacteria supply nitrogen nutrients required for the growth of Mimosa plant
+- Root system supplies nutrients for the bacteria which live inside the nodules
+
+**Plants with root nodules:**
+- 'Kathurumurunga' (Sesbania grandiflora)
+- Beans
+- Winged beans
+- Plants belonging to family **Leguminosae**
+
+### Storage Roots
+
+The other roots shown in Figure 1.5 are generally called as **yams** because food is stored in those roots. Food can be stored in tap root as well as lateral roots.
+
+**Examples:** Carrot, Beet, Manioc, Sweet potato
+
+### Aerial Roots
+
+Naturally roots grow downward into the soil, but you can observe some roots that grow above the soil. Figure 1.6 shows different types of roots that grow above the soil level:
+
+[Note: Figure 1.6 shows various root types:
+- Aerial roots of orchid
+- Prop roots of banyan
+- Stilt roots of pandanus
+- Climbing roots of betel
+- Respiratory roots of 'Kirala'/'Kinnai']
+
+## Table 1.2: Different Types of Roots and Their Functions
+
+| Type of root | Example | Functions |
+|--------------|---------|-----------|
+| **Prop roots** | Banyan | Support the branches |
+| **Stilt roots** | Pandanus, 'Rampe' | Support the stem |
+| **Aerial roots** | Orchid | Absorb water vapour from the atmosphere<br/>Some roots carry out photosynthesis |
+| **Climbing roots** | Pepper, Betel | Helps to climb the stem by attaching to another stem |
+| **Respiratory roots** | 'Kandol'/'Kandal', 'Kirala'/'Kinnai' | Exchange of air with the atmosphere |
+| **Storage roots** | Carrot, Beet, Manioc, Sweet potato | Store food |
+| **Roots with root nodules** | Mimosa, Legumes (Beans, Long beans, Winged beans) | Bacteria live inside root nodules add nutrients to the soil. Thus make the soil fertile. |
+
+==================================================
+DIVERSITY AMONG STEMS
+==================================================
+
+Recall the nature of plant stems that you have observed in your surrounding. You may have observed very strong stems, stems with thick bark as well as stems with various colors. There are plants that grow up with the help of supporters and run on the ground due to their weak stems.
+
+**Basic Classification:** The basic difference in any type of stem is whether the stem divides into branches or not.
+
+### 1. Unbranched Stems
+
+[Note: Figure 1.7 shows a plant with unbranched stem]
+
+**Examples:**
+- Coconut
+- Arecanut
+- Kitul
+- Palmyrah
+- Paddy
+- Bamboo
+
+### 2. Branched Stems
+
+[Note: Figure 1.8 shows a plant with branched stem]
+
+**Examples:**
+- Mango
+- Rambuttan
+- Cashew
+- Guava
+- Shoe flower
+
+### Functions of Plant Stems
+
+**Primary Functions:**
+- **Bears flowers, leaves, buds, fruits, seeds etc.**
+- **Supports the plant** by keeping rigid
+- **Transports water and food** through plant body
+- **Vegetative reproduction:** Many plants produce new plants by stems
+
+**Examples for vegetative reproduction:**
+- Shoe flower
+- Jasmine/'Saman pichcha'/'Sadimalligai'
+- Sweet potato
+- Manioc
+
+**Additional Functions:**
+- **Photosynthesis:** Some plants have green color stems to carry out photosynthesis
+
+**Examples:**
+- 'Nawahandi'/'Kally'
+- 'Heeressa'/'Pirattai'
+- Cotton
+- 'Hathawariya'/'Sathavari'
+
+- **Food Storage:** Some aerial stems store food
+
+**Examples:**
+- Sugar cane
+- Kitul
+
+### Underground Stems
+
+Although most stems grow above the soil, some stems grow inside the soil. They are called **underground stems**. Underground stems that grow inside soil conduct (carry out) all the other functions, except photosynthesis.
+
+[Note: Figure 1.9 shows examples of underground stems]
+
+**Examples of underground stems:**
+- Ginger
+- Turmeric
+- Onion
+- Potato
+
+==================================================
+DIVERSITY AMONG LEAVES
+==================================================
+
+Plant leaves also display a great diversity like other parts of the plant; based on shape, size and color. Let's engage in Activity 1.5 to learn about diversity of leaves.
+
+## Functions and Importance of Leaves
+
+**Primary Function:** Photosynthesis mainly occurs in a leaf of a plant. Plant leaves get energy from sunlight to do photosynthesis. Therefore leaves are arranged on the stem in a way to get maximum amount of sunlight.
+
+[Note: Figure 1.10 shows arrangement of plant leaves in plants to absorb maximum amount of sunlight]
+
+## Common Parts of Leaves
+
+Although leaves have different shapes, sizes and different colors, they all have common parts. Those common parts are shown in Figure 1.11.
+
+[Note: Figure 1.11 shows parts of a leaf:
+- Pedicel/Stalk
+- Leaf base
+- Leaf blade
+- Leaf tip
+- Mid rib (Mid vein)
+- Veinlets
+- Leaf margin]
+
+### Leaf Venation
+
+The arrangement of veinlets in the leaf is called **leaf venation**. There are two main venation patterns that occur in plants:
+
+### 1. Reticulate Venation
+
+[Note: Figure 1.12 shows a part of a plant leaf with reticulate venation]
+
+**Characteristics:** The branches initiated from the mid rib spread as a net throughout the leaf
+
+**Examples:**
+- Shoe flower
+- Mango
+- Jak (Jackfruit)
+- 'Gotukola'/'Vallarai' (Centella asiatica)
+
+### 2. Parallel Venation
+
+[Note: Figure 1.13 shows a part of a plant leaf with parallel venation]
+
+**Characteristics:** Veinlets parallel to the midrib spread in the leaf
+
+**Examples:**
+- Grass
+- Bamboo
+- Coconut
+- Arecanut
+
+**Observation Tip:** You can observe leaf venation by observing lower surface of the plant leaf clearly.
+
+## Simple and Compound Leaves
+
+### Simple Leaves
+
+**Definition:** When the leaf blade of a leaf is not divided into segments, it is called a **simple leaf**.
+
+**Examples:**
+- Shoe flower
+- Jak (Jackfruit)
+- Papaw
+
+[Note: Figure 1.14 shows several simple leaves]
+
+### Compound Leaves
+
+**Definition:** Leaf blade of a compound leaf is completely divided into small leaf-like parts called **leaflets**. These types of leaves with leaflets are called **compound leaves**.
+
+**Examples:**
+- Coconut
+- Long beans
+- 'Katurumurunga'/'Agathi' (Sesbania grandiflora)
+- Tamarind
+- Curry Leaves
+
+[Note: Figure 1.15 shows several compound leaves]
+
+## Functions of Plant Leaves
+
+### Primary Functions
+
+**1. Photosynthesis**
+- The most important function of a plant leaf is photosynthesis
+- Through photosynthesis, plants produce food in leaves
+
+### Specialized Functions
+
+**2. Water Storage**
+- Some leaves are adapted to store water
+
+**Examples:**
+- Aloe
+- 'Akkapana'/'Sadaikaraichchan' (Bryophyllum)
+
+[Note: Figure 1.17 shows 'Akkapana'/'Sadaikaraichchan']
+
+**3. Vegetative Reproduction**
+- Some leaves produce new plants (vegetative reproduction)
+
+**Examples:**
+- 'Akkapana' (Bryophyllum)
+- Begonia
+
+==================================================
+PARTS OF A FLOWER AND THEIR DIVERSITY
+==================================================
+
+## Function of Flowers
+
+The main function of flowers is to produce fruits. The seeds inside the fruits produce new plants. These seeds are dispersed by various methods:
+- By animals
+- By wind
+- By water
+- By explosive mechanism
+
+**Reproductive Function:** Flowers bear male and female reproductive structures. They combine and form seeds by sexual reproduction.
+
+**Definition:** Flower is the structure adapted for the **sexual reproduction**.
+
+## Structure of a Flower
+
+The most attractive part of the plant is the flower. They differ greatly in size, smell, shape and color.
+
+### Basic Flower Structure
+
+[Note: Figure 1.18 shows external appearance of shoe flower, Figure 1.19 shows longitudinal section of shoe flower]
+
+**Three Main Parts:**
+- **Sepals**
+- **Petals**
+- **Gynoecium/Androecium**
+
+All these parts can be easily observed in a shoe flower. Let's identify parts of a flower by observing longitudinal section of a shoe flower.
+
+### Detailed Flower Parts
+
+**1. Sepals**
+- Generally green in color
+- The main function of sepals is the protection of flower buds
+
+**2. Petals**
+- Brightly colored
+- They attract insects for pollination as well as protect the internal parts of the flower
+
+**3. Androecium (Male Reproductive Part)**
+
+**Definition:** Stamen of a flower is called **androecium**. Each stamen is made up of two parts:
+- **Anther**
+- **Filament**
+
+[Note: Figure 1.20 shows a stamen of shoe flower]
+
+**Function:** The function of androecium is **production of pollen**.
+
+**Diversity:** Different shapes of stamens can be seen in flowers
+
+[Note: Figure 1.21 shows different shapes of stamens in flowers:
+- Lotus
+- 'Sal'/'Nagalingam'
+- 'Niyagala'/'Karthikaipoo'
+- Sunflower]
+
+**4. Gynoecium (Female Reproductive Part)**
+
+[Note: Figure 1.22 shows Gynoecium of a flower with:
+- Stigma
+- Style
+- Ovary
+- Ovules]
+
+**Components:**
+- **Stigma**
+- **Style**
+- **Ovary**
+
+**Function:** The function of gynoecium is the **production of seeds**.
+
+## Diversity of Flowers
+
+### Color Variations
+- **White colored flowers:** 'Idda'/'Oosi mallikai' (Jasmine)
+- **Flowers with colorful petals:** Rose
+
+### Special Characteristics
+- **Flowers that bloom at night:** 'Sepalika'/'Pavala mallikai' (Night jasmine)
+- **Flowers with sweet smell (fragrance):** Jasmine/'Samanpichcha'/'Sadimalligai'
+- **Flowers with nectar:** 'Kathurumurunga'/'Agathi' (Sesbania grandiflora)
+
+==================================================
+DIVERSITY OF FRUITS AND SEEDS
+==================================================
+
+Fruits are formed from the flowers of flowering plants. Seeds are found inside the fruits. Seeds produce new seedlings.
+
+**Adaptation:** Fruits and seeds are naturally adapted for dispersion.
+
+## Methods of Seed and Fruit Dispersal
+
+### 1. Wind Dispersal
+
+**Examples:**
+- Cotton
+- 'Wara'/'Eruku' (Calotropis gigantea)
+- 'Hora'/'Ennai' (Sandersonia)
+- 'Gammalu'/'Thanakku' (Shorea)
+
+[Note: Figure 1.23 shows fruits and seeds which are dispersed by wind]
+
+### 2. Water Dispersal
+
+**Examples:**
+- Arecanut
+- Coconut
+- 'Kottamba', 'Kottankachchi' (Coconut varieties)
+- 'Diya kaduru' (Water plant)
+- 'Kulliththy'
+- Lotus
+
+[Note: Figure 1.24 shows fruits and seeds which are dispersed by water]
+
+### 3. Animal Dispersal
+
+**Examples:**
+- Tomato
+- Papaw
+- Chillies
+- Castor
+- 'Nagadarana' (Aristolochia)
+
+[Note: Figure 1.25 shows fruits and seeds which are dispersed by animals]
+
+[Note: Figure 1.26 shows 'Pulinagam' (Fruits dispersed by animals)]
+
+==================================================
+MONOCOTYLEDONOUS AND DICOTYLEDONOUS PLANTS
+==================================================
+
+Flowering plants are mainly divided into two groups as **monocotyledonous (monocots)** and **dicotyledonous (dicots)**.
+
+Do Assignment 1.13 to identify differences between two types of plants.
+
+## Seed Structure Differences
+
+### Dicot Seeds
+
+**Definition:** You may have seen that certain seeds can be divided easily into two seed lobes whereas other seeds cannot be divided easily like that. There are two seed lobes. These seed lobes are called **seed leaves**. Seeds with two seed leaves are called **dicot seeds**.
+
+**Examples:**
+- Bean
+- Long Beans
+- Cashew
+- Gram
+- Green gram
+- Tamarind
+- Cowpea
+- Jak seeds
+
+[Note: Seeds with two seed leaves]
+
+### Monocot Seeds
+
+**Definition:** Some seeds cannot be divided into two seed lobes because they have only one seed leaf. This type of seeds are called **monocot seeds**.
+
+**Examples:**
+- Arecanut
+- Paddy
+- Maize
+
+[Note: Seeds with single seed leaf]
+
+**Germination Difference:** Germination of monocot and dicot seeds are different from each other.
+
+## Activity 1.9: Studying Seed Germination
+
+**Method:**
+1. Take bean seeds and paddy seeds which were soaked for about 24 hours and keep them on a wet cloth for about three days. Add a little bit of water every day
+2. When bean seeds are about to break into two, separate the seed lobes in one seed and observe them
+3. Plant other seeds in pots with wet soil. After few days you can observe that there are two leaves different from the other leaves of

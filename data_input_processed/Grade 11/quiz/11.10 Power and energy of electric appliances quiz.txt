@@ -1,0 +1,494 @@
+Lesson 11. 10 Power and energy of electric appliances Quiz
+
+1. What is heaters which contains hot plates such as rice cooker in advanced scientific terms?
+A) Advanced concept related to the work done in
+B) Advanced concept related to given in the figure
+C) Advanced concept related to known as electric appliances
+D) more efficient because heat loss is less from them
+Correct Answer: D
+Explanation: This is directly stated in the advanced lesson: Heaters which contains hot plates such as rice cooker is more efficient because heat loss is less from them
+
+2. What advanced scientific principle is discussed: These two wires coming from the electricity meter are next connected t...?
+A) Advanced concept related to known as electric appliances
+B) Advanced concept related to the work done in
+C) These two wires coming from the electricity meter are next connected to the main switch
+D) Advanced concept related to given in the figure
+Correct Answer: C
+Explanation: This is directly stated in the advanced lesson: These two wires coming from the electricity meter are next connected to the main switch
+
+3. What is if it has a power output of 2000 w, find the current drawn when the oven in advanced scientific terms?
+A) Advanced concept related to known as electric appliances
+B) Advanced concept related to given in the figure
+C) working
+D) Advanced concept related to the work done in
+Correct Answer: C
+Explanation: This is directly stated in the advanced lesson: If it has a power output of 2000 W, find the current drawn when the oven is working
+
+4. What is th in advanced scientific terms?
+A) Advanced concept related to given in the figure
+B) fuse is arranged to allow the passage of a maximum current of about 40 a
+C) Advanced concept related to the work done in
+D) Advanced concept related to known as electric appliances
+Correct Answer: B
+Explanation: This is directly stated in the advanced lesson: This fuse is arranged to allow the passage of a maximum current of about 40 A
+
+5. What advanced scientific principle is discussed: 15 – Plugs and plug sockets
+
+
+•	Connecting Wires
+
+Copper wires with su...?
+A) Advanced concept related to given in the figure
+B) Advanced concept related to known as electric appliances
+C) Advanced concept related to the work done in
+D) 15 – Plugs and plug sockets
+
+
+•	Connecting Wires
+
+Copper wires with suitable cross-sectional areas are used as connecting wires for carrying currents
+Correct Answer: D
+Explanation: This is directly stated in the advanced lesson: 15 – Plugs and plug sockets
+
+
+•	Connecting Wires
+
+Copper wires with suitable cross-sectional areas are used as connecting wires for carrying currents
+
+6. What key advanced principle is discussed: Bus Bars
+
+
+N
+ 
+
+
+
+
+
+Switch levers
+ 
+L1	L2
+
+
+fuse
+
+
+L
+ 
+L3	L4	L5
+ 
+
+
+
+(...?
+A) Bus Bars
+
+
+N
+ 
+
+
+
+
+
+Switch levers
+ 
+L1	L2
+
+
+fuse
+
+
+L
+ 
+L3	L4	L5
+ 
+
+
+
+(a)
+ 
+MCB
+ 
+from RCCB
+or trip switch N
+
+N1	N2
+ 
+
+
+
+
+N3	N4  N5
+(b)
+ 
+Bus Bars
+ 
+Figure 10
+B) Advanced concept related to known as electric appliances
+C) Advanced concept related to given in the figure
+D) Advanced concept related to the work done in
+Correct Answer: A
+Explanation: This is explained in the sophisticated content: Bus Bars
+
+
+N
+ 
+
+
+
+
+
+Switch levers
+ 
+L1	L2
+
+
+fuse
+
+
+L
+ 
+L3	L4	L5
+ 
+
+
+
+(a)
+ 
+MCB
+ 
+from RCCB
+or trip switch N
+
+N1	N2
+ 
+
+
+
+
+N3	N4  N5
+(b)
+ 
+Bus Bars
+ 
+Figure 10
+
+7. What key advanced principle is discussed: Example 1
+When a filament bulb is connected across a voltage differenc...?
+A) Advanced concept related to the work done in
+B) Advanced concept related to known as electric appliances
+C) Example 1
+When a filament bulb is connected across a voltage difference of 12 V, a current of 2 A flows through it
+D) Advanced concept related to given in the figure
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: Example 1
+When a filament bulb is connected across a voltage difference of 12 V, a current of 2 A flows through it
+
+8. What key advanced principle is discussed: If the energy consumed during a unit time interval is P, the total amo...?
+A) Advanced concept related to the work done in
+B) Advanced concept related to given in the figure
+C) If the energy consumed during a unit time interval is P, the total amount of electric energy consumed in a time t is Pt
+D) Advanced concept related to known as electric appliances
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: If the energy consumed during a unit time interval is P, the total amount of electric energy consumed in a time t is Pt
+
+9. What key advanced principle is discussed: The larger terminal of a three-pin plug socket is connected to the ext...?
+A) Advanced concept related to known as electric appliances
+B) Advanced concept related to the work done in
+C) The larger terminal of a three-pin plug socket is connected to the external metal cover of an electric appliance and it connects to the earth wire in
+ 
+the domestic circuit when plugged on
+D) Advanced concept related to given in the figure
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: The larger terminal of a three-pin plug socket is connected to the external metal cover of an electric appliance and it connects to the earth wire in
+ 
+the domestic circuit when plugged on
+
+10. What key advanced principle is discussed: Since touching the grounded cable from the ground does not give rise t...?
+A) Advanced concept related to known as electric appliances
+B) Since touching the grounded cable from the ground does not give rise to a potential difference across the body, this cable is known as the neutral cable
+C) Advanced concept related to given in the figure
+D) Advanced concept related to the work done in
+Correct Answer: B
+Explanation: This is explained in the sophisticated content: Since touching the grounded cable from the ground does not give rise to a potential difference across the body, this cable is known as the neutral cable
+
+11. What key advanced principle is discussed: Example 1
+When a filament bulb is connected across a voltage differenc...?
+A) Advanced concept related to given in the figure
+B) Example 1
+When a filament bulb is connected across a voltage difference of 12 V, a current of 2 A flows through it
+C) Advanced concept related to known as electric appliances
+D) Advanced concept related to the work done in
+Correct Answer: B
+Explanation: This is explained in the sophisticated content: Example 1
+When a filament bulb is connected across a voltage difference of 12 V, a current of 2 A flows through it
+
+12. What key advanced principle is discussed: Electric energy generated by electric power stations are raised to hig...?
+A) Advanced concept related to known as electric appliances
+B) Advanced concept related to the work done in
+C) Electric energy generated by electric power stations are raised to high voltages such as 132 kV or 220 kV using step-up transformers and distributed throughout the island
+D) Advanced concept related to given in the figure
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: Electric energy generated by electric power stations are raised to high voltages such as 132 kV or 220 kV using step-up transformers and distributed throughout the island
+
+13. What key advanced principle is discussed: Since P = VI, substituting VI for P,
+E = Pt = VIt
+In order to find the...?
+A) Advanced concept related to given in the figure
+B) Advanced concept related to known as electric appliances
+C) Since P = VI, substituting VI for P,
+E = Pt = VIt
+In order to find the energy consumed by an electric appliance, the relation E = VIt
+can also be used
+D) Advanced concept related to the work done in
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: Since P = VI, substituting VI for P,
+E = Pt = VIt
+In order to find the energy consumed by an electric appliance, the relation E = VIt
+can also be used
+
+14. Which advanced category is described: A few different types of bulbs giving the same illumination, their pow...?
+A) Advanced concept related to known as electric appliances
+B) Advanced concept related to given in the figure
+C) This describes an advanced scientific category
+D) Advanced concept related to the work done in
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: A few different types of bulbs giving the same illumination, their power output and life times are given in Table 10
+
+15. Explain significance of this advanced concept: Since P = VI, substituting VI for P,
+E = Pt = VIt
+In order to find the...?
+A) Since P = VI, substituting VI for P,
+E = Pt = VIt
+In order to find the energy consumed by an electric appliance, the relation E = VIt
+can also be used
+B) Advanced concept related to known as electric appliances
+C) Advanced concept related to the work done in
+D) Advanced concept related to given in the figure
+Correct Answer: A
+Explanation: The lesson provides this detailed advanced explanation: Since P = VI, substituting VI for P,
+E = Pt = VIt
+In order to find the energy consumed by an electric appliance, the relation E = VIt
+can also be used
+
+16. Provide sophisticated explanation for: 2 - an electric appliance operating with a potential difference v and drawing a current i
+therefore the rate of energy consumption p by an electric appliance operated with a voltage v and drawing a current i is given by the following equation
+A) Advanced concept related to known as electric appliances
+B) 2 - An electric appliance operating with a potential difference V and drawing a current I
+Therefore the rate of energy consumption P by an electric appliance operated with a voltage V and drawing a current I is given by the following equation
+C) Advanced concept related to given in the figure
+D) Advanced concept related to the work done in
+Correct Answer: B
+Explanation: The lesson provides this detailed advanced explanation: 2 - An electric appliance operating with a potential difference V and drawing a current I
+Therefore the rate of energy consumption P by an electric appliance operated with a voltage V and drawing a current I is given by the following equation
+
+17. Explain significance of this advanced concept:  1 kW h	= 1 kW  1 h
+= 1000 W  1  60  60 s
+ 
+This shows that 1 kW ...?
+A)  1 kW h	= 1 kW  1 h
+= 1000 W  1  60  60 s
+ 
+This shows that 1 kW h has a large numerical value in Joules
+B) Advanced concept related to given in the figure
+C) Advanced concept related to known as electric appliances
+D) Advanced concept related to the work done in
+Correct Answer: A
+Explanation: The lesson provides this detailed advanced explanation:  1 kW h	= 1 kW  1 h
+= 1000 W  1  60  60 s
+ 
+This shows that 1 kW h has a large numerical value in Joules
+
+18. Explain significance of this advanced concept: When a current above the limit passes through the fuse wire which is m...?
+A) Advanced concept related to the work done in
+B) Advanced concept related to known as electric appliances
+C) Advanced concept related to given in the figure
+D) When a current above the limit passes through the fuse wire which is made of an alloy consisting of lead and tin, it heats up and melts disconnecting the power supply
+Correct Answer: D
+Explanation: The lesson provides this detailed advanced explanation: When a current above the limit passes through the fuse wire which is made of an alloy consisting of lead and tin, it heats up and melts disconnecting the power supply
+
+19. Explain significance of this advanced concept: electric meter
+ 
+
+Consumer unit
+ 
+Overload circuit breaker
+
+L
+ 
+
+
+
+
+
+
+...?
+A) Advanced concept related to given in the figure
+B) Advanced concept related to known as electric appliances
+C) electric meter
+ 
+
+Consumer unit
+ 
+Overload circuit breaker
+
+L
+ 
+
+
+
+
+
+
+
+N5 N4 N3 N2
+1	L L L L L
+ 
+
+
+MCB
+ 
+
+distribution box
+ 
+N
+
+
+
+
+
+
+
+one way switches
+ 
+
+
+Isolator
+
+
+
+Bulb
+ 
+
+
+RCCB (trip swich)
+
+N1
+ 
+1  2 3 4 5
+
+
+
+
+
+
+
+
+E
+ 
+
+
+
+E
+earth wire
+ 
+E	Two way
+N L	switches
+socket	L
+
+Figure 10
+D) Advanced concept related to the work done in
+Correct Answer: C
+Explanation: The lesson provides this detailed advanced explanation: electric meter
+ 
+
+Consumer unit
+ 
+Overload circuit breaker
+
+L
+ 
+
+
+
+
+
+
+
+N5 N4 N3 N2
+1	L L L L L
+ 
+
+
+MCB
+ 
+
+distribution box
+ 
+N
+
+
+
+
+
+
+
+one way switches
+ 
+
+
+Isolator
+
+
+
+Bulb
+ 
+
+
+RCCB (trip swich)
+
+N1
+ 
+1  2 3 4 5
+
+
+
+
+
+
+
+
+E
+ 
+
+
+
+E
+earth wire
+ 
+E	Two way
+N L	switches
+socket	L
+
+Figure 10
+
+20. Explain significance of this advanced concept: 10 – (a) Circuit diagram of a distribution box with MCBs
+(b) Circuit d...?
+A) Advanced concept related to known as electric appliances
+B) 10 – (a) Circuit diagram of a distribution box with MCBs
+(b) Circuit diagram of a distribution box with fuses
+
+•	Miniature circuit breakers (MCB) and fuses
+
+Miniature circuit breakers (MCB) supplying electricity are connected to each circuit inside the distribution box
+C) Advanced concept related to given in the figure
+D) Advanced concept related to the work done in
+Correct Answer: B
+Explanation: The lesson provides this detailed advanced explanation: 10 – (a) Circuit diagram of a distribution box with MCBs
+(b) Circuit diagram of a distribution box with fuses
+
+•	Miniature circuit breakers (MCB) and fuses
+
+Miniature circuit breakers (MCB) supplying electricity are connected to each circuit inside the distribution box
+

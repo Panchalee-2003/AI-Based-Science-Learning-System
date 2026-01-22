@@ -1,0 +1,1028 @@
+Grade: 6
+Lesson: Plants – Structure and Functions
+Content Type: quiz_question
+
+1.
+
+Question: What is the main function of roots in a plant?
+Options:
+A. Make food
+B. Absorb water and minerals
+C. Produce flowers
+D. Release oxygen
+Answer: B
+Explanation: Roots absorb water and minerals from the soil and anchor the plant firmly.
+
+2.
+
+Question: Which part of the plant prepares food?
+Options:
+A. Root
+B. Stem
+C. Leaf
+D. Flower
+Answer: C
+Explanation: Leaves prepare food by the process of photosynthesis.
+
+3.
+
+Question: What green pigment in leaves helps in photosynthesis?
+Options:
+A. Chlorine
+B. Chlorophyll
+C. Carotene
+D. Xylem
+Answer: B
+Explanation: Chlorophyll traps sunlight needed for photosynthesis.
+
+4.
+
+Question: Which gas is released during photosynthesis?
+Options:
+A. Carbon dioxide
+B. Nitrogen
+C. Oxygen
+D. Hydrogen
+Answer: C
+Explanation: Oxygen is released as a by-product of photosynthesis.
+
+5.
+
+Question: Which part of the plant transports water from roots to leaves?
+Options:
+A. Phloem
+B. Leaf vein
+C. Stem
+D. Flower
+Answer: C
+Explanation: The stem carries water and minerals upward to the leaves.
+
+6.
+
+Question: Which tissue transports food in plants?
+Options:
+A. Xylem
+B. Phloem
+C. Cortex
+D. Epidermis
+Answer: B
+Explanation: Phloem transports prepared food to all parts of the plant.
+
+7.
+
+Question: What type of root system does grass have?
+Options:
+A. Tap root
+B. Fibrous root
+C. Adventitious root
+D. Aerial root
+Answer: B
+Explanation: Grass has a fibrous root system with many thin roots.
+
+8.
+
+Question: Which part of the plant develops into fruit?
+Options:
+A. Leaf
+B. Stem
+C. Flower
+D. Root
+Answer: C
+Explanation: The flower develops into fruit after fertilization.
+
+9.
+
+Question: What is the function of stomata?
+Options:
+A. Transport food
+B. Gas exchange
+C. Absorb water
+D. Support the plant
+Answer: B
+Explanation: Stomata allow exchange of gases and loss of water vapor.
+
+10.
+
+Question: Which part of the flower produces pollen grains?
+Options:
+A. Ovary
+B. Stigma
+C. Anther
+D. Petal
+Answer: C
+Explanation: Anthers produce pollen grains.
+
+11.
+
+Question: Which root is modified to store food?
+Options:
+A. Carrot
+B. Grass
+C. Maize
+D. Wheat
+Answer: A
+Explanation: Carrot is a tap root modified for food storage.
+
+12.
+
+Question: What is transpiration?
+Options:
+A. Making food
+B. Absorbing minerals
+C. Loss of water through leaves
+D. Breathing in plants
+Answer: C
+Explanation: Transpiration is the loss of water as vapor from leaves.
+
+13.
+
+Question: Which part of the plant holds it upright?
+Options:
+A. Leaf
+B. Root
+C. Flower
+D. Fruit
+Answer: B
+Explanation: Roots anchor the plant firmly in the soil.
+
+14.
+
+Question: Which of the following is NOT a function of the stem?
+Options:
+A. Transport water
+B. Transport food
+C. Prepare food
+D. Support the plant
+Answer: C
+Explanation: Food is prepared by leaves, not by the stem.
+
+15.
+
+Question: What are veins in leaves used for?
+Options:
+A. Decoration
+B. Gas exchange
+C. Transport of water and food
+D. Making seeds
+Answer: C
+Explanation: Veins transport water, minerals, and food within the leaf.
+
+16.
+
+Question: Which plant part attracts insects for pollination?
+Options:
+A. Sepals
+B. Petals
+C. Roots
+D. Stem
+Answer: B
+Explanation: Brightly colored petals attract insects.
+
+17.
+
+Question: Which condition is essential for photosynthesis?
+Options:
+A. Moonlight
+B. Sunlight
+C. Wind
+D. Soil
+Answer: B
+Explanation: Sunlight provides energy for photosynthesis.
+
+18.
+
+Question: What is the main function of fruits?
+Options:
+A. Photosynthesis
+B. Seed protection
+C. Water absorption
+D. Support
+Answer: B
+Explanation: Fruits protect seeds and help in seed dispersal.
+
+19.
+
+Question: Which plant part contains seeds?
+Options:
+A. Flower
+B. Fruit
+C. Leaf
+D. Root
+Answer: B
+Explanation: Seeds are present inside fruits.
+
+20.
+
+Question: Which of the following is a modified stem?
+Options:
+A. Carrot
+B. Potato
+C. Radish
+D. Turnip
+Answer: B
+Explanation: Potato is a modified stem used to store food.
+
+
+Lesson: States of Matter (Solids, Liquids, and Gases)
+Content Type: quiz_question
+
+1.
+
+Question: Which of the following has a fixed shape and fixed volume?
+Options:
+A. Liquid
+B. Gas
+C. Solid
+D. Air
+Answer: C
+Explanation: Solids have both fixed shape and fixed volume.
+
+2.
+
+Question: Which state of matter can flow easily?
+Options:
+A. Solid
+B. Liquid
+C. Stone
+D. Ice
+Answer: B
+Explanation: Liquids can flow because their particles move freely.
+
+3.
+
+Question: Which state of matter has no fixed shape and no fixed volume?
+Options:
+A. Solid
+B. Liquid
+C. Gas
+D. Ice
+Answer: C
+Explanation: Gases expand to fill the container they are in.
+
+4.
+
+Question: What happens when ice melts?
+Options:
+A. Solid to gas
+B. Liquid to solid
+C. Solid to liquid
+D. Gas to liquid
+Answer: C
+Explanation: Melting changes a solid into a liquid.
+
+5.
+
+Question: Which process changes water into water vapor?
+Options:
+A. Freezing
+B. Melting
+C. Evaporation
+D. Condensation
+Answer: C
+Explanation: Evaporation turns liquid water into gas.
+
+6.
+
+Question: What is the process of gas changing into liquid called?
+Options:
+A. Evaporation
+B. Melting
+C. Condensation
+D. Freezing
+Answer: C
+Explanation: Condensation changes gas into liquid.
+
+7.
+
+Question: Which of the following is an example of a solid?
+Options:
+A. Milk
+B. Air
+C. Water
+D. Stone
+Answer: D
+Explanation: Stone has a fixed shape and volume.
+
+8.
+
+Question: Which property allows gases to be compressed easily?
+Options:
+A. Fixed shape
+B. Large spaces between particles
+C. High weight
+D. Hardness
+Answer: B
+Explanation: Gas particles are far apart, allowing compression.
+
+9.
+
+Question: Which state of matter takes the shape of its container but has fixed volume?
+Options:
+A. Solid
+B. Liquid
+C. Gas
+D. Steam
+Answer: B
+Explanation: Liquids have fixed volume but no fixed shape.
+
+10.
+
+Question: What happens to water when it is frozen?
+Options:
+A. It becomes gas
+B. It becomes solid
+C. It evaporates
+D. It melts
+Answer: B
+Explanation: Freezing changes liquid water into solid ice.
+
+11.
+
+Question: Which factor increases the rate of evaporation?
+Options:
+A. Low temperature
+B. High humidity
+C. High temperature
+D. Closed container
+Answer: C
+Explanation: Higher temperature gives particles more energy to escape.
+
+12.
+
+Question: Which state of matter has particles packed very closely?
+Options:
+A. Gas
+B. Liquid
+C. Solid
+D. Vapor
+Answer: C
+Explanation: Solid particles are tightly packed together.
+
+13.
+
+Question: Why can liquids be poured?
+Options:
+A. They are hard
+B. They have fixed shape
+C. Their particles slide past each other
+D. They are heavy
+Answer: C
+Explanation: Liquid particles move freely but stay close together.
+
+14.
+
+Question: Which change of state occurs when steam turns into water droplets?
+Options:
+A. Evaporation
+B. Melting
+C. Condensation
+D. Freezing
+Answer: C
+Explanation: Steam cooling forms liquid water by condensation.
+
+15.
+
+Question: Which of the following is a gas?
+Options:
+A. Ice
+B. Water
+C. Oxygen
+D. Oil
+Answer: C
+Explanation: Oxygen exists in gaseous form at room temperature.
+
+16.
+
+Question: What happens to particles when a solid is heated?
+Options:
+A. They stop moving
+B. They move slower
+C. They gain energy and move faster
+D. They disappear
+Answer: C
+Explanation: Heating increases particle movement.
+
+17.
+
+Question: Which state of matter spreads in all directions?
+Options:
+A. Solid
+B. Liquid
+C. Gas
+D. Ice
+Answer: C
+Explanation: Gases spread to fill all available space.
+
+18.
+
+Question: What is the boiling point of water?
+Options:
+A. 50°C
+B. 100°C
+C. 0°C
+D. 25°C
+Answer: B
+Explanation: Water boils at 100°C under normal conditions.
+
+19.
+
+Question: Which change of state needs cooling?
+Options:
+A. Melting
+B. Evaporation
+C. Condensation
+D. Boiling
+Answer: C
+Explanation: Cooling causes gas to turn into liquid.
+
+20.
+
+Question: Why do solids not flow like liquids?
+Options:
+A. Particles are far apart
+B. Particles are tightly packed
+C. They have no particles
+D. They are light
+Answer: B
+Explanation: Solid particles are closely packed and fixed in position.
+
+
+Lesson: Living and Non-Living Things
+Content Type: quiz_question
+1.
+
+Question: Which of the following is a living thing?
+Options:
+A. Stone
+B. Chair
+C. Tree
+D. Book
+Answer: C
+Explanation: A tree grows, breathes, and reproduces, so it is living.
+
+2.
+
+Question: Which characteristic is common to all living things?
+Options:
+A. Movement
+B. Growth
+C. Color
+D. Shape
+Answer: B
+Explanation: All living things grow at some stage of life.
+
+3.
+
+Question: Which of the following is non-living?
+Options:
+A. Dog
+B. Fish
+C. Rock
+D. Bird
+Answer: C
+Explanation: A rock does not grow, breathe, or reproduce.
+
+4.
+
+Question: Living things need food mainly for ______.
+Options:
+A. Decoration
+B. Energy and growth
+C. Sleeping
+D. Movement only
+Answer: B
+Explanation: Food provides energy and materials for growth and repair.
+
+5.
+
+Question: Which process helps living things remove waste from their bodies?
+Options:
+A. Respiration
+B. Excretion
+C. Reproduction
+D. Growth
+Answer: B
+Explanation: Excretion removes waste products from the body.
+
+6.
+
+Question: Which of the following shows reproduction?
+Options:
+A. A plant growing taller
+B. A dog breathing
+C. A cat giving birth to kittens
+D. A boy running
+Answer: C
+Explanation: Producing young ones is reproduction.
+
+7.
+
+Question: Which gas is taken in by living things during respiration?
+Options:
+A. Carbon dioxide
+B. Nitrogen
+C. Oxygen
+D. Hydrogen
+Answer: C
+Explanation: Oxygen is needed for respiration to release energy.
+
+8.
+
+Question: Which of the following is a characteristic of non-living things?
+Options:
+A. Growth
+B. Respiration
+C. Movement on their own
+D. No reproduction
+Answer: D
+Explanation: Non-living things cannot reproduce.
+
+9.
+
+Question: Why do living things respond to stimuli?
+Options:
+A. To look attractive
+B. To survive
+C. To make food
+D. To reproduce
+Answer: B
+Explanation: Responding to stimuli helps living things survive.
+
+10.
+
+Question: Which of the following is a stimulus?
+Options:
+A. Sleeping
+B. Light
+C. Growth
+D. Breathing
+Answer: B
+Explanation: Light causes responses in living organisms.
+
+11.
+
+Question: Which living thing can make its own food?
+Options:
+A. Dog
+B. Human
+C. Green plant
+D. Bird
+Answer: C
+Explanation: Green plants prepare food by photosynthesis.
+
+12.
+
+Question: What do we call living things that depend on others for food?
+Options:
+A. Producers
+B. Consumers
+C. Decomposers
+D. Autotrophs
+Answer: B
+Explanation: Consumers depend on plants or animals for food.
+
+13.
+
+Question: Which living process involves releasing energy from food?
+Options:
+A. Respiration
+B. Reproduction
+C. Growth
+D. Excretion
+Answer: A
+Explanation: Respiration releases energy from food.
+
+14.
+
+Question: Which of the following is NOT a living thing?
+Options:
+A. Mushroom
+B. Bacteria
+C. Virus
+D. Cat
+Answer: C
+Explanation: Viruses are considered non-living as they cannot carry out life processes independently.
+
+15.
+
+Question: Which characteristic helps living things increase in number?
+Options:
+A. Growth
+B. Respiration
+C. Reproduction
+D. Movement
+Answer: C
+Explanation: Reproduction increases the number of living organisms.
+
+16.
+
+Question: Which of the following shows movement in plants?
+Options:
+A. Roots growing downward
+B. Flower blooming
+C. Leaves falling
+D. All of the above
+Answer: D
+Explanation: Plants show movement in different ways.
+
+17.
+
+Question: Why are non-living things unable to grow?
+Options:
+A. They have no energy
+B. They do not have cells
+C. They do not move
+D. They are heavy
+Answer: B
+Explanation: Growth occurs due to cell division, which non-living things lack.
+
+18.
+
+Question: Which process allows living things to adjust to their environment?
+Options:
+A. Adaptation
+B. Excretion
+C. Respiration
+D. Nutrition
+Answer: A
+Explanation: Adaptation helps organisms survive in their environment.
+
+19.
+
+Question: Which of the following needs air, water, and food?
+Options:
+A. Table
+B. Car
+C. Human
+D. Pencil
+Answer: C
+Explanation: Humans are living and require air, water, and food.
+
+20.
+
+Question: Which statement is TRUE about living things?
+Options:
+A. All living things move from place to place
+B. All living things grow and reproduce
+C. All living things are green
+D. All living things live forever
+Answer: B
+Explanation: Growth and reproduction are key characteristics of living things
+
+✅ Grade 6 – Human Body
+1.
+
+Question: Which organ pumps blood through the body?
+Options: A. Lungs B. Brain C. Heart D. Kidney
+Answer: C
+Explanation: The heart pumps blood to all body parts.
+
+2.
+
+Question: Which system helps us breathe?
+Options: A. Digestive B. Respiratory C. Nervous D. Circulatory
+Answer: B
+Explanation: The respiratory system helps in breathing.
+
+3.
+
+Question: Which organ helps in thinking?
+Options: A. Heart B. Brain C. Liver D. Lungs
+Answer: B
+Explanation: The brain controls thinking and actions.
+
+4.
+
+Question: What do bones form?
+Options: A. Muscles B. Skeleton C. Skin D. Blood
+Answer: B
+Explanation: Bones together form the skeleton.
+
+5.
+
+Question: Which organ cleans blood?
+Options: A. Heart B. Kidney C. Lung D. Stomach
+Answer: B
+Explanation: Kidneys remove waste from blood.
+
+6.
+
+Question: Which system controls body activities?
+Options: A. Digestive B. Nervous C. Respiratory D. Skeletal
+Answer: B
+Explanation: The nervous system controls body functions.
+
+7.
+
+Question: What helps in digestion of food?
+Options: A. Lungs B. Stomach C. Heart D. Brain
+Answer: B
+Explanation: The stomach helps digest food.
+
+8.
+
+Question: Which organ helps us see?
+Options: A. Ear B. Eye C. Nose D. Tongue
+Answer: B
+Explanation: Eyes help us see.
+
+9.
+
+Question: Which organ helps us hear?
+Options: A. Eye B. Ear C. Nose D. Tongue
+Answer: B
+Explanation: Ears help us hear sounds.
+
+10.
+
+Question: What protects internal organs?
+Options: A. Muscles B. Skin C. Bones D. Blood
+Answer: C
+Explanation: Bones protect internal organs.
+
+✅ Grade 6 – Energy
+1.
+
+Question: What is energy?
+Options: A. Ability to rest B. Ability to work C. Ability to sleep D. Ability to eat
+Answer: B
+Explanation: Energy is the ability to do work.
+
+2.
+
+Question: Which is a source of energy?
+Options: A. Sun B. Chair C. Table D. Book
+Answer: A
+Explanation: The sun is a major energy source.
+
+3.
+
+Question: Which energy helps plants make food?
+Options: A. Heat B. Light C. Sound D. Electrical
+Answer: B
+Explanation: Light energy is used in photosynthesis.
+
+4.
+
+Question: Which energy is used to run fans?
+Options: A. Heat B. Electrical C. Sound D. Light
+Answer: B
+Explanation: Fans use electrical energy.
+
+5.
+
+Question: Which energy makes objects move?
+Options: A. Mechanical B. Light C. Sound D. Heat
+Answer: A
+Explanation: Mechanical energy causes movement.
+
+6.
+
+Question: Which energy is produced by burning fuels?
+Options: A. Light B. Heat C. Sound D. Electrical
+Answer: B
+Explanation: Burning fuels produces heat energy.
+
+7.
+
+Question: Which energy helps us hear?
+Options: A. Light B. Sound C. Heat D. Electrical
+Answer: B
+Explanation: Sound energy allows hearing.
+
+8.
+
+Question: Which energy flows through wires?
+Options: A. Heat B. Sound C. Electrical D. Light
+Answer: C
+Explanation: Electrical energy flows through wires.
+
+9.
+
+Question: Which is renewable energy?
+Options: A. Coal B. Petrol C. Sun D. Gas
+Answer: C
+Explanation: Solar energy is renewable.
+
+10.
+
+Question: Which energy cooks food?
+Options: A. Sound B. Heat C. Light D. Electrical
+Answer: B
+Explanation: Heat energy is used for cooking.
+
+✅ Grade 6 – Soil
+1.
+
+Question: What is soil mainly used for?
+Options: A. Breathing B. Growing plants C. Making water D. Making air
+Answer: B
+Explanation: Soil supports plant growth.
+
+2.
+
+Question: Which soil holds water best?
+Options: A. Sandy B. Clay C. Gravel D. Rocky
+Answer: B
+Explanation: Clay soil holds more water.
+
+3.
+
+Question: Which soil drains water quickly?
+Options: A. Clay B. Sandy C. Loamy D. Wet soil
+Answer: B
+Explanation: Sandy soil has large particles.
+
+4.
+
+Question: Which soil is best for farming?
+Options: A. Sandy B. Clay C. Loamy D. Rocky
+Answer: C
+Explanation: Loamy soil is fertile and balanced.
+
+5.
+
+Question: What is humus?
+Options: A. Sand B. Dead plants C. Decayed matter D. Stones
+Answer: C
+Explanation: Humus is decayed organic matter.
+
+6.
+
+Question: Soil is formed from?
+Options: A. Air B. Rocks C. Water D. Fire
+Answer: B
+Explanation: Soil forms from weathered rocks.
+
+7.
+
+Question: Which organisms live in soil?
+Options: A. Fish B. Earthworms C. Birds D. Frogs
+Answer: B
+Explanation: Earthworms live in soil.
+
+8.
+
+Question: Which layer of soil is richest?
+Options: A. Topsoil B. Subsoil C. Bedrock D. Sand
+Answer: A
+Explanation: Topsoil contains nutrients.
+
+9.
+
+Question: Soil helps plants by providing?
+Options: A. Air only B. Water only C. Nutrients D. Light
+Answer: C
+Explanation: Soil provides nutrients.
+
+10.
+
+Question: Which soil is sticky when wet?
+Options: A. Sandy B. Clay C. Loamy D. Gravel
+Answer: B
+Explanation: Clay soil becomes sticky when wet.
+
+✅ Grade 6 – Water
+1.
+
+Question: Which is the main source of water?
+Options: A. Fire B. Sun C. Rain D. Wind
+Answer: C
+Explanation: Rain is the main source of water.
+
+2.
+
+Question: Which form of water is ice?
+Options: A. Liquid B. Gas C. Solid D. Vapor
+Answer: C
+Explanation: Ice is solid water.
+
+3.
+
+Question: Which process turns water into vapor?
+Options: A. Condensation B. Freezing C. Evaporation D. Melting
+Answer: C
+Explanation: Evaporation changes water into vapor.
+
+4.
+
+Question: Which is potable water?
+Options: A. Dirty water B. Sea water C. Drinking water D. River water
+Answer: C
+Explanation: Potable water is safe to drink.
+
+5.
+
+Question: Which water is salty?
+Options: A. River B. Lake C. Sea D. Well
+Answer: C
+Explanation: Sea water contains salt.
+
+6.
+
+Question: Water is needed for?
+Options: A. Washing B. Drinking C. Plants D. All of these
+Answer: D
+Explanation: Water is essential for many uses.
+
+7.
+
+Question: Which process cleans water naturally?
+Options: A. Evaporation B. Filtration C. Boiling D. Distillation
+Answer: A
+Explanation: Evaporation removes impurities.
+
+8.
+
+Question: Which gas dissolves in water for fish?
+Options: A. Carbon dioxide B. Nitrogen C. Oxygen D. Hydrogen
+Answer: C
+Explanation: Fish use dissolved oxygen.
+
+9.
+
+Question: Which is water pollution?
+Options: A. Clean river B. Throwing waste into river C. Rainfall D. Boiling water
+Answer: B
+Explanation: Waste pollutes water.
+
+10.
+
+Question: Which saves water?
+Options: A. Leaving taps open B. Using buckets C. Wasting water D. Overflowing tanks
+Answer: B
+Explanation: Buckets reduce water waste.
+
+✅ Grade 6 – Electricity
+1.
+
+Question: Which device gives electricity?
+Options: A. Bulb B. Switch C. Battery D. Wire
+Answer: C
+Explanation: A battery supplies electrical energy.
+
+2.
+
+Question: Which material conducts electricity?
+Options: A. Plastic B. Wood C. Copper D. Rubber
+Answer: C
+Explanation: Copper is a good conductor.
+
+3.
+
+Question: Which material does not allow electricity?
+Options: A. Iron B. Copper C. Plastic D. Aluminum
+Answer: C
+Explanation: Plastic is an insulator.
+
+4.
+
+Question: What completes an electric circuit?
+Options: A. Switch B. Wire C. Closed path D. Battery
+Answer: C
+Explanation: Electricity flows only in a closed circuit.
+
+5.
+
+Question: Which device controls current?
+Options: A. Battery B. Switch C. Bulb D. Wire
+Answer: B
+Explanation: A switch controls current flow.
+
+6.
+
+Question: Which converts electricity into light?
+Options: A. Fan B. Heater C. Bulb D. Motor
+Answer: C
+Explanation: A bulb produces light.
+
+7.
+
+Question: Which converts electricity into motion?
+Options: A. Bulb B. Fan C. Heater D. Wire
+Answer: B
+Explanation: A fan converts electrical energy to motion.
+
+8.
+
+Question: Which safety rule is correct?
+Options: A. Touch wires B. Wet hands C. Dry hands D. Bare feet
+Answer: C
+Explanation: Dry hands prevent electric shock.
+
+9.
+
+Question: Which energy does electricity produce in heaters?
+Options: A. Light B. Heat C. Sound D. Motion
+Answer: B
+Explanation: Heaters convert electricity to heat.
+
+10.
+
+Question: Which part glows in a bulb?
+Options: A. Wire B. Glass C. Filament D. Switch
+Answer: C
+Explanation: The filament glows when heated.
+
+
+

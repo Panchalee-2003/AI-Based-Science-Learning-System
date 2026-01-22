@@ -1,0 +1,57 @@
+GRADE 10 SCIENCE - SHORT NOTES
+LESSON 20: INHERITANCE
+
+=== DEFINITION ===
+Inheritance is the transmission of characteristics from parents to offspring through genetic material. These inherited features (genes) are passed from generation to generation through DNA in chromosomes. This concept is important in science because it explains how traits are passed down, why offspring resemble their parents, and how genetic diversity occurs within species. Understanding inheritance helps us predict genetic outcomes, treat genetic diseases, and improve crops and livestock through selective breeding and genetic engineering.
+
+=== KEY COMPONENTS ===
+1. Inherited Characteristics
+   - Features transmitted from generation to generation
+   - Common human traits: skin color, hair type, eye color, earlobe attachment
+   - Rare traits: albinism, polydactyly, syndactyly
+   - Found in all living organisms (plants and animals)
+
+2. Mendel's Experiments (Father of Genetics)
+   - Used garden pea plants (Pisum sativum) in 1865
+   - Studied 7 contrasting characteristics (tall/short, purple/white flowers, etc.)
+   - Discovered dominant and recessive traits
+   - F1 generation showed only dominant traits
+   - F2 generation showed 3:1 ratio (dominant:recessive)
+
+3. Basic Genetic Concepts
+   - Gene: Unit of heredity, segment of DNA
+   - Genotype: Genetic composition (TT, Tt, tt)
+   - Phenotype: Observable characteristics (tall, short)
+   - Homozygous: Same genes (TT or tt)
+   - Heterozygous: Different genes (Tt)
+   - Dominant gene: Capital letter (T) - expressed in phenotype
+   - Recessive gene: Small letter (t) - masked by dominant
+
+4. Human Sex Determination
+   - Humans have 23 pairs (46 total) chromosomes
+   - 22 pairs = autosomes, 1 pair = sex chromosomes
+   - Females: XX chromosomes
+   - Males: XY chromosomes
+   - Sex determined by father's sperm (X or Y chromosome)
+   - 50% chance of boy or girl
+
+5. Genetic Disorders
+   - Sex-linked disorders (X-chromosome):
+     * Haemophilia: Blood doesn't clot properly
+     * Color blindness: Cannot distinguish red from green
+   - Autosomal disorders:
+     * Albinism: Lack of melanin pigment
+     * Thalassemia: Reduced hemoglobin production
+
+=== REAL-LIFE APPLICATIONS ===
+In natural systems and daily life, inheritance explains why children look like their parents, why certain diseases run in families, and how species maintain their characteristics over time. Understanding genetic principles helps doctors predict disease risk, farmers breed better crops and animals, and scientists develop new treatments. Genetic counseling helps families understand inheritance patterns, while forensic science uses DNA analysis for identification. Selective breeding has produced high-yield crops, productive livestock, and disease-resistant plants.
+
+This knowledge is essential for medicine (genetic disease diagnosis and treatment), agriculture (crop improvement and livestock breeding), biotechnology (genetic engineering), forensic science (DNA fingerprinting), and conservation (preserving endangered species genetics).
+
+=== EXAMPLES ===
+1. Pea Plant Cross Example: When pure breeding tall plants (TT) are crossed with short plants (tt), all F1 offspring are tall (Tt). When F1 plants self-pollinate, the F2 generation shows 3 tall : 1 short ratio. This demonstrates that the short trait was not lost but was hidden (recessive) in F1 and reappeared in F2.
+
+2. Haemophilia Inheritance Example: If a carrier mother (XᴴXʰ) marries a normal father (XᴴY), their sons have 50% chance of having haemophilia (XʰY), while daughters have 50% chance of being carriers (XᴴXʰ). The disease primarily affects males because they have only one X chromosome.
+
+=== CONCLUSION ===
+Inheritance is the fundamental principle that explains how life continues with variation across generations. This knowledge enables us to predict genetic outcomes, understand disease inheritance patterns, and improve agricultural productivity. From basic Mendelian genetics to modern genetic engineering, these principles guide scientific research and practical applications. Understanding inheritance helps us appreciate genetic diversity, develop treatments for genetic disorders, and harness genetic knowledge for improving food production and treating diseases. This field continues to advance, offering new possibilities for medicine, agriculture, and biotechnology while raising important ethical considerations for society.

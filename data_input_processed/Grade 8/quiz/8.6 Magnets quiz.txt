@@ -1,0 +1,161 @@
+Lesson 8.6: Magnets Quiz
+
+1. What are magnetic materials?
+A) Materials that repel magnets
+B) Materials that attract towards magnets
+C) Materials that are always magnets
+D) Materials that conduct electricity only
+Correct Answer: B
+Explanation: Magnetic materials are those that attract towards magnets, including iron, nickel, chromium, and alloys like steel and ferrite.
+
+2. Which materials are used to make more powerful magnets?
+A) Iron and steel
+B) Nickel and brass
+C) Steel and ferrite
+D) Copper and aluminum
+Correct Answer: C
+Explanation: Steel and ferrite are used to make magnets, with ferrite being used to create more powerful magnets.
+
+3. What is a magnetic field?
+A) The area where magnetic forces exist
+B) The strength of a magnet
+C) The size of a magnet
+D) The weight of a magnet
+Correct Answer: A
+Explanation: Magnetic field is the area in which magnetic power is distributed around a magnet.
+
+4. What are the imaginary lines that show magnetic power around a magnet called?
+A) Magnetic poles
+B) Magnetic field lines
+C) Magnetic forces
+D) Magnetic domains
+Correct Answer: B
+Explanation: Magnetic field lines are imaginary lines used to denote the magnetic power around a magnet.
+
+5. Which direction do magnetic field lines flow in a permanent magnet?
+A) South to North
+B) North to South
+C) East to West
+D) Random directions
+Correct Answer: B
+Explanation: Magnetic field lines of a permanent magnet direct from North pole to South pole.
+
+6. What is the main component of a compass?
+A) A small magnet
+B) A battery
+C) A compass rose
+D) A liquid
+Correct Answer: A
+Explanation: A compass is made from a magnetic needle (like a small magnet) that can freely float or turn.
+
+7. What is geomagnetism?
+A) The magnetism of the earth
+B) The magnetism of rocks
+C) The magnetism of metals
+D) The magnetism of magnets
+Correct Answer: A
+Explanation: Geomagnetism is the magnetic field existing near the earth through north and south poles.
+
+8. What is the difference between magnetic north and true north?
+A) They are the same point
+B) Magnetic north lies a few degrees northwest from true north
+C) Magnetic north is always south of true north
+D) There is no difference
+Correct Answer: B
+Explanation: The magnetic north lies a few degrees northwest from the real (true) north.
+
+9. What type of magnet retains magnetic power only when electricity is supplied?
+A) Permanent magnet
+B) Temporary magnet
+C) Electromagnet
+D) Natural magnet
+Correct Answer: C
+Explanation: Electromagnets are temporary magnets that only show magnetic power when electricity is supplied.
+
+10. Which material is commonly used to make electromagnets?
+A) Steel
+B) Ferrite
+C) Soft iron
+D) Nickel
+Correct Answer: C
+Explanation: Soft iron is used to make electromagnets because it doesn't retain magnetic power for a long time.
+
+11. What are the two methods to make permanent magnets?
+A) Heating and cooling
+B) Electrical method and contact method
+C) Cutting and shaping
+D) Painting and coating
+Correct Answer: B
+Explanation: Permanent magnets can be made using electrical method and contact method.
+
+12. What happens when you heat a permanent magnet strongly?
+A) It becomes stronger
+B) Its magnetic power fades off
+C) It becomes a temporary magnet
+D) Nothing happens
+Correct Answer: B
+Explanation: Magnetic power of permanent magnets is lost when subjected to high temperatures.
+
+13. How should permanent magnets be stored to maintain their power?
+A) In random positions
+B) With soft iron plates to complete magnetic circuit
+C) Near other magnets
+D) In hot places
+Correct Answer: B
+Explanation: Magnets should be stored with soft iron plates to complete the magnetic circuit and prevent field scattering.
+
+14. What is the contact method of making magnets?
+A) Using electricity
+B) Rubbing with another magnet in one direction
+C) Heating the material
+D) Cooling the material rapidly
+Correct Answer: B
+Explanation: Contact method involves dragging one pole of a magnet along the material in the same direction repeatedly.
+
+15. Which of these can cause permanent magnets to lose their magnetic power?
+A) Ageing only
+B) High temperatures only
+C) Vibrations only
+D) Ageing, high temperatures, strong magnetic fields, and vibrations
+Correct Answer: D
+Explanation: All these factors can cause permanent magnets to lose their magnetic power over time.
+
+16. What is the pattern of magnetic field lines between two like poles?
+A) Lines go from one pole to the other
+B) Lines curve and don't connect between like poles
+C) Lines are straight between like poles
+D) There are no field lines
+Correct Answer: B
+Explanation: Between like poles, magnetic field lines curve and don't connect, showing repulsion.
+
+17. How can you identify the poles of an unmarked magnet?
+A) By its color
+B) By its shape
+C) Using a compass or observing how it aligns
+D) By its weight
+Correct Answer: C
+Explanation: Poles can be identified using a compass or by observing how the magnet aligns when hung or floated.
+
+18. What happens when you bring a compass near a bar magnet?
+A) Compass needle doesn't move
+B) Compass needle turns towards the magnetic field
+C) Compass needle points randomly
+D) Compass stops working
+Correct Answer: B
+Explanation: When a compass is near a magnet, its needle turns towards the direction of the magnetic field.
+
+19. Which statement about electromagnets is TRUE?
+A) They always work without electricity
+B) Their strength cannot be changed
+C) They only work with DC current
+D) Their magnetic power depends on the electric current
+Correct Answer: D
+Explanation: The magnetic power of electromagnets depends on the electric current supplied.
+
+20. What is the primary use of a compass?
+A) To measure temperature
+B) To find directions
+C) To measure weight
+D) To detect sound
+Correct Answer: B
+Explanation: A compass is primarily used to find directions, with its needle pointing toward magnetic north.

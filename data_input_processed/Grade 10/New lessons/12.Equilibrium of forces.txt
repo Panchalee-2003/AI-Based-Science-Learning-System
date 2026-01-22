@@ -1,0 +1,216 @@
+Grade: 10
+Subject: Science
+Lesson: Equilibrium of forces
+Source: Sri Lanka Government Textbook
+
+## 12.1 Introduction to Equilibrium
+
+**Equilibrium** is the state where an object remains at rest or moves with constant velocity. In this state, the net force acting on the object is zero.
+
+### Everyday Examples:
+- Book lying on a table
+- Person standing still
+- Car moving at constant speed on straight road
+- Hanging weight from string
+
+## 12.2 Equilibrium Under Two Forces
+
+### Conditions for Equilibrium:
+1. **Magnitude:** Forces must be equal (F₁ = F₂)
+2. **Direction:** Forces must be opposite
+3. **Line of action:** Forces must be collinear (same line)
+
+### Mathematical Condition:
+**F₁ + F₂ = 0** (Vector sum = 0)
+
+### Examples:
+1. **Object on table:**
+   - Weight (W) downward
+   - Normal reaction (N) upward
+   - N = W (magnitudes equal)
+
+2. **Hanging object:**
+   - Weight (W) downward
+   - Tension (T) upward
+   - T = W (magnitudes equal)
+
+## 12.3 Equilibrium Under Three Coplanar Parallel Forces
+
+### Conditions for Equilibrium:
+1. **Coplanar:** All forces in same plane
+2. **Parallel:** Forces are parallel
+3. **Magnitude:** Sum of two forces in one direction = Force in opposite direction
+
+### Mathematical Condition:
+**F₁ + F₂ = F₃** (where F₃ is in opposite direction)
+
+### Example: Meter Ruler Balance
+- Weight of ruler (W) downward
+- Tension from left support (T₁) upward
+- Tension from right support (T₂) upward
+- **Condition:** T₁ + T₂ = W
+
+## 12.4 Equilibrium Under Three Non-Parallel Forces
+
+### Conditions for Equilibrium:
+1. **Coplanar:** All forces in same plane
+2. **Non-parallel:** Forces at different angles
+3. **Concurrent:** Lines of action meet at a single point
+4. **Vector triangle:** Forces form closed triangle
+
+### Vector Addition Method:
+- Draw forces head-to-tail
+- If they form closed triangle = equilibrium
+- If not closed triangle = not in equilibrium
+
+## 12.5 Equilibrium of a Frame
+
+### Frame Structure
+A frame consists of rigid members connected at joints.
+
+### Conditions for Equilibrium:
+1. **ΣF = 0** (Sum of all forces = 0)
+2. **ΣM = 0** (Sum of all moments = 0)
+
+### Method of Joints:
+1. Analyze each joint separately
+2. Apply equilibrium conditions at each joint
+3. Start from joint with minimum unknown forces
+
+### Method of Sections:
+1. Cut through the frame
+2. Analyze one section
+3. Apply equilibrium conditions to the section
+
+## 12.6 Stable, Unstable, and Neutral Equilibrium
+
+### Stable Equilibrium
+- Small displacement → object returns to original position
+- Potential energy minimum
+- Example: Ball in bowl
+
+### Unstable Equilibrium
+- Small displacement → object moves away from original position
+- Potential energy maximum
+- Example: Ball balanced on top of hill
+
+### Neutral Equilibrium
+- Object remains in new position after displacement
+- Potential energy constant
+- Example: Ball on flat surface
+
+## 12.7 Applications in Engineering
+
+### Building Structures:
+1. **Roof trusses:** Forces balanced at joints
+2. **Bridges:** Multiple equilibrium points
+3. **Towers:** Stable equilibrium under wind loads
+
+### Mechanical Systems:
+1. **Cranes:** Balanced loads and counterweights
+2. **Vehicles:** Center of gravity and stability
+3. **Machines:** Moving parts in equilibrium during operation
+
+## 12.8 Problem Solving Methods
+
+### Step-by-Step Approach:
+1. **Draw free-body diagram**
+2. **Identify all forces**
+3. **Choose coordinate system**
+4. **Apply equilibrium conditions:**
+   - ΣFₓ = 0 (horizontal forces)
+   - ΣFᵧ = 0 (vertical forces)
+   - ΣM = 0 (moments about any point)
+
+### Example Problem:
+A 50N weight is suspended by two strings at 30° to the vertical. Find the tension in each string.
+
+**Solution:**
+1. **Draw free-body diagram**
+2. **Resolve forces into components**
+3. **Apply equilibrium conditions:**
+   - ΣFₓ = 0: T₁cos30° - T₂cos30° = 0
+   - ΣFᵧ = 0: T₁sin30° + T₂sin30° - 50N = 0
+4. **Solve equations:** T₁ = T₂ = 50N
+
+## 12.9 Special Cases
+
+### Ladder Against Wall
+- Forces: Weight, normal reactions, friction
+- Conditions for no slipping: friction ≥ required force
+
+### Suspended Sign
+- Multiple cables at different angles
+- Vector addition of cable tensions
+- Equilibrium at suspension point
+
+## 12.10 Stability Criteria
+
+### For Translational Equilibrium:
+- **ΣF = 0** (no linear acceleration)
+
+### For Rotational Equilibrium:
+- **ΣM = 0** (no angular acceleration)
+
+### For Complete Equilibrium:
+- Both conditions must be satisfied simultaneously
+
+## 12.11 Experimental Verification
+
+### Using Newton Balances:
+1. Set up forces in different configurations
+2. Measure tensions using Newton balances
+3. Verify equilibrium conditions
+4. Check vector addition
+
+### Activities:
+1. **Three force equilibrium:** Pulley system with three weights
+2. **Concurrent forces:** Force table experiment
+3. **Frame analysis:** Model truss structure
+
+## 12.12 Safety and Practical Considerations
+
+### In Construction:
+- Overloading can cause collapse
+- Proper force distribution essential
+- Safety factors in design
+
+### In Daily Life:
+- Proper lifting techniques
+- Balance in sports activities
+- Vehicle stability
+
+## Exercise
+
+**1.** Two forces of 15N and 25N act on an object. Under what conditions will the object be in equilibrium?
+
+**2.** A 40N weight is suspended by two strings making 45° with the vertical. Find the tension in each string.
+
+**3.** Explain the difference between stable, unstable, and neutral equilibrium with examples.
+
+**4.** A uniform beam 3m long weighs 60N and is supported at its ends. Find the reactions at the supports when a 20N weight is placed 1m from one end.
+
+**5.** Three concurrent forces of 10N, 15N, and 20N act at angles of 0°, 120°, and 240° respectively. Is the system in equilibrium?
+
+**6.** What are the two conditions for complete equilibrium of a rigid body?
+
+## Summary
+
+• Equilibrium occurs when net force and net moment are zero
+• Under two forces, they must be equal, opposite, and collinear
+• Three parallel forces require coplanar arrangement and proper magnitude relationship
+• Non-parallel forces must be concurrent and form a closed vector triangle
+• Stability depends on potential energy and center of gravity position
+• Equilibrium principles are fundamental in engineering and daily life
+• Problem solving requires free-body diagrams and systematic application of conditions
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Equilibrium | සමතුලිතභාවය | samathulitha bhavaya |
+| Net force | පිරිමිත බලය | pirimitha balaya |
+| Stable equilibrium | ස්ථිති සමතුලිතභාවය | sthithi samathulitha bhavaya |
+| Unstable equilibrium | අස්ථිති සමතුලිතභාවය | asthithi samathulitha bhavaya |
+| Concurrent forces | එකට හමුවන බල | ekata hamuva bala |
+| Free-body diagram | නිදහස් ශරීර රූපය | niduhas shera ruupaya |

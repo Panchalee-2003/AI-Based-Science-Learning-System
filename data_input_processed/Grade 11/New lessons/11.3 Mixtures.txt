@@ -1,0 +1,466 @@
+Grade: 11
+Subject: Science
+Lesson: Mixtures
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Matter can be classified into two main categories: pure substances and mixtures. Pure substances include elements and compounds, which have fixed compositions and properties. However, most matter around us exists as mixtures.
+
+**What is a mixture?**
+If some matter contains two or more substances, such matter is referred to as a mixture. A blend of two or more pure substances is called a mixture, and individual substances that form the mixture are known as components.
+
+**Examples of mixtures:**
+- Air (nitrogen, oxygen, argon, carbon dioxide, water vapor, dust particles)
+- Natural environment: soil, sea water, river water, rocks
+- Daily items: cool drinks, fruit drinks, tea, coffee, ice cream, yoghurt, fruit salad
+- Cement mortar, cake, well water
+
+**Key characteristics of mixtures:**
+- Components are not chemically combined
+- Chemical nature of components remains unchanged
+- Components can be separated by physical methods
+
+## 3.1 Types of Mixtures
+
+### 3.1.1 Classification Based on Component Distribution
+
+According to the nature of the distribution of components, mixtures can be divided into two categories:
+
+#### Homogeneous Mixtures
+The mixtures in which the composition of the components is uniform throughout the mixture are called homogeneous mixtures.
+
+**Characteristics:**
+- Components cannot be observed separately
+- Properties and composition are similar throughout
+- Physical properties (color, transparency, density) are identical everywhere
+- Also known as solutions
+
+**Examples:** Salt solution, sugar solution, brass (copper-zinc alloy)
+
+#### Heterogeneous Mixtures
+The mixtures in which the composition of the components is not uniform throughout the mixture are called heterogeneous mixtures.
+
+**Characteristics:**
+- Components can be distinguished from one another
+- Physical properties (color, transparency, density) are different from place to place
+
+**Examples:** Water with clay, cement mortar, sherbet drinks, fruit salad
+
+### 3.1.2 Classification Based on Physical States
+
+**Table 3.1.2 - Classification of Mixtures by Physical States**
+
+| First Component | Second Component | Nature of Mixture | Type of Mixture |
+|-----------------|------------------|-------------------|-----------------|
+| Wheat flour (Solid) | Water (Liquid) | Heterogeneous | Solid-Liquid |
+| Salt (Solid) | Water (Liquid) | Homogeneous | Solid-Liquid |
+| Coconut oil (Liquid) | Water (Liquid) | Heterogeneous | Liquid-Liquid |
+| Ethyl alcohol (Liquid) | Water (Liquid) | Homogeneous | Liquid-Liquid |
+| Sugar (Solid) | Salt (Solid) | Heterogeneous | Solid-Solid |
+| Copper (Solid) | Zinc (Solid) | Homogeneous | Solid-Solid |
+| Carbon dioxide (Gas) | Hot water (Liquid) | Heterogeneous | Gas-Liquid |
+| Carbon dioxide (Gas) | Cold water (Liquid) | Homogeneous | Gas-Liquid |
+
+**Note:** Brass is an alloy composed of 65% copper and 35% zinc. This is a solid-solid homogeneous mixture.
+
+## 3.1.3 Solutions and Their Components
+
+A homogeneous mixture is also called a solution. A solution is composed of a solvent and one or more solutes.
+
+**Solute and Solvent:**
+- **Solvent:** The component present in excess
+- **Solute:** The rest of the components (present in smaller amounts)
+
+**Representation:**
+```
+Solvent + Solute = Solution
+```
+
+**Examples:**
+- Salt + Water = Salt solution
+- Copper sulfate + Water = Copper sulfate solution
+- Sugar + Water = Sugar solution
+
+## 3.1.4 Solubility of Solutes
+
+### Definition of Solubility
+The solubility of a solute at a given temperature can be defined as the mass of that solute which dissolves in 100 g of the solvent at a certain temperature.
+
+**Examples:**
+- At 25°C, the solubility of magnesium chloride in water is 53.0 g
+- At the same temperature, solubility of potassium sulfate in water is 12.0 g
+
+### Factors Affecting Solubility
+
+1. **Temperature**
+   - Generally increases solubility of solids in liquids
+   - Decreases solubility of gases in liquids
+
+2. **Nature of the Solute**
+   - Different solutes dissolve in different amounts in the same solvent at the same temperature
+
+3. **Nature of the Solvent**
+   - The solubility of the same solute is different in different solvents at the same temperature
+
+### Solubility Rules Based on Polarity
+
+Based on the polarity of chemical compounds, solutes and solvents can be classified into four classes:
+
+1. **Polar organic solutes/solvents** (e.g., alcohol, water, ammonia)
+2. **Non-polar organic solutes/solvents** (e.g., hexane, benzene, carbon tetrachloride)
+3. **Polar inorganic solutes/solvents** (e.g., water, ammonia, hydrogen chloride)
+4. **Non-polar inorganic solutes/solvents** (e.g., carbon disulfide, liquid carbon dioxide)
+
+**General Rule: "Like dissolves like"**
+- Polar solutes are soluble in polar solvents
+- Non-polar solutes are soluble in non-polar solvents
+
+**Examples:**
+- Ethanol (polar) dissolves in water (polar)
+- Grease (non-polar) dissolves in kerosene (non-polar)
+- Jak glue (non-polar) dissolves in kerosene (non-polar)
+
+### Solubility of Gases
+
+**Factors affecting gas solubility:**
+1. **Temperature:** Solubility decreases with increasing temperature
+2. **Pressure:** Solubility increases with increasing pressure
+
+**Examples:**
+- Soda water releases CO₂ gas when opened (pressure decrease)
+- Hot water contains less dissolved gases than cold water
+
+## 3.2 Composition of a Mixture
+
+### 3.2.1 Mass Fraction (m/m)
+
+The mass fraction of a component in a mixture is the ratio of the mass of that component to the total mass of the mixture.
+
+**Formula:**
+```
+Mass fraction of A = Mass of A / (Mass of A + Mass of B)
+```
+
+**Worked Example 1:**
+100 g of solution contains 5 g of solute.
+```
+Mass fraction of solute = 5g / 100g = 0.05
+```
+
+**Worked Example 2:**
+250 g of salt solution contains 10 g of salt after evaporation.
+```
+Mass fraction of salt = 10g / 250g = 0.04
+```
+
+### 3.2.2 Volume Fraction (V/V)
+
+Volume fraction is used when both components exist in liquid or gaseous state.
+
+**Formula:**
+```
+Volume fraction of A = Volume of A / Total volume of mixture
+```
+
+**Worked Example:**
+25 cm³ of ethyl alcohol diluted to 250 cm³ total volume.
+```
+Volume fraction of ethyl alcohol = 25cm³ / 250cm³ = 0.1
+```
+
+### 3.2.3 Mole Fraction
+
+The mole fraction of a component is the ratio of the amount of moles of that component to the total amount of moles of all components in the mixture.
+
+**Formulas:**
+```
+Mole fraction of A = Moles of A / (Moles of A + Moles of B)
+Mole fraction of B = Moles of B / (Moles of A + Moles of B)
+```
+
+**Important:** The sum of mole fractions of all components in a mixture equals 1.
+
+**Worked Example:**
+40 g NaOH dissolved in 180 g H₂O
+- Moles of NaOH = 40g / 40g/mol = 1 mol
+- Moles of H₂O = 180g / 18g/mol = 10 mol
+- Mole fraction of NaOH = 1 / (1 + 10) = 1/11
+- Mole fraction of H₂O = 10 / (1 + 10) = 10/11
+
+### 3.2.4 Mass/Volume Ratio (m/v)
+
+This expresses the mass of solute contained in a unit volume of a mixture.
+
+**Formula:**
+```
+Composition (m/v) = Mass of solute / Volume of solution
+```
+
+**Example:**
+1 dm³ of saline solution contains 5 g NaCl
+```
+Composition = 5g / 1dm³ = 5 g dm⁻³
+```
+
+### 3.2.5 Concentration (n/v)
+
+Concentration is expressed in terms of moles of solute per cubic decimetre of solution.
+
+**Formula:**
+```
+Concentration (C) = Moles of solute / Volume of solution (dm³)
+```
+
+**Worked Example:**
+4 moles NaOH in 2 dm³ solution
+```
+Concentration = 4mol / 2dm³ = 2 mol dm⁻³
+```
+
+**Preparation Calculations:**
+To prepare 500 cm³ of 1 mol dm⁻³ glucose solution:
+- Molar mass of glucose = 180 g mol⁻¹
+- Mass required = 180g × (500/1000) = 90g
+
+### 3.2.6 Preparation of Standard Solutions
+
+**Equipment needed:**
+- Volumetric flasks
+- Wash bottle
+- Watch glass
+- Funnel
+- Balance
+
+**Steps to prepare 500 cm³ of 1 mol dm⁻³ NaCl solution:**
+1. Calculate mass required: 29.25 g NaCl
+2. Weigh accurately using balance
+3. Transfer to volumetric flask using funnel
+4. Add about 2/3 volume of water
+5. Shake to dissolve completely
+6. Add water carefully to volume mark
+7. Stopper and mix thoroughly
+
+**Important considerations:**
+1. Cleanliness of all equipment
+2. Accurate weighing
+3. Complete transfer of solute
+4. Proper mixing technique
+5. Careful volume adjustment
+6. Prevention of contamination
+
+## 3.3 Separation of Components in Mixtures
+
+### 3.3.1 Mechanical Separation
+
+Separation using differences in physical properties like density, particle size, shape, magnetic properties, and electric properties.
+
+**Table 3.3.1 - Mechanical Separation Methods**
+
+| Method | Use Case | Physical Property |
+|--------|----------|-------------------|
+| Winnowing | Removal of chaff from rice | Density difference |
+| Sieving | Removal of gravel from sand | Particle size difference |
+| Sifting | Removal of sand from rice | Density difference |
+| Floating | Removal of dud seeds from paddy | Density vs water |
+| Magnetic separation | Separating magnetic minerals | Magnetic property |
+
+### 3.3.2 Vaporization/Evaporation
+
+Used to separate components by vaporizing the solvent through heat application.
+
+**Applications:**
+- Salt extraction from sea water
+- Gold purification using mercury amalgam
+
+### 3.3.3 Filtration
+
+Separates components that remain suspended in a liquid without dissolving.
+
+**Key terms:**
+- **Residue:** Substance left in the filter
+- **Filtrate:** Solution that passes through the filter
+
+**Example:** Separating soil and salt from water mixture
+
+### 3.3.4 Crystallization
+
+Separates solid substances by concentrating a solution beyond saturation point.
+
+**Process:**
+1. Prepare saturated solution
+2. Evaporate solvent
+3. Solute separates as crystals
+
+**Applications:**
+- Sugar manufacturing
+- Salt production from sea water
+
+### 3.3.5 Recrystallization
+
+Used to obtain pure substances from crystalline materials with impurities.
+
+**Process:**
+1. Dissolve impure solid in hot solvent
+2. Filter while hot to remove impurities
+3. Cool filtrate to obtain pure crystals
+
+### 3.3.6 Solvent Extraction
+
+Separates a substance from one solvent into another where it's more soluble.
+
+**Principle:** The two solvents must be immiscible
+
+**Example:** Extracting iodine from water into carbon tetrachloride
+
+**Applications:**
+- Medicinal extracts from plants
+- Essential oil extraction
+
+### 3.3.7 Distillation Methods
+
+#### Simple Distillation
+Separates volatile components from non-volatile ones.
+
+**Applications:** Obtaining distilled water from well water
+
+#### Fractional Distillation
+Separates multiple volatile components with different boiling points.
+
+**Applications:** Petroleum refining in fractionating towers
+- Petroleum gases (B.P. -25°C)
+- Gasoline (B.P. 40-75°C)
+- Kerosene (B.P. 150-240°C)
+- Diesel (B.P. 220-250°C)
+
+#### Steam Distillation
+Separates heat-sensitive compounds using steam.
+
+**Applications:** Essential oil extraction from plants (cinnamon, clove, citronella)
+
+### 3.3.8 Chromatography
+
+Separates and identifies components in mixtures containing non-volatile substances.
+
+**Principle:** Different components travel at different speeds through stationary phase due to varying attraction forces.
+
+**Types:**
+- Paper chromatography
+- Thin-layer chromatography
+- Gas chromatography
+
+**Applications:**
+- Separating chlorophyll components
+- Testing for poisonous chemicals
+- Identifying food contaminants
+- Plant compound analysis
+
+## 3.4 Industrial Applications
+
+### 3.4.1 Salt Production from Sea Water
+
+**Location requirements:**
+1. Flat land near coastal area
+2. Clayey soil with minimal water percolation
+3. Dry, hot climate with sunlight and wind
+4. Minimum rainfall area
+
+**Process:**
+1. **Large shallow tanks:** Sea water evaporated, CaCO₃ crystallizes
+2. **Medium tanks:** Further evaporation, CaSO₄ crystallizes
+3. **Small tanks:** Final evaporation, NaCl crystallizes
+
+**Final step:** Salt stored for 6 months to remove bitter-tasting impurities (MgCl₂, MgSO₄)
+
+### 3.4.2 Essential Oil Extraction
+
+**Essential oils from Sri Lanka:**
+- Cinnamon leaf oil, cinnamon bark oil
+- Citronella oil, pepper oil
+- Cardamom oil, nutmeg oil
+- Clove bud oil, eucalyptus oil
+
+**Plant parts containing essential oils:**
+- Roots: Vetiver
+- Stems: Sandalwood
+- Bark, root, leaf: Cinnamon
+- Leaves: Citronella, lemongrass, eucalyptus
+- Flowers: Rose, jasmine
+- Fruits: Lemon, lime
+- Seeds: Nutmeg
+- Floral parts: Clove
+
+**Extraction methods:**
+1. **Steam distillation:** Steam passed through plant material
+2. **Solvent extraction:** Using organic solvents like ether, chloroform
+3. **Pressure extraction:** Mechanical compression
+
+## Summary
+
+- Mixtures consist of two or more components not chemically combined
+- Classified as homogeneous (uniform composition) or heterogeneous (non-uniform composition)
+- Solutions contain solvent (excess) and solute(s) (minor components)
+- Solubility depends on temperature, solute nature, and solvent nature
+- "Like dissolves like" principle governs solubility
+- Composition expressed as mass fraction, volume fraction, mole fraction, or concentration
+- Separation methods include mechanical separation, filtration, crystallization, distillation, and chromatography
+- Industrial applications include salt production and essential oil extraction
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Mixture | Matter containing two or more components not chemically combined |
+| Homogeneous mixture | Uniform composition throughout the mixture |
+| Heterogeneous mixture | Non-uniform composition throughout the mixture |
+| Solution | Homogeneous mixture of solvent and solute(s) |
+| Solvent | Component present in excess in a solution |
+| Solute | Component(s) present in smaller amounts in a solution |
+| Solubility | Mass of solute that dissolves in 100g solvent at specific temperature |
+| Concentration | Amount of solute per unit volume of solution |
+| Mass fraction | Ratio of component mass to total mixture mass |
+| Volume fraction | Ratio of component volume to total mixture volume |
+| Mole fraction | Ratio of component moles to total moles in mixture |
+| Crystallization | Separation of solid from solution by concentration |
+| Distillation | Separation by vaporization and condensation |
+| Chromatography | Separation based on differential movement through stationary phase |
+| Filtration | Separation using a barrier that allows some particles to pass |
+
+## Exercises
+
+1. **Define the following terms:**
+   a. Mixture
+   b. Homogeneous mixture
+   c. Solvent
+   d. Solute
+   e. Solution
+   f. Solubility
+
+2. **Write two properties of a homogeneous mixture or solution**
+
+3. **Explain how a solvent can be polar or non-polar**
+
+4. **Explain the following observations scientifically:**
+   a. Jak latex (koholle) cannot be washed away with water
+   b. Styrofoam can be dissolved in petrol
+   c. When soda water bottle cap is removed, gas bubbles evolve
+
+5. **Calculate the concentration of solutions:**
+   Complete the table for various solutes with given masses and volumes
+
+6. **What mass of magnesium chloride (MgCl₂) is required to prepare 500 cm³ of 0.5 mol dm⁻³ solution?**
+   (Mg = 24, Cl = 35.5)
+
+7. **Select mixtures that can be separated by crystallization:**
+   a) Salt water mixture
+   b) Ethanol-water mixture
+   c) Acetic acid-water mixture
+   d) Copper sulfate-water mixture
+
+8. **Arrange salts in descending order of solubility:**
+   CaCO₃, CaSO₄, NaCl, MgCl₂
+
+9. **Which mixtures are deliquescent (absorb atmospheric water)?**
+   CaCO₃, CaSO₄, NaCl, MgCl₂
+
+10. **State similarities and differences between simple and fractional distillation**

@@ -1,0 +1,399 @@
+Grade: 9
+Subject: Science
+Lesson: Nature and Properties of Matter
+Source: Sri Lanka Government Textbook
+
+# 9.3 Nature and Properties of Matter
+
+## Introduction
+
+Recall what you have learnt about the properties of matter in Grade 8. You may call back to your mind how matter was classified as pure substances and non-pure substances (mixtures). Based on that knowledge engage in Activity 3.1.
+
+## Classification of Matter
+
+### Pure Substances
+
+**Definition:** Matter that contains only one constituent with specific properties are called pure substances.
+
+**Examples:** Aluminium, silver, copper, distilled water, carbon, sulphur, zinc, copper sulphate and sodium chloride belong to the class of pure substances.
+
+### Mixtures
+
+**Definition:** Matter that contains two or more constituents are known as mixtures.
+
+**Examples:** Air, drinking water and salt solution can be named as mixtures.
+
+## Elements and Compounds
+
+In Grade 8 you have learnt that pure substances can be further classified as elements and compounds. To strengthen that knowledge further involve in Activity 3.2.
+
+### Elements
+
+**Definition:** The pure substances with specific properties which cannot be further divided by either physical or chemical methods into substances with different properties are called elements.
+
+**Examples:** Iron, sulphur, chlorine, silver, zinc and copper belong to elements.
+
+**Discovery:** There are about 120 elements have been discovered up to now.
+
+### Common Elements
+
+**Visual Examples:** 
+- Copper
+- Iron  
+- Sulphur
+- Mercury
+- Carbon
+- Aluminium
+- Silver
+- Chlorine
+
+### Compounds
+
+**Definition:** The compounds are pure substances with specific properties formed by the chemical combination of two or more elements in a fixed ratio.
+
+**Examples:** Sodium chloride, copper sulphate and glucose belong to the class of compounds.
+
+**Note:** In nature, there are very large number of compounds occur in various elements in various forms.
+
+**Visual Examples:**
+- Glucose
+- Copper sulphate  
+- Sodium chloride
+
+## Symbols for Elements
+
+### International Standardization
+
+We know that in various instances we use various symbols to facilitate communication. Symbols are also used to indicate elements. All countries in the world use these internationally accepted symbols to indicate elements.
+
+### Symbol Formation Rules
+
+**Single Letter Symbols:**
+- Very often, English name of the element is used as the base for these symbols
+- In such case the first letter of the name of the element is used as the symbol
+- When a single letter is used as the symbol, compulsorily it should be a capital letter
+
+**Table 3.1: Single Letter Element Symbols**
+
+| Elements | Symbol |
+|----------|--------|
+| Carbon | C |
+| Oxygen | O |
+| Sulphur | S |
+
+**Two Letter Symbols:**
+- When the names of several elements commence in the same letter, the next letter or another letter in the name is added to the symbol
+- In that, the second letter is a simple letter
+
+**Table 3.2: Two Letter Element Symbols**
+
+| Elements | Symbol |
+|----------|--------|
+| Chlorine | Cl |
+| Calcium | Ca |
+| Magnesium | Mg |
+| Aluminium | Al |
+
+### Latin Origins
+
+In some elements, the symbol originates in its Latin name.
+
+**Table 3.3: Elements with Latin Origins**
+
+| English name | Latin Name | Symbol |
+|--------------|------------|--------|
+| Sodium | Natrium | Na |
+| Copper | Cuprum | Cu |
+| Lead | Plumbum | Pb |
+| Gold | Aurum | Au |
+| Mercury | Hydrargyrum | Hg |
+| Iron | Ferrum | Fe |
+| Silver | Argentum | Ag |
+
+## Building Units of Elements
+
+### Atoms
+
+**Recall:** You have learnt that matter is composed of particles. These particles cannot be observed by the naked eye or even by powerful microscopes. These very small particles are called atoms.
+
+**Historical Context:** John Dalton (1766-1844) was the first scientist to use the term atom for the smallest, indivisible particle from which matter is made. The English name 'atom' for this particle has originated from the Greek word 'atomos' meaning cannot be divided further.
+
+**Composition:** An element is composed of the atoms of the same type. The atoms which form different elements are different to each other.
+
+**Examples:**
+- The element iron is formed from iron atoms
+- Aluminium is formed from aluminium atoms
+- The structure of aluminium atoms and iron atoms is different from each other
+
+### Molecules
+
+**Definition:** The units formed by the combination of one or more atoms of the same type or one or more atoms of different types are called molecules.
+
+**Homo-atomic Molecules:**
+- Under normal conditions, the element oxygen exists as oxygen molecules composed of two oxygen atoms
+- The smallest form in which oxygen can exist independently is a molecule
+- Since these molecules are formed by the atoms of the same elements they are known as homo-atomic molecules
+
+**Table 3.5: Elements that Exist as Molecules**
+
+| Element | Molecular Form |
+|---------|----------------|
+| Oxygen | O₂ (two oxygen atoms) |
+| Hydrogen | H₂ (two hydrogen atoms) |
+
+**Key Point:** Therefore, elements are composed of either atoms of the same kind or molecules formed by the combination of same kind of atoms. Thus, they cannot be further divided into simple substances chemically.
+
+## Atomic Structure
+
+### Discovery of Atomic Structure
+
+**Key Discovery:** Ernest Rutherford (1871-1937), a British physicist, for the first time discovered that the atom consists of a large empty space and a positively charged central nucleus.
+
+### Modern Understanding
+
+**Historical Evolution:** In the past, the atom was considered as a very small particle which cannot be divided further. But, according to findings of the experiments conducted later, the atom is formed by a collection of subatomic particles.
+
+**Subatomic Particles:** These subatomic particles are known as electrons, protons and neutrons.
+
+**Structure:**
+- Protons and neutrons are found in the nucleus (the centre of the atom)
+- Electrons which are very much lighter than the protons and neutrons exist moving around the nucleus
+- Relative to the entire volume of the atom, the volume of the nucleus is extremely small
+
+### Table 3.6: Properties of Subatomic Particles
+
+| Property | Protons | Neutrons | Electrons |
+|----------|---------|----------|-----------|
+| **Location** | in the nucleus | in the nucleus | around the nucleus |
+| **Mass (relative to proton)** | 1 | 1 | 1/1840 |
+| **Charge (relative to electron)** | +1 | 0 | -1 |
+
+### Atomic Number (Z)
+
+**Definition:** The number of protons present in the nucleus of a given atom of an element is called the atomic number. It is generally designated by the symbol Z.
+
+**Significance:** The atomic number or the number of protons in the nucleus is a unique property of the element.
+
+**Neutral Atom Principle:** As an atom is electrically neutral, number of protons and number of electrons are equal.
+
+**Table 3.7: Atomic Number of Atoms of Some Elements**
+
+| Element | Number of Protons | Number of Electrons | Atomic Number |
+|---------|-------------------|--------------------|---------------|
+| Carbon (C) | 6 | 6 | 6 |
+| Nitrogen (N) | 7 | 7 | 7 |
+| Oxygen (O) | 8 | 8 | 8 |
+| Fluorine (F) | 9 | 9 | 9 |
+| Neon (Ne) | 10 | 10 | 10 |
+| Sodium (Na) | 11 | 11 | 11 |
+
+### Mass Number (A)
+
+**Definition:** The sum of the number of protons and neutrons in the nucleus of an atom of an element is called the mass number of the atom of that element. The mass number is represented by the symbol A.
+
+**Table 3.8: Mass Number of Atoms of Some Elements**
+
+| Element | Number of protons (p) | Number of Neutrons (n) | Mass number (p + n) |
+|---------|----------------------|------------------------|---------------------|
+| Nitrogen (N) | 7 | 7 | 14 |
+| Oxygen (O) | 8 | 8 | 16 |
+| Fluorine (F) | 9 | 10 | 19 |
+| Sodium (Na) | 11 | 12 | 23 |
+| Chlorine (Cl) | 17 | 18 | 35 |
+
+### Standard Notation
+
+There is a standard method of representing atomic number and mass number of an atom. This standard method is, writing atomic number at the left hand side bottom end and mass number at the left hand side top end of the symbol of the atom.
+
+**Example: Sodium (Na)**
+- Atomic number (Z): 11 (bottom left)
+- Mass number (A): 23 (top left)
+- Symbol: Na
+
+## Compounds
+
+### Formation
+
+**Definition:** Compounds are formed by the chemical combination of two or more elements in a certain ratio.
+
+**Molecular Nature:** Some of those compounds exist in nature as molecules. Since those molecules contain atoms that are different from one another, they are called hetero-atomic molecules.
+
+### Examples of Compound Formation
+
+#### Hydrogen Chloride (HCl)
+- A Hydrogen chloride molecule is formed by the combination of one hydrogen atom and one chlorine atom
+- Hydrogen atom + Chlorine atom → Hydrogen chloride molecule (compound)
+
+#### Water (H₂O)
+- A water molecule is formed by the combination of an oxygen atom and two hydrogen atoms
+
+#### Carbon Dioxide (CO₂)
+- A carbon dioxide molecule is formed by the combination of one carbon atom and two oxygen atoms
+
+#### Methane (CH₄)
+- A methane molecule is formed by the combination of a carbon atom with four hydrogen atoms
+
+#### Ammonia (NH₃)
+- An ammonia molecule is formed by the combination of nitrogen atom with three hydrogen atoms
+
+### Key Differences
+
+**Main Difference:** An element is composed of the atoms of the same kind while a compound is formed from atoms belonging to two or more elements.
+
+### Chemical Formulas
+
+There are specific chemical symbols for compounds also. These symbols are known as chemical formula of compounds. You will study them in higher grades.
+
+**Table 3.9: Common Compounds and Their Formulas**
+
+| Compound | Chemical formula of the compound | Elements contained |
+|----------|----------------------------------|-------------------|
+| Water | H₂O | H and O |
+| Glucose | C₆H₁₂O₆ | C, H and O |
+| Methane | CH₄ | C and H |
+| Carbon dioxide | CO₂ | C and O |
+| Sodium chloride (Common salt) | NaCl | Na and Cl |
+| Copper sulphate | CuSO₄ | Cu, S and O |
+| Calcium carbonate | CaCO₃ | Ca, C and O |
+
+### Properties of Compounds
+
+1. **Component Properties:** The elements contained in the smallest unit that goes to form a compound cannot show the properties of that compound.
+
+2. **Different Properties:** The different compounds formed by even the same set of elements have different chemical properties.
+
+**Example 1: Same compounds formed by the set of elements C, H**
+- Methane (a component of biogas) - CH₄
+- Hexane (a solvent) - C₆H₁₄
+- Benzene (a solvent) - C₆H₆
+- Acetylene (a gas burnt to generate heat essential for welding metals) - C₂H₂
+- Ethene (a gaseous raw material needed to make polythene) - C₂H₄
+
+**Example 2: Compounds formed by the set of elements C, H, O**
+- Glucose (a simple sugar) - C₆H₁₂O₆
+- Acetic acid (contained in vinegar) - CH₃COOH
+- Ethanol (contained in alcoholic beverages) - C₂H₅OH
+- Dimethyl ether (an anaesthetic) - CH₃OCH₃
+- Sucrose (contained in sugar cane) - C₁₂H₂₂O₁₁
+
+## Mixtures
+
+### Definition and Examples
+
+Next let us study about the non-pure substances (mixtures).
+
+**Sea Water Example:** Pay your attention to sea water. Various salts and various gases are dissolved in it. That means, it contains several constituents. Therefore, sea water is a mixture.
+
+**Natural Environment:** In natural environment mostly we come across mixtures and not pure substances.
+
+**Common Examples:**
+- Air
+- Soil
+- River water
+- Rocks around us
+- Yoghurt
+- Ice cream
+- Fruit salad
+- Drinks such as tea, coffee and soft drinks
+
+### Constituents
+
+**Definition:** Mixtures are formed when two or more pure substances get mixed. The pure substances in a mixture are called as constituents.
+
+**Table 3.10: Mixtures and Their Constituents**
+
+| Mixture | Constituents |
+|---------|-------------|
+| Air | nitrogen, oxygen, argon, carbon dioxide, water vapour |
+| Sea water | water, salts, dissolved oxygen, dissolved carbon dioxide |
+| Cake mixture | sugar, flour, water, colouring, butter, eggs |
+| Crude oil | diesel, petrol, kerosene, tar |
+
+### Separation Methods
+
+**Key Feature:** The specific feature of a mixture is that its constituents can be separated by physical methods.
+
+**Example:** When rice is mixed with sand they can be separated by sifting using the sifting bowl. So, sifting is a physical method of separating constituents in a mixture.
+
+### Physical Separation Methods
+
+**Activity 3.3:** Study about the physical methods of separating constituents in a mixture.
+
+**Common Physical Separation Methods:**
+
+1. **Panning** - Separating sand from rice, Separating gems from ores
+2. **Winnowing** - Separating chaff from rice
+3. **Floating on water** - Separating sterile seeds from seed paddy
+4. **Sifting** - Separating gravel from sand
+5. **Vaporisation** - Obtaining salt from sea water
+6. **Fractional distillation** - Separating various fuels from crude oil
+7. **Steam distillation** - Separating cinnamon oil from cinnamon leaves
+8. **Crystallization** - Separating sugar from cane sugar syrup
+9. **Uses of magnets** - Separating some minerals from mineral sands
+
+**Definition:** A matter which consists of two or more constituents which can be separated by physical methods are called mixtures.
+
+### Types of Mixtures
+
+According to the nature, mixture can be divided into two categories:
+1. Homogeneous mixtures
+2. Heterogeneous mixtures
+
+## Homogeneous Mixtures
+
+**Activity 3.4:** Study about homogeneous mixtures.
+
+**Definition:** You will be able to see that properties like colour and transparency are alike throughout the mixture. The mixtures with a uniform composition right throughout the mixture are called homogeneous mixtures.
+
+**Examples:**
+- Salt solution
+- Sugar solution
+- Sea water
+
+## Heterogeneous Mixtures
+
+**Observation:** Dissolve a little clay in water, allows to stand for some time and observe. If you observe carefully you may be able to see that the colour and transparency of the mixture is different from place to place.
+
+**Definition:** The mixtures in which the composition is not uniform throughout the mixture are known as heterogeneous mixtures.
+
+**Examples:**
+- Muddy water
+- Mortar mixture
+- Ice cream
+- Fruit salad
+
+## Summary
+
+### Key Concepts
+
+- **Classification:** Matter can be classified as pure substances and non-pure substances (mixtures)
+- **Pure Substances:** Pure substances can be further classified as elements and compounds
+- **Elements:** The pure substances which bear specific properties and cannot be further divided into substances with different properties by physical or chemical methods are called elements
+- **Compounds:** The pure substances which have specific properties and are formed by the chemical combination of two or more elements in a definite ratio are termed as compounds
+- **Building Units:** Atoms and molecules are the building units of elements
+- **Molecular Types:** Homo-atomic molecules are formed by the combination of two or more atoms of the same kind whereas hetero-atomic molecules are formed by the combination of two or more atoms of different kinds
+- **Atomic Structure:** The atom consists of subatomic particles
+- **Subatomic Particles:** Electrons, protons and neutrons are the subatomic particles in an atom
+- **Atom Structure:** An atom comprises a large empty space and a positively charged nucleus at the centre of it
+- **Nuclear Structure:** Protons and neutrons are contained in the nucleus. Electrons move around the nucleus
+- **Atomic Number:** The number of protons in the nucleus of an atom is called the atomic number of that element. It is a unique property for that element
+- **Mass Number:** The sum of the protons and neutrons in the nucleus of an atom is called the mass number
+- **Mixtures:** Mixtures are matter consisting of two or more pure constituents that can be separated by physical methods
+- **Mixture Types:** Mixtures can be classified as homogeneous mixtures and heterogeneous mixtures
+
+## Technical Terms
+
+| English | Sinhala | Tamil |
+|---------|---------|-------|
+| Atom | අත්වසක් | Aq |
+| Molecule | අණසක් | ‰»UTg |
+| Matter | පදාර්ථය | 8DiLp |
+| Elements | මූල ද්‍රව්‍ය | ‰»PṁPÒ |
+| Nucleus | න්‍යෂ්‍යය | Pц |
+| Proton | ප්‍රොටොන් | y8pNzuß |
+| Electron | ඉලෙක්ට්‍රොන් | C»z$pß |
+| Neutron | නියුට්‍රොන් | {yz$pß |
+| Homogeneous mixture | සමාන්තර මිශ්‍රණය | pP6ÚU P»øa |
+| Heterogeneous mixture | අසමාන්තර මිශ්‍රණය | Hd&ÚU P»øa |
+| Compounds | සංයෝග | 8\uøaPÒ |
+| Atomic number |

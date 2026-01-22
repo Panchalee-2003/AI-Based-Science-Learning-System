@@ -1,0 +1,592 @@
+Grade: 11
+Subject: Science
+Lesson: Electromagnetism and Electromagnetic Induction
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Electromagnetism has revolutionized our modern world. Large electromagnets are used to lift and move scrap iron and steel in industrial applications. This technology demonstrates the fundamental relationship between electricity and magnetism, which forms the basis for countless applications in our daily lives.
+
+### Types of Magnets
+
+**Electromagnets:**
+- Magnetism exists only while current flows through the coil
+- Can be turned on/off by controlling current
+- Strength can be varied by changing current
+
+**Permanent magnets:**
+- Magnetism is a characteristic of the material
+- Magnetism remains permanently
+- Cannot be easily turned off or controlled
+
+### Applications of Magnets
+
+**Modern applications:**
+- **Domestic appliances:** Electric motors controlling appliances
+- **Robotics:** Motor control systems
+- **Technology:** Magnetic cards, credit/debit cards
+- **Medical equipment:** MRI machines
+- **Scientific instruments:** Various measurement and analysis devices
+
+## 13.1 Magnetism
+
+### Magnetic Materials
+
+**Attracted by magnets:**
+- Iron
+- Steel  
+- Nickel
+- Cobalt
+
+**Not attracted by magnets:**
+- Plastic
+- Wood
+- Paper
+- Rubber
+- Glass
+
+### Magnetic Field
+
+**Definition:** Region around a magnet where the magnet has influence
+
+**Properties:**
+- Cannot be seen by naked eye
+- Influences other magnets and moving charges
+- Has both magnitude and direction
+- Physical quantity with directional properties
+
+**Detection methods:**
+- **Compass:** Small magnet that rotates freely
+- **Earth's magnetic field:** Compass aligns north-south in absence of other influences
+- **Field strength:** Varies from point to point
+- **Field direction:** Varies from point to point
+
+## 13.2 Magnetic Effect of Current
+
+### Discovery by Oersted
+
+**Hans Christian Ørsted (1777-1851):**
+- First to observe magnetic effect near current-carrying conductor
+- Danish scientist
+- Discovered connection between electricity and magnetism
+
+### Experiment with Straight Conductor
+
+**Setup:**
+- Compass placed on table
+- Copper wire placed along north-south direction
+- Battery and switch connected to wire
+
+**Observations:**
+- **Current OFF:** Compass needle points north-south
+- **Current ON:** Compass needle deflects
+- **Current direction change:** Deflection direction reverses
+- **Current OFF:** Needle returns to original position
+
+**Conclusion:** Magnetic field is created when current flows through a conductor
+
+### 13.2.1 Direction of Magnetic Field
+
+#### Maxwell's Corkscrew Rule
+
+**Principle:** When a corkscrew moves in direction of current, rotation gives magnetic field direction
+
+**Application:**
+- **Upward current:** Magnetic field direction is anticlockwise
+- **Downward current:** Magnetic field direction is clockwise
+- **Rule:** Corkscrew rotation matches magnetic field direction
+
+#### Right Hand Grip Rule
+
+**Principle:** When right hand grips conductor with thumb pointing in current direction, fingers curl in magnetic field direction
+
+**Diagram representation:**
+- **Dot (•):** Magnetic field coming out of page
+- **Cross (×):** Magnetic field going into page
+
+**Example:**
+- Current AB: Field above conductor toward you (•), field below conductor away from you (×)
+
+### 13.2.2 Force on Current-Carrying Conductor
+
+#### Experimental Setup
+
+**Components:**
+- U-shaped magnet
+- Conductor piece
+- Brass rods as supports
+- Dry cells and switch
+
+**Procedure:**
+1. Place conductor between magnet poles
+2. Pass current through conductor
+3. Observe conductor movement
+
+**Observations:**
+- **Current ON:** Conductor moves
+- **Current OFF:** Conductor stops moving
+- **Current reversal:** Movement direction reverses
+- **Pole reversal:** Movement direction reverses
+
+**Force characteristics:**
+- Force depends on current magnitude
+- Force depends on conductor length in field
+- Force depends on magnetic field strength
+- Force direction perpendicular to both current and field
+
+#### Fleming's Left Hand Rule
+
+**Rule application:**
+- **Thumb:** Direction of force/motion
+- **Index finger:** Direction of magnetic field
+- **Middle finger:** Direction of current
+- All three fingers perpendicular to each other
+
+**Applications:**
+- Electric motors
+- Loudspeakers
+- Galvanometers
+- Voltmeters
+- Ammeters (analog)
+
+### 13.2.3 Loudspeaker
+
+#### Construction
+
+**Main components:**
+- **Lightweight cardboard cone:** Vibrates to produce sound
+- **Conducting coil:** Carries varying current
+- **Ring magnet:** Creates magnetic field
+- **Supporting frame:** Holds components
+
+#### Operation Principle
+
+**Working mechanism:**
+1. **Varying current:** Flows through coil
+2. **Force on coil:** Magnet exerts force on current-carrying coil
+3. **Vibration:** Coil vibrates according to current variations
+4. **Sound generation:** Cone vibrates, producing sound waves
+
+**Applications:**
+- Audio reproduction
+- Public address systems
+- Home entertainment systems
+
+### 13.2.4 Direct Current Motor (DC Motor)
+
+#### Applications
+
+**Modern vehicles:**
+- Toy motor cars
+- Hybrid cars
+- Electric cars
+- Electric trains
+
+#### Construction Components
+
+**1. Armature:**
+- **Coil:** Wrapped around steel or iron core
+- **Function:** Generates rotation when current flows
+- **Design:** Strong enough to withstand external load
+
+**2. Magnetic Poles:**
+- **Permanent magnets:** Arranged around armature
+- **Function:** Provide magnetic field for force application
+
+**3. Commutator:**
+- **Components:** Two metallic split rings
+- **Function:** Alternates current direction
+- **Brushes:** Maintain contact without rotating
+
+#### Operation Principle
+
+**Current flow sequence:**
+1. **First half cycle:** Current flows through coil
+2. **Force generation:** Magnetic field exerts force on current-carrying conductor
+3. **Rotation:** Couple causes rotation
+4. **Commutation:** Current direction reversed for continued rotation
+
+**Force generation:**
+- **AB side:** Force in one direction
+- **CD side:** Force in opposite direction
+- **Result:** Couple causing rotation
+
+**Energy conversion:**
+- **Input:** Electrical energy
+- **Output:** Mechanical energy
+- **Efficiency:** Some energy lost as heat
+
+#### Fleming's Left Hand Rule Application
+
+**Position analysis:**
+- **Initial position:** Forces create clockwise rotation
+- **180° rotation:** Brush contact changes, current direction reverses
+- **Continued rotation:** Forces continue clockwise rotation
+
+**Control methods:**
+- **Current reversal:** Changes rotation direction
+- **Field strength:** Affects rotation speed
+- **Load changes:** Affects current requirements
+
+## 13.3 Electromagnetic Induction
+
+### Definition and Principle
+
+**Electromagnetic induction:** Generation of electromotive force in a conductor when:
+1. Conductor moves in constant magnetic field
+2. Conductor remains stationary in changing magnetic field
+
+**Historical significance:**
+- Discovered by Michael Faraday (1831)
+- Basis for electricity generation
+- Fundamental principle for modern power systems
+
+### Applications
+
+**Modern technology:**
+- **Access control:** Magnetic cards for entry systems
+- **Banking:** Credit and debit cards
+- **Power generation:** Converting energy from oil, coal, nuclear to electrical energy
+
+### Experimental Demonstration
+
+#### Setup and Procedure
+
+**Components:**
+- Coil connected to galvanometer
+- Bar magnet
+- Relative motion between coil and magnet
+
+**Observations:**
+- **Magnet toward coil:** Galvanometer deflects
+- **Magnet stationary:** No deflection
+- **Magnet away from coil:** Galvanometer deflects opposite direction
+- **Coil toward magnet:** Similar deflection as magnet toward coil
+- **Faster motion:** Greater deflection
+
+#### Key Findings
+
+**Requirements for induction:**
+1. **Relative motion:** Between coil and magnet
+2. **Field change:** Magnetic field lines linked to coil must change
+3. **Rate dependence:** Faster motion = larger EMF
+
+**Factors affecting induced EMF:**
+1. **Number of turns:** More turns = larger EMF
+2. **Magnet strength:** Stronger magnet = larger EMF
+3. **Speed of motion:** Faster motion = larger EMF
+
+### 13.3.1 Direction of Induced Current
+
+#### Fleming's Right Hand Rule
+
+**Rule application:**
+- **Thumb:** Direction of motion
+- **Index finger:** Direction of magnetic field
+- **Middle finger:** Direction of induced current
+- All three fingers perpendicular to each other
+
+### 13.3.2 Applications of Electromagnetic Induction
+
+#### Alternating Current Dynamo
+
+**Construction:**
+- **Rectangular coil:** Multiple turns of insulated copper wire
+- **Axle:** Allows rotation around axis
+- **Magnetic field:** Strong field across coil
+- **Brushing rings:** Copper rings connected to coil terminals
+- **Brushes:** Carbon brushes contact rings
+- **External circuit:** Connected through brushes
+
+**Operation:**
+
+**Position analysis:**
+- **Position (a):** Coil parallel to field, no EMF induced
+- **Position (b):** Coil perpendicular to field, maximum EMF
+- **Position (c):** Coil parallel to field, zero EMF
+- **Position (d):** Coil perpendicular to field, maximum EMF (opposite direction)
+- **Position (e):** Return to position (a)
+
+**Current generation:**
+- **First half cycle:** Current flows ABCD direction
+- **Second half cycle:** Current flows DCBA direction
+- **Result:** Alternating current in external circuit
+
+**Voltage variation:**
+- **Sinusoidal wave:** Voltage varies sinusoidally with time
+- **Maximum values:** At perpendicular positions
+- **Zero values:** At parallel positions
+- **Period:** Complete cycle of rotation
+
+#### Moving Coil Magnetic Microphone
+
+**Construction:**
+- **Diaphragm:** Vibrates with sound waves
+- **Light coil:** Attached to diaphragm
+- **Magnetic field:** Stationary magnetic field
+- **Vibrating system:** Coil moves in magnetic field
+
+**Operation:**
+1. **Sound reception:** Diaphragm vibrates
+2. **Coil movement:** Attached coil vibrates
+3. **Field change:** Magnetic flux through coil changes
+4. **EMF induction:** Voltage induced in coil
+5. **Current generation:** Alternating current corresponding to sound
+
+**Output characteristics:**
+- **Small voltage:** Generated by sound vibrations
+- **Alternating current:** Varies with sound frequency
+- **Amplification required:** Signal needs strengthening
+
+#### Bicycle Dynamo
+
+**Construction:**
+- **Rough head:** Contacts bicycle tire
+- **Cylindrical magnet:** Rotates with rough head
+- **Coil:** Wound around soft iron core
+- **Contact system:** Maintains electrical connection
+
+**Operation:**
+1. **Tire rotation:** Moves rough head
+2. **Magnet rotation:** Magnet rotates with rough head
+3. **Field change:** Magnetic field through coil changes
+4. **EMF induction:** Voltage induced in coil
+5. **Current generation:** Alternating current output
+
+**Performance characteristics:**
+- **Speed dependence:** Faster rotation = brighter light
+- **AC output:** Direction alternates with magnet rotation
+- **Soft iron core:** Concentrates magnetic field lines
+
+### 13.3.3 Direct Current vs Alternating Current
+
+#### Direct Current (DC)
+
+**Characteristics:**
+- **Constant direction:** Current flows one way only
+- **Constant magnitude:** Voltage/current doesn't change with time
+- **Source examples:** Batteries, DC generators
+- **Graph:** Straight line on time-current graph
+
+**Applications:**
+- Electronic devices
+- DC motors
+- Battery-powered equipment
+
+#### Alternating Current (AC)
+
+**Characteristics:**
+- **Changing direction:** Current alternates periodically
+- **Varying magnitude:** Voltage/current changes with time
+- **Source examples:** AC generators, power stations
+- **Graph:** Sinusoidal wave on time-current graph
+
+**Applications:**
+- Power transmission
+- Household electricity
+- AC motors
+- Transformers
+
+### 13.3.4 Transformers
+
+#### Definition and Purpose
+
+**Transformer:** Device that changes voltage of AC supply
+
+**Applications:**
+- **Power packs:** For electronic devices
+- **Appliances:** Computers, radios
+- **Power transmission:** Voltage stepping up/down
+
+#### Construction
+
+**Basic components:**
+- **Primary coil:** Input coil connected to AC source
+- **Secondary coil:** Output coil connected to load
+- **Soft iron core:** Links magnetic field between coils
+
+**Symbol representation:**
+- **Coils:** Represented by curved lines
+- **Core:** Represented by straight lines between coils
+
+#### Operation Principle
+
+**Working mechanism:**
+1. **AC input:** Applied to primary coil
+2. **Alternating current:** Flows in primary
+3. **Magnetic field:** Generated by primary current
+4. **Field variation:** Alternates with AC frequency
+5. **Induction:** EMF induced in secondary coil
+6. **AC output:** Obtained from secondary coil
+
+**Key principle:** Only works with changing currents (AC or changing DC)
+
+#### Experimental Demonstration
+
+**Setup:**
+- **Two coils:** Around soft iron core
+- **Primary circuit:** Switch, battery, first coil
+- **Secondary circuit:** Galvanometer, second coil
+
+**Observations:**
+- **Switch ON:** Galvanometer deflects
+- **Current continuous:** No deflection
+- **Switch OFF:** Galvanometer deflects opposite direction
+- **Switch OFF continuously:** No deflection
+
+**Conclusions:**
+1. **Induction requires change:** Magnetic field change induces EMF
+2. **No change, no induction:** Steady current produces no effect
+3. **Direction reversal:** Field decrease causes opposite induction
+
+#### Transformer Equations
+
+**Voltage relationship:**
+```
+VP/VS = NP/NS
+```
+Where:
+- VP = Primary voltage
+- VS = Secondary voltage  
+- NP = Primary turns
+- NS = Secondary turns
+
+**Current relationship (100% efficiency):**
+```
+VP × IP = VS × IS
+```
+Where:
+- IP = Primary current
+- IS = Secondary current
+
+#### Step-up and Step-down Transformers
+
+**Step-up transformer:**
+- **Purpose:** Increases voltage
+- **Condition:** NS > NP
+- **Application:** Power transmission, high voltage devices
+
+**Step-down transformer:**
+- **Purpose:** Decreases voltage
+- **Condition:** NS < NP
+- **Application:** Power distribution, household appliances
+
+#### Power Transmission System
+
+**Voltage transformation stages:**
+1. **Generation:** Power stations produce AC
+2. **Step-up:** Voltage increased to 132 kV or 220 kV
+3. **Transmission:** High voltage transmission through grid
+4. **Substation:** Voltage reduced to 33 kV or 11 kV
+5. **Distribution:** Further reduction to 230V for homes
+6. **Consumer use:** 230V AC supply
+
+**Advantages of high voltage transmission:**
+- **Reduced losses:** Less energy lost as heat
+- **Economic efficiency:** Thinner wires sufficient
+- **Distance transmission:** Efficient over long distances
+
+#### Applications
+
+**High voltage applications:**
+- **Microwave ovens:** High voltage for magnetron
+- **X-ray tubes:** High voltage for X-ray generation
+- **Industrial equipment:** Various high voltage applications
+
+**Consumer applications:**
+- **Power packs:** Convert household voltage to device voltage
+- **Chargers:** Convert AC to DC for battery charging
+- **Adapters:** Provide appropriate voltage for devices
+
+#### Energy Efficiency
+
+**Transformer efficiency:**
+- **Ideal case:** 100% efficient (no losses)
+- **Practical case:** Some energy lost as heat
+- **Conservation:** Power in = Power out (ideal)
+
+**Calculations:**
+```
+VP × IP = VS × IS
+```
+
+**Example problems:**
+- Given NP, NS, VP → Find VS
+- Given IP, efficiency → Find IS
+- Determine transformer type (step-up/step-down)
+
+## Summary
+
+### Key Concepts
+
+**Magnetism and current:**
+- **Magnetic field:** Created by current-carrying conductors
+- **Force on conductor:** Current in magnetic field experiences force
+- **Electromagnetic induction:** Motion in magnetic field induces EMF
+
+**Rules and Laws:**
+
+| Rule | Thumb | Index Finger | Middle Finger |
+|------|-------|--------------|---------------|
+| **Fleming's Left** | Force | Magnetic field | Current |
+| **Fleming's Right** | Motion | Magnetic field | Induced current |
+| **Right Hand Grip** | Current | - | Field direction |
+
+**Applications:**
+
+| Device | Principle | Energy Conversion |
+|--------|-----------|------------------|
+| **DC Motor** | Force on current in magnetic field | Electrical → Mechanical |
+| **Loudspeaker** | Force on current in magnetic field | Electrical → Sound |
+| **AC Dynamo** | Electromagnetic induction | Mechanical → Electrical |
+| **Transformer** | Mutual induction | Electrical → Electrical |
+| **Microphone** | Electromagnetic induction | Sound → Electrical |
+
+**Current Types:**
+
+| Type | Direction | Magnitude | Applications |
+|------|-----------|-----------|--------------|
+| **DC** | Constant | Constant | Electronics, motors |
+| **AC** | Alternating | Varying | Power, transmission |
+
+### Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Magnetic field | Region where magnetic influence exists |
+| Electromagnet | Magnet whose magnetism depends on current |
+| Permanent magnet | Magnet with permanent magnetic properties |
+| Electromagnetic induction | Generation of EMF by relative motion or field change |
+| Transformer | Device that changes AC voltage |
+| Step-up transformer | Increases voltage (NS > NP) |
+| Step-down transformer | Decreases voltage (NS < NP) |
+| Commutator | Device that reverses current direction |
+| Armature | Rotating part of motor/generator |
+| Fleming's left hand rule | Determines force direction on current-carrying conductor |
+| Fleming's right hand rule | Determines induced current direction |
+| Direct current (DC) | Current that flows in one direction only |
+| Alternating current (AC) | Current that periodically changes direction |
+| Electromotive force (EMF) | Voltage induced by electromagnetic induction |
+
+## Exercises
+
+### Multiple Choice Questions
+
+1. **Magnetic field direction around current-carrying conductor:**
+   - Determined by right hand grip rule
+   - Perpendicular to current direction
+   - Forms circular patterns around conductor
+
+2. **Force on current-carrying conductor in magnetic field:**
+   - Proportional to current magnitude
+   - Proportional to conductor length in field
+   - Proportional to magnetic field strength
+
+3. **DC motor operation:**
+   - Converts electrical energy to mechanical energy
+   - Uses commutator to reverse current direction
+   - Follows Fleming's left hand rule
+
+4. **Electromagnetic induction:**
+   - Requires relative motion between conductor and magnetic field
+   - Induced EMF proportional to rate

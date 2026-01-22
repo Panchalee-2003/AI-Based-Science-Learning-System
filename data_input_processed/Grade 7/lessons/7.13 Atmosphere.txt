@@ -1,0 +1,230 @@
+Grade: 7
+Subject: Science
+Lesson: Atmosphere
+Source: Sri Lanka Government Textbook
+
+Layers of atmosphere
+What can you see when you look at the sky? If it is the afternoon you will see the clouds or the blue sky. If it is the night time you will see stars, planets and sometimes the moon. You see all these objects through the atmosphere. But you cannot see the atmosphere.
+Atmosphere is a thin layer of gases that surrounds the earth. It spreads up nearly 700 km from the earth surface.
+In grade six you have learnt that gases have a mass. The weight of the gases above us make a pressure on us and all the things around us. This pressure is known as atmospheric pressure. The atmospheric pressure is measured in milli bars (mb) to forecast the weather.
+The height of a certain place from the sea level is known as altitude. According to the altitude the pressure and the temperature change in different levels of the atmosphere. Based on these differences the atmosphere is divided into five layers.
+The five layers of the atmosphere, spread out from the earth surface respectively are;
+1.	Troposphere
+2.	Stratosphere
+3.	Mesosphere
+4.	Thermosphere
+5.	Exosphere
+
+The Figure 13.1 shows the layers of the atmosphere.
+ 
+Troposphere
+This is the lowest layer of the atmosphere. Near the equator it spreads up to about 15 km from the sea level, but near the poles the height of the troposphere is about 8 km.
+Nearly 75% of the air in atmosphere is in the troposphere. Most of the water vapour and dust particles are found in this layer. All the weather changes take place in the troposphere.
+Helicopters, parachutes and aeroplanes travel through this layer.
+Stratosphere
+This layer is 15 - 50 km high above from the sea level. The air is dry as there is very little water vapour in this layer. There are no storms or turbulences in stratosphere. Therefore, jets fly through this layer.
+The	ozone	layer	lies	in	the stratosphere. This is a special layer hich prevents the ultra violet rays (UV rays) of the sun falling on the
+arth.
+The Cumulo nimbus closer to the stratosphere takes the shape of an anvil. The reason for this shape is the blowing wind in one direction. Rain with thundering and lightning can be expected after forming these type of clouds.
+ 
+Mesosphere
+Mesosphere extends from 50-80 km up from the sea level. This is the coldest layer among the five layers of the atmosphere. In this layer water vapour gets frozen into ice clouds. When the sun sets the rays fall on these clouds and you can see these clouds during the night time.
+Thermosphere
+ 
+
+ 
+Figure 13.4   Clouds in mesosphere
+ 
+Thermosphere lies from 80-120 km up from the sea level. The air particles in this layer absorb the sun’s rays. So, that the temperature in this layer is very high. International Space Station is situated in this layer.
+Both the special sceneries called Aurora borealis and Aurora australis occur in the thermosphere. Aurora borealis can be seen near the northern pole and Aurora australis can be seen near the southern pole.
+
+
+Exosphere
+The thinnest layer in the atmosphere is the exosphere. This layer is 120 km high above from the sea level. There is no certain border between the exosphere and the space.
+
+ 
+Method :-
+•	Cut a big circle from a A4 sheet, in maximum size.
+•	Cut another circle with a radius 2 cm less than the big circle.
+•	Cut three more circles and each circle should have a radius 2 cm less than the other circle.
+•	Paste the picture of the earth on the smallest circle and write the word troposphere on it.
+•	Keep the circles on the big circle and fix them together using the drawing pin as shown in the figure.
+•	Write the names of the layers on the circles.
+•	Show your model to the teacher.
+ 
+
+
+h
+h p
+s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 13.6	Layers of the atmosphere
+ 
+
+Differences of temperature and pressure in layers of the atmosphere
+We live in the troposphere. What happen to the temperature and the pressure when you go up the troposphere?
+The Table 13.1 shows the altitude, annual average temperature and average atmospheric pressure in some cities of Sri Lanka.
+Table 13.1   Weather report in some cities
+
+City	Altitude (m)	Average temperature (oC)	Average pressure (mb)
+Colombo	01 m	27.4	1110
+Kandy	500 m	24.6	956
+Nuwara Eliya	1868 m	15.9	813
+(Source - Meteorological department)
+According to the Table 13.1 it is clear that when the altitude is increased the temperature and the pressure are decreased.
+ 
+ 
+The Figure 13.7 shows the changes of temperature in different layers in the atmosphere.
+ 
+Temperature
+Figure 13.7   Changes of temperature in different layers
+
+These are the details that can be taken from the Figure 13.7.
+•	Temperature decreases with increasing height up to the troposphere. This is how it happens. The land and the sea get heated from the sun’s heat. So, the temperature near the land is high. The temperature of the troposphere gradually decreases away from the land.
+•	Temperature increases in the stratosphere when go up. The reason is the presence of the ozone layer which absorbs the ultra violet rays of the sun. Then, stratosphere gets heated and temperature increases.
+ 
+ 
+Air and its components
+Troposphere is the most important atmospheric layer for the living beings on the earth. The Table 13.2 and the Figure 13.8 show the component of the troposphere.
+Table 13.2   Gases in the troposphere
+
+Gas	Volume as percentage
+Nitrogen (N2)	78%
+Oxygen (O2)	21%
+}
+Argon (Ar)	
+1%
+Carbon dioxide (CO2)	
+Water vapour	
+Other gases	
+Other
+
+
+
+
+
+
+
+
+
+Nitrogen and Oxygen are the main components in the troposphere.
+ 
+
+For extra knowledge
+Nitrogen
+Nitrogen is the most abundant gas in the air. Under atmospheric conditions it has low reactivity.
+Oxygen
+The most important gas in the air. It is essential for respiration of organism. Oxygen is necessary for combustion. Therefore, it is introduced as a supporter of combustion. Oxygen gas can be separated from air. Oxygen gas has many uses;
+e.g.:- • To aid patients with respiratory difficulties
+•	For welding and cutting metals using oxy-acetylene flame
+•	For divers and astronauts
+Argon
+Argon is the third most common atmospheric gas. This is an inert (noble) gas. It does not have any chemical reactions with any other elements. Therefore, it is used for many purposes.
+e.g.:- • To fill filament bulbs
+•	To produce electric lamps, which emit orange colour
+Carbon dioxide
+Carbon dioxide is essential for photosynthesis in green plants. This gas is used to extinguish fire and it helps to maintain the temperature on the earth. Carbon dioxide composition is higher in exhaled gas than in inhaled gas.
+
+Functions of the atmosphere
+•	Atmosphere provides oxygen needed for the respiration of all animals and plants.
+•	Plants get carbon dioxide from the atmosphere for photosynthesis.
+•	Nitrogen, which is a very important element for the growth of the plants is provided to soil by the atmosphere.
+ 
+•	Heat, light and ultra violet rays of the sun fall on earth through the atmosphere. The ozone layer protects the earth from expose to these harmful rays.
+•	Atmosphere prevent emission of heat of earth to the space. So atmosphere keep our earth in warmer condition. The moon has no atmosphere. Therefore, the moon is very hot during the day time and very cold during the night time.
+•	Hydrological cycle is very important for the existence of living beings. Water vapour in the atmosphere is very essential for the
+ 
+maintenance of the hydrologi
+•	Atmosphere helps for birds an
+some insects to fly.
+•	It supports for communicatio among people.
+•	Atmosphere protects the eart from meteors. Meteors falle
+ 
+al cycle.
+ 
+on to the earth from the space get heated and burnt in the atmosphere. If meteors fall on t earth it will damage many lives.
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Air pollution
+Air pollution is "adding substance to the atmosphere, changing it's composition and causing harmful effects on organism".
+The substances that cause air pollution can be divided into two groups. They are;
+1.	Gaseous pollutants
+2.	Particulate pollutants
+Some gaseous pollutants are carbon monoxide, sulphur dioxide, nitrogen dioxide etc.
+Some particulate pollutants are carbon particles, lead particles, cement dust, insecticide droplets, unburnt fuel droplets and asbestos particles.
+
+The reason for the things in the handkerchief is the particulate pollutants in the air.
+ 
+Some ways of air pollution are given in Figure 13.10.
+
+     
+ 
+Combustion of fuel in vehicles
+ 
+Combustion of fuel in factories	Exhaust from thermal power
+stations
+ 
+
+     
+Burning of waste materials	Volcanic eruptions	Destroying forests
+Figure 13.10   Ways of air pollution
+Followings are some adverse effects of air pollution.
+•	Climatic changes on the earth
+•	Wide variety of health problems related to respiratory system
+•	Acid rain
+•	Increase of temperature in the atmosphere
+•	Reduction of the clarity and the transparency of the air
+Here are some precautions that can be taken to minimize the air pollution.
+•	Tune the vehicle engines
+•	Minimize the combustion of fossil fuel
+•	Use eco-friendly energy sources
+•	Release the fumes of factories through a filter
+ 
+•	Re-cycle the waste without burning
+•	Protect the forests
+•	Re-forestation
+There are artificial respiratory chambers in some cities to fascilitate
+respiration, where there is an air pollution. Therefore, it is our duty to protect the atmosphere.
+
+ 
+Technical Terms
+ 
+
+a6DsL»D
+SzxNpD AgUPD
+6aώΗ{ø»
+$psgBd aLgøÚpa 8\N$ 6ußgøÚpa 8\N$
+«Ò &pjB
+a6 DN\øLud a6 AgUPD
+g8\Nß ΗøL P@5uNU P$uPÒ

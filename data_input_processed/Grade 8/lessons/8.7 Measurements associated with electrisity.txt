@@ -1,0 +1,274 @@
+
+Grade: 8
+Subject: Science
+Lesson:Measurements associated with electrisity
+Source: Sri Lanka Government Textbook
+
+
+
+
+
+
+
+
+Electricity is one of the main sources of energy used in day-to-day life. Recalling what we have studied about electricity in lower grades let us do Activity 7.1.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The electric current produced in the cells when the switch is closed flows through the conductors of the circuit. The bulb is illuminated because current flows through it.
+
+
+Electric current
+Let us do Activity 7.2 to study the flow of electric current through a conductor.
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step	
+Observations	Observations after changing the terminals of cells
+1. Connect the electric motor	It rotates to one direction	.................................
+...
+
+
+The direction of the current flow, changes when the terminals of the cells are changed. The reason for the change of rotational direction of the motor is the change of the direction of current.
+
+A center-zero galvanometer or a center-zero ammeter/ milliammeter can be used to identify the direction of an electric current.
+
+Figure 7.3   A galvanometer	Figure 7.4   A miliammeter
+ 
+Let us do Activity 7.3 to study further about the direction of current.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+It is clear that, when changing the connecting terminals to the battery, the direction of motion of ammeter-indicator and the rotational direction of the motor are changed.
+The reason for this is the change of the direction of current.
+Measuring the electric current
+Physical quantities are measured in various instances. For this purpose various measuring equipments and various units are used. Electric current is also a physical quantity. Let us investigate how electric current is measured.
+
+ 
+There are two terminals, positive and negative, in ammeter and milliammeter. Usually the positive terminal is red and negative terminal is black.
+•	When an ammeter is used in a circuit the terminals should be connected correctly.
+•	To measure the current, ammeter or milliammeter is connected in series
+to the circuit.
+
+
+Let us do Activity 7.4 to measure the current flowing through a circuit.
+Activity 7.4
+You will need:- Two dry cells, six torch bulbs, bulb holders, connecting wires, switchs, an ammeter, a milliammeter
+ 
+Method:-
+•	Prepare the circuit as in Figure 7.8.
+•	Connect the milliammeter to the circuit.
+•	Measure the current flowing through the bulb while it is illuminating.
+•	Draw the circuit, to which the milliammeter is connected, using symbols.
+•	Connect  the  ammeter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 7.8
+ 
+instead of the milliammeter and take the readings again.
+•	Connection of which instrument makes easier to take the readings? Is it ammeter or milliammeter?
+•	Discuss the reason for your answer in the classroom.
+ 
+The electric current flow through the above circuit is lesser than one amphere (1A). Therefore, it is suitable to use miliammeter to mesure small currents. Ammeter is suitable to measure large currents, while milliammeter is suitable to measure small currents.
+
+Let us consider another factor, essential for flowing of electric current through a
+conductor.
+Potential difference
+
+Figure 7.9  
+You may have seen ponds and waterfalls designed in modern houses, which function with the help of water pump. Pond water has less potential energy. But when water is pumped up to the waterfall more potential energy is stored.
+The process of electric circuit takes place in the same manner. Dry cell provides electric potential energy to electric chargers. At positive (+) terminal potential energy is higher than the negative (-) terminal.
+This difference of electric potential energy between the two terminals of the cell is called voltage or potential difference.
+
+Electic current flows from a higher electric potential to a lower electric potential.
+The voltage between positive terminal and negative terminal of electric cells and batteries is marked on them.
+ 
+ 
+
+Figure 7.10   How voltage is marked on some cells
+
+Measuring the potential difference
+
+
+
+ 
+There are positive and negative terminals in voltmeter as well as in ammeter. Usually, positive terminal is red and negative terminal is black.
+
+
+
+Let us do Activity 7.5 to identify the voltages of some cells and batteries which are commonly used.
+ 
+
+
+
+
+
+
+
+
+
+
+
+Figure 7.11   Voltmeter
+ 
+Activity 7.5
+You will need:- Several dry cells, a button cell, a voltmeter, connecting wires
+Method:-
+•	Observe how the voltages are marked on the cells and batteries you collected.
+•	Connect the cells or batteries to the circuit you made as shown in Figure 7.12
+•	Measure the voltage between the terminals of the cells or batteries using the voltmeter.
+•	Compare the values obtained by measuring and the
+ 
+values mentioned.
+•	Tabulate your observations.
+ 
+
+
+Table 7.2
+ 
+Figure 7.12
+ 
+
+Cell/ Battery	Voltage (V)
+Dry cell	
+Lead acid accumulator	
+Button cell	
+
+The voltage of a normal dry cell is 1.5 V. The voltage between the terminals of a car battery containing six cells is 12 V.
+Let us do Activity 7.6 to measure the potential difference between two points of a circuit, using a voltmeter.
+ 
+ 
+Now you have the ability of measuring the potential difference between two points of a given electrical circuit.
+There are instances, in day-to-day life that accurate measurements of current and voltage have to be taken. Some such instances are given below.
+1.	To make sure, voltages, supplied to houses and factories are of the accurate voltage.
+2.	To detect defects of electrical appliances by measuring the current they consume.
+3.	To take measurements associated with electricity in power houses and electrical generators.
+4.	To identify whether the parts of electrical appliances are functioning properly when repairing.
+
+
+
+
+
+
+
+
+
+
+ 
+Figure 7.15	Repairing electrical appliances
+ 
+Figure 7.16	Measuring electricity in power houses and electrical generators
+ 
+ 
+Resistance of a conductor
+We have already observed that a current flows when a potential difference is applied to the ends of a conductor. Let us find out further, whether there are any other factors affecting the flow of current through a conductor.
+
+Activity 7.7
+You will need:- Two dry cells, an ammeter, a torch bulb, a bulb holder, a switch, three wires of iron, nichrome and copper of the same length (about 50 cm) and same diameter
+Method:-
+•	Prepare a circuit as shown in the figure.
+•	Connect each piece of wire, separately to A and B terminals and switch on the circuit.
+•	Record the observations in Table 7.3
+•	Discuss the reasons for your observations in the classroom.
+Table 7.3
+Type of wire	Nature of illumination of the bulb	Ammeter reading (Ampere)
+1. Copper	Illuminate brightly	.......................................
+2. Iron	.......................................	.......................................
+3. Nichrome	.......................................	.......................................
+ 
+The reason for the difference in illumination of the bulb is because of the current
+flowing through the circuit changes depending on the type of conductor used.
+•	Electric current flowing through a conductor depends on the material that it is
+made of.
+•	The reason is that the obstacle for flowing of electric current is different from
+conductor to conductor.
+Symbol used to denote resistance - (R)
+Unit of measuring resistance - Ohm (Ω)
+
+Electrical parts that possess the property called resistance are known as resistors. Some of those components are given in Figure 7.18.
+ 
+Figure 7.18   Various types of resistors
+
+Now you may understand that the current flowing through a circuit can be reduced
+by connecting resistors to increase resistance of the circuit.
+ 
+Summary
+•	The flow of electrical charges through a conducor is known as an electric
+current.
+•	Unit of measuring current is Ampere. The equipment used for that is ammeter.
+•	Ammeter should be connected in series to the circuit. The terminals also should be connected correctly.
+•	There should be a potential difference between two points of a circuits, for
+the flow of current.
+•	Potential difference between the two terminals of an electric source is known as its voltage.
+•	Unit of measuring potential difference is Volt and the equipment used is voltmeter.
+•	To measure the potential difference across a part of a circuit the voltmeter should be connected in parallel to it.
+•	Obstruction of electric current flow through a conductor is known as its
+resistance.
+•	Unit of measuring resistance is Ohm.
+•	Resistors of various values can be used to change the current flowing through
+a circuit.
+
+ 
+ 
+
+
+Electric current	-	úon,aª €sOsj	-	6ß8ÚNiLD
+Electricity	-	úon,ae	-	6ß\NpD
+Electric potential	-	úon,aª úWje	-	6ß AgzuD
+Voltage	-	fjsªçªàeasje	-	8aNdjpÍp
+Resistance	-	m.a*fOsª€e	-	uøL
+Resistor	-	m.a*fOsª€l	-	uøLß
+Circuit	-	m&m9e	-	&jg
+Conductor	-	ekªksele	-	PLz$
+Voltmeter	-	fjsªçªÜóCOe	-	8aNdjgDNL
+Switch	-	eªúpe	-	B6
+

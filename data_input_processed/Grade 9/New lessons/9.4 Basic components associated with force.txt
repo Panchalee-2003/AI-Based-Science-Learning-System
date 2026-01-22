@@ -1,0 +1,288 @@
+Grade: 9
+Subject: Science
+Lesson: Basic Components Associated with Force
+Source: Sri Lanka Government Textbook
+
+# 9.4 Basic Components Associated with Force
+
+## Introduction
+
+Let us consider situations like lifting an object, pushing a table, opening or closing a door, or hitting a ball.
+
+## 4.1 Force - Definition and Nature
+
+### What is Force?
+
+In such instances what we do is, pulling or pushing the object. Such a pulling or pushing is called a force. Simply, a force means a pull or a push.
+
+### Effects of Force
+
+When we push a book on the table, it moves. A ball moves faster if we kick it. But, you cannot push and move a wall. A single person cannot push and move a bus or a lorry. Thus, it is clear that, sometimes we can move an object by applying a force or sometimes a force cannot result any motion.
+
+**Practical Examples:**
+- When you catch a ball that comes towards you, a force is applied to stop it
+- When you hit a ball with a bat, you apply a force to change the direction and the speed of the ball
+- You can press a ball by keeping it on the ground and tread on it. Here, you change the shape of the ball by applying a force
+
+### Five Main Effects of Force
+
+Accordingly, by applying a force:
+1. **Object at rest can be moved**
+2. **Object in motion can be stopped**
+3. **The speed of motion can be changed**
+4. **The direction of motion can be changed**
+5. **The shape of object can be changed**
+
+## Magnitude of Force
+
+### Understanding Magnitude
+
+A ball can be moved slowly by hitting slightly. If you hit it harder it moves fast. When hitting slowly, a small force is applied. Hitting fast, a large force is applied. Thus, it is clear that a force has a magnitude.
+
+### Measuring Force - Spring Balance
+
+There are several equipment that can be used to measure the magnitude of a force. A spring balance is a simple equipment used for this purpose.
+
+**How Spring Balance Works:**
+- What is inside of a spring balance is a spring
+- That changes its length according to the force applied
+- It is calibrated according to the stretched length of the spring
+
+### Units of Force
+
+**International System (SI) Units:**
+According to the international system (SI) of units, magnitude of force is measured in **Newtons (N)**.
+
+**Laboratory Use:**
+There are spring balances in school laboratories which are calibrated in Newtons.
+
+**Commercial Use:**
+Spring balances which are used for commercial purposes are usually calibrated in grams (g) or kilograms (kg).
+
+## Activity 4.1: Using a Spring Balance to Measure Force
+
+### Materials Required
+- A Newton spring balance
+- A piece of stone
+- A wooden block
+- A helical spring
+- A piece of thread
+- A metal hook
+- A G-Clamp
+
+### Procedure
+
+#### Step 1: Measuring Weight
+- Tie the stone by a piece of thread
+- Hang the stone on the spring balance, and take the reading
+- This reading gives the magnitude of the gravitational force exerted by the Earth on the piece of stone
+- This is known as the **weight** of the stone
+
+#### Step 2: Measuring Force on Wooden Block
+- Fix the metal hook to the wooden block
+- Connect the spring balance to the hook
+- Pull the spring balance, while keeping it horizontally, till the block just starts to move
+- Take the reading of the spring balance
+- It is the magnitude of the force exerted by your hand on the wooden block
+
+#### Step 3: Measuring Force on Helical Spring
+- Fix firmly, the wooden block with metal hook, to the table-top using the G-clamp
+- Connect the helical spring as shown in the diagram
+- Join the other end of the helical spring to the spring balance
+- Pull the spring balance till the length of the helical spring is increased by 10 cm
+- Then, take the reading of the balance
+
+### Results Table
+
+**Table 4.1: Force Measurements**
+
+| Instance | Quantity | Magnitude of force (N) |
+|----------|----------|------------------------|
+| 1 | Weight of the piece of stone | |
+| 2 | Force applied to pull the wooden block | |
+| 3 | Force applied on helical spring | |
+
+**Conclusion:** According to the activity 4.1, it is clear that a force has a magnitude.
+
+## Direction of Force and Point of Application
+
+### Importance of Direction
+
+When a ball is being hit, the direction of the ball decides the direction of its motion. When a drawer is being opened, it should be pulled towards us. When it is to be closed, it should be pushed to the opposite direction. Thus, it is clear that not only the magnitude, but also the direction of application of force is important.
+
+### Point of Application
+
+Apart from this, the result of a force changes according to the point on which it is applied.
+
+**Example:** Consider a bottle placed on a table:
+- If it is pushed with the finger, kept close to the bottom, it will move away along the table top
+- But if it is pushed at the top, it may topple
+
+**Definition:** The point of an object, on which the force is exerted is known as the **point of application of force**.
+
+## Activity 4.2: Studying Direction of Force
+
+### Materials Required
+- A wooden block
+- Few tintex nails
+- Some thread
+
+### Procedure
+- Fix a nail at the midpoint on one side of the wooden block
+- Tie a piece of thread to the nail so that the thread is leaning on the block
+- Place the wooden block on the table and pull it to a side by the thread, keeping the thread horizontally
+- Observe the direction of motion of the wooden block
+- Then, change the direction of the thread as shown in figure 4.8(b) and pull
+- Observe the direction of motion of the wooden block
+
+### Results
+You can observe that:
+- The wooden block moves in the direction of pull as in figure 4.8(a)
+- When the direction of pulling is changed as in figure 4.8(b), the direction of motion of the wooden block changes as shown in figure 4.8(c)
+
+### Conclusions
+1. **The force acts in the direction of pulling, along the thread**
+2. **The object moves along the direction of force exerted**
+
+## Activity 4.3: Studying Point of Application
+
+### Materials Required
+- A wooden block
+- A circular wooden disc
+- Few tintex nails
+- Some thread
+
+### Procedure
+- Fix tintex nails to the points A, B and C of the upper surface of the wooden block
+- Fix a nail to the center of the wooden disc
+- Tie a piece of thread to the nail A of the wooden block and pull the thread, keeping it horizontally
+- Observe the direction of motion of the wooden block
+
+### Results and Observations
+In the above activity, it is observed that the objects move in the direction of force, irrespective of the shape and the change of direction. Moreover, the thread is directed to the direction of force applied through the point of tying it to the object.
+
+**Key Point:** Here, the point that the thread is tied is the point on which the force is acting on the object. That point is known as the **point of application of the force**.
+
+## Vector Quantities
+
+### Definition
+The quantities that have a magnitude as well as a direction are known as **vector quantities**.
+
+### Force as a Vector
+In the above activities, it is confirmed that the force has a magnitude and a direction. Therefore, **force is a vector quantity**.
+
+## Graphical Representation of Force
+
+### Components of Force Representation
+The magnitude, direction and the point of application of a force can be graphically represented by a segment of straight line:
+
+- **The magnitude is represented by the length**
+- **The direction is represented by the arrow head**
+- **The point of application is represented by the dot at the starting point of the segment of straight line**
+
+### Example Representation
+
+**Example 1: Force on Wooden Block X**
+- Consider a force of 10 N acting on the wooden block X
+- The magnitude of the force of 10 N acting on the object X is denoted by the length of the horizontal line
+- The direction is represented by the arrow head
+- The point of application is represented by point P
+
+**Example 2: Force on Wooden Block Y**
+- Consider a force of 5 N acting on the wooden block Y
+- The magnitude of the force of 5 N acting on the object Y is denoted by the length of the vertical line
+- The direction is represented by the arrow head
+- The point of application is represented by point Q
+
+**Scale Consideration:**
+Moreover, the length of the straight line drawn to denote the force of 10 N on X should be twice as long as the one drawn to denote the force of 5 N on Y.
+
+## Practical Applications of Force
+
+### Daily Life Examples
+In our day-to-day life, we apply forces on various objects:
+
+**Writing:** When we write with a pen, we have to apply forces to move the pen on the sheet of paper.
+
+**Walking:** When walking, forces are applied on the floor by our feet.
+
+**Sports:** When playing cricket, forces are applied on the ball by hitting the bat. To move the bat, the player has to apply force on the bat.
+
+### Making Work Easier
+
+We have to make an effort to do these types of work. Most of the time, we apply forces in the easiest way to reduce effort.
+
+### Example 1: Drawing a Cart
+
+**Difficult Method:** Consider a person drawing a loaded cart. He applies a horizontal force, because the cart should be moved horizontally. But, the person has to bend and pull with difficulty to maintain the horizontal force.
+
+**Easier Method:** This difficulty can easily be overcome by drawing the cart in a direction shown in figure 4.12(b). Although the force is not applied horizontally, the cart moves to the direction we want. What we do here is change the direction of force to make the work easy.
+
+### Example 2: Pushing a Cart
+
+**Difficult Method:** A person pushing a loaded cart is shown in figure 4.13(a). The person has to bend and push it with difficulty.
+
+**Easier Method:** To ease the work, a wooden or metal handle can be fitted to the cart and the point where the force is applied (point of application) can be changed (figure 4.13(b)).
+
+### Practical Wisdom
+
+In our day-to-day life, we select the way of applying forces in such a way, that the work is handled easier. What is applied here is not merely the scientific knowledge, but our practical experiences also contribute a lot. But, if there is some knowledge about forces, our tasks can be fulfilled easier.
+
+## Summary
+
+### Key Concepts
+
+1. **Definition:** Force is simply a pull or a push
+2. **Effects:** Force can move objects, stop motion, change speed/direction, or change shape
+3. **Magnitude:** Force has a measurable magnitude measured in Newtons (N)
+4. **Measurement:** Spring balance is used to measure force magnitude
+5. **Direction:** Force has direction - objects move in the direction of applied force
+6. **Point of Application:** Results depend on where force is applied on an object
+7. **Vector Nature:** Force is a vector quantity (has magnitude and direction)
+8. **Graphical Representation:** Force can be represented by straight lines with arrowheads
+9. **Practical Applications:** Understanding force helps make daily tasks easier
+
+## Exercise
+
+### Question 1
+The weight of an object is a force. What is the unit of measuring weight?
+
+(1) kg
+(2) kg s
+(3) N
+(4) N s
+
+### Question 2
+Force is considered as a vector quantity, because it has
+
+(1) a magnitude
+(2) a point of application
+(3) direction
+(4) magnitude and a direction
+
+### Question 3
+A force can be graphically represented by a straight line. Consider the following statements in this regard:
+
+a. The magnitude of force is denoted by the length of the straight line
+b. The direction of force is denoted by the arrow head on the line
+c. The point of application of the force is indicated by the mid point of the straight line
+
+The true statements are:
+
+(1) a and b only
+(2) a and c only
+(3) b and c only
+(4) a, b, and c
+
+## Technical Terms
+
+| English | Sinhala | Tamil |
+|---------|---------|-------|
+| Force | බලය | 6ø\ |
+| Vector | දෛණ්‍ඩය | PN6U PoND |
+| Point of application of force | බලය යෙදෙන ලක්ෂය | 6ø\ßß flp8NNPώ yÒ6 |
+| Magnitude of force | බලයේ ප්‍රමාණය | 6ø\ßß НцDß |
+| Direction of force | බලයේ දිශාව | 6ø\ßß $ø\ |
+| Graphical representation | ග්‍රාහක නිරූපණය | anώHL aøPSÔώy |
+| Spring balance | ස්ප්‍රිං බැලන්ස් | 6jppN& |
+| Newton | නිව්ටන් | {yjpß |

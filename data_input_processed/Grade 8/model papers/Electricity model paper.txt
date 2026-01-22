@@ -1,0 +1,45 @@
+Lesson Name: Lesson 8.10 Electricity
+
+--------------------------------------------------------------------------------
+Section A: Multiple Choice Questions (MCQs)
+1. What is the path along which an electric current flows called? A) Voltage B) Electric source C) Electric circuit D) Conductor Answer: C
+2. When two or more cells are connected one after the other (positive to negative), the system is known as a: A) Parallel cell system B) Battery C) Rheostat D) Switch Answer: B
+3. In a series bulb system, what happens to the brightness of the bulbs as the number of bulbs increases? A) Brightness increases B) Brightness remains the same C) Brightness decreases D) The bulbs stop illuminating entirely Answer: C
+4. Which component is used to change the electric current to a specific, required value? A) Tap key B) Fixed resistor C) Rheostat D) Soldering tool Answer: C
+5. What is the effect known as when an electric current flows through a wire and transforms electrical energy into heat? A) Light effect B) Magnetic effect C) Chemical effect D) Heating effect Answer: D
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define "Electric Current." Answer: An electric current is a flow of electrical charges through a conductor.
+2. What is a "Parallel Cell System"? Answer: It is a connection where the positive terminals of all cells are connected to one point and the negative terminals are connected to another point.
+3. Name two simple types of keys or switches used in laboratory circuits. Answer: The tap key and the plug key.
+4. What does the term "Overloading" mean in a household context? Answer: Overloading occurs when several high-power electrical appliances are connected to the same socket, drawing a large current that can cause wires to heat up and catch fire.
+5. What are the three factors that determine the strength of an electromagnet? Answer: 1) The type of core in the coil; 2) The amount of electric current flowing through the coil; and 3) The number of turns in the coil.
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Compare the advantages of parallel cell systems over series cell systems. Answer: In a series system, adding more cells increases the voltage and thus the brightness of the bulb. However, in a parallel system, the brightness remains the same as with one cell because the current supplied is equal to one cell. The primary advantage of the parallel system is that each cell supplies less current, allowing the bulb to stay lit for a longer duration.
+2. Describe the four main effects of electric current and provide an appliance example for each. Answer:
+• Heating Effect: Electrical energy transforms into heat (e.g., electric iron or immersion heater).
+• Light Effect: Electrical energy is emitted as light (e.g., Light Emitting Diodes or LEDs).
+• Magnetic Effect: A current-carrying conductor generates a magnetic field (e.g., electric bells or fans).
+• Chemical Effect: Current causes a chemical reaction in a liquid (e.g., electroplating jewelry).
+3. Explain the importance of selecting efficient electrical appliances. Answer: Efficiency is often indicated on the appliance. For example, using a 15W CFL or an 11W LED provides the same light intensity as a 60W filament bulb. Appropriately selecting appliances based on power (Watts) reduces the number of electrical units used, thereby reducing household electricity bills.
+4. Discuss the process and purpose of electroplating. Answer: Electroplating is the use of the chemical effect of current to plate one metal onto another. For example, copper can be deposited on an iron spoon by connecting the spoon to the negative terminal and a copper plate to the positive terminal in a copper sulphate solution. It is used to prevent rusting (e.g., on iron forks) or to give items an attractive appearance (e.g., gold plating jewelry).
+5. Describe the internal components and circuit mechanism of a standard electric torch. Answer: A torch contains dry cells connected in series, a bulb, a metal spring, and conducting connectors. The circuit is typically open because of the switch. When the switch is pushed forward, it closes the gap between the connectors, allowing current to flow and the bulb to light.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. A student has a 2.5V bulb and several 1.5V cells. If the student needs the bulb to light very brightly for a short time, how should the cells be connected? Why? Answer: The cells should be connected in series. This increases the total voltage supplied to the circuit, which in turn increases the current and the brightness of the bulb.
+2. Case Study: A homeowner uses an extension cord to plug in a refrigerator, an electric oven, and a washing machine all at once. The wires become hot. Identify the phenomenon and the risk. Answer: The phenomenon is overloading. Drawing such a large current from one socket causes the connecting wires to heat up, which presents a significant fire hazard.
+3. Problem: A laboratory needs a magnet that can be turned on and off to move iron scraps. Should they use a permanent steel magnet or an electromagnet? Justify. Answer: They should use an electromagnet. Unlike permanent magnets, electromagnets only exhibit magnetic power when electricity is supplied, making them "temporary magnets" that can be easily controlled for industrial tasks.
+4. Case Study: A manufacturer wants to produce a computer that does not overheat. Based on the sources, what components should they include? Answer: They should include cooling fans and heat sinks (often used for heavy-duty semiconductors like transistors) to dissipate the heat generated as a disadvantageous side-effect of the current.
+5. Problem: If a circuit with an LDR is placed in a dark room, what happens to the current? How does this change if a torch is shined on the LDR? Answer: In the dark, the LDR has high resistance, so less current flows. When light falls on it, the resistance decreases, causing the current flowing through the circuit to increase.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied
+1. Describe an experiment to demonstrate that different materials have different heating effects. Answer: Connect a copper wire and a nichrome wire of the same length and thickness in a circuit. After allowing current to flow for one minute, touch both (with caution); the nichrome wire will be much hotter because it has higher resistance.
+2. Outline the procedure for soldering a joint in a circuit. Answer: Use a soldering tool (electric bouth) to heat the tip. Apply melted soldering lead to the joints. Once cooled, the joints are firmly connected and will not disconnect.
+3. How can you use a compass to prove a wire is carrying an electric current? Answer: Place a compass under a stretched copper wire aligned north-south. When the switch is closed, the compass needle will deflect, confirming that a magnetic field is generated by the current-carrying conductor.
+4. Describe how to construct a simple water rocket. Answer: Use a plastic bottle partially filled with water. Plug the bottle and pump air into it. When the pressure is high enough, the bottle will unplug and rise into the air, demonstrating an upward force similar to a fuel-powered rocket.
+5. Practical Task: You are given a bulb, a battery, and three wires (Copper, Iron, Nichrome). How do you determine which wire allows the most current? Answer: Connect the bulb and an ammeter in series with each wire one at a time. The wire that results in the brightest bulb illumination and the highest ammeter reading (typically Copper) is the one that allows the most current due to its low resistance.

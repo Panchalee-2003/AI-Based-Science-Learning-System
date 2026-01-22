@@ -1,0 +1,29 @@
+8.12 Life cycle of living organism - Short Notes
+
+Life cycle of living organisms refers to the sequence of developmental stages that an organism passes through from birth to reproduction and death. Understanding life cycles helps us comprehend how organisms grow, reproduce, and adapt to their environments, which is crucial for ecology, agriculture, and conservation biology.
+
+**Key Components:**
+- **Life Cycle Stages**: Birth → Growth → Reproduction → Death
+- **Metamorphosis**: Dramatic changes in form during development
+  - Complete metamorphosis: Egg → Larva → Pupa → Adult
+  - Incomplete metamorphosis: Egg → Nymph → Adult
+- **Life Cycle Types**:
+  - With morphological changes (insects, amphibians)
+  - Without morphological changes (mammals, humans)
+
+**How It Works in Nature:**
+Life cycles operate through:
+- Genetic programming controlling development
+- Environmental triggers for stage transitions
+- Resource allocation for growth and reproduction
+- Adaptation to different ecological niches
+- Species-specific timing and duration of stages
+
+**Important Examples:**
+- **Butterfly**: Egg → Caterpillar → Pupa → Adult butterfly
+- **Frog**: Egg → Tadpole → Adult frog
+- **Human**: Infant → Child → Adolescent → Adult
+- **Mosquito**: Egg → Larva → Pupa → Adult mosquito
+
+**Significance:**
+Understanding life cycles is essential for pest control, conservation efforts, and ecosystem management. It helps in predicting population changes, protecting endangered species, controlling disease vectors, and developing sustainable agricultural practices. This knowledge is crucial for biodiversity conservation and maintaining ecological balance in our changing world.

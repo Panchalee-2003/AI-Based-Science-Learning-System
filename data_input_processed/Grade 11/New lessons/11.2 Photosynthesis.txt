@@ -1,0 +1,222 @@
+Grade: 11
+Subject: Science
+Lesson: Photosynthesis
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Food is essential for the survival of all organisms. Food is obtained by many ways. Using the knowledge about modes of nutrition of living beings, we can classify organisms based on how they obtain their nutrition.
+
+**Heterotrophic Nutrition:** 
+As you know, the food of cow and stork can be easily understood. They depend on other organisms for their food. This is known as heterotrophic mode of nutrition.
+
+**Autotrophic Nutrition:**
+How do green plants obtain their nutrition? These plants produce their food within them. Therefore, it is called autotrophic mode of nutrition. Living organisms depend on that food directly or indirectly for their existence.
+
+Utilizing the energy from sunlight, the cells containing chlorophyll in green plants synthesize food using carbon dioxide and water as raw materials. This process is called photosynthesis.
+
+**Figure 2.2 - Factors necessary for photosynthesis and its products**
+- CO2: Enters through stomata
+- H2O: Absorbed by root hairs
+- Products: Glucose and O2
+
+## 2.1 Factors that Affect Photosynthesis
+
+Let us study how green plants obtain water and carbon dioxide for photosynthesis.
+
+### Water Absorption and Transportation
+- Terrestrial plants obtain water from soil for photosynthesis
+- Water in the soil is absorbed through root hairs by osmosis
+- The absorbed water travels into root xylem through cortex and endodermis
+- From there, water is transported into mesophyll cells of leaves via the xylem of stem and the veins of leaves
+- The network of veins in the leaves distributes water throughout the leaf
+
+### Carbon Dioxide Absorption
+- CO2 is obtained from the atmosphere for photosynthesis
+- CO2 diffuses into leaf through stomata
+- Then it reaches the mesophyll cells via intercellular spaces
+
+### Photosynthetic Factors
+The special green pigment called chlorophyll found in the chloroplasts in plant cells absorbs energy from sunlight.
+
+**Figure 2.3 - Electron microscopic view of a chloroplast**
+
+**Accordingly, the factors that affect photosynthesis are:**
+- Chlorophyll
+- Sunlight
+- Water
+- Carbon dioxide
+
+## 2.2 Products of Photosynthesis
+
+### Glucose Storage and Transportation
+- The glucose (C₆H₁₂O₆) produced during photosynthesis will be temporarily stored as starch in leaves
+- Later, part of that starch is converted into sucrose (C₁₂H₂₂O₁₁) and transported into other tissues via phloem
+- The sucrose that is transported to storing organs are again stored as starch
+
+**Examples of storage organs:** Fruits, Vegetables, Yams, Leaves, Roots
+
+### Oxygen Production
+- The byproduct of photosynthesis is O₂ and it is diffused into the atmosphere through stomata
+
+### Chemical Equations
+
+**Word Equation for Photosynthesis:**
+```
+Carbon dioxide + Water + Sunlight → Glucose + Oxygen
+```
+
+**Balanced Chemical Equation for Photosynthesis:**
+```
+6CO₂ + 6H₂O + Light Energy → C₆H₁₂O₆ + 6O₂
+```
+
+### Testing for Photosynthesis (Starch Test)
+As glucose produced during photosynthesis is stored temporarily as starch in leaves, it could be tested whether photosynthesis has taken place or not by doing a test for starch.
+
+**Starch Test Procedure:**
+1. Boil the leaf in alcohol solution to dissolve chlorophyll
+2. The solution becomes green in color and leaf turns to pale color
+3. Add iodine solution to the leaf
+4. **Observation:** If the leaf turns blue or dark purple, starch is present
+
+**Note:** Alcohol is boiled in a water bath as it is highly inflammable.
+
+## 2.3 Testing of Factors Required for Photosynthesis
+
+### Preparation for Experiments
+The plant should be kept in dark for 48 hours before experiments to show that sunlight and carbon dioxide are needed for photosynthesis. When the plant is in the dark, the stored starch completely removes from the leaves.
+
+### Experiment 1: Sunlight is Required for Photosynthesis
+
+**Activity 2.3 - Experiment to show that sunlight is required for photosynthesis**
+
+**Materials required:**
+- Potted plant kept in dark for 48 hours
+- Materials needed for starch test
+- Black and colorless polythene strips
+
+**Method:**
+1. Select two leaves almost similar to each other (A and B leaves) of the plant kept in dark for 48 hours
+2. Cover a part of leaf A with black polythene and part of leaf B with colorless polythene
+3. Keep it under sunlight for 3-5 hours
+4. Prepare the leaves for starch test as in activity 2.2
+
+**Results:**
+- **Leaf A (covered with black polythene):** No color change
+- **Leaf B (covered with colorless polythene):** Turns to purple or blue
+
+**Conclusion:** The covered area of leaf A has not received sunlight, so photosynthesis has not taken place. The covered area of leaf B with colorless polythene has received sunlight, so photosynthesis has taken place and starch has been produced.
+
+**Therefore, sunlight is necessary for photosynthesis.**
+
+### Experiment 2: CO₂ is Required for Photosynthesis
+
+**Activity 2.4 - Experiment to show CO₂ is required for photosynthesis**
+
+**Materials required:**
+- Potted plant
+- Materials required for starch test
+- Two polythene bags of same size
+- KOH solution and water
+
+**Method:**
+1. Select two similar leaves of the above plant: C and D
+2. Add potassium hydroxide (KOH) to one bag and water to another
+3. Insert leaf D into the polythene bag with KOH and leaf C into the bag with water and make them airtight
+4. Place the plant in sunlight for 3-5 hours
+5. Then detach leaves C and D and carry out starch test separately
+
+**Results:**
+- **Leaf D (with KOH):** No color change (KOH absorbs CO₂)
+- **Leaf C (with water):** Color change observed
+
+**Conclusion:** KOH present in bag D absorbs CO₂, so leaf D does not photosynthesize. Leaf C receives CO₂, so it photosynthesizes. Therefore, CO₂ is necessary for photosynthesis.
+
+### Experiment 3: Chlorophyll is Required for Photosynthesis
+
+**Activity 2.5 - Experiment to show chlorophyll is required for photosynthesis**
+
+**Observation:**
+- **White colored areas:** No color change (lack chlorophyll)
+- **Green colored areas:** Color change to dark purple or blue
+
+**Conclusion:** The white color regions lack chlorophyll, so photosynthesis has not taken place. Therefore, starch has not been produced. This shows that chlorophyll is essential for photosynthesis.
+
+### Experiment 4: Water is Required for Photosynthesis
+
+**Note:** An experiment cannot be designed in the laboratory to test the need of water for photosynthesis because without water, the plant in the control experiment will die.
+
+Scientists have shown the need of water for photosynthesis using water with ¹⁸O isotope.
+
+### Experiment 5: Oxygen is Produced as a Byproduct
+
+**Activity 2.6 - Experiment to show that O₂ is produced as a byproduct of photosynthesis**
+
+**Procedure:**
+- Gas bubbles are released from the aquatic plant and the gas gets collected at the top of the boiling tube
+- After the accumulation of gas about 3/4 th of its volume, the tube will be taken out and a glowing splinter is inserted to test whether it is oxygen
+
+**Result:** The splinter will burn with a bright flame, confirming that the gas given out in photosynthesis is oxygen.
+
+## 2.4 Importance of Photosynthesis
+
+### Energy Conversion
+- Solar energy is converted to chemical energy during photosynthesis
+- Plants produce food and all organisms live on earth depend directly or indirectly on that food
+- Photosynthesis cannot be done artificially
+- Therefore, this process carried out by green plants is essential for the maintenance of life on earth
+
+### Oxygen Production
+- The oxygen gas which is required for the survival of aerobic organisms and combustion of materials is released mainly by photosynthesis
+
+### Environmental Balance
+- Carbon dioxide that is accumulated due to respiration and combustion is removed from the environment by photosynthesis
+- Thereby it helps to maintain O₂ and CO₂ balance in the atmosphere
+- Photosynthesis helps to maintain the carbon cycle
+
+## Summary
+
+- Photosynthesis is the process by which green plants produce food using sunlight, carbon dioxide, and water
+- The main factors required for photosynthesis are chlorophyll, sunlight, water, and carbon dioxide
+- The main product is glucose (stored as starch) and the byproduct is oxygen
+- Photosynthesis is essential for life on Earth as it provides food and oxygen while removing carbon dioxide
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Photosynthesis | Process of food synthesis using sunlight, CO₂, and H₂O |
+| Chloroplasts | Organelles containing chlorophyll where photosynthesis occurs |
+| Chlorophyll | Green pigment that absorbs light energy for photosynthesis |
+| Heterotrophic | Nutrition obtained from other organisms |
+| Autotrophic | Nutrition produced by the organism itself |
+| Translocation | Transportation of food through phloem |
+| Stomata | Small openings in leaves for gas exchange |
+
+## Exercises
+
+1. **Multiple Choice:** Underline the correct answer
+   - What is the main product of photosynthesis?
+     1. Glucose 2. Starch 3. Sucrose 4. Oxygen
+   
+   - What is the tissue involved in transporting products in photosynthesis to storing organs?
+     1. Xylem 2. Phloem 3. Parenchyma 4. Collenchyma
+   
+   - What is the food type that translocates to storing organs?
+     1. Sucrose 2. Glucose 3. Starch 4. Cellulose
+   
+   - What is the gas emitted as a byproduct during photosynthesis?
+     1. Carbon dioxide 2. Nitrogen 3. Oxygen 4. Carbon monoxide
+   
+   - Into which energy is solar energy converted during photosynthesis?
+     1. Heat energy 2. Light energy 3. Chemical energy 4. Potential energy
+
+2. **True/False:** Put "✓" or "✗" for the given statements
+   - Colour change with the starch test can be seen in a leaf after keeping it in dark for 48 hours. ( )
+   - Leaf should be boiled in water to dissolve chlorophyll for the starch test. ( )
+   - Photosynthesis takes place in leaves only. ( )
+   - When leaves are boiled in water the permeability of them increases. ( )
+   - Photosynthesis takes place only in green plants. ( )
+
+3. **Design an Experiment:** "When grass is covered for three days, it becomes yellow in colour. Design an experiment to prove this phenomenon. State observations and conclusions."

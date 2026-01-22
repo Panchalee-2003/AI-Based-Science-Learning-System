@@ -1,0 +1,448 @@
+Grade: 7
+Subject: Science
+Lesson: Heat and Temperature
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Heat and temperature are fundamental concepts that govern our daily experiences with the physical world. From the warmth of sunlight to the coolness of ice, these phenomena shape our environment and our comfort.
+
+**Key Observation:** Environment becomes warm during daytime due to solar heat and gets cool at night. Warmness and coldness are two sensations that we feel constantly.
+
+**Learning Objectives:**
+- Understand the difference between heat and temperature
+- Learn how to measure temperature accurately using thermometers
+- Explore different temperature scales and their applications
+- Study melting and boiling points of various substances
+- Understand the three methods of heat transfer
+- Apply knowledge of heat transfer to real-world phenomena
+
+## Activity 14.1: Thermal Sensation Investigation
+
+**Objective:** Investigate our perception of thermal sensations
+
+**Observation:** You may feel that there is a difference in warmth of water in two beakers. What is the difference between cold water and lukewarm water?
+
+**Explanation:** Water was heated on a hearth or burner. Then, water was warmed by receiving thermal/heat energy.
+
+==================================================
+MEASURING TEMPERATURE
+==================================================
+
+## Understanding Temperature
+
+**Definition:** The measurement of warmness or coldness of a substance is known as its **temperature**.
+
+**Key Principle:** Temperature of a substance decreases (cools) because of losing heat from that substance.
+
+**Important Note:** Measuring temperature by touching is not correct. Let us do Activity 14.2 to find out how to measure temperature correctly.
+
+## Activity 14.2: Thermometric Demonstration
+
+**Objective:** Demonstrate the principle of thermometer operation
+
+**Materials Needed:**
+- Two small glass bottles with rubber stoppers
+- Two empty tubes of ball-point pens
+- Two beakers
+- Water
+- Red ink
+
+**Method:**
+1. Fill the small glass bottles with colored water and fix the empty tubes of ball-point pens
+2. Keep one of those bottles in a beaker filled with warm water and the other in a beaker filled with cold water
+3. Observe what happens (Take care when using hot water)
+
+[Note: Figure 14.2 shows the experimental setup with warm water and cold water]
+
+**Key Observations:**
+- The liquid column in the tube of the bottle kept in warm water rises up
+- The liquid column in the tube of the bottle kept in cold water falls down
+
+**Scientific Explanation:** Heat transfers from warm water in the beaker to the water in the bottle. Then, the volume of water in the bottle increases to rise up along the tube.
+
+**Contracting Behavior:** Water in the bottle kept in the beaker of cold water cools to decrease the volume (contracts). Then the liquid column in the tube of that bottle falls down.
+
+**Key Definition:** Increase of the volume of a liquid by gaining heat is called the **expansion of the liquid**.
+
+**Principle:** It is the property of expansion of a liquid that is used in making thermometers.
+
+## Thermometer Construction and Calibration
+
+**Simple Thermometer Making:** A simple thermometer can be made and calibrated as indicated in Figure 14.3.
+
+**Construction Steps:**
+1. A small glass bottle is filled with colored water
+2. The empty tube of a ball-point pen is fixed into it
+3. A paper strip on which a scale is marked is glued to the tube
+
+**Calibration Process:**
+1. The bottle thus made is dipped in a beaker of water
+2. The beaker is heated slowly
+3. A mercury thermometer is dipped in the beaker of water
+4. When water is being heated, temperature rises and the colored water column in the pen tube goes up
+5. The position of upper end of the colored water column is marked on the paper strip for some temperature readings
+6. The relevant temperature is indicated at the mark
+7. After marking several temperatures on the paper strip, a simple scale can be made
+8. The water-bottle-thermometer thus made can be used to measure unknown temperatures in a short range
+
+[Note: Figure 14.3 shows thermometer construction with paper strip, tube of pen, colored water, and small glass bottle]
+
+**Accuracy Note:** Here you can get an approximate value.
+
+## Modern Thermometer Materials
+
+**Mercury Thermometers:** Mercury is used as the liquid in most thermometers used today.
+
+**Alcohol Thermometers:** In addition, alcohol is a liquid used in thermometers. Alcohol used in thermometers is colored for clear observation of the thin alcohol column.
+
+[Note: Figure 14.4 shows a mercury thermometer and an alcohol thermometer]
+
+==================================================
+TEMPERATURE SCALES
+==================================================
+
+## Types of Temperature Scales
+
+**Several Scales:** There are several scales used in present thermometers:
+
+1. **Celsius scale**
+2. **Fahrenheit scale**
+3. **Kelvin scale**
+
+### Table 14.1: Temperature Scale Units
+
+| Temperature Scale | Unit |
+|-------------------|------|
+| Celsius | °C |
+| Fahrenheit | °F |
+| Kelvin | K |
+
+**International Standard:** The international standard unit of temperature is **Kelvin (K)**.
+
+## Temperature Scale Conversions
+
+### Table 14.2: Temperature Equivalences
+
+| Temperature | Celsius Scale (°C) | Fahrenheit Scale (°F) | Kelvin Scale (K) |
+|-------------|--------------------|-----------------------|-------------------|
+| Boiling point of water | 100 | 212 | 373 |
+| Freezing point of water | 0 | 32 | 273 |
+| Mean temperature of human body | 36.9 | 98.4 | 309.9 |
+
+**Practical Applications:**
+- **0°C = 32°F = 273K** (Freezing point of water)
+- **100°C = 212°F = 373K** (Boiling point of water)
+- **37°C ≈ 98.6°F ≈ 310K** (Normal human body temperature)
+
+==================================================
+PHASE CHANGES AND TEMPERATURE
+==================================================
+
+## Melting Point
+
+**Definition:** There is a constant temperature at which a solid substance changes to its liquid state.
+
+## Activity 14.3: Ice Melting Investigation
+
+**Objective:** Find the constant temperature at which ice changes to water
+
+**Observation:** It can be observed that the temperature at which ice is melting is **0°C**.
+
+**Key Finding:** Therefore, the constant temperature at which ice melts is called the **melting point of ice**.
+
+**Definition:** The constant temperature at which a solid substance changes to its liquid state is known as the **melting point** of that substance.
+
+**Phase Change Process:**
+Ice (solid) → Melting point → Water (liquid)
+
+**Freezing Point:** When water is cooled, ice (solid) forms. The temperature at which water solidifies is also 0°C and is known as the **freezing point of water**.
+
+### Table 14.3: Melting Points of Some Substances
+
+| Substance | Melting Point (°C) at 1 atm |
+|-----------|------------------------------|
+| Ice | 0 |
+| Paraffin wax | 60 |
+| Lead | 317 |
+| Iron | 1539 |
+
+## Boiling Point
+
+**Definition:** The boiling point can be simply explained as the constant temperature at which a liquid substance changes to its gaseous state.
+
+## Activity 14.4: Water Boiling Investigation
+
+**Objective:** Find the boiling point of water
+
+**Observation:** It can be observed that the temperature at which water boils (with bubbles evolving steam) is **100°C**.
+
+**Conclusion:** It can be concluded that there is an exact temperature for boiling water.
+
+**Phase Change Process:**
+Water (liquid) → Boiling point → Steam (gas)
+
+**Definition:** The constant temperature at which a liquid substance changes to its gaseous state is known as the **boiling point** of that substance.
+
+### Table 14.4: Boiling Points of Some Substances
+
+| Substance | Boiling Point (°C) at 1 atm |
+|-----------|------------------------------|
+| Alcohol | 77 |
+| Paraffin wax | 370 |
+| Water | 100 |
+| Lead | 1744 |
+| Iron | 2900 |
+
+**Standard Conditions:** All measurements are at 1 atmosphere pressure (atm).
+
+==================================================
+PROPER THERMOMETER USAGE
+==================================================
+
+## Correct Thermometer Handling
+
+### Important Guidelines:
+
+1. **Vertical Positioning:** Thermometer should be held vertically so that the bulb of the thermometer is well in contact with the substance/liquid of which the temperature should be measured.
+
+2. **Eye Level Reading:** When taking the readings, the thermometer should be adjusted to eye level.
+
+3. **Proper Viewing:** Eye should be kept correctly in line with the mercury column as shown in Figure 14.7. (Observing below or above is incorrect.)
+
+[Note: Figure 14.7 shows proper eye positioning for thermometer reading]
+
+**Practice Activities:** Engage in Activity 14.5 and Activity 14.6 to take readings correctly.
+
+## Specialized Thermometers
+
+### Soil Thermometer
+
+**Application:** Soil temperature can be measured by the soil thermometer in the natural environment.
+
+[Note: Figure 14.11 shows measuring soil temperature]
+
+### Clinical Thermometer
+
+**Special Features of Clinical Thermometer:**
+- There is a fine bend in the capillary tube containing mercury
+- The temperature range is short (35°C - 43°C)
+
+**Uses:** Clinical thermometer is used to measure body temperature.
+
+**Proper Usage Method:**
+1. **First** wash the bulb of the thermometer with an antiseptic solution
+2. **Keep** the bulb of the thermometer under the tongue of the patient for about two minutes
+3. **Remove** the thermometer from the mouth and take the reading accurately while holding it vertically
+
+[Note: Figure 14.13 shows proper clinical thermometer placement]
+
+**Alternative Method:** Body temperature of small babies can be measured by keeping the bulb of the thermometer under their armpits for a few minutes.
+
+**Special Design Feature:** There is a fine bend in the capillary tube of the clinical thermometer. It prevents the mercury column from rising up or falling down before taking the measurements. Therefore, the reading of the temperature can be kept unchanged even after the thermometer is removed from the mouth of the patient.
+
+[Note: Figure 14.14 shows the bend in the mercury column of clinical thermometer]
+
+**Resetting:** Thermometer should be shaken well to send the mercury column down the bend before it is used for the next time.
+
+==================================================
+HEAT TRANSFER
+==================================================
+
+## Understanding Heat Transfer
+
+**Key Observations:**
+- Heat travels from the sun to the earth very quickly
+- We feel warm when we are a few meters away from a fire
+- Our hand will be burnt if a heated object is touched
+
+**Definition:** In the above instances, heat has traveled from one place to another place. Traveling of heat from one place to another place is called **heat transfer**.
+
+**Key Fact:** There are three methods of heat transfer.
+
+## Heat Transfer Methods
+
+### Heat Transfer
+- **Conduction**
+- **Convection**
+- **Radiation**
+
+## Method 1: Conduction
+
+**Everyday Examples:**
+- A metal spoon in a cup of tea gets heated soon
+- The far end of a metal spoon gets heated when it is put into a pan on a cooker
+
+[Note: Figure 14.17 shows heated pan on cooker and Figure 14.18 shows hot cup of tea]
+
+## Activity 14.8: Conduction Investigation
+
+**Objective:** Find out how heat transfers through a solid substance
+
+**Materials Needed:**
+- A metal (iron) rod of about 20 cm long
+- Few pins
+- A candle
+
+**Method:**
+1. Attach pins to the rod using wax
+2. Heat one end of the rod with a candle
+3. Observe the pins dropping down
+
+**Observation:** You can observe that pins are dropping down gradually, starting from the heating end of the rod, because of the melting of wax.
+
+**Conclusion:** Thus, it can be concluded that heat has transferred through particles of the rod, starting from the heating end. Here, the heat transfers from one particle to the other.
+
+**Definition:** This method of transferring heat from particle to particle without the motion of particles through a solid is known as **conduction of heat**.
+
+## Heat Conductors and Insulators
+
+### Heat Conductors
+
+**Definition:** Most of the metals conduct heat well. They are known as **heat conductors**.
+
+**Examples:** Iron, Copper, Aluminium, Gold, Silver
+
+### Heat Insulators
+
+**Definition:** Substances that do not conduct heat well are known as **heat insulators**.
+
+**Examples:** Glass, wood, plastic, cloth, air, water
+
+**Importance:** Heat conductors as well as heat insulators are important in day-to-day activities.
+
+[Note: Figure 14.20 shows instances where heat conductors and heat insulators are used]
+
+## Method 2: Convection
+
+**Natural Phenomenon:** You may have seen that small twigs of trees above a large fire are waving. What can be the reason for this?
+
+**Explanation:** Heated air near the fire rises up and cool air from below flows towards the fire. Heated air currents rising up like this are called **convectional currents**. When these currents strike the twigs of trees, they start to wave.
+
+[Note: Figure 14.21 shows a fire under a tree and Figure 14.22 shows convectional currents of air near a fire]
+
+## Activity 14.9: Air Convection Study
+
+**Objective:** Study further about the way that heat travels through air
+
+**Materials Needed:**
+- A tall beaker
+- A piece of cardboard
+- A candle
+- Some joss sticks
+
+**Method:**
+1. Cut the piece of cardboard to the shape as shown in the figure
+2. Place the piece of cardboard at the middle of the beaker to divide the inside into two chambers
+3. Place the lighted candle in side B of the beaker as shown in the figure
+4. Light some joss sticks and hold them at the mouth of the beaker on side A
+5. Observe what happens
+6. Now blow out the candle and hold the joss sticks in side A
+7. Observe what happens again
+
+[Note: Figure 14.23 shows the experimental setup with chambers A and B]
+
+**Observations:** It can be observed that the smoke of joss sticks enters the beaker from side A and comes out from side B.
+
+**Explanation:** When heated air rises up from chamber B (where the lighted candle is placed), cool air flows down into chamber A. It is clear that the smoke of joss sticks also flows with air currents.
+
+**Conclusion:** Thus, it is clear that heat travels through air as convectional currents.
+
+## Activity 14.10: Liquid Convection Study
+
+**Objective:** Find out how heat travels through liquids
+
+**Observation:** It can be observed that purple color rises up as currents from condis crystals in water and sinks down near the wall of the flask.
+
+**Explanation:** Water at the bottom of the flask is heated and rises up because of the reduction of its density. Meanwhile, cold water at the top sinks down because of its higher density.
+
+**Definition:** Rising heated water currents and sinking cold water currents are known as **convectional currents**. Water in the flask heats because of these convectional currents.
+
+**Definition:** The method of transferring heat through liquids and gases by convectional currents is known as **convection**.
+
+## Applications of Convectional Currents
+
+### Sea Breeze
+
+**Definition:** Wind that blows from the sea towards the land is known as **sea breeze**. Sea breeze occurs during daytime.
+
+**Formation Process:**
+1. During daytime, land area heats faster than the sea water because of solar heat
+2. This causes the layer of air in contact with the land to heat and rise up as convectional currents
+3. To fill the low pressure area created on the land, air currents flow from the sea towards the land
+4. This is known as sea breeze
+
+[Note: Figure 14.25 shows how sea breeze occurs]
+
+### Land Breeze
+
+**Definition:** Wind that blows from land towards the sea is known as **land breeze**. Land breeze occurs at night.
+
+**Formation Process:**
+1. During nighttime, the temperature of land area decreases faster than the sea water
+2. Therefore, land area cools faster
+3. Because of the high temperature of sea water, the layers of air in contact with sea water get heated and rise up as convectional currents
+4. To fill the low pressure area created on the sea, air currents flow from the land towards the sea
+5. This is known as land breeze
+
+[Note: Figure 14.26 shows how land breeze occurs]
+
+## Method 3: Radiation
+
+**Definition:** The method of heat transfer without participation of the particles of a medium is known as **radiation**.
+
+**Examples:**
+- Heat travels from the sun to the earth by radiation
+- We feel warm when we are near a fire or a heated object because heat travels towards our body by radiation
+- Any heated object radiates heat
+
+## Activity 14.11: Radiation Investigation
+
+**Objective:** Investigate more about radiation
+
+**Materials:**
+- Three tin cans (one black, one white, one with shining outer surface)
+- Water
+- Thermometers
+
+**Method:**
+1. Fill each can with equal amounts of water
+2. Place them in sunlight
+3. Measure and record temperatures at regular intervals
+
+**Observations:** After some time, it can be observed that:
+- The temperature of water in the black can has risen higher than both the other cans
+- The temperature of water in the can with shining outer surface has risen very less
+
+**Scientific Explanation:** Water in the tin cans is heated by solar radiation. It is clear that:
+- **Black color** absorbs radiated heat very fast
+- **Polished, shining surfaces** absorb radiated heat very slowly
+- **White surfaces** absorb radiated heat less than black surfaces
+
+**Practical Applications:**
+- Black surfaces lose heat very fast while polished, shining surfaces do so very slowly
+- Therefore, hot water in containers with polished, shining surfaces can be kept hot for a long time
+
+## Real-World Applications of Heat Transfer
+
+### Building Design in Sri Lanka
+
+**Climate Consideration:** Countries like Sri Lanka get more sunlight throughout the year. Therefore, it is more suitable to use light colors to paint outer walls of buildings rather than dark colors.
+
+**Scientific Reason:** It is because light colors absorb radiated heat less, which prevents the interior of the house from heating.
+
+[Note: Figure 14.29 shows methods of heat transfer]
+
+### Vehicle Radiators
+
+**Assignment 14.11:** Find and report the outside color of vehicle radiators. Discuss the reason for painting radiators in that color with your teacher.
+
+**Typical Answer:** Vehicle radiators are usually painted black or dark colors because black surfaces are excellent radiators of heat, helping to dissipate heat more effectively.
+
+## Heat Transfer Summary
+
+### Table 14.5: Comparison of Heat Transfer Methods
+
+| Method | Medium Required

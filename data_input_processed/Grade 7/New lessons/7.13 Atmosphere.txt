@@ -1,0 +1,524 @@
+Grade: 7
+Subject: Science
+Lesson: Atmosphere
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+The atmosphere is an invisible but essential component of our planet that sustains all life on Earth. It is the protective layer that allows us to see the wonders of the sky, from the blue skies of daytime to the stars, planets, and moon at night.
+
+**Key Observation:** When you look at the sky during the day, you see clouds or the blue sky. At night, you see stars, planets, and sometimes the moon. You see all these objects through the atmosphere, but you cannot see the atmosphere itself.
+
+**Learning Objectives:**
+- Understand the structure and layers of the atmosphere
+- Learn about temperature and pressure variations in different atmospheric layers
+- Explore the composition of air and its major components
+- Study the vital functions of the atmosphere for life on Earth
+- Understand air pollution and its effects
+- Learn about measures to protect our atmosphere
+
+==================================================
+LAYERS OF THE ATMOSPHERE
+==================================================
+
+## Understanding the Atmosphere
+
+**Definition:** The atmosphere is a thin layer of gases that surrounds the Earth. It spreads up nearly 700 km from the Earth's surface.
+
+**Invisibility:** Although we cannot see the atmosphere directly, we observe its effects through weather phenomena, cloud formations, and the scattering of sunlight that creates our blue sky.
+
+**Atmospheric Pressure:** In grade six, you learned that gases have mass. The weight of the gases above us creates pressure on us and all things around us. This pressure is known as **atmospheric pressure**.
+
+**Measurement:** Atmospheric pressure is measured in millibars (mb) to forecast the weather.
+
+**Altitude:** The height of a certain place from the sea level is known as altitude. According to altitude, pressure and temperature change in different levels of the atmosphere.
+
+## Atmospheric Layering
+
+Based on differences in temperature and pressure, the atmosphere is divided into five layers. The five layers of the atmosphere, spreading from the Earth's surface respectively, are:
+
+1. **Troposphere**
+2. **Stratosphere**
+3. **Mesosphere**
+4. **Thermosphere**
+5. **Exosphere**
+
+[Note: Figure 13.1 shows the layers of the atmosphere]
+
+### Layer 1: Troposphere
+
+**Definition:** This is the lowest layer of the atmosphere.
+
+**Height:** 
+- Near the equator: About 15 km from sea level
+- Near the poles: About 8 km from sea level
+
+**Composition:**
+- Contains nearly 75% of the air in the atmosphere
+- Most of the water vapor and dust particles are found in this layer
+
+**Weather:** All weather changes take place in the troposphere.
+
+**Human Activities:** Helicopters, parachutes, and airplanes travel through this layer.
+
+### Layer 2: Stratosphere
+
+**Height:** 15-50 km above sea level
+
+**Characteristics:**
+- Air is dry with very little water vapor
+- No storms or turbulences in the stratosphere
+- Jets fly through this layer for smoother flights
+
+**Ozone Layer:** The ozone layer lies in the stratosphere. This is a special layer that prevents the ultraviolet (UV) rays of the sun from falling on Earth.
+
+**Weather Formation:** Cumulonimbus clouds closer to the stratosphere take the shape of an anvil due to blowing winds in one direction. Rain with thunder and lightning can be expected after forming these types of clouds.
+
+### Layer 3: Mesosphere
+
+**Height:** 50-80 km up from sea level
+
+**Temperature:** This is the coldest layer among the five layers of the atmosphere.
+
+**Ice Clouds:** In this layer, water vapor gets frozen into ice clouds. When the sun sets, the rays fall on these clouds, and you can see these clouds during nighttime.
+
+**Visibility:** These ice clouds create spectacular nighttime displays in the sky.
+
+[Note: Figure 13.4 shows clouds in mesosphere]
+
+### Layer 4: Thermosphere
+
+**Height:** 80-120 km up from sea level
+
+**Temperature:** The air particles in this layer absorb the sun's rays, causing very high temperatures in this layer.
+
+**International Space Station:** The ISS is situated in this layer.
+
+**Aurora Phenomenon:** Both special sceneries called Aurora borealis and Aurora australis occur in the thermosphere:
+- **Aurora borealis:** Can be seen near the northern pole
+- **Aurora australis:** Can be seen near the southern pole
+
+### Layer 5: Exosphere
+
+**Definition:** The thinnest layer in the atmosphere.
+
+**Height:** 120 km above sea level
+
+**Characteristics:** There is no certain border between the exosphere and space.
+
+## Activity: Atmosphere Layer Model
+
+**Objective:** Create a visual model of atmospheric layers
+
+**Method:**
+1. Cut a big circle from an A4 sheet, in maximum size
+2. Cut another circle with a radius 2 cm less than the big circle
+3. Cut three more circles, each circle should have a radius 2 cm less than the previous circle
+4. Paste the picture of Earth on the smallest circle and write "troposphere" on it
+5. Keep the circles on the big circle and fix them together using a drawing pin as shown in the figure
+6. Write the names of the layers on the circles
+7. Show your model to the teacher
+
+[Note: Figure 13.6 shows layers of the atmosphere]
+
+==================================================
+TEMPERATURE AND PRESSURE VARIATIONS
+==================================================
+
+## Changes with Altitude
+
+We live in the troposphere. What happens to temperature and pressure when you go up through the troposphere?
+
+### Table 13.1: Weather Report in Some Cities of Sri Lanka
+
+| City | Altitude (m) | Average Temperature (°C) | Average Pressure (mb) |
+|------|--------------|--------------------------|------------------------|
+| Colombo | 01 m | 27.4 | 1110 |
+| Kandy | 500 m | 24.6 | 956 |
+| Nuwara Eliya | 1868 m | 15.9 | 813 |
+
+**Source:** Meteorological Department
+
+**Key Observation:** According to Table 13.1, it is clear that when altitude increases, both temperature and pressure decrease.
+
+## Temperature Changes in Atmospheric Layers
+
+[Note: Figure 13.7 shows changes of temperature in different layers]
+
+### Detailed Temperature Analysis
+
+**Troposphere:** Temperature decreases with increasing height. The reason is that land and sea get heated from the sun's heat, so the temperature near the land is high. The temperature of the troposphere gradually decreases away from the land.
+
+**Stratosphere:** Temperature increases when going up. The reason is the presence of the ozone layer, which absorbs the ultraviolet rays of the sun. Then, the stratosphere gets heated and temperature increases.
+
+**Mesosphere:** Temperature continues to decrease, making it the coldest atmospheric layer.
+
+**Thermosphere:** Temperature increases significantly due to absorption of solar radiation.
+
+**Exosphere:** Temperature varies greatly depending on solar activity.
+
+==================================================
+AIR AND ITS COMPONENTS
+==================================================
+
+## Troposphere: The Life-Sustaining Layer
+
+The troposphere is the most important atmospheric layer for living beings on Earth.
+
+### Table 13.2: Gases in the Troposphere
+
+| Gas | Volume as Percentage |
+|-----|---------------------|
+| Nitrogen (N₂) | 78% |
+| Oxygen (O₂) | 21% |
+| Argon (Ar) | 1% |
+| Carbon dioxide (CO₂) | <1% |
+| Water vapor | <1% |
+| Other gases | <1% |
+
+**Key Point:** Nitrogen and oxygen are the main components in the troposphere.
+
+## Major Atmospheric Gases
+
+### Nitrogen (N₂) - 78%
+
+**Properties:** Nitrogen is the most abundant gas in the air. Under atmospheric conditions, it has low reactivity.
+
+**Role:** Essential for plant growth as it eventually becomes available in soil through nitrogen fixation.
+
+### Oxygen (O₂) - 21%
+
+**Importance:** The most important gas in the air. It is essential for respiration of organisms.
+
+**Uses:** 
+- Oxygen is necessary for combustion
+- Therefore, it is introduced as a supporter of combustion
+- Oxygen gas can be separated from air
+- Used to aid patients with respiratory difficulties
+- Used for welding and cutting metals using oxy-acetylene flame
+- Used for divers and astronauts
+
+### Argon (Ar) - 1%
+
+**Properties:** Argon is the third most common atmospheric gas. This is an inert (noble) gas. It does not have any chemical reactions with any other elements.
+
+**Applications:**
+- Used to fill filament bulbs
+- Used to produce electric lamps, which emit orange color
+
+### Carbon Dioxide (CO₂) - <1%
+
+**Essential Role:** Carbon dioxide is essential for photosynthesis in green plants.
+
+**Other Uses:** 
+- This gas is used to extinguish fire
+- It helps to maintain the temperature on Earth
+- Carbon dioxide composition is higher in exhaled gas than in inhaled gas
+
+### Other Gases
+
+**Water Vapor:**
+- Varies in amount depending on location and weather conditions
+- Essential for the hydrological cycle
+- Key component in cloud formation and precipitation
+
+**Trace Gases:**
+- Include neon, helium, krypton, hydrogen, and xenon
+- Each plays specific roles in atmospheric processes
+
+==================================================
+FUNCTIONS OF THE ATMOSPHERE
+==================================================
+
+The atmosphere performs numerous vital functions that make Earth habitable:
+
+## 1. Respiratory Support
+
+**For Animals:** Atmosphere provides oxygen needed for the respiration of all animals.
+
+**For Plants:** Plants get carbon dioxide from the atmosphere for photosynthesis.
+
+## 2. Nitrogen Cycle
+
+**Plant Nutrition:** Nitrogen, which is a very important element for the growth of plants, is provided to soil by the atmosphere through nitrogen fixation processes.
+
+## 3. Solar Protection
+
+**Light and Heat:** Heat, light, and ultraviolet rays of the sun fall on Earth through the atmosphere.
+
+**Ozone Protection:** The ozone layer protects the Earth from exposure to these harmful rays.
+
+## 4. Temperature Regulation
+
+**Greenhouse Effect:** The atmosphere prevents emission of heat from Earth to space. Therefore, the atmosphere keeps our Earth in a warmer condition.
+
+**Comparison:** The moon has no atmosphere. Therefore, the moon is very hot during daytime and very cold during nighttime.
+
+## 5. Water Cycle
+
+**Hydrological Cycle:** The hydrological cycle is very important for the existence of living beings. Water vapor in the atmosphere is very essential for the maintenance of the hydrological cycle.
+
+## 6. Flight Support
+
+**Aviation:** Atmosphere helps birds and some insects to fly.
+
+## 7. Communication
+
+**Signal Transmission:** It supports communication among people through various means.
+
+## 8. Meteor Protection
+
+**Cosmic Shield:** Atmosphere protects Earth from meteors. Meteors falling to Earth from space get heated and burnt in the atmosphere. If meteors fall on Earth, it will damage many lives.
+
+## 9. Weather Formation
+
+**Climate System:** The atmosphere drives weather patterns, including wind, rain, snow, and storms.
+
+## 10. Sound Transmission
+
+**Acoustic Medium:** Atmosphere allows sound waves to travel, enabling communication and environmental awareness.
+
+==================================================
+AIR POLLUTION
+==================================================
+
+## Understanding Air Pollution
+
+**Definition:** Air pollution is "adding substances to the atmosphere, changing its composition and causing harmful effects on organisms."
+
+## Types of Pollutants
+
+The substances that cause air pollution can be divided into two groups:
+
+### 1. Gaseous Pollutants
+
+**Examples:**
+- Carbon monoxide (CO)
+- Sulphur dioxide (SO₂)
+- Nitrogen dioxide (NO₂)
+- Ozone (O₃)
+- Volatile organic compounds (VOCs)
+
+### 2. Particulate Pollutants
+
+**Examples:**
+- Carbon particles
+- Lead particles
+- Cement dust
+- Insecticide droplets
+- Unburnt fuel droplets
+- Asbestos particles
+
+## Sources of Air Pollution
+
+[Note: Figure 13.10 shows ways of air pollution]
+
+### Major Sources:
+
+**Transportation:**
+- Combustion of fuel in vehicles
+
+**Industry:**
+- Combustion of fuel in factories
+- Exhaust from thermal power stations
+
+**Waste Management:**
+- Burning of waste materials
+
+**Natural Sources:**
+- Volcanic eruptions
+- Forest fires
+
+**Deforestation:**
+- Destroying forests
+
+## Effects of Air Pollution
+
+### Environmental Effects:
+
+1. **Climatic Changes:** Global warming and altered weather patterns
+2. **Acid Rain:** Formation of acidic precipitation
+3. **Temperature Increase:** Rising atmospheric temperatures
+4. **Visibility Reduction:** Decreased air clarity and transparency
+5. **Ozone Depletion:** Damage to the protective ozone layer
+
+### Health Effects:
+
+1. **Respiratory Problems:** Wide variety of health problems related to the respiratory system
+2. **Cardiovascular Issues:** Heart and circulation problems
+3. **Allergic Reactions:** Increased sensitivity to allergens
+4. **Long-term Diseases:** Increased risk of chronic illnesses
+
+### Ecological Effects:
+
+1. **Plant Damage:** Harm to vegetation and crops
+2. **Water Pollution:** Contamination of water bodies through acid rain
+3. **Wildlife Impact:** Adverse effects on animal populations
+
+## Prevention Measures
+
+### Individual Actions:
+
+1. **Vehicle Maintenance:** Tune vehicle engines regularly
+2. **Energy Conservation:** Minimize the combustion of fossil fuel
+3. **Eco-friendly Alternatives:** Use eco-friendly energy sources
+4. **Waste Management:** Recycle waste without burning
+
+### Industrial Measures:
+
+1. **Emission Control:** Release factory fumes through filters
+2. **Clean Technology:** Adopt cleaner production methods
+3. **Monitoring:** Regular air quality monitoring
+
+### Community Measures:
+
+1. **Forest Protection:** Protect existing forests
+2. **Reforestation:** Plant new trees to increase green cover
+3. **Green Spaces:** Create and maintain urban green areas
+4. **Public Awareness:** Educate about air pollution effects
+
+### Policy Measures:
+
+1. **Regulations:** Implement strict emission standards
+2. **Green Transportation:** Promote public transport and electric vehicles
+3. **Renewable Energy:** Encourage renewable energy sources
+4. **Urban Planning:** Design cities to reduce pollution
+
+## Urban Air Quality Solutions
+
+**Respiratory Chambers:** There are artificial respiratory chambers in some cities to facilitate respiration in areas with high air pollution.
+
+**Collective Responsibility:** Therefore, it is our duty to protect the atmosphere for current and future generations.
+
+==================================================
+CLIMATE CHANGE AND ATMOSPHERIC IMPACTS
+==================================================
+
+## Global Warming
+
+**Cause:** Increased concentrations of greenhouse gases in the atmosphere.
+
+**Greenhouse Gases:**
+- Carbon dioxide (CO₂)
+- Methane (CH₄)
+- Nitrous oxide (N₂O)
+- Water vapor
+
+## Extreme Weather Events
+
+**Changes in Weather Patterns:**
+- More frequent hurricanes and typhoons
+- Intense rainfall and flooding
+- Prolonged droughts
+- Heat waves
+
+## Solutions to Climate Change
+
+### Mitigation Strategies:
+
+1. **Renewable Energy:** Solar, wind, hydroelectric power
+2. **Energy Efficiency:** Improved appliances and transportation
+3. **Carbon Sequestration:** Forest conservation and reforestation
+4. **Sustainable Practices:** Green agriculture and industry
+
+### Adaptation Measures:
+
+1. **Infrastructure:** Climate-resilient buildings and cities
+2. **Water Management:** Improved water conservation and management
+3. **Agricultural Adaptation:** Drought-resistant crops
+4. **Emergency Preparedness:** Better disaster response systems
+
+==================================================
+PRACTICAL ACTIVITIES
+==================================================
+
+## Activity 1: Atmospheric Pressure Demonstration
+
+**Objective:** Understand atmospheric pressure
+
+**Materials:** Glass of water, cardboard
+
+**Method:**
+1. Fill a glass completely with water
+2. Place cardboard on top
+3. Carefully turn the glass upside down
+4. Observe that water doesn't fall out due to atmospheric pressure
+
+## Activity 2: Temperature and Altitude Study
+
+**Objective:** Study relationship between altitude and temperature
+
+**Method:**
+1. Record temperatures at different locations (coastal, hilly, mountainous)
+2. Compare temperatures at sea level vs. high altitudes
+3. Plot temperature vs. altitude graph
+
+## Activity 3: Air Quality Monitoring
+
+**Objective:** Monitor local air quality
+
+**Method:**
+1. Use simple air quality indicators
+2. Observe visibility changes
+3. Note any unusual odors or respiratory discomfort
+4. Record observations over time
+
+## Activity 4: Atmosphere Protection Campaign
+
+**Objective:** Raise awareness about atmospheric protection
+
+**Method:**
+1. Create posters about air pollution
+2. Organize a cleanliness drive
+3. Plant trees in the community
+4. Conduct awareness programs
+
+==================================================
+SUMMARY
+==================================================
+
+• **Atmosphere Structure:** The atmosphere is divided into five layers: Troposphere, Stratosphere, Mesosphere, Thermosphere, and Exosphere
+
+• **Atmospheric Pressure:** Created by the weight of gases above us, measured in millibars (mb)
+
+• **Temperature Changes:** Temperature decreases with altitude in the troposphere but increases in the stratosphere due to ozone layer
+
+• **Air Composition:** Troposphere contains 78% nitrogen, 21% oxygen, and 1% other gases including argon and carbon dioxide
+
+• **Vital Functions:** Atmosphere provides oxygen for respiration, protects from UV rays, regulates temperature, supports flight, and protects from meteors
+
+• **Air Pollution Types:** Divided into gaseous pollutants (CO, SO₂, NO₂) and particulate pollutants (carbon particles, dust, lead)
+
+• **Pollution Sources:** Vehicle emissions, industrial activities, waste burning, and deforestation
+
+• **Environmental Impact:** Air pollution causes climate change, health problems, acid rain, and visibility reduction
+
+• **Protection Measures:** Use eco-friendly energy, reduce fossil fuel combustion, protect forests, and implement emission controls
+
+• **Global Responsibility:** Protecting the atmosphere is a collective responsibility for current and future generations
+
+• **Earth's Uniqueness:** Earth's atmosphere makes it habitable, unlike the moon which has extreme temperature variations
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Multiple Choice Questions
+
+1. **Which layer of the atmosphere contains the ozone layer?**
+   - a) Troposphere
+   - b) Stratosphere
+   - c) Mesosphere
+   - d) Thermosphere
+
+2. **What percentage of Earth's atmosphere is nitrogen?**
+   - a) 21%
+   - b) 78%
+   - c) 1%
+   - d) 50%
+
+3. **Which atmospheric layer is the coldest?**
+   - a) Troposphere
+   - b) Stratos

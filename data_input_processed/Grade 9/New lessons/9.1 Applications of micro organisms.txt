@@ -1,0 +1,350 @@
+Grade: 9
+Subject: Science
+Lesson: Applications of Micro organisms
+Source: Sri Lanka Government Textbook
+
+# 9.1 Applications of Microorganisms
+
+## Micro-organisms
+
+### Recap from Grade 8
+
+Recall what you have learnt about micro-organisms in Grade 8. You have learnt micro-organisms are unicellular or multicellular organisms which cannot be seen clearly with the naked eye. Do Assignment 1.1 using the previous knowledge.
+
+### General Characteristics
+
+**Habitats:** Micro-organisms live in our environment as well as in our body.
+
+**Nature:** Most micro-organisms are favorable to humans and other living beings, but some are harmful.
+
+**Significance:** Micro-organisms are very widespread and common species category of living organisms on Earth. They are a group of living organisms with a simple structure. They grow fast and have have high rate of reproduction.
+
+**Adaptability:** Micro-organisms have the ability to adapt for different environmental conditions and modes of nutrition.
+
+**Classification:** Unicellular and some of the multicellular organisms can be seen in micro-organism category.
+
+### Categories of Microorganisms
+
+These micro-organisms can be categorized into groups as bacteria, fungi, algae and protozoa. Viruses which are a group in between the living and non-living are also studied under micro-organisms.
+
+### Table 1.1: Characteristics of Different Microorganism Categories
+
+| Category of Microorganisms | Characteristics | Examples |
+|---------------------------|----------------|----------|
+| **Bacteria** | • Unicellular and microscopic<br>• Different body shapes<br>• Widely spread in every type of environment on Earth | • Milk and products related to milk - *Lactobacillus bulgaricus*<br>• Anthrax disease - *Bacillus anthracis*<br>• Bacteria used in vinegar production - *Acetobacter aceti*<br>• Cholera diseases - *Vibrio cholerae* |
+| **Fungi** | • Unicellular or multicellular<br>• Reproductive organs of some fungi can be seen with naked eye (e.g., mushroom)<br>• Thrive on moist surface (substrate) | • Fungi on bread - *Mucor*<br>• Yeast - *Saccharomyces* |
+| **Protozoa** | • Unicellular and microscopic<br>• Use structures such as cilia, pseudopodia and flagella for locomotion<br>• Live in aquatic environments as well as in other living organisms | • *Amoeba*<br>• *Paramecium*<br>• *Euglena*<br>• *Plasmodium* |
+| **Algae** | • Unicellular or multicellular<br>• Filamentous or thallus body forms<br>• Microscopic algal floating on water surface are called phytoplanktons<br>• Possess chlorophyll and have the ability of photosynthesis<br>• Algal variety such as ulva visible to the naked eye | • *Chlamydomonas*<br>• *Spirogyra*<br>• *Diatoms* |
+| **Virus** | • Electron microscopic<br>• Display both living and non-living characteristics<br>• Multiply only inside the living cells<br>• No cellular organization<br>• They do not show the living characteristics such as respiration and growth | • Influenza virus<br>• HIV<br>• Ebola virus<br>• Dengue virus |
+
+**Note:** Several enlarged diagrams of microbes are given in the above table. Memorization of the scientific names is not needed.
+
+## Environments and Substrates of Micro-organisms
+
+### Habitats
+
+Micro-organisms live within all the ecosystems on Earth where other living organisms survive. The microbial world spreads among soil, water and for about up to 6 km of the atmosphere.
+
+**Survival:** These organisms survive even on and within the body of plants and animals.
+
+**Substrates:** Meat, fish, fruits, vegetables, human skin, mouth, alimentary canal, urinary tract are specific substrates that micro-organisms grow on.
+
+**Extreme Conditions:** Microbes can survive even under extreme environmental conditions. Hot water springs, salt marshes, liquids such as petrol, diesel are some such environments.
+
+## Effects of Micro-organisms
+
+### Overview
+
+Micro-organisms have been used in different industries by humans from the past. Micro-organisms are beneficial for environment equilibrium. But, they are harmful to humans because they act as pathogens and spoil food.
+
+### Beneficial Effects of Micro-organisms
+
+Micro-organisms are used in agriculture, medicine, conservation of environment and in different kinds of industries in seek of economical advantages and for research purposes. Here we will investigate how they are being used in different fields.
+
+## Applications of Micro-organisms in Agriculture
+
+### 1. Gene Technology
+
+**Purpose:** In agriculture, crop harvest is enhanced and enriched by producing drought resistant and pest resistant crops, and crops with high nutrients and taste. Further, biological pesticides and weedicides are developed using micro-organisms.
+
+**Golden Rice:** Genes of the bacterium *Erwinia uredovora* is used in developing golden rice enriched with vitamin A.
+
+**Pest Control:** Genes of the bacterium *Bacillus thuringiensis* is mutated in *Zea maize* genome to produce toxins to crop pests.
+
+### 2. Nitrogen Fixation
+
+**Challenge:** Even though 78% of Nitrogen exists naturally in the atmosphere, plants have a limited ability to absorb it directly.
+
+**Solution:** *Rhizobium*, a type of bacteria that lives on the nodules of legumes such as beans, peas has the ability to absorb atmospheric Nitrogen directly.
+
+**Process:** This process is known as Nitrogen fixation. Commercially produced *Rhizobium* is used in cultivation lands in order to increase the yield of legumes.
+
+**Bio-fertilizers:** *Azotobacter*, a free living Nitrogen fixing bacteria, is directly added to the cultivation lands. They are known as bio-fertilizers. Bio-fertilizers are the substances which make the soil rich with nutrients by using micro-organisms.
+
+### 3. Producing Compost
+
+**Process:** Compost is prepared by rapid decomposition of organic matter by micro-organisms.
+
+**Benefits:** Compost adds minerals to the soil systematically and makes favorable conditions for plants to grow. The organic matter in compost are often decomposed by bacteria and fungi.
+
+### 4. Bio-pesticides
+
+**Application:** Some of the micro-organisms can be used as bio-pesticides to control insect pests that cause damage to the crops.
+
+**Example:** The fungus *Alternaria* is used to combat the aquatic weed, salvinia.
+
+## Applications of Micro-organisms in Medicine
+
+### Overview
+
+Use of micro-organisms to treat the diseases caused by another micro-organism is very common in medicine. Micro-organisms are used to produce antibiotics, vaccines and anti-toxins.
+
+### 1. Producing Antibiotics
+
+**Definition:** Chemicals produced in the body of a microbe to destroy or sabotage another micro-organism are known as antibiotics.
+
+**Production:** Fungi and bacteria are used to produce antibiotics.
+
+**Effectiveness:** Antibiotics can kill bacteria and fungi but they do not fight against infections caused by viruses.
+
+**Safety:** Although antibiotics are not much harmful to humans, they can cause side effects if used without medical advice.
+
+**Examples:**
+- **Bacterial infections:** Penicillin, Amoxicillin, Tetracycline, Erythromycin
+- **Fungal infections:** Griseofulvin
+
+### 2. Producing Vaccines
+
+**Definition:** A vaccine typically contains an agent that resembles a disease causing micro-organism; and is often made from weakened or killed forms of the microbe or from its toxins.
+
+**Types of Vaccines:**
+
+| Type | Examples |
+|------|----------|
+| **Vaccines made from weakened microbes** | Polio, Tuberculosis, Measles |
+| **Vaccines made from killed microbes** | Cholera, Influenza, Typhoid |
+| **Vaccines made from toxins of microbes** | Tetanus, Diphtheria |
+| **Vaccines made from body parts of microbes using genetic engineering** | Hepatitis B |
+
+### 3. Producing Anti-toxins
+
+**Definition:** Bio-chemical substances produced by pathogenic bacteria which harm the host's activity is known as toxins.
+
+**Process:** Vaccines are synthesized using these toxins by removing toxic components.
+
+**Example:** Tetanus
+
+## Applications of Micro-organisms in Industries
+
+### Overview
+
+Various strains of microbes are used for research and economic benefits. Using micro-organisms in industrial activities for economic benefits is known as Industrial Microbiology.
+
+### Common Industrial Applications
+
+- Producing dairy products (yoghurt, curd, cheese, butter)
+- Producing biogas
+- Metal extraction
+- Products based on plant fibres
+- Producing alcohol
+- Producing vinegar
+- Bakery industry
+
+### Table: Industry and Microorganism Relationships
+
+| Industry | Micro-organisms |
+|----------|----------------|
+| Producing alcohol | *Saccharomyces cerevisiae* |
+| Producing vinegar | *Acetobacter aceti* |
+| Bakery industry | *Saccharomyces cerevisiae* |
+| Producing dairy products (yoghurt, curd, cheese, butter) | *Lactobacillus bulgaricus*, *Streptococcus thermophilus* |
+| Producing biogas | *Methanococcus*, *Methanobacterium* |
+| Products based on plant fibres | *Bacillus corchorus*, *Bacillus comesii* |
+| Metal extraction | *Acidithiobacillus ferrooxidans*, *Thiobacillus ferrooxidans* |
+
+### Specific Industrial Processes
+
+#### 1. Producing Biogas
+
+**Materials:** A mixture containing organic materials such as straw, cow dung and water.
+
+**Process:** Anaerobic bacteria such as *Methanococcus* react on these organic surfaces and biogas is produced.
+
+**Composition:** Biogas mainly consists of Methane gas. Therefore, it can be used as an energy source.
+
+#### 2. Metal Extraction
+
+**Technology:** The most simple and effective technology for metal extraction from low grade ores by the use of microbes is known as bio-leaching.
+
+**Metals:** Uranium and Copper are such two metals that are extracted by bio-leaching.
+
+#### 3. Milk Based Products
+
+### Activity 1.1: Demonstrating Production of Yoghurt
+
+**Materials:**
+- Pure cow's milk
+- Yoghurt sample for culture
+- Sugar
+- Gelatin
+- Pan to boil milk
+- Plastic cups
+- Thermometer
+
+**Method:**
+1. Heat cow's milk for 15-30 minutes in temperature between 88°C - 95°C
+2. Remove the cream
+3. Add sugar and gelatin as required
+4. Add culture yoghurt sample to milk in small amount at 60°C temperature and mix well
+5. Put mixture into plastic cups
+6. Keep mixture for 6-7 hours in temperature between 40°C - 45°C
+7. Cover cups and keep in refrigerator (under 4°C)
+
+**Process Explanation:**
+- When boiling, unfavorable bacteria in milk get destroyed
+- *Lactobacillus* and *Streptococcus* are used as culture in producing yoghurt
+- They turn Lactose into Lactic acid
+- Since it creates an acidic medium, growth of other micro-organisms gets retarded and enhanced preservation
+- Refrigerating further retards bacteria growth
+
+#### 4. Products Based on Plant Fibres
+
+**Source Materials:** Coconut, hemp, palmyrah, agave plants are used to get fibre.
+
+**Process:** The compound Pectate which is among the fibres keeps them bound together. The Pectinase enzyme which is produced by the relevant bacteria helps to separate these fibres by digesting Pectate.
+
+## Applications of Micro-organisms in Environmental Conservation
+
+### Bio-remediation
+
+Micro-organisms are commonly used for environmental conservation. The technology used to remove environmental pollutants using micro-organisms is known as bio-remediation.
+
+### Applications of Bio-remediation
+
+1. **Waste Decomposition:** Microbes are used to decompose the organic waste matter in polluted water.
+
+2. **Oil Spill Cleanup:** *Pseudomonas*, a kind of bacteria which is released onto the ocean water for the decomposition of oil layer on the ocean. An enzyme released by these micro-organisms decomposes the hydrocarbons in oil.
+
+3. **Heavy Metal Removal:** Heavy metals such as Chromium (Cr), Lead (Pb), Mercury (Hg) are released to the environment from different industries. This polluted water is sent through a tower which contains bacteria to remove these toxic heavy metals from water.
+
+4. **Biodegradable Plastics:** To produce bio-degradable plastics (plastics that are decomposed by bacteria)
+
+### Why Microorganisms are Economically Important
+
+Based on the following features, micro-organisms are used in economically important large-scale productions:
+
+1. **Rapid Biological Processes:** Their biological processes occur very rapidly as their growth rate and metabolic rate is high.
+
+2. **Versatility:** Various strains/varieties of microbes exist that are capable of acting and multiplying on various substances.
+
+3. **Genetic Engineering:** Since micro-organisms possess simple genes they can be easily used for genetic engineering. Hence, microbes are often used for modern genetic engineering.
+
+4. **Cost-Effective:** The majority of micro-organisms can be obtained at very low rates or free of charge from the environment to use in industries.
+
+5. **Low Energy Requirements:** Though, large amount of energy is required for other industries, a small amount of energy is required for industries using microbes.
+
+6. **Environmental Safety:** Though, most of the industries cause heavy environmental pollution and serious environmental deterioration, the industries with microbes cause minimal environmental damages.
+
+## Adverse Effects of Micro-organisms
+
+### Overview
+
+Causing diseases for humans, plants and animals that are economically important for humans, food spoilage and economical damage to non-living surfaces are several adverse effects of microbes. Biological weapons are another instance where humans use microbes adversely.
+
+### Causing Diseases
+
+**Pathogen Definition:** Bacteria, viruses, fungi and protozoa are the groups of micro-organisms that cause diseases. A micro-organism that has the potential to cause a disease is called a pathogen.
+
+**Vectors and Hosts:** Mosquitoes and flies are vectors which carry the pathogen to the host. Host is an organism, who provides its body inside or outside as the substrate for growth of pathogen.
+
+**Example:** Viruses act as the pathogen for Dengue disease, while mosquitoes are the vectors. Symptoms appear on humans, who are the hosts.
+
+### Diseases Caused by Micro-organisms to Humans
+
+Microbial infections spread by air, water, food, contact and vectors etc. Pathogenic micro-organisms cause different infections to human beings through various methods.
+
+### Table 1.2: Information of Diseases Caused by Micro-organisms for Humans
+
+| Pathogen | Disease | Method of Spread | Way the Pathogen Enters the Body |
+|----------|---------|------------------|-----------------------------------|
+| **Virus** | Cold | Air | Through respiratory system |
+| | Dengue | Mosquito vectors | Through the skin by mosquito bites |
+| | AIDS | Blood and other fluids of an infected person | Through sexual contacts or blood transfusion |
+| **Bacteria** | Tuberculosis | Air | Through respiratory system |
+| | Typhoid fever | Polluted food and vectors such as housefly | Through digestive system with food |
+| **Protozoa** | Malaria | Mosquito (vectors) | Through the skin by mosquito bite |
+| | Amoebic dysentery | Polluted water and food | Through digestive system |
+| | Leishmaniasis | Vectors such as sand fly | Through open wounds on the skin |
+| **Fungi** | Pityriasis | Contact of an infected person or through clothes of an infected person | Through skin |
+| | Rashes | | |
+
+**Biological Control Note:** The bacterium *Bacillus thuringiensis* is used as a biological control to destroy the larval stages of dengue mosquitoes.
+
+### Diseases Caused by Micro-organisms to Plants
+
+#### 1. Powdery Mildew Disease
+
+**Cause:** Powdery mildew is a disease caused by a fungus.
+
+**Symptoms:** The leaves, stem, flowers and fruits of the plant are affected by this disease appearing white or gray colored powdery material. This disease damages every part of the tree.
+
+#### 2. Late Blight
+
+**Target:** Potato plant is commonly affected by this disease which is caused by a fungus.
+
+**Progression:** Brown spots can be seen on the leaves and later they turn into black. Then, the whole tree gets affected by the disease.
+
+#### 3. Wilting
+
+**Cause:** Fungi or bacteria cause this disease.
+
+**Mechanism:** The xylem of the plants which transports water throughout the tree gets affected from this disease. Later the xylem does not function properly due to damage. Therefore, the whole plant gets withered due to poor supply of water.
+
+### Food Spoilage Caused by Micro-organisms
+
+**Process:** Micro-organisms multiply on food as food has the necessary factors for the growth of micro-organisms. Micro-organisms convert the components of the food into unfavorable materials or they add toxic materials to food. Due to this reason the nature of the food is changed.
+
+**Result:** The change of physical and chemical nature of food makes the food unfit for consumption. This process is known as food spoilage.
+
+**Previous Learning:** You have learnt about food spoilage such as fermentation of carbohydrates, putrefaction of proteins and rancidification of lipids in Grade 8.
+
+**Factors Affecting Food Spoilage:**
+- Internal factors
+- External factors
+
+### Applications of Micro-organisms as Biological Weapons
+
+**Definition:** The toxins produced by micro-organisms or harmful pathogenic bacteria or virus which are used for military purposes are known as biological weapons.
+
+**Example:** *Bacillus anthracis*, causative agent of Anthrax disease is considered as most harmful biological weapon at present.
+
+**Impact:** These biological weapons are very much harmful to humans, other animals and plants.
+
+## Summary
+
+### Beneficial Applications
+
+1. **Agriculture:** Gene technology, nitrogen fixation, compost production, bio-pesticides
+2. **Medicine:** Antibiotics, vaccines, anti-toxins
+3. **Industries:** Dairy products, biogas, metal extraction, plant fibres, alcohol, vinegar, bakery
+4. **Environmental Conservation:** Bio-remediation, waste decomposition, oil spill cleanup, heavy metal removal, biodegradable plastics
+
+### Why Microorganisms are Valuable
+
+1. Rapid biological processes
+2. Versatility in action
+3. Easy genetic engineering
+4. Cost-effective
+5. Low energy requirements
+6. Minimal environmental damage
+
+### Adverse Effects
+
+1. **Diseases:** In humans, plants, and animals
+2. **Food Spoilage:** Making food unfit for consumption
+3. **Economic Damage:** To non-living surfaces
+4. **Biological Weapons:** Military misuse
+
+### Key Advantage
+
+Microorganisms

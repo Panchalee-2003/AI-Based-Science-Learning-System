@@ -1,0 +1,353 @@
+Grade: 9
+Subject: Science
+Lesson: Reflection and Refraction of Waves
+Source: Sri Lanka Government Textbook
+
+# 9.14 Reflection and Refraction of Waves
+
+## Introduction
+
+Light is a very important form of energy for man. Let us briefly recall what we have learnt about light in grades 6 and 7. Let us do the assignment 14.1 for this.
+
+**Light is composed of very thin light rays which travel in straight lines. Light travels through a vacuum or a transparent medium in straight lines, and reflects when strikes on a reflecting surface (mirror).**
+
+## 14.1 Reflection of Light
+
+### Reflection of Light by a Plane Mirror
+
+Let us study further about the reflection of light.
+
+#### Activity 14.1: Studying Light Reflection from a Plane Mirror
+
+**Materials Needed:**
+- A plane mirror
+- A sheet of white paper
+- An electrical torch or a laser torch
+- A pair of scissors
+- A ruler
+- A protractor
+- A pencil
+
+**Method:**
+1. Place the sheet of white paper on the table
+2. Place the plane mirror perpendicular to the paper using a stand
+3. Draw the mirror line on the paper
+4. Direct a narrow inclined beam of light, along the paper on to the mirror using the electrical torch or the laser torch
+5. Observe how the beam of light reflects from the mirror
+6. Trace the incident and reflected rays on the paper using the pencil
+7. Remove the mirror and complete the rays using the ruler
+8. Construct the normal line to the plane mirror at the point of incidence
+9. Measure the angles at either sides of the normal line
+
+**Figure 14.1:** Ray diagram showing reflection of light from a plane mirror
+
+**Key Components:**
+- **Point of incidence**
+- **Incident ray**
+- **Reflecting ray**
+- **Normal line**
+- **Angle of incidence**
+- **Angle of reflection**
+
+**Note:** In Activity 14.1, what you have constructed is a ray diagram to show the reflection of a light ray from a plane mirror after its incidence.
+
+#### Activity 14.2: Using Pins to Study Reflection
+
+**Alternative Method using Pins:**
+
+**Materials Needed:**
+- A sheet of white paper
+- A plane mirror
+- Four pins
+- A ruler
+- A pencil
+- A protractor
+- A stand
+
+**Method:**
+1. Place the sheet of paper on the table
+2. Place the plane mirror perpendicular to the paper using the stand
+3. Draw the mirror line on the paper
+4. Fix two pins in front of the plane mirror which should be on an inclined straight line to the mirror
+5. Observe the images of the pins through the mirror
+6. Fix another two pins on the paper, which are in line with the two images
+7. Now remove the pins and the mirror. Draw straight lines connecting the pin marks. Complete the ray diagram by constructing the normal line at the point if incidence, as done in activity 14.1
+8. Measure the angle of incidence and the angle of reflection
+
+**Figure 14.2:** Pin method for studying reflection
+
+### Laws of Reflection
+
+**Observations of the activities 14.1 and 14.2 can be summarized as follows:**
+
+1. **When light is reflecting; that the incident ray, reflecting ray and the normal line are in the same plane**
+2. **That the values of the angle of incidence and the angle of reflection are equal**
+
+**Above conclusions are true for all instances of reflection of light. Therefore, they are considered as the laws of reflection. There are two laws of reflection.**
+
+**Figure 14.3:** Normal line diagram
+
+## Regular Reflection and Diffuse Reflection
+
+Let us observe how parallel rays of light are reflected from a smooth surface and a rough surface. Let us do the activity 14.3, using a plane mirror as a smooth reflecting surface and a crushed aluminium foil as a rough reflecting surface.
+
+**Observations:**
+- You may have observed that parallel light rays are reflected parallelly by plane mirror (Figure 14.4a)
+- Parallel light rays are reflected to various directions by crushed aluminium foil (Figure 14.4b)
+
+**According to the activity 14.4, it is clear that light reflection is of two types:**
+1. **Regular reflection**
+2. **Diffuse reflection**
+
+### Table 14.2: Regular and Diffuse Reflection
+
+| Regular Reflection | Diffuse Reflection |
+|-------------------|-------------------|
+| • This is done by smooth surfaces | • This is done by rough surfaces |
+| • Parallel light rays are reflected parallelly | • Parallel light rays are reflected to various directions |
+| e.g. Reflection of sun light by a plane mirror | e.g. Reflection of sun light by the pages of a book |
+| Reflection of laser rays by a plane mirror | Reflection of sunlight by objects like the Earth, plants, buildings and rocks |
+
+**Question:** Think whether regular reflection or diffuse reflection is commonly found in day-to-day life.
+
+**Answer:** Both regular reflection and diffuse reflection are useful in day-to-day life.
+
+### Instances Where Regular Reflection is Useful
+
+- **Regular reflection is commonly found, when using mirrors**
+  - To watch ones own face, to use light microscope (Figure 14.6)
+  - To create vivid light patterns in various shows (Figure 14.5)
+  - To get information of the motion of machine parts in industrial plants
+
+### Instances Where Diffuse Reflection is Useful
+
+- Objects in the environment can be seen from all directions as they reflect sun light diffusely (Figure 14.7)
+- Letters in a book can be seen from all directions (Figure 14.8)
+
+## Images Formed by Plane Mirrors
+
+Images are formed because of the reflection of light, emitted by objects, from a plane mirror. For instance, the image of an electrical torch placed before a plane mirror can be seen through it.
+
+### Activity 14.4: Studying Image Formation
+
+Let us do the activity 14.4 to study how an image is formed by reflection of light.
+
+**Observation:** In this activity you observed, the image of lighted slit. The light reaches to eye from object (slit) which get reflected from the mirror.
+
+**Image Formation:** We see as the light reaches to eye from a point behind the mirror. It is known as **image**.
+
+### Activity 14.5: Ray Diagram for Image Formation
+
+Let us draw the ray diagram for the image formed by plane mirror.
+
+In the activity 14.5, the pointy object is the slit made in cardboard. The light rays reach from slit, get reflected by the plane mirror and from an object behind the mirror.
+
+### Activity 14.6: Constructing Ray Diagrams
+
+**Materials Needed:**
+- A sheet of white paper
+- A ruler
+- A pencil
+- A protractor
+
+**Method:**
+1. Draw a straight line, on the sheet of paper to indicate the plane mirror
+2. Mark a point, about 5cm away from the mirror plane (point-form object)
+3. Starting from this point, draw two inclined light rays to the mirror plane
+4. Mark the points of incidence and construct the normal lines for the two rays drawn
+5. Measure the angles of incidence and mark the angles of reflection equals to them
+6. Now construct the reflecting rays
+7. Extend back the reflecting rays by dotted lines to meet them together
+8. Mark the point where the reflected rays meet together when extended back. That is the point where the image is formed
+9. Connect the object and the image by a dotted line
+10. Measure the distance between the mirror and the object (object distance) and the distance between the mirror and the image (image distance)
+11. Confirm the object distance is equal to the image distance
+
+**Figure 14.11:** Object and image distance diagram
+
+### Activity 14.7: Characteristics of Images Formed by Plane Mirrors
+
+**Materials Needed:**
+- A plane mirror
+- A white screen
+- A ruler
+- A stand
+- Pieces of cardboard on which letter O, B, F and d are drawn to the height of about 5cm (When you write the letter O draw a vertical line and colour half of it)
+
+**Method:**
+1. Fix the plane mirror vertically to the stand
+2. Place each piece of cardboard, on which a letter is drawn, in front of the plane mirror. Observe the image of the letter through the mirror
+3. See whether the image can be taken on to a screen
+4. Repeat the activity, keeping some other objects in front of the mirror
+5. Tabulate your observations in Table 14.3
+
+### Table 14.3: Image Characteristics
+
+| Letter/ Object | How the image is seen (upright/inverted) | Whether lateral inversion occur/not occur | Equality of the sizes of object and image | Whether image can be/cannot be taken on to a screen |
+|----------------|------------------------------------------|-----------------------------------------|-----------------------------------------|---------------------------------------------------|
+| B | upright | occur | equal | cannot be taken on to a screen (virtual) |
+| F | ............... | ............... | ............... | ............... |
+| d | ............... | ............... | ............... | ............... |
+| O | ............... | ............... | ............... | ............... |
+
+### Characteristics of Images Formed by Plane Mirrors
+
+**According to the activity 14.7, the characteristics of images formed by the objects, kept in front of a plane mirror can be listed as below:**
+
+- **Virtual** (cannot be taken on to a screen)
+- **Upright**
+- **Equal to the size of object**
+- **Object distance and image distance are equal**
+- **Lateral inversion occur**
+
+**Note:** Letters like O, A and X cannot be identified under lateral inversion as these letters are symmetrical.
+
+## Uses of Plane Mirrors
+
+Plane mirrors are widely used for various tasks in day-to-day life. Some of them are given below:
+
+1. **Used in beauty salons and to watch ones own face, for dressing** (Figure 14.12)
+2. **In shops to show the number of items increased** (Figure 14.13)
+3. **To reflect light for laboratory activities** (Figure 14.14)
+4. **To produce multiple images** (Figure 14.15)
+5. **To observe the shape and the back side of costumes when selecting items for fashion activities** (Figure 14.16)
+6. **To observe backside of the head when one is having a haircut in a salon** (Figure 14.17)
+
+**Figures 14.12-14.17:** Various applications of plane mirrors
+
+### Kaleidoscope
+
+7. **For making kaleidoscope**
+
+Various colourful patterns can be observed through this, when small pieces of petals, leaves or pieces of colourful papers are put into this.
+
+**Figure 14.18:** Kaleidoscope
+**Figure 14.19:** Vivid patterns seen through a kaleidoscope
+
+### Periscope
+
+8. **For making periscope**
+
+Periscopes are used to observe objects which are located above or below the position of the observer. (to watch outside from a submarine or a bunker)
+
+**Figure 14.20:** Periscope
+
+## Sound
+
+### Reflection of Sound
+
+Be silent and listen to the environment for a moment. You may observe sounds generated by the vibration of various objects. Let us pay our attention to an important property of sound. Let us do the activity 14.8 for this.
+
+#### Activity 14.8: Studying Reflection of Sound
+
+**Materials Needed:**
+- A small mechanical clock or a stop watch
+- Two pieces of PVC tubes to the length of 30cm each (dia.2.5cm)
+- Two stands
+- A piece of cardboard to the size of 30 cm × 50 cm
+- A smooth metal or glass sheet to the size of 30 cm × 30 cm
+
+**Method:**
+1. Place the metal or glass sheet vertically on the table
+2. Place the cardboard sheet perpendicular to it
+3. Fix the PVC tube to a stand as shown in figure 14.21 and place the stop watch closer to one end of it
+4. Aim the other PVC tube to the glass sheet from the other side of the cardboard sheet. Adjust the position of the tube till a clear "tick" sound is heard through it. Mark the position of the tubes on the table
+5. Now remove the glass sheet and listen for the "tick" sound of the watch
+6. Repeat the activity, changing the position of the watch and using suitable sound sources instead of clock or stopwatch
+7. Discuss in the classroom, the conclusions that can be made for the activity
+8. Think of the reason for placing a cardboard sheet between the PVC tubes
+9. What is the conclusion that can be made according to the results of this activity?
+
+**Figure 14.21:** Sound reflection experiment setup
+
+**Observation:** It is observed that the sound generated by the source was listened clearly at a certain point when the metals or glass sheet was there. And the sound could not be heard when the glass sheet was removed. The reason for this is the reflection of sound from the metal or glass sheet.
+
+**The obstacle that reflected sound, in the activity 14.8 was the metal or glass sheet.**
+
+Sound is in the environment are constantly subjected to reflection by various obstacles. Most of the sound reflecting instances cannot be noticed. But, there are some observable instances. Now let us consider some of them.
+
+## Echo
+
+You may have observed that, when a strong sound is made in front of a large obstacle (a mountain/a building), it is heard over and over again. Let us do the activity 14.9 to experience this.
+
+#### Activity 14.9: Experiencing Echo
+
+**Materials Needed:**
+- A clapper used for starting running events or two wooden sticks
+
+**Method:**
+1. Select a place where there is a suitable obstacle like a tall building or a wall
+2. Stand about 17 m apart from the obstacle (minimum distance between the obstacle and the observer to hear an echo is 16.5 m)
+3. Make strong sounds by striking the clapper several times
+
+**Figure 14.22:** Echo experiment setup
+
+4. Listen carefully after each instance of making the sound
+5. Discuss the reasons for observations
+6. Repeat the activity while coming closer to the obstacle
+7. Make the sound while you are at a distance of 15 m or less to the obstacle (you can use even the walls of your classroom for this)
+8. Compare the latter observations with the earlier ones
+
+**Explanation:** Sound generates by the clapper, was reflected by the obstacle. After hearing the first sound, the reflected sound was also heard after a short while later.
+
+**Observation:** When the obstacle is too close the echo is not clear. This fact is confirmed in activity 14.9.
+
+**Multiple Echoes:** Sometimes several echoes can be heard, because of the reflection of the first sound. This happens when the sound is reflected several times. For instance, sound reflection in an auditorium can be mentioned.
+
+### For Extra Knowledge: Minimum Distance for Echo
+
+**Though the sound is reflected, clear echo is not heard when the obstacle is too close to the observer.**
+
+**There is a minimum distance that should be maintained between the obstacle and observer to hear an echo. That minimum distance can be calculated as given below:**
+
+- The sense of sound is retained in human ear for 0.1 seconds
+- Sound travels 330 meters per second in air
+- To distinguish two sounds separately, difference between them should be more than 0.1 seconds
+
+**Calculations:**
+- The distance that sound travels in one second = 330 m
+- Distance that sound travels in 0.1 seconds = 330 m × 0.1s = 33 m
+- Total distance that sound should travels to occur an echo = 33 m
+- Therefore, the distance that should be between the obstacle and the observer = 33 m ÷ 2 = 16.5 m
+
+## Reverberation
+
+There are some instance in an auditorium or a cinema hall, that the sound emitted by the loud speaker is not clear. The reason for this is that the echo generated by the reflection of sound is heard before the initial sound fades off from the ear. Final result of this is, that the observe experiences a mixed unclear sound.
+
+**Reverberation is a disturbance for clear hearing. Therefore, methods are used to prevent the reflection of sound in auditoria, lecture halls and cinema halls where clear hearing is expected.**
+
+**Reverberation occur because of the reflection of sound. Reflection of sound can be minimized by making the surfaces that sound strikes, to absorb it. Thus reverberation can be prevented.**
+
+### Methods Used to Prevent Reverberation
+
+Following methods are used in places like cinema halls, auditoriums and studios to absorb sound and thus prevent reverberation (Figure 14.23):
+
+- Making the walls rough
+- Making the ceilings porous
+- Hanging rough folded curtains
+
+**Figure 14.23:** Methods used to prevent reverberation
+
+## Applications of Reflection of Sound
+
+Let us consider briefly some instances where reflection of sound is used.
+
+### 1. Ultrasound Scanning
+
+**Reflection of ultrasound waves is used to observe the shape of internal organs. This method is known as ultrasound scanning. Ultra sound waves are generated by a machine and are aimed at the relevant organ from outside of the body. Ultrasound waves that reflect from the organ are received by the machine. Those waves formulate the external appearance of the relevant organ on a screen.**
+
+**Figure 14.24:** Womb of a pregnant mother is being subjected to ultrasound scanning
+**Figure 14.25:** How the foetus developing in the womb is seen in ultrasound scanning
+
+### 2. Finding the Depth of Ocean Bed
+
+**It is important to know the depth of the ocean bed in navigation. Reflection of ultrasound waves is used for this purpose. The method used is known as Sound Navigation and Ranging (SONAR). The equipment used for this is known Echo Sounder.**
+
+**Figure 14.26:** How the depth of ocean bed is determined using echo sounder
+**Figure 14.27:** How the information of ocean depth is depicted in an echo sounder
+
+**Process:** The depth of the ocean is determined by the time taken to receive the wave, back to the equipment after reflecting from the ocean bed.
+
+### 3. For Bats to Identify Obstacles at Night
+
+**Reflection of ultrasound waves helps nocturnal animals like bats to identify obstacles at night. Ultrasound waves

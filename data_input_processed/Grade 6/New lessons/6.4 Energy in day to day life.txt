@@ -1,0 +1,427 @@
+Grade: 6
+Subject: Science
+Lesson: Energy in Day to Day Life
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Think about these activities. It is clear that some work is done in all these activities. Now, let's focus on some activities done in our day-to-day life:
+
+- Pulling a log using a rope
+- Carrying a heavy load of soil by a wheelbarrow
+- Loading goods to a vehicle
+
+These are some common examples. We understand that **energy is needed to do all these activities**.
+
+## What is Energy?
+
+**Energy** is defined as the ability to do work or produce a change.
+
+==================================================
+USE OF ENERGY TO DO WORK
+==================================================
+
+Let's do Activity 4.1 to understand how energy can be utilized to do work.
+
+## Activity 4.1: Let's make a wind propeller
+
+**You will need:**
+- Oil papers with different colors
+- A thin wire
+- A used bolt-point pen
+- A small piece of cardboard
+- A pair of scissors
+
+**Method:**
+1. Cut 10 pieces of colored oil papers into triangles as shown in Figure 4.2
+2. Make two holes in each piece as shown in Figure 4.2
+3. Insert the wire into one hole of each paper and fix all pieces to the wire
+4. After fixing the pieces, insert the rest of the holes into the wire to make the wind propeller (Figure 4.3)
+5. Now, insert two small cardboard circles from top and bottom of the wire
+6. Now, bend the top edge of the propeller
+7. Finally, fix the other end of the wire tightly to the barrel of the bolt-point pen
+8. Now hold it to the blowing wind. See what happens.
+
+**Observation:** The wind propeller rotates when there is wind. When the wind speed is higher, the propeller rotates faster.
+
+**Conclusion:** The rotation of the wind propeller indicates work done. How did the wind propeller get the energy? It was provided by the blowing wind.
+
+## Solar Thermal Stove/Cooker
+
+Now let's focus on a solar thermal stove/cooker shown in Figure 4.4.
+
+### What is a solar thermal cooker?
+It can be used to cook food and boil water. Do you know how the cooker gets energy? To find the answer, let's do the following activity.
+
+## Activity 4.2: Demonstrate the function of a solar thermal box stove
+
+**You will need:**
+- A piece of cardboard of the size 30x30 cm
+- A pair of scissors
+- Binder gum
+- A piece of aluminium foil of the size 30x30 cm
+- Two beakers of 50 ml
+- A thermometer
+- Some pieces of paper
+- A sheet of glass of the size 20x20 cm
+
+**Method:**
+1. Paste the aluminium foil on one side of the cardboard with binder gum
+2. Draw lines on the cardboard as shown in Figure 4.5 and cut off the four shaded parts
+3. Fold the parts of the cardboard and make a box as shown in Figure 4.5. Paste the edges with paper stripes (The aluminium foil should go inside the box)
+4. Put 30 ml of water into each beaker and record the temperature of water
+5. Keep the box at a place with good sunlight and keep one beaker inside the box and the other outside the box
+6. Close the box with the sheet of glass
+7. Remove the sheet of glass and measure the temperature of water in the two beakers after 15 minutes
+
+**Explanation:** The beaker inside the cooker absorbs more solar energy than the beaker kept outside due to the special arrangement of the cooker. Therefore, the temperature of the beaker inside the box is higher than the beaker kept outside the box. This happens due to solar energy.
+
+### Uses of Solar Energy
+When you cook using a solar thermal stove/cooker, solar energy is used. Solar energy is used in many day-to-day activities:
+
+- Drying of chilies/clothes
+- Drying grains
+- Making "Lunu dehi"
+
+### Multiple Energy Sources
+
+Activity 4.1 demonstrates the use of **wind energy** to rotate a wind propeller. Activity 4.2 shows the use of **solar energy** to heat water and cook food.
+
+There are a large number of energy sources, e.g.: Sun, biomass, fossil fuel, wind, running water, sea waves, tidal waves, geothermal and nuclear power.
+
+## Table 4.1: Examples of use of energy and respective energy source
+
+| Activity | Source of Energy |
+|----------|------------------|
+| Drying of chilies | Sun |
+| Running a vehicle | Petrol/diesel (fossil fuel) |
+| Cooking a meal | Firewood (biomass) / L.P. gas |
+| Ironing clothes | Coconut shell (biomass) |
+| Heating water | Liquid petroleum (L.P gas) / Electricity / biomass / fossil fuel |
+
+Now, let's study other sources of energy.
+
+==================================================
+ENERGY SOURCES AND THEIR APPLICATIONS
+==================================================
+
+## 4.1 Sun
+
+Think of some of the activities you did today. If you do not have sufficient energy, can you do them? How did you get the energy? Energy needed for these activities are supplied from food you eat.
+
+Food for all living beings is produced in green plants. **Sunlight is needed for the process of producing food in green plants.**
+
+Therefore, **energy in food is derived from solar energy**.
+
+[Note: Figure 4.6 shows the Sun]
+
+### Importance of Solar Energy
+
+The Sun is the main natural energy source on the earth. It is essential for the existence of life on earth. This energy can be utilized in many ways:
+
+- Drying grains
+- Drying wet clothes
+- Solar water heating
+
+[Note: Figure 4.7 shows a solar hot water heater]
+
+### Solar Panels
+
+Solar panels are used in some occasions where electricity cannot be obtained from the main electricity supply to power some electric appliances. Solar panels obtain their energy from sunlight. Even satellites obtain power from solar panels containing many solar cells.
+
+## Biomass
+
+Living materials can produce energy. Think of a wildfire which occurs commonly during drought seasons. Controlling such fire is very difficult because dried leaves catch fire easily. Such fires release large amounts of heat. This proves that living parts can be used to produce energy.
+
+**Biomass:** Plant or animal materials which can be used as a fuel are known as "biomass".
+
+### Examples of Biomass
+- Firewood (most commonly used)
+- Coconut shells
+- Coal
+- Rotten vegetables
+- Hay
+- Saw dust
+- Rice bran
+- Rotten food materials
+- Agricultural waste
+
+[Note: Figure 4.9 shows biomass (firewood)]
+
+**Important:** Biomass also contains solar energy.
+
+### Saw Dust Stove or "Kudu Lipa"/"Thool Aduppu"
+
+This is one example where biomass is used. Here, rice bran or saw dust is used as biomass.
+
+**Method to make a saw dust stove:**
+
+1. Make a circular hole of 4cm diameter close to the bottom edge of the tin
+2. Insert the PVC tube from the prepared hole into the tin as shown in the figure. Push it to the centre of the tin and cut it leaving 4 cm outside the tin
+3. Then, put another PVC tube vertically inside the tin and fill the tin with saw dust or rice bran
+4. This should be packed thoroughly by using a piece of wood
+5. Now, remove the two PVC tubes carefully
+6. An "L" shaped hole is made inside the tin. Light the stove by inserting a flame from the lower end
+
+**Use:** This is a very simple economical hearth which can be used to cook meals and to boil water.
+
+### Biomass Usage Table
+
+Let's find examples where biomass is used to obtain energy. Copy the table given below into your writing book and complete it with more examples.
+
+| Biomass | Instances where it is used to obtain energy |
+|---------|---------------------------------------------|
+| Firewood | |
+| Coal | |
+| Hay | |
+| Sugar cane | |
+| Waste matter from the kitchen | |
+| | |
+
+## Fossil Fuel
+
+Do you know how the old train engines got energy? It was produced by burning coal. The heat emitted during the burning of coal was used to convert water to steam. The energy generated by steam was used to operate engines.
+
+**Fossil Fuels:** Coal, petroleum oil and petroleum gases are considered as fossil fuel. These fossil fuels are accumulated under different parts of the earth surface.
+
+### Formation of Fossil Fuels
+These fuels are made from buried plants and animals. They are produced when this buried matter is subjected to high pressure and temperature. This process takes millions of years.
+
+**Important:** Solar energy is the stored energy in the fossil fuel too.
+
+### Assignment 4.5
+Petroleum is imported to Sri Lanka from foreign countries. Prepare a list of countries where fossil fuel is available. You can get this information from the worldwide web or from any other source.
+
+## Wind
+
+Have you seen how farmers separate unfilled or half filled rice grains from the harvest? **Wind power** is used for this purpose even today in rural areas. Wind power can also be used to dry different materials.
+
+[Note: Figure 4.12 shows winnowing paddy]
+
+Let's do the following activity to see whether we can use wind energy to do work.
+
+## Activity 4.4: Let's use wind energy to do work
+
+**Materials:**
+- Two "spoke" wires
+- Used bolt-point pen
+- A pair of scissors/paper cutter
+- A small round shaped metal (with a diameter of 5 cm)
+- Twine thread
+- A small weight
+
+**Method:**
+1. Prepare a wind propeller from the circular metal piece as shown in the figure
+
+**Observation:** You will observe the rotation of the wind propeller and the lifting of the weight when wind blows. Thus, it is obvious that we can do work with the help of wind.
+
+### Modern Wind Energy Applications
+
+Large wind mills are operated using wind energy. In ancient times, people used this energy to:
+
+- Grind grains
+- Pump water
+
+[Note: Figure 4.14 shows a wind mill used to grind grains]
+
+When the wind mill operates, we can rotate the parts of a generator. This can be used to generate electricity too. These types of energy power plants are available in Sri Lanka as well (Hambantota, Puttalam).
+
+[Note: Figure 4.15 shows generation of electricity using wind energy]
+
+## Energy Stored in Water
+
+During ancient times, people used running water to do certain work such as:
+
+- Grind grains
+- Operate saw mills
+
+They used water to rotate a turbine and thereby generate energy.
+
+Let's do Activity 4.5 to make a turbine.
+
+## Activity 4.5: Let's make a model of a turbine
+
+**You will need:**
+- A small plastic bottle
+- Cork stopper
+- Spoke wires
+- Few yogurt spoons
+- A cardboard circle
+- Binder gum
+
+**Method:**
+1. Paste the plastic bottle
+2. Make a small hole at the center of the bottom which is similar to the size of the spoke wire
+3. Make another hole at the center of the cork stopper also
+4. Now fix the yogurt spoons to the cork at similar distances
+5. Fix the cork to the bottle
+
+**Test:** You have completed making a model of a turbine. Now, test whether it rotates by holding it to running water.
+
+**Example:** You may also draw designs on the cardboard circle and see how they move.
+
+### Hydroelectric Power
+
+Energy stored in running water is utilized in hydropower stations to generate electricity. When water is at a higher position, it contains more energy. It is called **potential energy**.
+
+Normally power stations are located at a lower position. The running water is carried in pipes at high speed. This water is used to rotate the fans of the turbine and operate the generators.
+
+[Note: Figure 4.17 shows the structure of a hydropower station]
+
+### Assignment 4.7: Let's make a mini hydropower station
+
+For this activity, you can use the turbine model which you have already prepared:
+
+1. Fix a 2 cm long bolt-point pen to the axis of the spoke wire
+2. Then, fix an axle of a small motor to the other end of the pen
+3. Connect a circuit of a birthday card (available only in some cards) to the terminal of the motor
+4. Now, you can activate the turbine
+
+## Sea Waves
+
+Sea waves are strong. They can generate a large quantity of energy. This will be a very valuable source of energy in the near future.
+
+This energy can be converted into electric energy by building floating power plants in the sea. A flow of air is used to rotate the fans of the turbine.
+
+[Note: Figure 4.19 shows a power station operated by sea waves]
+
+### Tsunami Warning
+In some instances, the stored energy of the sea waves causes destructions. One good example is the occurrence of Tsunami in 2004. Due to this situation, we lost millions worth of properties and invaluable lives of humans. It also caused great harm to nature.
+
+## Tidal Waves
+
+The water level of the sea changes due to the effects of the sun and the moon. It is called as the occurrence of high tides and low tides.
+
+- **High Tide:** The rise of the sea water level
+- **Low Tide:** The fall of the sea water level
+
+When there is high tide, sea water can flow into a tank on the land. When there is low tide, water can flow back to the sea. During both these actions, energy is generated.
+
+[Note: Figure 4.20 shows a power station using tidal energy]
+
+This tidal energy can be used to rotate the plates of a turbine, thereby it is possible to generate continuous supply of electricity.
+
+**Requirement:** To use tidal energy efficiently, it is essential to have a significant difference of heights of the water levels of the sea. In some countries, this difference is more than 3m.
+
+## Geothermal Energy
+
+The temperature of some regions of inner earth crust is very high. This high temperature can be used to generate electricity.
+
+**Process:**
+1. Steam is generated by sending water through pipes to such high temperature regions
+2. This steam is subsequently brought to the surface of the earth
+3. The steam is used to rotate the turbines of the power plants
+
+This source of energy is used in some countries of the world to generate electricity.
+
+[Note: Figure 4.21 shows a plant that functions by geothermal energy]
+
+## Nuclear Energy
+
+Have you ever thought how the sun generates its energy? The energy of the sun is generated due to **nuclear reactions**. A very high amount of energy is emitted during these reactions.
+
+If nuclear reactions are performed under controlled conditions, nuclear energy can be generated. This energy is emitted as heat or thermal energy. Heat is thus generated and used to produce steam.
+
+The steam produced by this process is then used to rotate turbines and to produce electricity. Some countries use this technique to produce electricity.
+
+[Note: Figure 4.22 shows a nuclear power plant]
+
+==================================================
+SUSTAINABLE USE OF ENERGY SOURCES
+==================================================
+
+Now you are aware that energy is needed to do work. Energy helps us in many ways:
+
+- Helps us to maintain our body temperature
+- Provides light
+- Helps to cook your meals
+- Used to operate television and radio
+- Energy supplies power to move vehicles
+- For body functions and movements
+
+## Historical Perspective
+
+In ancient times (200 years ago), the major energy sources were:
+
+- The sun
+- Firewood
+- Wind
+
+People used:
+- Solar energy to dry things
+- Firewood to cook meals
+- Wind energy for sailing boats
+
+With the increasing complexity in lifestyle, new energy sources were discovered. Many of them are now used to generate electricity.
+
+## Modern Energy Challenges
+
+The world population rises day by day. Energy requirements also increase accordingly. The use of some energy sources are increasing at a high rate.
+
+**Example:** Fossil fuel is a non-renewable energy source.
+
+### The Problem
+What will happen when all sources of coal, petroleum gases and petroleum oil are over? It will take millions of years for them to regenerate.
+
+### Our Responsibility
+Therefore, it is our responsibility to use these energy sources mindfully. We have to protect them for our future generations.
+
+We can conserve energy sources by using them carefully. Our ancestors used them carefully and protected them for us. Therefore, it is our responsibility to protect these sources for future generations too.
+
+## Additional Energy Information
+
+### For Your Extra Knowledge
+
+**Biogas:** Can be produced by using biomass. All types of waste matter gathered in urban areas and agricultural waste can be used to make biomass.
+
+**Ethanol:** Is a kind of alcohol which is produced as a bio-product in sugar cane industry. It can be used as a fuel to run vehicles.
+
+**Biofuel from Maize:** Some countries in the world use maize plants to produce fuel.
+
+[Note: Figure 4.23 shows an airplane which uses alcohol as a fuel]
+
+==================================================
+SUMMARY
+==================================================
+
+• Energy is defined as the ability to do work or produce a change
+• Various activities require energy from different sources
+• Solar energy, wind energy, and biomass are renewable energy sources
+• Fossil fuels are non-renewable energy sources
+• Energy can be converted from one form to another
+• Sustainable use of energy sources is important for future generations
+• Multiple methods exist for electricity generation using different energy sources
+
+==================================================
+EXERCISES
+==================================================
+
+### 01. Energy Sources and Applications
+
+i. What is biomass?
+
+ii. What is the similarity between biomass and fossil fuel?
+
+### 02. Energy Generation in Sri Lanka
+
+i. What are the energy sources suitable to generate electricity in Sri Lanka?
+
+ii. What are the fossil fuels that are used in power stations in Sri Lanka?
+
+### 03. Energy Conservation
+
+i. Suggest some measures to minimize the energy consumption in your home?
+
+ii. What are the energy sources that will be used to a large extent in the future?
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Energy** | Ability to do work or produce a change |
+| **Work** | Transfer of energy when force is applied over a distance |
+| **Biomass** | Plant or animal materials that can be used as fuel |

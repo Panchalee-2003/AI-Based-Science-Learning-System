@@ -1,0 +1,519 @@
+Grade: 7
+Subject: Science
+Lesson: Forms of Energy and Uses
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Energy is the driving force behind all activities in our universe. We do various types of work in our day-to-day life. Animals and machines also do work. Some examples for such instances are given in Figure 7.1.
+
+[Note: Figure 7.1 shows different types of work including running a vehicle, lifting a weight, and rotating a fan]
+
+## Understanding Work and Energy
+
+**Question for Consideration:** In addition to those mentioned above, people engage in different types of work in day-to-day life. Can you give some examples for such work?
+
+**Key Insight:** It is clear that man, as well as animals and machines do a lot of work. Now, let us consider what does man, as well as other objects need to do work.
+
+==================================================
+UNDERSTANDING WORK AND ENERGY
+==================================================
+
+## Activity 7.1: Investigating Energy through Stretching
+
+**Objective:** To understand energy through the concept of stretching
+
+**You will need:**
+- A piece of bicycle tube (2 cm x 30 cm) or any other stretchable thing of that size
+- A metre ruler
+
+**Method:**
+- Give the strip of rubber tube to each student and tell them to stretch it as much as possible
+- Note down the maximum length that each student stretched
+
+[Note: Figure 7.2 shows students stretching rubber tube]
+
+### Table 7.1: Rubber Tube Stretching Results
+
+| Name | Maximum length stretched |
+|------|--------------------------|
+| Student 1 | |
+| Student 2 | |
+| Student 3 | |
+
+**Discussion Questions:**
+- The length of rubber strip was stretched differs from student to student. Discuss the reason for this difference.
+- What have they applied/used to stretch the rubber tube?
+
+## Activity 7.2: Investigating Energy through Motion
+
+**Objective:** To understand energy through the motion of objects
+
+**You will need:**
+- One metre long thread
+- A laboratory stand
+- A small piece of stone
+
+**Method:**
+- Tie one end of the thread to the piece of stone
+- Tie the other end of the thread on the stand
+- Give the hanging stone a push
+- Observe the motion of the stone for a long period of time
+- What did you apply on the stone to move?
+
+[Note: Figure 7.3 shows motion of a hanging stone]
+
+## Defining Work and Energy
+
+**Definition of Work:** Work can be simply explained as a push or a pull, resulting in movement of an object.
+
+**Key Observation:** It is clear that work is done when stretching the strip of rubber tube in Activity 7.1 and moving the stone in Activity 7.2.
+
+**Definition of Energy:**
+- **Ability to do work is known as energy**
+- **International unit of measuring energy is Joule**
+
+**Important Principle:** Energy is necessary to perform work. To increase the amount of work done, the amount of energy applied should be increased.
+
+**Example:** You should supply more energy to move the stone further in Activity 7.2.
+
+==================================================
+DIFFERENT FORMS OF ENERGY
+==================================================
+
+Energy exists in different forms. Now, let us consider the different forms that energy or the ability to do work can exist. Let us pay our attention to some different types of work done and different forms of energy used.
+
+## Activity 7.3: Identifying Forms of Energy
+
+**Task:** Carry out Activity 7.3 to find out the different forms of energy used to do different types of work.
+
+### Table: Energy Forms in Equipment
+
+| Equipment | Main form of energy that made the equipment work | Other forms of energy created |
+|-----------|--------------------------------------------------|------------------------------|
+| | | |
+| | | |
+| | | |
+
+**Key Discovery:** By doing Activity 7.3, you may have identified several forms of energy found in most instances. Most of them are used in various tasks.
+
+## Main Forms of Energy
+
+The main forms of energy identified in Activity 7.3 can be listed as:
+
+1. **Kinetic energy**
+2. **Potential energy**
+3. **Electrical energy**
+4. **Sound energy**
+5. **Thermal or heat energy**
+6. **Light energy**
+7. **Chemical energy**
+
+Let us study further about some forms of energy you identified.
+
+==================================================
+KINETIC ENERGY
+==================================================
+
+## Understanding Kinetic Energy
+
+**Observation:** In most instances, we see moving things. Wind, a moving vehicle, flowing water and a moving pebble can be given as examples.
+
+**Key Question:** Let us find out whether the moving objects have some sort of energy.
+
+**Investigation:** You may have observed that some work is done in each of the above activities. Can you say from where the energy was obtained for the work done?
+
+**Answer:** The energy for above work is gained from the moving objects (e.g., flowing water, moving stone).
+
+**Important Discovery:** This activity reveals us that moving objects have energy.
+
+**Definition:** Energy that a moving object contains is called the **kinetic energy**.
+
+### Examples of Kinetic Energy
+- **Wind energy** - Moving air
+- **Water flow** - Moving water in rivers
+- **Vehicle motion** - Cars, buses, trains
+- **Stone in motion** - Thrown or falling objects
+- **Sports activities** - Running, jumping, throwing
+
+## Energy Transformation
+
+**Key Concept:** When work is done using different forms of energy, it is converted to another form of energy.
+
+### Wind Energy Example
+Let us consider the generation of electricity by kinetic energy of wind. Here kinetic energy is converted to electrical energy by the dynamo fixed to the windmill.
+
+**Definition:** Conversion of one form of energy to another form of energy is called **energy transformation**.
+
+### Wind Energy Transformation
+```
+Wind Energy (Kinetic) → Windmill → Dynamo → Electrical Energy
+```
+
+## Self Assessment
+
+**Question:** Can you identify other examples where kinetic energy is transformed into other forms of energy?
+
+==================================================
+POTENTIAL ENERGY
+==================================================
+
+## Understanding Potential Energy
+
+**Observation:** It is clear that water at a higher elevation contains energy and it has the ability of doing work.
+
+### Example: Toy Car with Spring
+Consider a toy car that operates by winding a spring.
+
+**Process:**
+- When turning the spiral spring, it winds
+- Energy is supplied to the instrument by the wound spring
+- When winding, energy is stored in the spring
+- While winding, the shape of the spring is changed and energy is stored
+
+[Note: Figure 7.7 shows spiral spring before and after winding]
+
+**Inside a Clock:** [Note: Figure 7.8 shows inside a clock that works by potential energy stored in a spring]
+
+**Transformation Process:** When a spring is being unwound, potential energy stored in it is gradually converted to kinetic energy. Thus, unwound spring does not contain potential energy.
+
+## Definition of Potential Energy
+
+**Definition:** Energy stored in an object because of the change of positions or the change of shape is known as **potential energy**.
+
+**Key Understanding:** Now, it may be clear to you that the energy stored in water of a reservoir at a higher elevation and a wound spring is potential energy.
+
+### Examples of Potential Energy
+- **Gravitational potential energy** - Water at higher elevation
+- **Elastic potential energy** - Wound springs, stretched rubber bands
+- **Chemical potential energy** - Food, fuels, batteries
+- **Nuclear potential energy** - Atoms and nuclei
+
+## Activity 7.5: Making a Toy Cart
+
+**Objective:** Demonstrate potential and kinetic energy transformation
+
+**You will need:**
+- An empty tin can or a thread bobbin
+- A rubber band
+- A strong metal wire of 20 cm long
+
+**Method:**
+- Make two holes in the tin can, as shown in the figure, and send the rubber band through the holes
+- Bend the metal wire and tie the rubber band to its ends
+- Turn the wheel of the toy cart you made, to wind the rubber band
+- Now place the toy cart on a table and observe
+- Think of a way to construct your toy cart more creatively
+
+[Note: Figure 7.9 shows toy cart construction]
+
+**Question:** How did the toy cart gain energy to move?
+
+**Energy Flow:**
+```
+Mechanical Work (Winding) → Elastic Potential Energy → Kinetic Energy (Motion)
+```
+
+## Self Assessment
+
+**Reflection:** Think about how potential energy is stored and released in everyday objects.
+
+==================================================
+ELECTRICAL ENERGY
+==================================================
+
+## Understanding Electrical Energy
+
+**Previous Knowledge:** You may have learnt electricity as a useful energy form. Let us do Activity 7.6 keeping what you have already learnt in mind.
+
+**Importance:** You will not hesitate to mention electricity as a form of energy used to do various types of work.
+
+### Uses of Electrical Energy
+Electrical energy can be used for various purposes like:
+- **Rotating electrical fans**
+- **Pumping water**
+- **Lighting**
+- **Heating**
+
+### Common Electrical Appliances
+
+### Table 7.3: Electrical Appliances and Their Uses
+
+| Appliance | Usage of appliance |
+|-----------|-------------------|
+| Small electrical motor | |
+| Computer | |
+| Electrical iron | |
+| Television | |
+| Refrigerator | |
+
+## Activity 7.7: Making a Bell Functioned by Electricity
+
+**Objective:** Understand electrical energy transformation
+
+**You will need:**
+- A cork or rubber stopper
+- A piece of wooden plank (10 cm x 10 cm)
+- An electrical motor
+- A bell cover
+- A piece of metal sheet
+- Two dry cells
+- Iron nails
+- Piece of wire
+
+**Method:**
+- Fix the bell cover on the wooden plank using nails
+- Fix the stopper to the end of motor
+- Fix the electrical motor to the wooden plank using the piece of metal sheet, in such a way that the stopper just touches the bell cover
+- Supply electricity to the motor using dry cells
+- Adjust the positions of motor and bell cover to make the bell ring
+- Write down the energy transformation that occurs when the bell is working
+- Discuss the ways you can follow to develop this set-up you made
+
+**Energy Transformation:**
+```
+Chemical Energy (Dry Cells) → Electrical Energy → Kinetic Energy (Motor) → Sound Energy (Bell)
+```
+
+==================================================
+SOUND ENERGY
+==================================================
+
+## Understanding Sound Energy
+
+**Observation:** You may have experienced that:
+- Doors and windows of your house vibrate when thundering
+- High tones of vehicles are unbearable to ears
+- We like sounds like chirps of birds and sweet melody of music
+- We don't like to hear unbearable sounds
+
+**Key Insight:** Energy is contained in pleasant and unpleasant sounds also. Let us do Activity 7.8 to understand this property of sound.
+
+## Activity 7.8: Demonstrating Sound Energy
+
+**Objective:** Show that sound contains energy
+
+**You will need:**
+- A radio set
+- A sheet of paper
+- Small pieces of polystyrene
+
+**Method:**
+- Place the front side of the radio set upside and increase the volume
+- Put few pieces of polystyrene on the sheet of paper and hold it above the radio
+- Note down the observations
+
+[Note: Figure 7.12 shows radio with vibrating paper]
+
+**Observations:**
+- You can observe the vibration of the sheet of paper and the motion of polystyrene particles
+- Thus, it is clear that sound also contains energy
+
+**Definition:** Energy contained in sound is scientifically known as **sound energy**.
+
+### Radio Energy Transformation
+```
+Electrical Energy → Sound Energy → Vibrations → Movement of Particles
+```
+
+### Examples of Sound Energy
+- **Musical instruments** - Guitars, pianos, drums
+- **Natural sounds** - Bird songs, thunder, waves
+- **Communication** - Speaking, shouting
+- **Warning systems** - Sirens, alarms
+- **Entertainment** - Radio, TV, concerts
+
+==================================================
+LIGHT ENERGY
+==================================================
+
+## Understanding Light Energy
+
+**Importance:** Light is very important for vision. Therefore, since ancient days, various methods were used to produce light.
+
+### Uses of Light Energy
+
+**Biological Process:** Green plants use light energy for the process of manufacturing food, called **photosynthesis**.
+
+**Multiple Applications:** In addition to getting sight, there are other purposes received from light. One of them is the generation of electricity.
+
+**Observation:** The electric motor and the torch bulb were operated by light energy. Thus, it is clear that light energy can be used for various purposes.
+
+### Solar Energy Applications
+- **Natural photosynthesis** - Plant food production
+- **Solar panels** - Electricity generation
+- **Solar cookers** - Cooking food
+- **Solar water heaters** - Heating water
+- **Vision** - Seeing objects
+
+## Solar Energy Transformation
+
+**Primary Source:** The main source of light to the earth is the sun.
+
+**Utilization Challenge:** Though a large amount of light energy falls on the earth from the sun, only a very small amount of light energy is utilized. So, there is an increasing interest to use light energy on a large scale today.
+
+### Solar Cell Energy Transformation
+```
+Light Energy (Solar) → Solar Cell → Electrical Energy → Useful Work
+```
+
+### Photosynthesis Process
+```
+Light Energy + Carbon Dioxide + Water → Glucose + Oxygen
+```
+
+**Future Potential:** Solar energy represents one of the most promising renewable energy sources for sustainable development.
+
+==================================================
+HEAT/THERMAL ENERGY
+==================================================
+
+## Understanding Heat Energy
+
+**Question:** What do you feel when you bring your hand close to a flame? What you feel is the heat energy.
+
+**Importance:** Heat is a form of energy, which is very important in doing various types of work like cooking food.
+
+**Investigation:** Let us do Activity 7.10 to understand more about heat energy.
+
+### Activity 7.10: Balloon Inflation
+
+**Observation:** The balloon is inflated because of the increase of the volume of air inside the balloon due to the energy of heat.
+
+## Activity 7.11: Heat Energy Effects
+
+**Objective:** Observe various effects of heat energy
+
+**You will need:**
+- A candle
+- PVC tube
+- A piece of paper
+- A boiling tube with water
+- A test tube holder
+- A pair of crucible tongs
+
+**Method:**
+- Light the candle
+- Hold the piece of paper to the flame of the candle. Observe what happens
+- Heat and fold the PVC tube
+- Heat the boiling tube with water
+
+[Note: Figure 7.16 shows heat energy experiments]
+
+**Observations:** Note down the observations of each instance and discuss the reasons for the observations.
+
+### Effects of Heat Energy
+- **Deformation** - Changing shape of materials
+- **Melting** - Solid to liquid transformation
+- **Burning** - Chemical reactions
+- **Evaporation** - Liquid to gas transformation
+
+**Explanation:** Deformation of things, melting, burning and evaporation can be caused by heat. The reason is the energy contained in heat.
+
+## Applications of Heat Energy
+
+**Modern Uses:** Today heat energy is used to:
+- **Generate electricity**
+- **Drive steam engines**
+- **Many other industrial purposes**
+
+### Thermal Power Station
+
+**Setup Construction:** Let us construct a set-up that works by energy of heat.
+
+**Process:** Electricity is generated in thermal power stations by rotating dynamos, connected to large turbines, which are driven by steam.
+
+[Note: Figure 7.18 shows parts in a thermal power station]
+
+### Thermal Power Generation
+```
+Heat Energy (Coal/Oil/Gas) → Steam → Turbine → Dynamo → Electrical Energy
+```
+
+## Natural Heat Energy Effects
+
+**Environmental Impact:** It is heat energy that is responsible for:
+- **Occurring winds** - Air circulation
+- **Driving water cycle** - Evaporation and condensation
+- **Drying of clothes** - Moisture removal
+
+### Heat Energy Applications in Daily Life
+- **Cooking** - Food preparation
+- **Water heating** - Hot water systems
+- **Ironing** - Clothes pressing
+- **Automobile engines** - Vehicle propulsion
+- **Industrial processes** - Manufacturing
+
+==================================================
+CHEMICAL ENERGY
+==================================================
+
+## Understanding Chemical Energy
+
+**Observation:** Chemicals can exist as solids, liquids or gases. Large amount of energy is stored in most of the chemicals.
+
+**Definition:** Energy stored in chemicals is known as **chemical energy**.
+
+## Activity 7.13: Chemical Energy Release
+
+**Investigation:** Let us carry out Activity 7.13 to understand facts about chemical energy.
+
+**Materials Used:**
+- The candle
+- Dilute hydrochloric acid
+- The piece of magnesium ribbon
+
+**Observation:** These are all chemical substances. There are chemical substances in the dry cell also. What is released in the Activity 7.13 is the energy stored in chemicals.
+
+## Examples of Chemical Energy
+
+**Common Sources:** It is the chemical energy that is stored in:
+- **Food** - Provides energy for living organisms
+- **Kerosene oil** - Fuel for heating and lighting
+- **Fuels like firewood** - Traditional energy source
+- **Fire crackers** - Explosive materials
+- **Match sticks** - ignition materials
+
+**Destructive Applications:** It is also the chemical energy that is stored in destructive objects such as **bombs**.
+
+### Chemical Energy Applications
+- **Metabolism** - Food digestion and energy release
+- **Combustion** - Burning fuels for energy
+- **Batteries** - Electrical energy storage
+- **Explosions** - Rapid energy release
+- **Chemical reactions** - Industrial processes
+
+## Energy Transformations with Chemical Energy
+
+### Food Metabolism
+```
+Chemical Energy (Food) → Biological Energy → Kinetic Energy + Heat Energy
+```
+
+### Battery Operation
+```
+Chemical Energy (Battery) → Electrical Energy → Light Energy + Heat Energy
+```
+
+### Combustion
+```
+Chemical Energy (Fuel) + Oxygen → Heat Energy + Light Energy + Sound Energy
+```
+
+==================================================
+OTHER FORMS OF ENERGY
+==================================================
+
+## Extended Energy Forms
+
+There are more forms of energy, other than those we have studied so far. They may be considered in the future:
+
+### Additional Energy Forms
+1. **Nuclear energy** - From atomic nuclei
+2. **Elastic energy** - In stretched materials
+3. **Surface energy** - At interfaces
+4. **Gravitational energy** - Due to position in gravitational field
+5. **Magnetic energy** - In magnetic fields
+6. **

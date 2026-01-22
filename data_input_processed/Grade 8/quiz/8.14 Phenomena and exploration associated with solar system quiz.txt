@@ -1,0 +1,161 @@
+Lesson 8.14: Phenomena and Exploration Associated with Solar System Quiz
+
+1. What is the solar system?
+A) A cluster of stars revolving around an object
+B) A star revolving around a number of objects
+C) A number of objects revolving around a star
+D) An object revolving around a cluster of stars
+Correct Answer: C
+Explanation: The solar system consists of a number of celestial objects (planets, moons, asteroids) revolving around a star (the Sun).
+
+2. What is the difference between rotation and revolution?
+A) Rotation is around the sun, revolution is around own axis
+B) Rotation is around own axis, revolution is around the sun
+C) They are the same thing
+D) Rotation is faster than revolution
+Correct Answer: B
+Explanation: Rotation is when a planet turns around its own axis (defining a day), while revolution is when a planet orbits around the sun (defining a year).
+
+3. What is the tilt of Earth's axis to its orbital plane?
+A) 0 degrees
+B) 23.5 degrees
+C) 45 degrees
+D) 90 degrees
+Correct Answer: B
+Explanation: Earth has a tilt of 23.5 degrees to the perpendicular axis of its orbital plane, which causes seasonal changes.
+
+4. Which planets have no moons (sub-planets)?
+A) Earth and Mars
+B) Mercury and Venus
+C) Jupiter and Saturn
+D) Uranus and Neptune
+Correct Answer: B
+Explanation: Mercury and Venus are the only planets in our solar system that have no moons or sub-planets.
+
+5. What causes seasonal changes on Earth?
+A) Rotation of Earth
+B) Revolution of Earth around the sun with its tilted axis
+C) The distance from the sun
+D) The speed of Earth's rotation
+Correct Answer: B
+Explanation: Seasonal changes occur due to Earth's revolution around the sun while maintaining its 23.5-degree tilt.
+
+6. When does a solar eclipse occur?
+A) On full moon days
+B) On new moon days
+C) On any day
+D) Only during winter
+Correct Answer: B
+Explanation: Solar eclipses occur on new moon days when the moon's shadow falls on Earth.
+
+7. What are the two areas in the moon's shadow during a solar eclipse?
+A) Light and dark
+B) Hot and cold
+C) Umbra and penumbra
+D) East and west
+Correct Answer: C
+Explanation: The moon's shadow has two areas: umbra (total eclipse) and penumbra (partial eclipse).
+
+8. When does a lunar eclipse occur?
+A) On new moon days
+B) On full moon days
+C) On any day
+D) Only during summer
+Correct Answer: B
+Explanation: Lunar eclipses occur on full moon days when Earth comes between the sun and moon.
+
+9. What type of lunar eclipse allows safe naked-eye observation?
+A) Partial lunar eclipse only
+B) Total lunar eclipse
+C) Penumbral lunar eclipse
+D) Solar lunar eclipse
+Correct Answer: B
+Explanation: Total lunar eclipses can be observed safely with naked eyes and show the moon in reddish-brown color.
+
+10. What was the first artificial satellite launched?
+A) Explorer-1
+B) Sputnik-1
+C) Telstar-1
+D) Luna-1
+Correct Answer: B
+Explanation: Sputnik-1 was the first artificial satellite, launched by the Soviet Union on October 4th, 1957.
+
+11. What is a geostationary satellite?
+A) A satellite that orbits very fast
+B) A satellite that orbits at the same speed as Earth's rotation
+C) A satellite that doesn't move
+D) A satellite that orbits the moon
+Correct Answer: B
+Explanation: Geostationary satellites orbit at the same speed as Earth's rotation, appearing stationary from Earth.
+
+12. Who proposed the idea of geostationary satellites?
+A) Yuri Gagarin
+B) Neil Armstrong
+C) Sir Arthur C. Clarke
+D) Tsiolkovsky
+Correct Answer: C
+Explanation: Sir Arthur C. Clarke proposed the concept of geostationary satellites for global communications.
+
+13. What is the maximum time duration for a total solar eclipse at any point on Earth?
+A) 5 minutes
+B) 7.5 minutes
+C) 10 minutes
+D) 15 minutes
+Correct Answer: B
+Explanation: The maximum time duration that any point on Earth experiences a total solar eclipse is 7.5 minutes.
+
+14. Which star helps to find north at night?
+A) Sirius
+B) Polaris
+C) Aldebaran
+D) Betelgeuse
+Correct Answer: B
+Explanation: Polaris (the North Star) is located in line with Earth's axis and doesn't change position, helping to find north.
+
+15. What is a light year?
+A) The time light takes to travel in one year
+B) The distance light travels in one year
+C) The brightness of a star
+D) The speed of light
+Correct Answer: B
+Explanation: A light year is the distance that light travels during one year, used to measure distances between stars.
+
+16. Which planet is known as the "Red Planet"?
+A) Venus
+B) Jupiter
+C) Mars
+D) Saturn
+Correct Answer: C
+Explanation: Mars is called the "Red Planet" due to its reddish appearance caused by iron oxide on its surface.
+
+17. How many constellations have been identified so far?
+A) 50
+B) 68
+C) 88
+D) 100
+Correct Answer: C
+Explanation: There are 88 constellations identified so far, including ancient patterns and recently named ones.
+
+18. What is the difference between stars and planets when observed in the sky?
+A) Stars are bigger than planets
+B) Stars twinkle, planets don't twinkle
+C) Stars are closer than planets
+D) Stars are brighter than planets
+Correct Answer: B
+Explanation: Stars twinkle in the sky due to atmospheric disturbances, while planets appear as steady discs and don't twinkle.
+
+19. Which planet has the most moons in our solar system?
+A) Saturn
+B) Jupiter
+C) Uranus
+D) Neptune
+Correct Answer: B
+Explanation: Jupiter has the most moons with 67 confirmed moons (as of 2016 data in the lesson).
+
+20. What is the main purpose of space exploration?
+A) To find new planets to live on
+B) To answer questions about the universe and expand human knowledge
+C) To compete with other countries
+D) To mine resources from other planets
+Correct Answer: B
+Explanation: The main objective of space exploration is to find answers to questions about the universe and expand human knowledge of space.

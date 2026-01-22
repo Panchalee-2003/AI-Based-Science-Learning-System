@@ -1,0 +1,161 @@
+Lesson 8.8: Changes in Matter Quiz
+
+1. What is a physical change?
+A) A change that forms new substances
+B) A change that doesn't alter the composition of matter
+C) A change that always produces gas
+D) A change that requires high temperature
+Correct Answer: B
+Explanation: Physical changes are changes in which the composition of matter does not change, even though its nature of existence changes.
+
+2. What is a chemical change?
+A) A change that only affects appearance
+B) A change that produces new substances with different composition
+C) A change that can be easily reversed
+D) A change that doesn't release energy
+Correct Answer: B
+Explanation: Chemical changes are changes in which the composition of matter changes, forming new substances.
+
+3. What happens when salt is dissolved in water and then the water is evaporated?
+A) Chemical change occurs
+B) New substance is formed
+C) The original salt is recovered
+D) Gas is produced
+Correct Answer: C
+Explanation: When salt water is evaporated, the salt is recovered unchanged, indicating a physical change occurred.
+
+4. What is the name for the transition of a substance from solid to liquid state?
+A) Condensation
+B) Vaporization
+C) Melting or fusion
+D) Sublimation
+Correct Answer: C
+Explanation: The transition from solid to liquid state is called melting or fusion.
+
+5. What is sublimation?
+A) Liquid turning into gas
+B) Solid turning into gas without becoming liquid
+C) Gas turning into liquid
+D) Liquid turning into solid
+Correct Answer: B
+Explanation: Sublimation is the direct transition from solid to gas without passing through the liquid state.
+
+6. Which of these is evidence of a chemical change?
+A) Change in temperature only
+B) Change in color only
+C) Evolution of gas, change in color, formation of precipitate
+D) Change in size only
+Correct Answer: C
+Explanation: Chemical changes are evidenced by evolution of gases, color changes, precipitate formation, temperature changes, etc.
+
+7. What is combustion?
+A) Physical change
+B) Reaction of combustible substance with oxygen releasing energy
+C) Formation of precipitates
+D) Dissolving of substances
+Correct Answer: B
+Explanation: Combustion is the reaction of a combustible substance with oxygen, releasing thermal and light energy.
+
+8. What are the three essential factors for combustion?
+A) Fuel, water, and heat
+B) Combustible substance, oxygen, and ignition temperature
+C) Heat, light, and gas
+D) Fuel, flame, and smoke
+Correct Answer: B
+Explanation: Combustion requires a combustible substance, oxygen as supporter, and heating to ignition temperature.
+
+9. What is the ignition temperature?
+A) The temperature of the flame
+B) The temperature at which a substance begins combustion
+C) The highest temperature a substance can reach
+D) The temperature of the surroundings
+Correct Answer: B
+Explanation: Ignition temperature is the temperature at which a combustible substance begins combustion in air.
+
+10. What is produced when fuels undergo complete combustion?
+A) Only carbon dioxide
+B) Only water
+C) Carbon dioxide and water
+D) Carbon monoxide and unburnt carbon
+Correct Answer: C
+Explanation: Complete combustion of fuels (containing carbon and hydrogen) produces carbon dioxide and water.
+
+11. What is the fire triangle?
+A) Heat, light, and flame
+B) Fuel, oxygen, and heat
+C) Red, yellow, and blue colors
+D) Solid, liquid, and gas
+Correct Answer: B
+Explanation: The fire triangle shows the three essential factors for fire: fuel (combustible substance), oxygen, and heat.
+
+12. How can you extinguish a fire?
+A) Add more fuel
+B) Remove one or more factors from the fire triangle
+C) Increase the oxygen supply
+D) Raise the temperature
+Correct Answer: B
+Explanation: To extinguish fire, remove one or more factors from the fire triangle: fuel, oxygen, or heat.
+
+13. What is rusting of iron?
+A) Physical change
+B) Chemical change involving iron and oxygen
+C) Dissolution of iron
+D) Melting of iron
+Correct Answer: B
+Explanation: Rusting is a chemical change where iron reacts with oxygen and water to form iron oxide (rust).
+
+14. What two factors are essential for rusting of iron?
+A) Heat and light
+B) Air and water
+C) Acid and base
+D) Fuel and oxygen
+Correct Answer: B
+Explanation: Both oxygen (from air) and water are essential for the rusting of iron.
+
+15. What is the Law of Conservation of Mass?
+A) Mass increases during chemical reactions
+B) Mass decreases during chemical reactions
+C) Total mass of reactants equals total mass of products
+D) Mass is always constant in physical changes only
+Correct Answer: C
+Explanation: The Law of Conservation of Mass states that the total mass of reactants equals the total mass of products in a chemical reaction.
+
+16. What is neutralization?
+A) Mixing of two acids
+B) Reaction between acid and base to form salt and water
+C) Formation of precipitates
+D) Dissolving of substances
+Correct Answer: B
+Explanation: Neutralization is the reaction between an acid and a base, resulting in the formation of salt and water.
+
+17. What is a precipitate?
+A) A gas evolved during reaction
+B) A solid formed during chemical reaction in solution
+C) A color change
+D) A temperature change
+Correct Answer: B
+Explanation: A precipitate is a solid substance that forms and settles out during a chemical reaction in solution.
+
+18. What happens during incomplete combustion?
+A) Only carbon dioxide is produced
+B) Carbon monoxide and unburnt carbon are also produced
+C) No products are formed
+D) Only water is produced
+Correct Answer: B
+Explanation: Incomplete combustion produces carbon monoxide and unburnt carbon particles, in addition to carbon dioxide and water.
+
+19. Which of these is a non-combustible substance?
+A) Paper
+B) Wood
+C) Asbestos
+D) Wax
+Correct Answer: C
+Explanation: Asbestos is a non-combustible substance that cannot be burnt, unlike paper, wood, or wax.
+
+20. What is corrosion of metals?
+A) Physical change in metals
+B) Chemical change where metals lose their luster due to reaction with environment
+C) Melting of metals
+D) Dissolving of metals in water
+Correct Answer: B
+Explanation: Corrosion is a chemical change where metals react with environmental factors, losing their luster and forming new compounds.

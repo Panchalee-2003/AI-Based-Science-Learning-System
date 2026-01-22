@@ -1,0 +1,352 @@
+Grade: 6
+Subject: Science
+Lesson: Food Related Interactions
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+On your way to school, have you ever noticed the behaviors of animals in the environment? Animals satisfy their needs by themselves or in teams. Security, food, and habitats are some of their needs.
+
+Let's do the following activity to find out about the food that animals consume.
+
+## Animal Food Observation Activity
+
+Create a table showing what different animals eat:
+
+| Animal | Food |
+|--------|------|
+| 1. | |
+| 2. | |
+| 3. | |
+
+## Student Observation Example
+
+A Grade 6 student observed a guava tree in his home garden for several days. The following table shows his findings.
+
+### Table 10.2: Guava Tree Animal Interactions
+
+| Animal | Food |
+|--------|------|
+| Squirrel | Guava |
+| Parrot | Guava |
+| Caterpillar | Guava leaves |
+| Chameleon | Caterpillar |
+| Rat-snake | Chameleon |
+| Rat-snake | Squirrel |
+| Partridge | Chameleon |
+| Partridge | Squirrel |
+
+**Visual Representation:** According to the data in the above table, there are different connections between animals and plants for food. They can be displayed using arrows.
+
+### Plant-Animal Food Connections
+
+```
+Caterpillar → Guava
+Parrot → Guava
+Squirrel → Guava
+```
+
+### Animal-Animal Food Connections
+
+```
+Chameleon → Caterpillar
+Rat-snake → Chameleon
+Rat-snake → Squirrel
+Partridge → Chameleon
+Partridge → Squirrel
+```
+
+==================================================
+10.1 FOOD WEB
+==================================================
+
+The above interactions between plants and animals and animals and animals can be shown as follows.
+
+[Note: Figure 10.1 shows the basic food web connections]
+
+The following figure shows the interactions among plants and animals in a piece of grassland.
+
+[Note: Figure 10.2 shows a grassland food web with:
+- Plants: grass, caterpillar
+- Herbivores: cow, grasshopper, caterpillar
+- Carnivores: chameleon, magpie, rat-snake
+- Omnivores: cat]
+
+### Understanding Food Webs
+
+Figure 10.2 shows that there are a lot of interactions among plants and animals for food. Also, it shows that they are interconnected. They are connected as a web.
+
+**Definition:** A diagram that shows the inter relationships among animals and plants for food is known as a **food web**.
+
+### Key Features of Food Webs
+- **Complexity:** Multiple feeding relationships
+- **Interconnectedness:** All organisms are connected
+- **Energy Flow:** Shows how energy moves through the ecosystem
+- **Biodiversity Support:** Supports diverse species
+
+==================================================
+10.2 MODE OF NUTRITION OF ANIMALS
+==================================================
+
+According to Figure 10.2, there are many animals that feed on grass. Cow, grasshopper, caterpillar are some of them. Grass is the staple food of cows. Leaves and tender leaves of grass are eaten by caterpillar and grasshopper.
+
+## Classification Based on Nutrition
+
+Animals can be categorized based on the modes of nutrition:
+
+### 1. Herbivorous Animals
+
+**Definition:** Animals that consume only plant materials are known as **herbivorous**.
+
+**Examples:**
+- Cow
+- Rabbit
+- Deer
+- Giraffe
+- Grasshopper
+- Caterpillar
+- Elephant
+
+[Note: Figure 10.3 shows some herbivorous animals]
+
+**Diet Characteristics:**
+- Feed on leaves, stems, roots, fruits, seeds
+- Have specialized digestive systems for plant matter
+- Often have flat teeth for grinding
+
+### 2. Carnivorous Animals
+
+**Question:** Identify the food consumed by magpie, chameleon, and rat-snake in Figure 10.2. They feed on herbivorous.
+
+**Definition:** Animals that consume flesh of other animals are known as **carnivorous**.
+
+**Examples:**
+- Wolf
+- Leopard
+- Lion
+- Tiger
+- Rat-snake
+
+[Note: Figure 10.4 shows some carnivorous animals]
+
+**Diet Characteristics:**
+- Feed on meat from other animals
+- Have sharp teeth and claws
+- Often hunt for their food
+
+### 3. Omnivorous Animals
+
+**Question:** Find out the food materials consumed by the animals such as crow, hen, cat, dog, cockroach, pig, etc. They consume both plant materials and flesh.
+
+**Definition:** Animals that consume both flesh and plant materials are known as **omnivorous**.
+
+**Examples:**
+- Black bear
+- Humans
+- Pigs
+- Chickens
+- Crows
+- Cockroaches
+
+[Note: Figure 10.5 shows some omnivorous animals]
+
+**Diet Characteristics:**
+- Feed on both plants and animals
+- Have varied teeth structure
+- Adaptable to different food sources
+
+### Classification Summary
+
+| Type | Definition | Examples |
+|------|------------|----------|
+| **Herbivorous** | Animals that consume only plant materials | Cow, rabbit, deer, elephant |
+| **Carnivorous** | Animals that consume only flesh of other animals | Lion, tiger, wolf, rat-snake |
+| **Omnivorous** | Animals that consume both flesh and plant materials | Humans, pigs, bears, chickens |
+
+### Important Notes on Classification
+
+**Observation Challenge:** Sometimes problems occur when the animals are categorized distinctly as herbivorous, carnivorous and omnivorous. So, the feeding mechanisms of such animals have to be observed for a long time period.
+
+**Adaptation Examples:** Some carnivorous animals have become omnivorous because they live with human beings.
+
+**Examples:** Dog, cat
+
+==================================================
+10.3 FOOD CHAINS
+==================================================
+
+Figure 10.6 shows a food web in a forest.
+
+[Note: Figure 10.6 shows a forest food web]
+
+### Understanding Food Chains
+
+A connection that can be seen within animals for food in the above food web is shown below.
+
+According to the above connection, the plant supplies food for the rabbit. Then, the rabbit becomes food for the leopard.
+
+So, the interactions for food start with a plant or part of a plant and connect with each other as in a chain.
+
+**Definition:** A linear sequence that starts from a green plant and shows the flow of energy from one living organism to another is known as a **food chain**.
+
+### Examples from Forest Food Web
+
+The following are some food chains taken from the food web in Figure 10.6:
+
+1. **Grass → Grasshopper → Frog → Snake**
+2. **Grass → Rabbit → Leopard**
+3. **Leaves → Caterpillar → Bird → Hawk**
+
+**Key Insight:** Now it is clear that a food web is created by interconnections of several food chains.
+
+## Links of a Food Chain
+
+### Basic Food Chain Structure
+
+```
+Green Plant → Rabbit → Leopard
+(Producer) → (Primary Consumer) → (Secondary Consumer)
+```
+
+[Note: Figure 10.7 shows the food chain links]
+
+### Understanding Each Link
+
+**First Link - Producer:**
+- The first link of a food chain is a green plant
+- It supplies food to the other links of the food chain directly or indirectly
+- Green plants use water, carbon dioxide and sunlight to produce food within themselves
+- This process is known as **photosynthesis**
+- As the green plant produces food on its own, it is known as the **producer**
+
+**Energy Transfer Process:**
+1. **Producer Level:** Green plants produce food using photosynthesis
+2. **Primary Consumer:** Herbivorous consume the leaves, tender leaves, flowers, fruits, yams and other parts of green plants. Then, the energy stored in green plants is transferred to herbivorous
+3. **Secondary Consumer:** When the carnivorous consume the herbivorous, the energy stored in herbivorous is transferred to carnivorous
+
+[Note: Figure 10.8 shows the energy transfer process]
+
+**Energy Flow:** Accordingly, the energy stored in the food produced using solar power by the green plants, is transferred to other consumers of the food chain.
+
+## Ecosystem Balance
+
+### Population Control Example
+
+**Scenario:** The number of leopards in a jungle decreased due to some reason. So, the number of deer increased. Due to the increase of deer, their food was not sufficient. Therefore, they had to compete with each other for food. Due to lack of food, the number of deer decreased again.
+
+**Conclusion:** The number of plants and animals in the environment is controlled and remains balanced due to this mutual relationship that exists between the links of food chains.
+
+### Importance of Balance
+
+**Key Principle:** All the links of a food chain render a great service to maintain the balance of the environment. Therefore, if an animal which belongs to a particular link in a food chain is destroyed or removed, it affects the existence of other links of the food chain. This may lead to a decrease or an increase of the number of other links.
+
+**Environmental Responsibility:** Therefore, you can understand that all the living beings are important to maintain the balance of the environment.
+
+### Conservation Example
+
+**Panda Case Study:** Have you heard about pandas that live in the forests of China? Panda is a herbivorous animal. This animal has faced a threat of extinction because their only food is bamboo. Now, steps to conserve these animals have already been taken.
+
+**Biodiversity Importance:** Animals feed on a variety of foods. When there is a large diversity in food consumed by animals, their existence is more established.
+
+### Human Responsibility
+
+**Ethical Consideration:** Every animal has a right to live free in the environment. You as well as the other living organisms are an important part in the environment. So it is your duty not to harm animals or plants.
+
+**Conservation Actions:**
+- Protect natural habitats
+- Avoid hunting endangered species
+- Support wildlife conservation programs
+- Educate others about ecosystem importance
+
+==================================================
+SUMMARY
+==================================================
+
+• Animals are categorized into three major groups according to their feeding habits. They are herbivorous, carnivorous and omnivorous
+• Animals that consume only plant or plant materials are known as herbivorous
+• Animals that consume only flesh of other animals are known as carnivorous
+• Animals that consume both plant materials and flesh of other animals are known as omnivorous
+• Green plants that produce food within themselves are known as producers
+• A linear sequence that starts from a green plant and shows the flow of energy from one living organism to another is known as a food chain
+• A diagram that shows the inter relationships among animals and plants for food is known as a food web
+• The existence of every living organism is very important for the balance of the ecosystem
+• The green plants produce food using the energy of sunlight. This energy is transferred among animals through food chains and food webs
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Select the correct answer
+
+**iii. Select the false sentence.**
+
+a) A food web is created by inter connecting number of different food chains
+b) The first link of a food chain is known as a producer
+c) The second link of a food chain may be an animal that consumes plants
+d) The third link of a food chain is always an omnivore
+
+**iv. Plant → Grasshopper → Monitor**
+
+What is the most suitable sentence about the animal that should be in the blank?
+
+a) It is definitely an omnivore
+b) It is not a herbivore
+c) It is definitely a carnivore
+d) All the above are incorrect
+
+### 02. Food Chain Construction
+
+Build up three food chains that can be seen in a fresh water pond.
+
+### 03. Food Chain Analysis
+
+Answer the given questions referring to the following food chain:
+
+**Grass → Grasshopper → Frog → Cobra**
+
+i. Name the producer of the food chain
+ii. Name a herbivore in the food chain
+iii. How many links are there in the food chain?
+iv. How many consumers are there in the food chain?
+
+### 04. Classification Practice
+
+Classify the following animals as herbivorous, carnivorous, or omnivorous:
+
+a) Lion
+b) Cow
+c) Bear
+d) Rabbit
+e) Human
+f) Eagle
+g) Deer
+h) Pig
+
+### 05. Ecosystem Impact
+
+Explain what would happen if all the carnivorous animals in an ecosystem suddenly disappeared.
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Herbivore** | Animal that consumes only plant materials |
+| **Carnivore** | Animal that consumes only flesh of other animals |
+| **Omnivore** | Animal that consumes both plant materials and flesh |
+| **Food chain** | Linear sequence showing energy flow from producer to consumers |
+| **Food web** | Complex network of interconnected food chains |
+| **Food habits** | Feeding behavior and diet preferences of animals |
+| **Producer** | Organism that produces its own food (usually green plants) |
+| **Consumer** | Organism that feeds on other organisms |
+| **Link** | Individual component in a food chain |
+| **Photosynthesis** | Process by which plants make food using sunlight |
+| **Ecosystem** | Community of living and non-living things interacting |
+| **Energy transfer** | Movement of energy through food chain links |
+
+==================================================
+END OF LESSON
+==================================================

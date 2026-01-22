@@ -1,0 +1,455 @@
+Grade: 9
+Subject: Science
+Lesson: The Evolutionary Process
+Source: Sri Lanka Government Textbook
+
+# 9.9 The Evolutionary Process
+
+## Introduction
+
+Diversity of living organisms in our environment is a result of the evolutionary process. When studying about evolution, it is important to consider the origin of the universe and life.
+
+## Origin of the Earth
+
+### Timeline
+**It is believed that the origin of the Earth took place about 4.5 billion years ago.**
+
+### Theories of Earth's Origin
+
+#### Nebular Theory
+**Nebular theory** is the first scientific explanation of the origin of the solar system.
+
+**According to this theory:**
+- Small particles of materials in the universe drew together by the force of gravity
+- These particles clumped up and formed galaxies, the sun and other planets
+
+#### Big Bang Theory
+**Big Bang theory** can be considered as the modern theory about the origin of the Earth.
+
+**According to this theory:**
+- Universe was an energy source with great energy
+- Giant explosion took place in it
+- Large clouds of dust particles were created
+- These dust particles clumped up together and galaxies were created
+- Our solar system was created in the galaxy known as the milky way galaxy
+
+**Figure 9.1:** Illustration of Big Bang
+
+### Early Earth Conditions
+
+**Initial State:**
+- Initially the Earth had been a very hot object
+- Its volcanic activities were high
+- The Earth got gradually cooled
+- Less volatile metals with high density formed the core of the Earth
+- Later Earth's crust was created by light silicon rocks
+
+### Formation of Early Atmosphere
+
+**Chemical Reactions:**
+- Various types of elements at the centre of the Earth reacted with each other
+- Different types of gases were formed
+- At first the atmosphere of the Earth had gases such as:
+  - **Carbon dioxide (CO₂)**
+  - **Methane (CH₄)**
+  - **Hydrogen sulphide (H₂S)**
+
+**Key Fact:** The absence of Oxygen (O₂) in the early atmosphere is a significant fact.
+
+### Formation of Water and Oceans
+
+**Water Cycle:**
+- Initially the extreme heat of the Earth has caused evaporation of the water on the planet
+- This evaporated water got condensed and clouds were formed
+- Water droplets in these clouds joined together and dropped onto the Earth as rain
+- There had been continuous heavy rains on the Earth for many years
+- This rain water which was rich with minerals, collected in lower lands and oceans were formed
+
+**Figure 9.2:** Picture of primitive Earth
+
+## Origin of Life on the Earth
+
+### Timeline
+**It is believed that about 3.5 billion years ago life originated on the Earth.**
+
+### Theories of Life's Origin
+
+Let us consider some theories about origin of life on the Earth.
+
+#### Theory of Special Creation
+
+**According to this theory:**
+- All living organisms on Earth were created by a supernatural power
+- Since there is no scientific evidence to prove this theory, scientists do not pay attention to it
+
+#### Spontaneous Generation Theory
+
+**This theory states that life was originated from non-living things in a spontaneous manner.**
+
+**Examples given:**
+- Rats were born from pieces of clothes
+- Maggots were born from rotten meat
+- Weevils were born from decayed wood
+
+**Disproof:** The Spontaneous generation theory has been effectively disproved by the experiments conducted by the scientist **Louis Pasteur**.
+
+### Louis Pasteur's Experiment
+
+**For Extra Knowledge**
+
+**Louis Pasteur** prepared an experiment to prove that spontaneous generation theory is not an acceptable theory.
+
+**Experimental Setup:**
+- Similar amounts of sterilized nutritional media was added to two similar swan neck flasks
+- No growth of living organisms was observed
+
+**Procedure:**
+1. **Heating:** Both flasks were heated
+   - **Result:** No growth of micro-organisms
+2. **Neck Breaking:** After about one year, neck of one flask was broken and taken away
+   - **Result:** Microbial growth was visible in the flask without the neck
+   - **Result:** No life appeared in the other flask
+
+**Conclusion:** Living organisms do not create spontaneously. This was accepted as true in **1862**.
+
+#### Cosmozoic Theory
+
+**This theory suggests that:**
+- The living materials might have got established on Earth from a fallen meteor with living organisms
+- Or by spacecrafts from other planets
+- This theory has not been proved scientifically
+
+#### Theory of Biochemical Evolution
+
+**This theory confirms that:**
+- At the beginning of the Earth the gases in the atmosphere reacted with each other
+- The ingredients that make life possible were formed
+- The energy required for this was supplied by:
+  - Electric discharges during lightning
+  - Eruption of volcanoes
+  - Ultra violet radiation of the sun
+
+**Primordial Soup:**
+- These materials dissolved in rain water and collected with ocean water
+- This mixture is known as the **primordial soup**
+
+**First Living Cell:**
+- The first living cell or the pre-cell appeared as a result of a biochemical reaction in primordial soup
+- The first organism was unicellular and was considered anaerobic and heterotrophic
+- Scientists have experimentally shown that the first living cell was created by the primordial soup
+
+## Evolution of Life Forms
+
+### Timeline of Life Evolution
+
+1. **First Life Form:**
+   - The first form of life on the Earth is considered to be a simple unicellular bacteria
+
+2. **Photosynthetic Organisms:**
+   - Then, the first photosynthetic organisms, unicellular algae were formed
+   - After that a gaseous oxygen containing atmosphere was formed
+
+3. **Multicellular Organisms:**
+   - Many changes took place for a long time period within the body of unicellular organisms
+   - Multicellular organisms were born
+   - Gradually tissues, organs and systems were specialized within these multicellular organisms
+   - The world of animals and plants were created
+
+4. **First Multicellular Organisms:**
+   - Cnidarians, some annelids and some arthropods are considered as the first multicellular organisms
+
+5. **Vertebrate Evolution:**
+   - The fish are considered as the first type of vertebrates
+   - Amphibians originated from fish
+   - Amphibians can be regarded as the first vertebrates that entered into terrestrial environment
+   - Reptiles evolved as a result of gradual evolutionary changes occurred in amphibians
+   - The reptiles are completely adapted to the terrestrial life than amphibians
+   - It is believed that birds and mammals evolved from reptiles during evolution
+
+6. **Human Evolution:**
+   - The evolution of human took place about 12 million years ago
+   - Modern human originated about 5 million (5,000,000) years ago
+
+7. **Plant Evolution:**
+   - Gradually flora was created by the photosynthetic algae in the oceans
+   - First evolutionary less developed plants
+   - Then non-flowering plants
+   - Finally flowering plants originated
+
+**Figure 9.3:** Evolution chart showing the progression of life forms
+
+## Impact of Environmental Changes
+
+**Environmental Impact:** Various changes in the natural environment can have an impact on the existence of life.
+
+**Life's Response:** Life's existence is confirmed by changes that occur gradually in living organisms in relation to continuous changes in the environment.
+
+**Evolution Definition:** Early simple living organisms on the Earth have changed over time to become complex organisms. Gradual development from simple organism to modern complex organism is called **evolution**.
+
+## Evidence for Evolution
+
+Various evidences are considered when drawing conclusions about evolution:
+
+1. **Evidences from geographical animal distribution (biogeography)**
+2. **Evidences from comparative anatomy**
+3. **Evidences from fossil study (paleontology)**
+
+**Fossil Records:** Fossil records show detailed evidences about the changes in living organisms.
+
+## Fossils
+
+### Definition
+
+**A fossil is the preserved remains of an organism, a part of an organism or traces or trace (foot prints, prints on shells) of a dead organism.**
+
+**Fossil Locations:** Such types of fossils are found in rocks, ice, peat bogs, volcanic ash and in mud.
+
+**Figure 9.4:** Different types of fossils
+
+### Types of Fossils
+
+#### 1. Bone Fossils
+**Formation Process:**
+- As the part of a bone gets slowly decomposed, sludge mud seeps into the pores of the bone
+- Then, the bone is subjected to a high pressure and turns into a bony rock
+- This bony rock can be considered as a fossil
+
+#### 2. Mold Fossils
+**Formation Process:**
+- Some of the dead animals get deposited in the mud
+- Later the animal get decayed and the decayed matter is removed as gas
+- The resulting cavity (due to the absence of the dead animal) gets filled with materials such as Silica (sand)
+- This fossil has the same shape of the original skeleton
+
+#### 3. Insect Fossils in Resin
+**Formation Process:**
+- The external skeleton of some insects are preserved in tree resins and are fossilized
+
+#### 4. Preserved Bodies in Ice
+**Example:**
+- The preserved bodies of extinct animals such as mammoth are found within ice in the countries of polar region
+
+#### 5. Trace Fossils
+**Example:**
+- The footprints of animals such as dinosaurs are preserved due to extreme environmental conditions are also considered fossils
+
+**Figure 9.5:** Mammoth
+**Figure 9.6:** Dinosaur
+
+### Activity 9.1: Creating a Model Fossil
+
+**Materials Needed:**
+- Kaolin/clay
+- Plaster of Paris
+- Binder glue
+- 2 yoghurt cups
+- A spoon
+- Shapes of animals (an oyster shell, fern leaf)
+- A pair of scissors
+
+**Method:**
+1. Fill half of one yoghurt cup with clay
+2. Place the shell or the leaf on it and press
+3. When the print of the shell and the leaf are marked on clay, remove the shell or the leaf
+4. Put some plaster of paris into the other yoghurt cup
+5. Add some water and prepare a plaster
+6. Carefully pour the prepared plaster or binder glue on to the prints on the clay
+7. Keep for about 2 hours to dry
+8. Then, cut the yoghurt cup with the scissors and take out the clay lump out of the plaster or binder glue
+9. Observe the model fossils on the surface of the clay lump and plaster made with plaster of paris
+
+### Dating Fossils
+
+**For Extra Knowledge**
+
+**Radioactive carbon (¹⁴C)** is an isotope of the carbon element which is used to determine the age of the fossils.
+
+### Rock Layers and Fossils
+
+**Stratification:**
+- The rocks formed in different stages on the Earth were arranged in layers
+- These layers contain the fossils of plants and animals
+- The deposited rocks are at the bottom and the older fossils can be seen there
+- The rocks are deposited on top of each other
+- The fossils in recent era can be seen on the top layer of the rocks
+
+**Paleontological Study:** The study of fossils in the rock layers reveals about the plants and animals that lived in different periods of the Earth. It gives an idea about bio evolution.
+
+## Living Fossils
+
+### Definition
+
+**In biological evolutionary process there must be continuous changes in the bodies of the living organisms. But, some organisms survive even today retaining their physical properties unchanged though million years have passed. These non-evolved organisms are called living fossils.**
+
+### Examples of Living Fossils
+
+#### Coelacanth Fish
+- A fish named Coelacanth was discovered in the sea near South Africa in 1938
+- It was believed to be extinct about 70 million years ago
+- The physical characteristics of this fish was found to be similar to the fish found million years ago
+- So, that Coelacanth fish is considered as a living fossil
+
+#### Lingula
+- Lingula which is found around the "Thambalagamuwa" bay in Trincomalee is also called a living fossil
+
+#### Other Living Fossils
+- Dragonfly
+- Cockroach
+- Lungfish
+- "Ginihota" (Tree fern) - also considered as a living plant fossil
+
+**Figure 9.8:** Some living fossils showing Coelacanth, Lingula, Dragonfly, Cockroach, Lungfish, and "Ginihota"/Tree Fern
+
+## Evolution of Horse - A Case Study
+
+### Importance of Horse Evolution Study
+
+**Coming to conclusions about evolution of organisms using proof from fossils leads to a number of problems, as all the stages of the evolution of an organism is not preserved in fossil forms. Therefore, fossil evidences are like a story book with torn pages.**
+
+**Evolutionary history of horses have been completely studied and revealed clearly as there have been enough fossil records to study the complete evolutionary history of horse.**
+
+### Timeline and Characteristics
+
+**Figure 9.9:** Evolutionary process of horse
+
+**Ancestor Details:**
+- It is believed that the ancestor of modern horse had lived in North America 54 million (54 × 10⁶) years ago
+- Further it has been revealed this animal was about 40 cm in height
+- It was similar to a dog in the body shape
+- It could run
+- It had small legs with only three toes in the front legs
+- The significant feature about this animal is that the fingers in front legs were located on vertical position
+
+**Evolutionary Changes:**
+- A lot of changes in this animal took place gradually during its evolutionary process
+- Some gradual changes took place in locomotion and feeding system
+
+## Importance of Evolution in Bio-diversity
+
+### Natural Selection and Competition
+
+**Competition:** There is competition among animals for the limited resources in the environment.
+
+**Natural Selection:** The creatures who succeed, will be naturally selected and be established in the environment.
+
+**Population Growth:** These selected organisms become pioneers in the environment and their population increases.
+
+**Biodiversity Creation:** These creatures have created a large bio-diversity in the natural environment.
+
+### Speciation
+
+**Novel Species:** In the process of evolution there may also be novel species that have evolved from former species. This is known as **speciation**.
+
+**Biodiversity Increase:** Through this the bio-diversity has been increased further.
+
+### Charles Darwin - Father of Evolution
+
+**For Extra Knowledge**
+
+**Charles Darwin** is considered as the father of evolution.
+
+**Natural Selection Theory:** He put forward the Natural Selection theory which is a scientifically accepted theory about evolution.
+
+## Assignment 9.2: Human Evolution in Sri Lanka
+
+**Charles Darwin**
+
+**Task:** Prepare a booklet by collecting information about evidence for evolution of mankind found in Sri Lanka.
+
+**Sources to Include:**
+- Evidence found from "Batadomba" cave in "Kuruwita"
+- "Pahiyangala" cave in "Bulathsinhala"
+- "Ibbankatuwa"
+- "Rawana" falls
+- "Pomparippu"
+
+**Include:** Facts about the "Balangoda" human also.
+
+## Summary
+
+### Key Concepts
+
+1. **Evolution Definition:** Gradual development from simple to complex organisms
+2. **Earth's Origin:** 4.5 billion years ago (Big Bang theory, Nebular theory)
+3. **Life's Origin:** 3.5 billion years ago (Biochemical evolution theory)
+4. **Evidence Types:**
+   - Geographical distribution
+   - Comparative anatomy
+   - Fossil study
+5. **Fossil Formation:** Various processes including mineralization, mold formation, preservation in ice/resin
+6. **Living Fossils:** Organisms unchanged for millions of years
+7. **Horse Evolution:** Well-documented example with complete fossil record
+8. **Biodiversity:** Result of evolution and natural selection
+9. **Speciation:** Formation of new species from existing ones
+
+### Timeline Summary
+
+- **4.5 billion years ago:** Earth's origin
+- **3.5 billion years ago:** Life's origin
+- **12 million years ago:** Human evolution begins
+- **5 million years ago:** Modern human origin
+- **54 million years ago:** Horse ancestor
+
+### Scientific Principles
+
+- **Natural Selection:** Survival of fittest
+- **Environmental Adaptation:** Organisms change to suit environment
+- **Gradual Change:** Evolution occurs over long periods
+- **Common Descent:** All life forms share common ancestry
+
+## Exercise
+
+### Question 1
+The correct sentences about the origin of the Earth is:
+
+a. It is considered origin of the Earth took place 4.5 billion years ago from now
+b. The first scientific theory about origin of the universe is Nebular theory
+c. Big Bang theory is considered as a modern theory on origin of the Earth
+
+1. a and b
+2. a and c
+3. b and c
+4. a, b and c
+
+### Question 2
+The false statement about the early Earth is:
+
+1. As there was oxygen in the atmosphere there was life on the Earth
+2. Gases such as carbon dioxide and methane were formed as a result of the reactions between elements
+3. Heavy rain fell down on the Earth for many years
+4. The rain water rich with minerals was collected to form oceans
+
+### Question 3
+Today's accepted theory on origin of life on the Earth is:
+
+1. Theory of special creation
+2. Spontaneous generation theory
+3. Cosmozoic theory
+4. Theory of bio-chemical evolution
+
+### Question 4
+The true statement on the origin of life is:
+
+a. First living organism on Earth was a unicellular algae
+b. Multicellular organisms were originated from the evolution of unicellular organisms
+c. Origin of modern human took place 4.5 billion years ago
+
+1. a and b
+2. a and c
+3. b and c
+4. a, b and c
+
+### Question 5
+**True or False Statements:**
+
+1. The first originated organism on primordial soup was a unicellular bacteria. ( )
+2. Gradual development of complex organisms from modern simple organisms is known as evolution. ( )
+3. To come to a conclusion on biological evolution only fossil evidence is sufficient. ( )
+4. Lingula is a living fossil found in Sri Lanka. ( )
+5. The main reason for bio-diversity is the process of evolution. ( )
+
+## Technical Terms
+
+| English | Sinhala | Tamil |
+|---------|---------|-------|
+| Big Bang theory | මහ පිපිරීම් න

@@ -1,0 +1,511 @@
+Grade: 8
+Subject: Science
+Lesson: Phenomena and exploration associated with solar system
+Source: Sri Lanka Government Textbook
+
+# 8.14 Phenomena and Exploration Associated with Solar System
+
+## Introduction
+
+A large number of celestial objects can be observed in the night sky. From ancient times, people were curious about those celestial objects. They gathered information by observation of those objects.
+
+**Historical Development:**
+- **Ancient people:** Observed celestial objects with naked eyes
+- **Later development:** Various instruments were used for this purpose
+- **Modern tools:** Telescopes, manned and unmanned spacecraft, and space stations
+
+**Current Status:** Due to information collected since ancient times, now we have the ability to understand the solar system, which is a large system including Earth. Still, explorations are being carried out about this.
+
+## Solar System
+
+**Definition:** A large system including Earth and other celestial objects
+
+**Key Features:**
+- Planets rotate around their own axis while revolving around the sun
+- Sub-planets (moons) orbit around most planets
+- All celestial bodies follow orbital paths
+
+### Rotation and Revolution
+
+#### Rotation
+
+**Definition:** Time taken by a planet to turn once around its own axis
+
+**Characteristics:**
+- Rotational time of a planet = time span of a day on that planet
+- **Example:** Earth's rotational time is 24 hours (Earth's day)
+
+#### Revolution
+
+**Definition:** Time taken by a planet to revolve once around the sun
+
+**Characteristics:**
+- Revolution time of a planet = year of that planet
+- **Example:** Earth's revolution time is 365.25 days (Earth's year)
+
+### Activity 14.1: Understanding Rotation vs Revolution
+
+**Analogy:** Consider a dancing event
+- **Rotation:** Dancer rotates around their own axis
+- **Revolution:** Dancer revolves around an imaginary point on the stage
+
+### Planetary Characteristics
+
+#### Orbital Tilt
+
+**Key Point:** All planets have a tilt to their orbital plane when revolving
+
+**Example:** Earth has a tilt of 23.5° to the perpendicular axis of its orbital plane
+
+#### Sub-planets (Moons)
+
+**Pattern:** Most planets have sub-planets that:
+- Rotate around their own axis
+- Revolve around the planet
+
+**Exceptions:** Mercury and Venus have no sub-planets
+
+### Table 14.1: Solar System Data
+
+| Planet | Distance from Sun (million km) | Diameter (km) | Rotational Time (Earth days) | Revolutional Time (Earth years) | Tilt to Orbital Plane (degrees) | No. of Sub-planets (till 2016) |
+|--------|--------------------------------|---------------|-------------------------------|---------------------------------|--------------------------------|--------------------------------|
+| Mercury | 57.9 | 4,879 | 58.65 | 0.24 | 0.1 | 0 |
+| Venus | 108.9 | 12,104 | 243.00 | 0.62 | 177.4 | 0 |
+| Earth | 149.6 | 12,756 | 1.00 | 1.00 | 23.4 | 1 |
+| Mars | 227.9 | 6,792 | 1.03 | 1.88 | 6.7 | 2 |
+| Jupiter | 778.6 | 142,984 | 0.41 | 11.86 | 25.2 | 67 |
+| Saturn | 1,433.5 | 120,536 | 0.44 | 29.46 | 3.1 | 62 |
+| Uranus | 2,872.5 | 51,118 | 0.72 | 84.01 | 26.7 | 27 |
+| Neptune | 4,495.1 | 49,528 | 0.72 | 164.80 | 97.8 | 14 |
+
+### Activity 14.1: Building Solar System Model
+
+**Materials:**
+- Styrofoam balls of suitable sizes
+- Paints in specified colors
+- Wooden strip (75 cm length)
+- Black thread
+- Glue
+- Small styrofoam sheet
+
+**Table 14.2: Model Specifications**
+
+| Object | Diameter of Ball (cm) | Color |
+|--------|----------------------|-------|
+| Sun | 15.0 | Yellow |
+| Mercury | 1.0 | Orange |
+| Venus | 2.0 | Bluish green |
+| Earth | 2.0 | Dark blue |
+| Mars | 1.5 | Red |
+| Jupiter | 10.0 | Orange |
+| Saturn | 9.0 (ring 12.0) | Yellow Orange |
+| Uranus | 5.0 | Light blue |
+| Neptune | 4.0 | Dark blue |
+
+**Process:**
+1. Select and paint styrofoam balls according to specifications
+2. Cut ring for Saturn from styrofoam sheet
+3. Fix balls to wooden strip using glue
+4. Paint wooden strip black
+5. Make model as shown in Figure 14.5
+6. Write names of planets
+
+**Important Note:** Real ratio of planet sizes is not indicated in this model
+
+### Activity 14.2: Understanding Planetary Distances
+
+**Materials:**
+- Name boards of planets
+- Measuring tape (in meters)
+- Large yellow colored balloon
+
+**Table 14.3: Planetary Distance Ratios**
+
+| Planet | Ratio of Distance from Sun |
+|--------|---------------------------|
+| Mercury | 0.58 (0.5) |
+| Venus | 1.08 (1.0) |
+| Earth | 1.50 (1.5) |
+| Mars | 2.28 (2.2) |
+| Jupiter | 7.78 (7.8) |
+| Saturn | 14.24 (14.2) |
+| Uranus | 28.67 (28.7) |
+| Neptune | 44.89 (44.9) |
+
+**Method:**
+1. Mark center point in school playground
+2. Draw circles with radii according to ratios
+3. Place inflated yellow balloon at center
+4. Apply slaked lime on circles
+5. Place name boards on each circle
+6. Position students at each name board
+7. Students describe their assigned planet
+
+### Gravitational Force and Orbital Motion
+
+**Activity 14.3: Demonstrating Planetary Motion**
+
+**Observation:** Ball rotates in circular path without falling toward center
+
+**Explanation:**
+- Force exerted from arm to ball keeps it in circular path
+- Similarly, gravitational force from sun keeps planets in orbit
+- Planet should fall on sun due to gravitational force
+- But this doesn't happen because of constant speed of revolution
+
+**Key Principle:** Gravitational force + Constant orbital velocity = Stable orbit
+
+## Occurrence of Seasonal Changes
+
+### Cause of Seasons
+
+**Primary Cause:** Revolution of Earth around sun with tilt to orbital plane
+
+**Key Factor:** Earth's axis has 23.5° tilt to orbital plane
+
+### Seasonal Variations by Hemisphere
+
+#### Northern Hemisphere (June 21)
+- **Condition:** Sun's rays fall perpendicular to northern hemisphere
+- **Season:** Summer in northern hemisphere
+- **Southern Hemisphere:** Sun's rays fall with inclination
+- **Season:** Winter in southern hemisphere
+
+#### Northern Hemisphere (December 22)
+- **Condition:** Sun's rays fall with inclination to northern hemisphere
+- **Season:** Winter in northern hemisphere
+- **Southern Hemisphere:** Sun's rays fall perpendicular
+- **Season:** Summer in southern hemisphere
+
+### Geographic Variations
+
+**Polar Regions:** Seasonal changes are distinct
+**Equatorial Regions:** Countries like Sri Lanka have no distinct seasonal changes
+
+## Occurrence of Phases of Moon
+
+### Cause of Phases
+
+**Primary Cause:** Revolution of moon around Earth
+
+**Key Points:**
+- Half of moon is always illuminated by sunlight
+- Illuminated half completely visible only on full moon day
+- Part of illuminated half seen from Earth changes daily
+- Various shapes/phases of moon result from this
+
+### Activity 14.4: Understanding Moon Phases
+
+**Calendar Observation:**
+- Usually one full moon day per month
+- Occasionally, two full moon days for some months
+
+**Visual Understanding:** Figure 14.12 shows how phases of moon occur
+
+## Important Incidents Associated with Solar System
+
+### Eclipses
+
+**Definition:** Marvellous scenes that can be observed in the sky
+
+**Types:**
+1. **Solar eclipses**
+2. **Lunar eclipses**
+
+## Solar Eclipses
+
+### Mechanism
+
+**Process:**
+1. Moon revolves around Earth every 27.3 days
+2. Moon's shadow sometimes falls on Earth
+3. Sun becomes invisible (fully or partially) to those in shadow area
+4. **Duration:** Temporary phenomenon
+
+### Visibility and Size
+
+**Observation:** Sun and moon appear equal in size in sky
+
+**Explanation:**
+- Sun is very large object
+- Moon is very small compared to Sun
+- Sun is very far from Earth and Moon
+- Distance makes them appear similar in size
+
+**Result:** Moon can totally cover Sun during solar eclipse
+
+### Shadow Areas
+
+**Two Areas in Moon's Shadow:**
+1. **Umbra:** Complete shadow area
+2. **Penumbra:** Partial shadow area
+
+**Visibility:**
+- **Umbra observers:** See total solar eclipse
+- **Penumbra observers:** See partial solar eclipse
+
+### Solar Eclipse Characteristics
+
+**Coverage:** Umbra covers about 160 km² of Earth
+**Movement:** Area moves due to Earth's rotation
+**Maximum Duration:** 7.5 minutes for any point on Earth
+**Timing:** Occurs on new moon days
+
+### Safety Precautions for Solar Eclipse Observation
+
+**Critical Safety Rules:**
+
+1. **Never observe with naked eyes**
+2. **Use proper eye protection:**
+   - Eye covers/goggles (like welders use)
+   - Even with protection, don't watch directly for long time
+3. **Safer alternative:** Watch image on screen using mirror or telescope
+
+**Consequence of Ignoring Safety:** Permanent blindness
+
+**Future Solar Eclipses in Sri Lanka:** Listed for reference
+
+## Lunar Eclipses
+
+### Frequency and Timing
+
+**Frequency:** More lunar eclipses than solar eclipses observable
+**Timing:** Occurs on full moon day
+
+### Mechanism
+
+**Process:** Earth comes between Sun and Moon in straight line
+
+### Types of Lunar Eclipses
+
+#### 1. Total Lunar Eclipse
+
+**Condition:** Moon enters completely into Earth's umbra
+**Visibility:** Can be observed with naked eyes
+**Duration:** More than an hour
+**Appearance:** Moon appears in reddish-brown color
+
+#### 2. Partial Lunar Eclipse
+
+**Condition:** Part of moon in Earth's umbra, other part in penumbra
+**Appearance:** Part in umbra appears reddish-brown
+
+#### 3. Penumbral Lunar Eclipse
+
+**Condition:** Moon moves in Earth's penumbra only
+**Visibility:** Difficult to observe
+**Reason:** Moon's brightness doesn't reduce considerably
+
+### Activity 14.5: Demonstrating Eclipses
+
+**Materials:** Sun, Earth, and moon models in school
+
+**Demonstrations:**
+- Rotation of Earth
+- Revolution of Earth
+- Revolution of Moon
+- Solar eclipse
+- Lunar eclipse
+
+**Method:**
+1. Conduct in dark place
+2. Demonstrate motions using models
+3. Get teacher's assistance
+
+### Future Lunar Eclipses in Sri Lanka
+
+- February 10, 2017 - Penumbral lunar eclipse
+- January 10, 2020 - Penumbral lunar eclipse
+- November 30, 2020 - Penumbral lunar eclipse
+- November 08, 2022 - Total lunar eclipse
+- October 28, 2023 - Partial lunar eclipse
+
+## Exploring the Universe
+
+### Space and Atmosphere
+
+**Atmosphere:** Air cover around Earth
+**Extension:** Extends up to about 500 km from Earth's surface
+**Density:** Becomes very thin after about 100 km
+**Space Definition:** Area starting about 100 km from Earth
+
+### Historical Space Exploration
+
+**Ancient Curiosity:** Man has been exploring space since ancient times
+**Current Status:** Many questions remain unanswered about space limits, contents, and quantities
+
+### Early Space Exploration Methods
+
+#### Balloons
+
+**Principle:** Gases lighter than air can rise
+**Types:**
+1. **Gas-filled balloons:** Hydrogen or helium
+2. **Hot air balloons:** Heated air rises
+
+**Capability:** Can take man to higher levels in sky
+
+### Usage of Rockets
+
+**Realization:** Only rockets can reach outer space
+**Pioneers:**
+- **Tsiolkovsky:** Russian rocket pioneer
+- **Goddard:** American rocket pioneer
+
+### Activity 14.6: Making Simple Rocket
+
+**Water Rocket Principle:**
+- Inflate bottle with water
+- Bottle unplugs at certain moment
+- Rises up in air as rocket
+- Can be modified to rise higher
+
+**Resources:** Arthur C. Clarke center at Moratuwa for more details
+**Competitions:** National and international water rocket competitions
+
+### Liquid Fuel Rockets
+
+**First liquid fuel rocket:** Launched in 1926
+
+**Components:**
+1. **Combustion chamber**
+2. **Fuel tank**
+3. **Liquid oxygen tank**
+4. **Igniter tank**
+
+**Fuel System:**
+- **Liquid hydrogen and liquid oxygen** as fuel
+- **Petrol** as igniter
+- **Process:** Well mixed and pumped into combustion chamber
+- **Result:** Gases produced pushed down speedily through nozzle
+- **Effect:** Gives rocket upward force
+
+**Analogy:** Rising of rocket compared to firework called "skyer"
+
+## Artificial Satellites
+
+### Definition
+
+**Natural Satellite:** Moon (attracted by Earth but doesn't fall because it revolves speedily)
+
+**Artificial Satellite:** Objects smaller than moon, orbiting Earth
+
+### Historical Milestones
+
+**First Artificial Satellite:**
+- **Name:** Sputnik-1
+- **Launched by:** Soviet Union
+- **Date:** October 4th, 1957
+- **Significance:** Man entered space age
+
+**First American Satellite:**
+- **Name:** Explorer-1
+- **Date:** January 31st, 1958
+
+**NASA Establishment:** 1958 for American space programme
+
+### Observation Tips
+
+**Time:** Between 7:00 pm and 8:00 pm on clear night
+**Identification:** Star-like object moving through stars = satellite
+**Differentiation:** Falling star-like object = meteor
+
+## Communication Satellites
+
+### Development
+
+**First Commercial Communication Satellite:**
+- **Name:** Telstar-1
+- **Date:** July 10th, 1962
+
+**Current Status:** Thousands of communication satellites orbit Earth
+**Services:** Telephone, television, web facilities
+
+### Geo-stationary Satellites
+
+**Inventor:** Sir Arthur C. Clarke
+**Principle:** Satellite orbited at same speed as Earth's rotation at certain height
+**Appearance:** Appears stationary from Earth
+**Coverage:** Three such satellites can cover whole globe
+
+**Modern Impact:** World converted to "global village" by geo-stationary satellites
+
+## Space Explorations
+
+### Space Era Timeline
+
+**Starting Points:**
+- **Russia:** 1957 (artificial satellites)
+- **America:** 1958 (artificial satellites)
+
+### Key Historical Events
+
+#### Early Missions (1957-1963)
+
+| Mission | Year/Country | Achievement |
+|---------|-------------|-------------|
+| Luna-1 | 1959, Russia | First moon exploration satellite, first artificial planet |
+| Luna-2 | 1959, Russia | First unmanned spacecraft to land on moon |
+| Luna-3 | 1959, Russia | First photography of moon's far side |
+| Vostok-1 | 1961, Russia | Yuri Gagarin became first astronaut |
+| Vostok-2 | 1961, Russia | First food consumption in space |
+| Mercury-1 | 1961, America | Allen Shepard became first American astronaut |
+| Mercury-2 | 1962, America | John Glenn first American to orbit Earth |
+| Vostok-3&4 | 1962, Russia | Two spacecraft came closer in space |
+| Vostok-6 | 1963, Russia | Valentina Tereshkova became first female astronaut |
+
+#### Mid-Period Missions (1964-1968)
+
+| Mission | Year/Country | Achievement |
+|---------|-------------|-------------|
+| Ranger-7 | 1964, America | First detailed photographs of moon's surface |
+| Ranger-8 | 1965, America | Photographs of "Sea of Tranquility" for Apollo |
+| Voskod-2 | 1965, Russia | First man to walk in space (Alex Leonov) |
+| Gemini-3 | 1965, America | First computer taken to space |
+| Luna-9 | 1966, Russia | First soft landing on moon |
+| Gemini-8 | 1966, America | First spacecraft-rocket orbital joining |
+| Surveyor-1 | 1966, America | First American soft landing on moon |
+| Luna Orbiter-1 | 1966, America | First moon mapping spacecraft |
+| Apollo-8 | 1968, America | First manned spacecraft to orbit moon |
+
+#### Apollo Program (1969-1972)
+
+**Apollo-11 Historic Landing:**
+- **Date:** July 21, 1969
+- **Astronauts:** Neil Armstrong, Michael Collins, Edwin Aldrin
+- **Landing:** Armstrong declared "This is a small step for man but a giant leap for mankind"
+- **Memorial Plate:** "We are men from the planet earth, placed our foot on the moon. We came in peace for all mankind."
+
+**Program Duration:** 1972
+**Total Landings:** Twelve astronauts landed on various moon locations
+
+### Post-Apollo Achievements
+
+- **Russian unmanned mission:** Brought moon rocks to Earth
+- **Voyager and Pioneer missions:** Gathered information on Jupiter, Saturn, Uranus, Neptune
+- **Mariner missions:** Collected information on Mars and Mercury
+- **Mars landings:** Various spacecraft landed on Mars
+- **Hubble Space Telescope:** Launched to observe difficult celestial bodies
+- **International Space Station:** Joint collaboration of multiple countries
+
+## Constellations
+
+### Definition and History
+
+**Constellations:** Ancient star patterns identified and named
+
+**Historical Context:**
+- Ancient people imagined various star patterns by joining stars
+- 88 constellations identified so far
+- Some identified in ancient times, others named recently
+
+### Finding Directions
+
+#### Daytime Navigation
+
+**Method:** Use sunrise direction
+1. Face direction of sunrise
+2. Front = East
+3. Back = West
+4. Right hand = South
+5. Left hand = North

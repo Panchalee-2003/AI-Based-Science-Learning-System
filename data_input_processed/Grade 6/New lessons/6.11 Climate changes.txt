@@ -1,0 +1,375 @@
+Grade: 6
+Subject: Science
+Lesson: Climate Changes
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Weather and climate play crucial roles in our daily lives and the environment. Understanding these concepts helps us prepare for daily activities and long-term environmental changes.
+
+==================================================
+11.1 WEATHER
+==================================================
+
+The following is a weather forecast telecast on a particular day in November:
+
+**Weather Report:** "Showers will occur in Western and Eastern provinces. Thunder showers will occur in Western, Southern and Sabaragamuwa provinces during the evening. There will be brief strong winds with thunder showers. The Meteorological Department requests the people to take necessary steps to prevent from damages caused by thunder."
+
+[Note: Figure 11.1 shows telecasting weather reports]
+
+### Student Weather Data Collection
+
+The following table shows some details of weather that a Grade 6 student recorded:
+
+### Table 11.1: Weather Data for Sri Lankan Cities
+
+| Date | City | Rainfall (mm) | Average Temperature (°C) | Humidity (%) |
+|------|------|---------------|---------------------------|--------------|
+| 2013.09.17 | Anuradhapura | 1.8 | 27.8 | 80 |
+| 2013.09.17 | Badulla | 0.0 | 30.1 | 50 |
+| 2013.09.17 | Batticaloa | 0.0 | 32.4 | 85 |
+| 2013.09.17 | Colombo | 0.9 | 28.0 | 80 |
+| 2013.09.17 | Galle | 0.3 | 27.5 | 85 |
+| 2013.09.17 | Hambantota | 0.6 | 28.9 | 75 |
+| 2013.09.18 | Anuradhapura | 0.0 | 26.4 | 85 |
+| 2013.09.18 | Badulla | 0.0 | 21.0 | 90 |
+| 2013.09.18 | Batticaloa | 0.0 | 26.6 | 85 |
+| 2013.09.18 | Colombo | 8.4 | 25.2 | 90 |
+| 2013.09.18 | Galle | 18.0 | 26.6 | 95 |
+| 2013.09.18 | Hambantota | 47.6 | 26.2 | 90 |
+
+**Note:** (Humidity is a measure of the amount of water vapor in the environment)
+
+### Analysis Questions
+
+Study the above table and answer the given questions:
+
+1. What is the unit used to measure rainfall?
+2. What is the unit used to measure temperature?
+3. Which city recorded the highest rainfall on 17.09.2013?
+4. Which city recorded the highest temperature on 17.09.2013?
+5. Which city recorded the highest difference in rainfall from 17.09.2013 to 18.09.2013?
+6. Which city recorded the highest difference in temperature from 17.09.2013 to 18.09.2013?
+7. Which city recorded the lowest humidity on 17.09.2013?
+8. What was the humidity in that city on 18.09.2013?
+
+### Factors Determining Weather
+
+The factors that determine the weather are:
+- **Rainfall**
+- **Temperature**
+- **Humidity**
+- **The speed and direction of the wind**
+
+These factors change very often. So, the word weather can be defined as follows:
+
+**Definition of Weather:** Weather is the atmospheric condition at a specified place during a short time period.
+
+==================================================
+11.2 CLIMATE
+==================================================
+
+The Meteorological Department collects daily weather reports of certain cities in Sri Lanka. The following table shows some data prepared using weather reports for 30 years:
+
+### Table 11.2: Climate Data for Sri Lankan Cities (30-Year Average)
+
+| City | Average Daily Temperature (°C) | | Average Annual Rainfall (mm) |
+|------|-------------------------------|---|-------------------------------|
+| | Maximum | Minimum | |
+| Colombo | 30.6 | 24.1 | 2519.7 |
+| Nuwara Eliya | 20.2 | 11.6 | 1709.2 |
+| Hambantota | 30.0 | 24.0 | 1045.0 |
+
+### Analysis Questions
+
+Study the above table and answer the given questions:
+
+1. Which city has the highest average temperature?
+2. Which city has the lowest average temperature?
+3. Which city has the highest rainfall?
+4. Which city has the lowest rainfall?
+
+### Understanding Climate
+
+After studying the weather conditions of a certain area for a long period of time (at least for 30 years), the climate of that area can be decided.
+
+**Definition of Climate:** Climate is the prevailing weather condition in an area for a long time period.
+
+### Difference Between Weather and Climate
+
+| Aspect | Weather | Climate |
+|--------|---------|---------|
+| **Time Period** | Short-term (hours to days) | Long-term (years to decades) |
+| **Variation** | Changes frequently | Relatively stable |
+| **Prediction** | Daily forecasts | Historical patterns |
+| **Examples** | "It will rain today" | "This region has a monsoon climate" |
+
+==================================================
+11.3 STUDYING DATA RELATED TO WEATHER
+==================================================
+
+The Meteorological Department keeps daily records about weather. The following graphs show rainfall and temperature patterns in Colombo.
+
+### Rainfall Analysis
+
+[Note: Figure 11.2 shows rainfall graph for Colombo during 12 months]
+
+The following graph shows the rainfall in Colombo during the 12 months of a particular year.
+
+**Analysis Questions:**
+1. What is the month with the highest rainfall?
+2. What was the rainfall?
+3. What is the month with the lowest rainfall?
+
+### Temperature Analysis
+
+[Note: Figure 11.3 shows average temperature graph for Colombo during 12 months]
+
+The following graph shows the average temperature in Colombo city during the 12 months of a particular year.
+
+**Analysis Questions:**
+1. What is the month with the highest temperature?
+2. What is the month with the lowest temperature?
+
+### Data Interpretation Skills
+
+- **Graph Reading:** Understanding how to extract information from visual data
+- **Pattern Recognition:** Identifying seasonal trends
+- **Comparative Analysis:** Comparing different time periods or locations
+- **Data Recording:** Systematic collection and organization of weather data
+
+==================================================
+11.4 DESIGNING APPARATUS TO MEASURE WEATHER
+==================================================
+
+### Measuring Temperature
+
+The temperature of the atmosphere is a very important factor in determining weather conditions. Figure 11.4 shows a thermometer used to measure the temperature in the atmosphere.
+
+[Note: Figure 11.4 shows a thermometer]
+
+### Daily Temperature Variation
+
+The temperature changes from time to time during the day. The following table shows some recordings taken by a Grade 6 student using this instrument from 7.30 a.m. to 1.30 p.m. on a particular day.
+
+### Table 11.4: Temperature Readings Throughout the Day
+
+| Date | Time | Temperature (°C) |
+|------|------|------------------|
+| 2014-03-15 | 7.30 a.m. | 25 |
+| 2014-03-15 | 9.30 a.m. | 29 |
+| 2014-03-15 | 11.30 a.m. | 30 |
+| 2014-03-15 | 1.30 p.m. | 32 |
+
+[Note: Figure 11.5 shows temperature graph throughout the day]
+
+**Key Observation:** Through the above graph, we can understand that the temperature changes from time to time even at the same place.
+
+### Measuring Rainfall
+
+The rainfall is a very important factor in determining the weather. So, the rainfall during 24 hours is measured using a rain gauge. The data collecting centers use standard rain gauges to measure rainfall. You too can make a simple rain gauge and measure the rainfall.
+
+## Activity 11.1: Let's make a simple rain gauge
+
+**You will need:**
+- A flat-bottomed plastic bottle of one liter
+- A tall glass with ¼ of the diameter of the bottle
+
+**Method:**
+1. Cut the plastic bottle as shown in figure (a)
+2. Place the removed upper part on the bottom part of the bottle as shown in figure (b)
+3. Pour water up to a height of 1cm of the bottle
+4. Pour the water in the bottle to the glass
+5. Paste a strip of paper on the glass
+6. Mark the level of water on the paper strip
+7. Divide the height into 10 similar parts from the bottom of the glass to the mark
+8. One part denotes 1mm of rainfall
+9. Keep the bottle with the funnel in an open area
+10. Measure the amount of water collected in the bottle daily at 7.00 a.m. Use the glass to measure the amount of water. Record your findings in a similar table given below
+11. By pasting a numbered strip on the bottle in figure (b), the rainfall can be measured by the reading on it
+12. If there is little rainfall, it can be measured by putting it to the bottle in figure (b) with the numbered strip
+
+[Note: Figure 11.6 shows the rain gauge construction process: (a), (b), (c)]
+
+### Daily Rainfall Recording Table
+
+| Date | Rainfall (mm) |
+|------|---------------|
+| | |
+| | |
+| | |
+
+### Meteorological Department Weather Reports
+
+The Meteorological Department forecasts daily weather. This weather report includes the places of minimum and maximum temperature and the places of maximum rainfall during the last 24 hours. The following table shows some such records collected during several days.
+
+### Table 11.5: Daily Weather Summary
+
+| Date | Maximum Temperature and City | Minimum Temperature and City | Maximum Rainfall and City |
+|------|------------------------------|------------------------------|---------------------------|
+| 2013.08.21 | 36.1°C - Polonnaruwa | 12.8°C - Nuwara Eliya | 4.6 mm - Neboda |
+| 2013.08.22 | 36.0°C - Polonnaruwa | 13.8°C - Nuwara Eliya | 9.2 mm - Kalutara |
+| 2013.08.23 | 36.4°C - Polonnaruwa | 13.5°C - Nuwara Eliya | 27.4 mm - Guruluwana |
+| 2013.08.24 | 36.8°C - Polonnaruwa | 13.1°C - Nuwara Eliya | 7.5 mm - Hiniduma |
+| 2013.08.25 | 37.1°C - Polonnaruwa | 12.3°C - Nuwara Eliya | 3.8 mm - Baddegama |
+
+### Contact Information
+- **Phone:** 0112686686
+- **Website:** Meteorological Department website
+
+### Measuring Wind Speed and Direction
+
+The speed and direction of wind are very important factors in determining the weather. An **anemometer** is used to measure the speed of wind and a **wind vane** is used to find out the direction of the wind.
+
+## Activity 11.3: Let's make an anemometer
+
+**You will need:**
+- Four spoke wires of a bicycle
+- Two balls with a diameter of 6 cm (in 2 colors)
+- A rubber cork
+- An ignition tube
+
+**Method:**
+1. Make a hole in the middle of the rubber cork
+2. Insert the ignition tube into it
+3. Cut each of the spoke wires to a length of 20 cm (They should have parts that are fixed to the rim). Point the ends without screws
+4. Cut the plastic balls into two halves each. Two halves of same color and one half of a different color are needed
+5. Make a hole in each half of the balls to insert the spoke wires (See figure 11.9)
+6. Use the screws of the spoke wires and fix them into the halves of the balls
+7. Fix the pointed end of the spoke to the cork with an angle of 120° (See figure 11.11)
+8. Insert the other spoke wire to the ignition tube and with the help of it fix the anemometer to a pole
+9. Observe the anemometer well when it rotates with the wind. Count the number of times that the different colored half of the ball passes a certain point. Measure the time taken for ten turns in minutes. You can calculate the speed of wind using it
+
+[Note: Figure 11.11 shows the wooden stand with anemometer]
+
+### Wind Speed Calculation
+
+**Example:** If it takes 2 minutes for ten turns, what is the speed of the anemometer?
+
+**Calculation:**
+- Speed of the wind = number of turns ÷ time taken
+- = 10 ÷ 2
+- = 5 turns per minute
+
+### Measuring Humidity
+
+The amount of water vapor in the atmosphere is known as **humidity**. This differs daily from time to time. The **hygrometer** is used to measure humidity. At weather centers, standard hygrometers are used.
+
+You too can design a simple hygrometer to measure the humidity in the atmosphere.
+
+[Note: Figure 11.12 shows a hygrometer]
+
+## Activity 11.5: Let's design a simple hygrometer
+
+**You will need:**
+- A long strand of hair (about 50 cm length)
+- A wooden plank
+- A long needle
+- A pin
+- A nail (1 inch long)
+- Thin wooden strip (60 cm length)
+
+**Method:**
+1. Fix the wooden strip on the wooden plank as shown in the figure
+2. Fix the nail at the upper end of the thin wooden strip
+3. Fix the needle to the thin wooden strip with the help of the pin as shown in the figure
+4. Wash the strand of hair with shampoo and dry it. Tie the strand of hair to the nail and the needle as shown in the figure. Fix a scale to the free end of the needle as shown in the figure
+5. Mark the end of the needle on the scale at a time when there is less humidity in the atmosphere. Mark as 'less' at that point. When the humidity is increased (when it is going to rain), mark the end of the needle on the scale. Mark as 'more' at that point
+6. When the water vapor in the atmosphere is increased or decreased, the length of the hair is increased or decreased
+
+[Note: Figure 11.13 shows the hygrometer design]
+
+### How It Works
+
+**Principle:** Hair expands and contracts based on humidity levels, causing the needle to move and indicating humidity changes on the scale.
+
+==================================================
+11.5 NATURAL DISASTERS OCCURRED DUE TO CLIMATIC CHANGES
+==================================================
+
+### Cyclones
+
+Wind is a very important factor in determining the weather. Although wind is very important to us, sometimes it causes disasters. Cyclone is one such disaster.
+
+**Formation Process:**
+1. A cyclone occurs when the pressure in some area decreases compared to other areas of the atmosphere
+2. A pressure depression is created in a place with low pressure
+3. Then the air around that place is blown at a very high speed towards the pressure depression
+4. This causes a cyclone
+
+[Note: Figure shows the structure of a cyclone]
+
+### Cyclone Characteristics
+
+**Origin:** Most of the cyclones that affect our country originate in the Bay of Bengal.
+
+**Effects:** Rain with storms, huge sea waves, thunderbolts occur due to cyclones. The destruction of lives and property caused by cyclones is very high.
+
+**Early Warning:** The Meteorological Department is alert about cyclones during 24 hours of the day. As it is equipped with high technological instruments, it has the ability to warn about a cyclone before 48 hours.
+
+### Floods
+
+Rain is a major factor that determines the weather. As Sri Lanka is an agricultural country, rain is very important for us. But heavy rains may cause disasters.
+
+**Formation Process:**
+1. Due to heavy rains, streams, rivers, reservoirs etc. are filled with a huge amount of water in a very short time period and they overflow
+2. As a result of this overflow, a large area of land is temporarily covered with water
+3. This is known as flood
+
+**Causes:**
+- **Natural:** Heavy rainfall, river overflow
+- **Human activities:** Reclamation of lands, improper construction activities, sand mining
+
+**Impact:** Although flood is a natural disaster, it can cause greater damage.
+
+### Droughts
+
+**Definition:** Certain areas get less than 75% of expected rainfall at a certain time period, a dry weather condition may occur in that area. The dry period that occurs due to lack of rain can be simply called as drought.
+
+### For Your Extra Knowledge
+
+**Climate Zones of Sri Lanka:** Considering the annual rainfall, Sri Lanka has been divided into four zones:
+
+- **Wet zone**
+- **Intermediate zone**
+- **Dry zone**
+- **Arid zone**
+
+There is an expected amount of rainfall and a pattern of rainfall for all these zones.
+
+[Note: Figure 11.16 shows the climate zones map of Sri Lanka]
+
+### Drought Management
+
+**Ancient Solutions:** Collecting water during the rainy season is an action that can be taken to minimize the effect of a drought. Ancient kings built tanks for this purpose.
+
+**Modern Solutions:** Today many people make water collecting tanks to collect water during rainy seasons.
+
+### Landslides
+
+**Definition:** Landslide is a natural disaster related to rain.
+
+**Trigger Conditions:** Having continuous rain for three days or over 200 mm of rainfall may cause landslides.
+
+**Process:** Sliding down a large amount of soil and stones in a higher area (with trees, creepers and everything on it) to a lower area is known as a landslide. The gravity of the earth affects landslides.
+
+**Location:** Landslides mostly occur in hilly areas, especially lands used by man.
+
+[Note: Figures 11.18 and 11.19 show occurrences of landslides]
+
+### Causes and Prevention
+
+**Natural Process:** Landslides are a natural process. But due to some human activities, landslides can occur.
+
+**Examples:**
+- Cultivation on slope areas
+- Cutting trees
+- Clearing forests
+
+**Disaster Classification:** A landslide becomes a disaster when it occurs in a populated area destroying lives and property.
+
+**High-Risk Districts:** Badulla, Nuwara Eliya, Kegalle and Rathnapura are the districts that record more landslides.
+
+**

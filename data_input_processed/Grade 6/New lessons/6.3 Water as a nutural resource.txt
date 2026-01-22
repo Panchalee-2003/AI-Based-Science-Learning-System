@@ -1,0 +1,327 @@
+Grade: 6
+Subject: Science
+Lesson: Water as a Natural Resource
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Water is the most important natural resource given to us by nature. As soon as you hear the word "water", you will think of rivers, streams, ponds, wells, etc. Water is commonly in liquid state.
+
+**Question:** Does water exist only in the state of liquid? Let's do the following activity to find out.
+
+==================================================
+PHYSICAL STATES OF WATER
+==================================================
+
+It can be observed that when ice cubes are heated, they turn into liquid water. When further heated, water turns into vapor. Hence, water exists in three physical states:
+
+1. **Ice** (solid)
+2. **Liquid water** (liquid)  
+3. **Water vapor** (gas)
+
+[Note: Figure 3.2 shows physical states of water]
+
+## 3.1 States of Water
+
+Water exists in the states of solid and liquid in physical forms and gas in the natural environment.
+
+### Water in Solid State
+
+**Examples:**
+- Ice
+- Snow
+- Glaciers
+
+Glaciers can be seen in the Southern and Northern poles of the world. In some countries, snow can be seen in the winter season. Snow is also a solid state of water.
+
+[Note: Figure 3.3 shows glaciers - water in solid state]
+
+### Water in Liquid State
+
+The liquid state of water can be seen in:
+- Lakes
+- Streams
+- Rivers
+- Tanks
+- Ponds
+- Wells
+- Seas
+
+The word "water" in our language normally refers to water in liquid state.
+
+[Note: Figure 3.4 shows water in liquid state: River, Well, Sea, Tank]
+
+### Water in Gaseous State (Water Vapor)
+
+**Examples:**
+- Steam
+- Water vapor
+
+Water exists in the atmosphere as water vapor. Let's do the following activity to find out whether there is water vapor in the atmosphere.
+
+## Activity 3.2: Testing whether there is water vapor in the atmosphere
+
+**You will need:**
+- A glass
+- Some ice cubes
+- Water
+- A piece of cardboard
+
+**Method:**
+1. Fill half of the glass with water
+2. Observe the outer surface of the glass after some time
+3. Put some ice cubes into the same glass and close it with the piece of cardboard
+4. Observe the outer surface of the glass after some time
+5. Record your observations
+6. What are your conclusions?
+
+**Conclusion:** Water vapor in the atmosphere condenses and can be seen on the outer surface of the glass. Hence, there is water vapor in the atmosphere.
+
+==================================================
+TYPES OF WATER BASED ON AVAILABILITY
+==================================================
+
+What happens to the raindrops when they fall on earth? Sometimes they flow, sometimes they are absorbed by the soil and sometimes they gather in muddy puddles.
+
+Let's do the following activity to find out what happens to the raindrops when they fall on earth.
+
+### The Water Cycle
+
+The water comes through the tin and falls on soil. This is called **precipitation/rain**. The water which flows through the components of soil is called **groundwater** and the water remaining on soil is called **surface water**.
+
+Accordingly, precipitation/rain, groundwater and surface water are the ways in which water exists.
+
+### Types of Precipitation
+- Rain
+- Snow
+- Hail
+- Sleet
+- etc.
+
+### Types of Surface Water
+- Oceans
+- Seas
+- Rivers
+- Streams
+- Tanks
+- Ponds
+- Lakes
+- Waterfalls
+
+### Types of Ground Water
+- Water in wells
+- Water in springs
+
+==================================================
+TYPES OF WATER BASED ON SALINITY
+==================================================
+
+Why does seawater taste salty? Dissolution of different things in water is a special property of water. Many things are dissolved in seawater. Sodium chloride is one type of salt dissolved in seawater. This is the reason for seawater to taste salty.
+
+Based on salinity, water can be further categorized as:
+1. **Fresh water**
+2. **Marine water** 
+3. **Brackish water**
+
+### Freshwater
+
+The water in wells, ponds, rivers, streams, waterfalls is known as **fresh water**. The amount of saline/salt dissolved in fresh water is very low.
+
+### Marine Water
+
+The water in seas and oceans is known as **marine water**. The amount of saline dissolved in marine water is very high.
+
+### Brackish Water
+
+This is water with moderate salinity, found in places like lagoons.
+
+[Note: Figure 3.7 shows classification of water according to salinity: Fresh water (river), Marine water (ocean), Brackish water (lagoon)]
+
+## Activity 3.4: Let's find the salinity in water
+
+**You will need:**
+- 10 g of salt
+- Drinking water
+- A 50 ml beaker
+- A balance
+
+**Method:**
+1. Put 25 ml of water into the beaker and measure the weight
+2. Remove the water from the beaker
+3. Put 2 g of salt and a little amount of water into the same beaker and dissolve well
+4. Add water into the beaker till the volume of the salt solution becomes 25 ml
+5. Measure the mass
+6. Remove the solution
+7. Put 6 g of salt and a little amount of water to the beaker and dissolve well
+8. Add water into the beaker till the volume of the salt solution becomes 25 ml
+9. Measure the mass
+10. Record your readings in the given table
+
+### Observation Table
+
+| Situation | Mass (g) |
+|-----------|----------|
+| Beaker with water | ........................... |
+| Beaker with 2 g of salt dissolved water | ............................ |
+| Beaker with 6 g of salt dissolved water | ............................ |
+
+**What is your conclusion according to the readings?**
+
+Here, water without salt can be assumed as fresh water, 2 g of salt dissolved water as brackish water and 6 g of salt dissolved water as marine water. You can observe that the water with more dissolved salt has higher mass.
+
+**Conclusion:** When the mass of an equal volume is considered, it can be concluded that the mass of water is high with salinity. Based on this, we can separately identify fresh water, marine water and brackish water.
+
+==================================================
+IMPORTANCE OF WATER
+==================================================
+
+## 3.4 Importance of Water
+
+### Importance of Water for Human Activities
+
+Water is very important not only for the existence of life but also for many human activities. Think how many times you use water for different activities during the day.
+
+[Note: Figure 3.8 shows some uses of water: To drink, For agriculture, To wash clothes, For transportation, To bathe, To produce hydro electricity]
+
+Categorize your findings in Assignment 3.2 under the following headlines:
+
+1. For industries including agriculture
+2. For sanitary purposes
+3. For household activities
+4. For transportation
+5. For leisure
+6. For water related sports
+7. To produce energy
+
+### Importance of Water for the Existence of Life
+
+A person who is suffering from diarrhea has a risk of facing dehydration and may even face death. Also, if a plant doesn't get sufficient water, it gets withered. So, you can now understand that water is a very essential factor for the existence of living beings.
+
+The following figure shows how water is important for life.
+
+==================================================
+WATER, A LIMITED RESOURCE
+==================================================
+
+## 3.5 Water, a Limited Resource
+
+There are many gifts of nature. They are called **natural resources**. Water is a very important gift of nature. But it is a limited natural resource. The reason is most of the sources of water are not in a condition to use directly.
+
+### Water Distribution on Earth
+
+Water covers more than 70% of the earth surface but the percentage of water that can be consumed is only **0.01%**.
+
+[Note: Figure 3.9 shows water on the earth surface:
+- Water in seas and oceans (97.41%)
+- Solid state of water (2.58%)  
+- Water that can be consumed (0.01%)]
+
+### Water Conservation
+
+Even though water is a natural resource, most of the people use it in a very careless manner. Think about the amount of water you waste daily.
+
+### Table: Occasions of Water Waste and Solutions
+
+| Occasions of water waste | Ways to minimize the wastage of water |
+|--------------------------|----------------------------------------|
+| | |
+| | |
+| | |
+
+==================================================
+WATER POLLUTION
+==================================================
+
+There are some water bodies with different types of waste materials, bad smell and de-colorization. Addition of waste materials to water till it becomes unsuitable for consumption is known as **water pollution**.
+
+Even though there is only about 0.01% of water suitable for consumption, due to unawareness and carelessness of people, this limited amount of water is getting polluted.
+
+[Note: Figure 3.10 shows a river with polluted water]
+
+## Methods of Water Pollution
+
+The following figure shows some methods of water pollution:
+
+### Agricultural Pollution
+- Emission of agrochemicals and chemicals
+
+### Domestic Pollution
+- Washing and bathing in water bodies
+- Releasing of household waste materials to water
+
+### Industrial Pollution
+- Releasing of waste materials and impure water to water bodies
+- Releasing of chemicals and impure water from factories
+
+### Plastic Pollution
+- Addition of polythene and plastics to water bodies
+- Releasing of polythene and plastics to water
+
+### Chemical Pollution
+- Emission of chemicals and washing materials (alkali) to water
+
+[Note: Figure 3.11 shows some methods of water pollution]
+
+### Consequences of Water Pollution
+
+Pollution of surface water affects groundwater too. The poisonous chemicals in surface water are added to the groundwater too. As groundwater is used to drink, these poisonous chemicals enter the human body. This causes many serious illnesses such as cancers, kidney failures, etc.
+
+### Prevention
+
+Precautions should be taken as soon as possible to prevent water pollution. Otherwise, we will also lose the limited amount of water that is suitable for consumption. Taking necessary steps to stop water pollution is a timely need.
+
+==================================================
+SUMMARY
+==================================================
+
+• Water exists in three physical states. They are solid, liquid and gas
+• Solid state of water - ice
+• Liquid state of water - water
+• Gaseous state of water - water vapor
+• The ways in which water exists are precipitation/rain, surface water and groundwater
+• The types of water based on salinity are fresh water, marine water and brackish water
+• Water is an essential factor for the existence of life
+• Water is important for human activities
+• The amount of consumable water has been limited due to water pollution
+• It is our duty and responsibility to minimize water pollution and conserve water
+
+==================================================
+EXERCISES
+==================================================
+
+### 01. Select the correct answer
+
+1. Which one of the followings do not appear in the solid state of water?
+   a. ice    b. snow    c. glaciers    d. steam
+
+2. Water with high salinity is known as
+   a. marine water    b. fresh water    c. brackish water    d. muddy water
+
+3. Consumable percentage of water on earth is
+   a. about 10%    b. about 1%    c. about 0.1%    d. about 0.01%
+
+4. Water in lagoons is known as
+   a. marine water    b. fresh water    c. brackish water    d. muddy water
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Natural Resource** | Gifts of nature that are useful to humans |
+| **Precipitation** | Water that falls from the atmosphere as rain, snow, etc. |
+| **Groundwater** | Water that flows through the components of soil |
+| **Surface Water** | Water remaining on soil or in water bodies |
+| **Fresh Water** | Water with very low salt content |
+| **Marine Water** | Water in seas and oceans with high salt content |
+| **Brackish Water** | Water with moderate salinity |
+| **Salinity** | Amount of salt dissolved in water |
+| **Water Pollution** | Addition of waste materials making water unsuitable |
+| **Water Conservation** | Protection and careful use of water resources |
+
+==================================================
+END OF LESSON
+==================================================

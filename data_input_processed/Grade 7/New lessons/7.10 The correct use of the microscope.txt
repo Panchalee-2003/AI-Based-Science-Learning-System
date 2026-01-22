@@ -1,0 +1,426 @@
+Grade: 7
+Subject: Science
+Lesson: The Correct Use of Microscope
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Throughout history, humans have sought ways to observe and study objects that are too small to see with the naked eye. From ancient times, various measures have been taken to magnify small objects and make them visible for scientific study and research.
+
+**Key Observation:** Different optical instruments have been developed and used for this purpose, each serving specific needs in observation and research.
+
+## Historical Development of Magnification Tools
+
+The quest to observe small objects has driven innovation in optical technology, leading to the development of increasingly sophisticated instruments that allow us to see the microscopic world around us.
+
+[Note: Figure 10.1 shows letters magnified through a glass sphere]
+
+**Common Features:** One common feature of these magnification instruments is the presence of water (in early experiments). Another important feature is the curved or protruded surface that enables magnification.
+
+## Understanding Convex Lenses
+
+**Key Insight:** Curved surfaces can be used to magnify small items. A convex lens is an instrument with these features, commonly found in school laboratories.
+
+**Practical Example:** When small letters are observed through a convex lens, they appear larger in size, demonstrating the principle of magnification.
+
+==================================================
+THE SIMPLE MICROSCOPE (HAND LENS)
+==================================================
+
+## Activity 10.1: Home-Based Observation
+
+**Objective:** Observe small objects using readily available materials from your home environment
+
+**Materials Needed:**
+- Various transparent curved objects (water bottles, glass spheres)
+- Small letters or text
+- Convex lenses (if available)
+
+**Method:**
+1. Observe small letters through different curved transparent objects
+2. Note the magnification effect
+3. Compare different curved surfaces for magnification efficiency
+
+**Observation:** You will notice that small letters appear magnified in size when viewed through curved surfaces.
+
+## Construction of Hand Lens
+
+**Definition:** A hand lens or simple microscope can be produced by fixing a handle with a frame to a convex lens.
+
+[Note: Figure 10.2 shows convex lens and Figure 10.3 shows hand lens]
+
+**Components:**
+- **Convex lens** - The magnifying element
+- **Handle** - For holding and positioning
+- **Frame** - For supporting the lens
+
+## Optimal Viewing Distance
+
+**Important Discovery:** When the distance between the hand lens and letters is increased gradually, the letters will appear larger and larger. However, at a particular limit, the letters will be seen with maximum size. When the distance is increased further, the letters will become unclear.
+
+[Note: Figure 10.4 shows observing an object through a lens]
+
+**Practical Rule:** There should be a constant distance maintained between the object and the lens when observing with a hand lens for optimal clarity and magnification.
+
+==================================================
+MAGNIFICATION AND RESOLVING POWER
+==================================================
+
+## Understanding Magnification
+
+**Definition:** The number of times a specimen is magnified is known as the magnification of the lens or the magnifying power.
+
+**Practical Application:** You might have observed that the size of letters increases by several times when viewed through a lens.
+
+### Activity 10.2: Magnification Observation
+
+**Materials for Observation:**
+1. **Soil sample** - Sand particles with different sizes, gravel, and several insects
+2. **Hair strand** - Individual hair structure
+3. **Fabric sample** - Thread and fiber structure
+
+**Expected Observations:**
+- Magnified view of microscopic details
+- Enhanced visibility of small structures
+- Increased clarity of fine details
+
+## Resolution and Resolving Power
+
+### Definition of Resolution
+
+**Resolution:** The minimum distance by which two points must be separated in order to be seen as two distinct points.
+
+**Human Eye Limitation:** There should be at least a minimum distance of 0.1mm between two adjacent points to distinguish between them by the naked eye. This means the resolution of the naked eye is approximately 0.1mm.
+
+### Enhanced Resolution with Magnification Tools
+
+**Hand Lens Advantage:** The image seen through a hand lens appears to be composed of a large number of small dots that are visible to the naked eye. These dots become very clear when observed with a hand lens, demonstrating that the resolving power of the hand lens is higher than that of the naked eye.
+
+## Activity 10.5: Comparing Resolving Power
+
+**Objective:** Compare the resolving power of single and double hand lenses
+
+**Materials Needed:**
+- White paper
+- Pencil or pen
+- Two hand lenses
+
+**Method:**
+1. Mark two dots with a distance of about 0.5mm apart on white paper
+2. Observe the distance between the dots and their magnification using a single hand lens
+3. Use two hand lenses together to observe the distance between the dots and their magnification
+4. Compare the results
+
+**Key Findings:**
+- Maximum distance and magnification achieved when two lenses are used
+- Two hand lenses provide higher magnification and resolution
+- This principle leads to the development of compound microscopes
+
+**Conclusion:** Two convex lenses can be used together to obtain higher magnification and higher resolution, forming the basis of compound microscopes.
+
+==================================================
+COMPOUND LIGHT MICROSCOPE
+==================================================
+
+## Basic Structure and Function
+
+**Definition:** The compound light microscope is made of at least two convex lenses. Therefore, it is called the compound microscope and is also called the light microscope because light is used to illuminate the specimen.
+
+**Advantages Over Simple Microscope:**
+- While microorganisms cannot be observed through a hand lens, they can be observed through the compound light microscope
+- Higher magnification capability
+- Better resolution for detailed observation
+
+### Performance Specifications
+
+**Maximum Magnification:** 2000 times (for developed compound light microscopes)
+**Maximum Resolution:** About 0.2μm (0.0002mm)
+**Relative Performance:** The resolving power of the compound light microscope is 500 times better than that of the naked human eye
+
+## Components of a Compound Light Microscope
+
+### Table 10.1: Microscope Parts and Functions
+
+| Part of Microscope | Description |
+|-------------------|-------------|
+| **Eyepiece** | The lens closest to the eye. It is a convex lens with magnification markings like x5, x10, or x15. The specimen is magnified using this lens. |
+| **Objective Lens** | The lens closest to the specimen. Made of convex lenses that magnify the specimen. Usually, there are 3 objective lenses:<br>- **Low power objective lens:** Least magnification (x4, x5, or x8)<br>- **Mid power objective lens:** Medium magnification (x10)<br>- **High power objective lens:** Highest magnification (x40) |
+| **Coarse Adjustment** | Used to adjust the body tube to obtain a clear image of the specimen (initial focusing) |
+| **Fine Adjustment** | Used to adjust the body tube finally to get a clearer image of the specimen (fine focusing) |
+| **Stage** | Platform to keep the slide of the specimen |
+| **Stage Clips** | Used to keep the slide of the specimen securely on the stage |
+| **Diaphragm** | Controls the amount of light obtained by the specimen |
+| **Mirror** | Contains concave and flat surfaces. Focuses light onto the diaphragm |
+| **Base** | Keeps the microscope steady on the supporting surface |
+
+[Note: Figure 10.5 shows all parts of a compound light microscope]
+
+## Proper Usage Method
+
+### Step-by-Step Procedure
+
+**1. Initial Setup:**
+- First, keep the microscope on a stable table (away from strong sunlight)
+- Ensure stable positioning on a level surface
+
+**2. Light Adjustment:**
+- Use rough adjustment to bring the lower power objective lens down
+- Adjust the mirror and diaphragm to obtain a clear spot of light
+- Keep the eye open on the eyepiece during adjustment
+
+**3. Slide Preparation:**
+- Fix the prepared slide on the stage using clips
+- Ensure the specimen is properly positioned
+
+**4. Focusing Process:**
+- Bring the low power objective lens upward using rough adjustment until a clear image is obtained
+- Keep both eyes open during the process
+- Keep the comfortable eye at a distance of 1 cm from the eyepiece
+- Try to obtain a clear image using fine adjustment
+
+**5. Magnification Changes:**
+- If necessary, adjust the middle and high power objective lenses for a sharp and clear image
+- Always start with lowest magnification and increase gradually
+
+**6. Post-Use Care:**
+- Use rough adjustment to bring the lower power objective lens upward after observation
+- Remove the specimen from the stage
+- Wipe the stage with a dry piece of cotton cloth
+
+## Important Safety and Care Factors
+
+### Handling and Transport
+1. **Carrying:** When carrying the microscope from one place to another, hold the arm with your familiar hand and support the base with the other hand. Hold the microscope towards your body.
+
+### Maintenance
+2. **Cleaning:** Wipe the stage using a clean piece of cotton after using the microscope
+3. **Storage:** If not used for long periods, remove lenses and store them in a desiccator with silica gel or anhydrous calcium chloride
+4. **Dust Protection:** Store the microscope in an upright position to minimize dust accumulation
+
+### Usage Guidelines
+5. **Quality Materials:** Use clear slides and coverslips for observation
+6. **Equipment Care:** Do not interchange lenses between different microscopes
+
+## Calculating Magnification Power
+
+**Definition:** The magnification power means the number of times that the specimen is subjected to magnification. This is obtained by multiplying the magnification of the eyepiece with the magnification of the objective lens.
+
+### Example Calculation
+**Question:** The magnification of the eyepiece was x10 and the magnification of the objective lens was x40 in a particular microscopic observation. What is the magnification of the microscope?
+
+**Solution:**
+- Magnification of eyepiece = x10
+- Magnification of objective lens = x40
+- Total magnification = Eyepiece magnification × Objective magnification
+- Total magnification = 10 × 40 = x400
+
+### Linear Diagram Specifications
+
+The magnification should be stated in the following way when linear (line) diagrams are drawn upon observing a specimen:
+
+**Format:** Magnification = Magnification of eyepiece × Magnification of objective lens × Number of times the visual image is magnified when drawn
+
+### Practical Examples
+
+#### Example 1: Rhoeo Lower Epidermal Tissue
+[Note: Figure 10.7 shows Rhoeo lower epidermal tissue under low power microscope (10 × 4)]
+
+**Observation Details:**
+- Eyepiece magnification: x10
+- Objective lens magnification: x4
+- Linear diagram magnification: x120 (10 × 4 × 3)
+
+[Note: Figure 10.8 shows linear diagram of Rhoeo lower epidermal tissue]
+
+#### Example 2: Human Cheek Cells
+[Note: Figure 10.9 shows stained human cheek cells under high power of light microscope (10 × 40)]
+
+**Observation Details:**
+- Eyepiece magnification: x10
+- Objective lens magnification: x40
+- Linear diagram magnification: x800 (10 × 40 × 2)
+
+[Note: Figure 10.10 shows linear diagram of human cheek cells]
+
+==================================================
+THE ELECTRON MICROSCOPE
+==================================================
+
+## Advanced Microscopy Technology
+
+**Principle:** An electron beam is used in the electron microscope instead of light rays, providing much higher magnification and resolution capabilities.
+
+### Performance Specifications
+
+**Maximum Magnification:** 500,000 times
+**Maximum Resolution:** About 0.0005μm
+**Relative Performance:** 200,000 times better resolution than a healthy human eye
+**Limitations:** Viruses cannot be observed by light microscopes but can be observed by electron microscopes
+
+[Note: Figure 10.11 shows the electron microscope]
+
+### Research Applications
+
+**Scientific Applications:**
+1. **Pathogen Research:** To observe the activity of pathogenic microorganisms (viruses, bacteria) during research
+2. **Cellular Studies:** To learn about the internal structure of cells in detail
+3. **Genetic Research:** Used extensively in genetic research and molecular biology
+
+**Specific Examples:**
+[Note: Figure 10.12 shows image of coronavirus under electron microscope]
+[Note: Figure 10.13 shows image of bacteria under electron microscope]
+
+## Comparison of Microscope Types
+
+### Table 10.2: Microscope Comparison
+
+| Feature | Hand Lens | Compound Light Microscope | Electron Microscope |
+|---------|-----------|---------------------------|---------------------|
+| **Magnification** | 2-10 times | Up to 2000 times | Up to 500,000 times |
+| **Resolution** | ~0.1mm | ~0.2μm | ~0.0005μm |
+| **Light Source** | Natural/Artificial light | Visible light | Electron beam |
+| **Observation Type** | Simple magnification | Transmitted light microscopy | Electron beam microscopy |
+| **Applications** | Basic observation | Biological specimens | Viruses, cellular structures |
+| **Cost** | Low | Medium | Very high |
+
+==================================================
+PRACTICAL ACTIVITIES
+==================================================
+
+## Activity 10.3: Simple Lens Comparison
+
+**Objective:** Compare magnification capabilities of different lens types
+
+**Materials:**
+- Single convex lens
+- Two convex lenses
+- Various small objects for observation
+
+**Procedure:**
+1. Observe objects using single lens
+2. Combine two lenses and observe same objects
+3. Compare clarity and magnification
+4. Record observations
+
+## Activity 10.4: Resolution Testing
+
+**Objective:** Test the resolving power of different magnification tools
+
+**Materials:**
+- Fine dot pattern (0.5mm spacing)
+- Single hand lens
+- Compound microscope
+
+**Procedure:**
+1. Observe dot pattern with naked eye
+2. View same pattern through hand lens
+3. Compare visibility and clarity
+4. Test with compound microscope
+
+## Activity 10.6: Microscope Care Practice
+
+**Objective:** Learn proper microscope maintenance
+
+**Materials:**
+- Compound microscope
+- Cleaning materials
+- Storage supplies
+
+**Procedure:**
+1. Practice proper carrying technique
+2. Clean and maintain microscope parts
+3. Store microscope properly
+4. Record care procedures
+
+==================================================
+SUMMARY
+==================================================
+
+• **Magnification Principle:** Transparent objects with convex surfaces can be used to observe small things at larger scales
+
+• **Optical Instruments:** Hand lens, light microscope, and electron microscope are three main optical instruments used for magnified observation
+
+• **Magnification Calculation:** The magnification of a light microscope is obtained by multiplying the eyepiece magnification with the objective lens magnification
+
+• **Resolution Definition:** The minimum distance that should be present to clearly distinguish between two adjacent points or objects is called resolution
+
+• **Technology Comparison:** The electron microscope has higher magnification and higher resolving power than the light microscope
+
+• **Practical Applications:** Microscopes enable observation of microorganisms, cell structures, and other microscopic details that are invisible to the naked eye
+
+• **Scientific Importance:** Microscopes are essential tools in biological research, medical diagnosis, and scientific investigation
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Multiple Choice Questions
+
+1. **What is the main difference between a simple microscope and a compound microscope?**
+   - a) Simple microscope uses one lens, compound uses multiple lenses
+   - b) Simple microscope uses light, compound uses electrons
+   - c) Simple microscope is portable, compound is not
+   - d) All of the above
+
+2. **If the eyepiece magnification is x10 and objective lens magnification is x40, what is the total magnification?**
+   - a) x50
+   - b) x400
+   - c) x4
+   - d) x4000
+
+3. **What is the approximate resolution of the naked human eye?**
+   - a) 0.1mm
+   - b) 0.2μm
+   - c) 0.0005μm
+   - d) 1mm
+
+4. **Which microscope can observe viruses?**
+   - a) Hand lens
+   - b) Compound light microscope
+   - c) Electron microscope
+   - d) All microscopes
+
+### 02. Fill in the Blanks
+
+1. **The minimum distance by which two points must be separated to be seen as distinct points is called ____________.**
+
+2. **The resolving power of the compound light microscope is ____________ times better than the naked human eye.**
+
+3. **The microscope that uses electron beams instead of light rays is called the ____________ microscope.**
+
+4. **When carrying a microscope, you should hold it by the ____________ and support the ____________.**
+
+### 03. Short Answer Questions
+
+1. **Explain why there should be a constant distance between the object and lens when using a hand lens.**
+
+2. **List three important factors to consider when using a compound light microscope.**
+
+3. **Compare the magnification and resolution capabilities of light microscopes versus electron microscopes.**
+
+4. **Describe the step-by-step procedure for proper microscope usage.**
+
+### 04. Practical Application Questions
+
+1. **A student wants to observe a bacteria that is approximately 0.5μm in size. Which type of microscope would be most suitable and why?**
+
+2. **Design an experiment to test the resolving power of different magnification tools.**
+
+3. **Explain how you would calculate the total magnification for a specific observation and represent it in a scientific drawing.**
+
+4. **What precautions should be taken when storing a microscope for long periods?**
+
+### 05. Critical Thinking
+
+1. **Analyze the advantages and limitations of each type of microscope discussed in the lesson.**
+
+2. **Explain how the development of microscopes has contributed to scientific discoveries.**
+
+3. **Compare the cost-effectiveness of different microscope types for educational purposes.**
+
+4. **Discuss the role of magnification versus resolution in scientific observation.**
+
+---
+*End of Lesson 7.10: The Correct Use of Microscope*

@@ -1,0 +1,240 @@
+Grade: 10
+Subject: Science
+Lesson: Characteristics of living organisms
+Source: Sri Lanka Government Textbook
+
+## 8.1 Introduction
+
+Living organisms show various characteristics that distinguish them from non-living things. The features that characterize life include:
+
+• Cellular organization
+• Nutrition
+• Respiration
+• Irritability & Coordination
+• Excretion
+• Movement
+• Reproduction
+• Growth & Development
+
+### Important Note:
+Not all characteristics are always visible in all living units. Living and non-living cannot always be separated by a clear line.
+
+## 8.2 Cellular Organization
+
+**Unicellular organisms:** Made of a single cell
+- Examples: Amoeba, Paramecium, Chlamydomonas, Euglena
+- Show organelle-level organization
+
+**Multicellular organisms:** Made of many cells
+- Examples: Plants, animals, humans
+- Show tissue, organ, and system level organization
+
+### Organization Levels:
+1. **Cell** - Basic structural and functional unit
+2. **Tissue** - Group of similar cells performing specific function
+3. **Organ** - Collection of tissues performing specific function
+4. **System** - Collection of organs working together
+5. **Organism** - Complete living being
+
+## 8.3 Nutrition
+
+The process by which organisms obtain energy and materials for maintaining life.
+
+### Types of Nutrition:
+
+#### Autotrophic Nutrition (Self-feeding)
+- **Photoautotrophs:** Use sunlight (most plants)
+- **Chemoautotrophs:** Use chemical reactions (some bacteria)
+
+**Photosynthesis Equation:**
+```
+6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂
+(sunlight, chlorophyll)
+```
+
+#### Heterotrophic Nutrition (Other-feeding)
+- **Herbivores:** Eat plants
+- **Carnivores:** Eat animals
+- **Omnivores:** Eat both plants and animals
+- **Decomposers:** Break down dead organic matter
+
+## 8.4 Respiration
+
+The process of breaking down food to release energy inside cells.
+
+### Types of Respiration:
+1. **Aerobic respiration:** Uses oxygen (most organisms)
+   - C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy
+
+2. **Anaerobic respiration:** Without oxygen (some bacteria, yeast)
+
+### Evidence of Respiration:
+- Oxygen consumption
+- Carbon dioxide production
+- Heat release
+
+## 8.5 Irritability & Coordination
+
+**Irritability:** Ability to respond to changes in environment (stimuli)
+
+**Stimuli Examples:**
+- Light, sound, chemicals
+- Temperature changes
+- Touch, gravity
+
+**Coordination:** Communication between different organs during response
+
+### Coordination Methods:
+1. **Nervous system:** Fast responses
+2. **Hormonal system:** Slow, long-lasting responses
+
+### Examples:
+- Plants: Mimosa leaves fold when touched
+- Plants: Leaves turn toward light (phototropism)
+- Animals: Withdrawal from pain
+
+## 8.6 Excretion
+
+Removal of waste products produced during metabolism.
+
+### Types of Waste:
+- **Carbon dioxide** (from respiration)
+- **Urea** (from protein breakdown)
+- **Salts** (from various processes)
+- **Water** (excess water)
+
+### Excretion in Different Organisms:
+- **Plants:** Through stomata, lenticels
+- **Animals:** Through kidneys, lungs, skin
+- **Humans:** Mainly through kidneys (urine)
+
+## 8.7 Movement
+
+The change in position of an organism or its parts.
+
+### Types of Movement:
+1. **External movement:** Whole organism moves
+   - Animals: Walking, running, flying
+   - Plants: Tropisms (growth responses)
+
+2. **Internal movement:** Parts move within organism
+   - Circulation of blood
+   - Movement of food through digestive system
+
+### Movement Mechanisms:
+- **Unicellular:** Cilia, flagella, pseudopodia
+- **Multicellular:** Muscles, cilia
+
+## 8.8 Reproduction
+
+The process of producing new generation for species continuation.
+
+### Types of Reproduction:
+
+#### Asexual Reproduction
+- Single parent
+- Offspring identical to parent
+- Examples: Binary fission, budding, vegetative propagation
+
+#### Sexual Reproduction
+- Two parents (male and female)
+- Offspring show characteristics of both parents
+- Involves gametes (sex cells)
+
+### Importance of Reproduction:
+- Species continuation
+- Genetic variation
+- Evolution
+
+## 8.9 Growth and Development
+
+**Growth:** Irreversible increase in size or dry mass
+
+**Development:** Increase in complexity and specialization
+
+### Growth Characteristics:
+1. Irreversible increase in size
+2. Increase in cell number
+3. Cell differentiation
+
+### Measurement of Growth:
+- **Plants:** Using auxanometer
+- **Animals:** Weight and height measurements
+
+## 8.10 Special Cases
+
+### Viruses
+Viruses present a special case in the living vs non-living distinction:
+
+**Characteristics:**
+- Very small (1/1000th of bacteria)
+- Contain DNA or RNA
+- No metabolism outside host cells
+- Show living features only inside host cells
+
+**Examples of Viral Diseases:**
+- Influenza, common cold
+- Dengue, AIDS
+- Banana bunchy top disease
+
+### Borderline Cases:
+- Dried bacterial cells (appear non-living but can be revived)
+- Yeast powder (contains living cells)
+- Seeds (appear dormant but are alive)
+
+## 8.11 Environmental Balance
+
+All organisms contribute to maintaining environmental balance:
+- Plants produce oxygen and food
+- Animals help in pollination and seed dispersal
+- Decomposers recycle nutrients
+
+## Exercise
+
+**1.** List the eight main characteristics of living organisms.
+
+**2.** Give one example each for:
+   a) Unicellular organism
+   b) Multicellular organism
+   c) Autotrophic organism
+   d) Heterotrophic organism
+
+**3.** What is the difference between growth and development?
+
+**4.** Why are viruses considered special in the classification of living organisms?
+
+**5.** Name two waste products excreted by living organisms.
+
+**6.** Complete the table:
+
+| Characteristic | Plant Example | Animal Example |
+|----------------|---------------|----------------|
+| Irritability | _____________ | _____________ |
+| Movement | _____________ | _____________ |
+| Excretion | _____________ | _____________ |
+
+## Summary
+
+• Living organisms show eight main characteristics
+• Cellular organization ranges from single cell to complex systems
+• Nutrition can be autotrophic or heterotrophic
+• Respiration provides energy for life processes
+• Irritability helps organisms respond to environment
+• Excretion removes metabolic wastes
+• Movement occurs at various levels
+• Reproduction ensures species continuation
+• Growth and development increase organism complexity
+• Viruses represent a special case in classification
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Cellular organization | සෛල සංවිධානය | seya samvidhana |
+| Nutrition | පෝෂණය | poshana |
+| Respiration | නිරවදනය | niravdhana |
+| Irritability | ඉරියව්‍ය බව | iriyaviya bava |
+| Excretion | නුමුක්‍රියාශය | numukriyaasaya |
+| Reproduction | ප්‍රජනනය | prajana |
+| Growth | වර්ධනය | vardhana |
+| Development | පරිණතභාවය | parinatha bhavaya |

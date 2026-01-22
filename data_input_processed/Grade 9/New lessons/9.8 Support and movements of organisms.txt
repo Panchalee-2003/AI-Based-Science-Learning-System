@@ -1,0 +1,283 @@
+Grade: 9
+Subject: Science
+Lesson: Support and Movements of Organisms
+Source: Sri Lanka Government Textbook
+
+# 9.8 Support and Movements of Organisms
+
+## Introduction
+
+Living organisms change the location of their whole body or a part of its body as a response to a stimulus. This process is known as **movement**. You know very well that movement is a feature of living organisms. Not only the animals but also the plants do movements.
+
+Let us engage in Activity 8.1 to study about the movements of animals.
+
+## Support and Movements of Animals
+
+### Animal Locomotion Methods
+
+**Table 8.1: Animal Locomotion Methods**
+
+| Name of the Animal | Appendages used for movements |
+|--------------------|-------------------------------|
+| Amoeba | False feet (pseudopodia) |
+| Euglena | Flagella |
+| Paramecium | Cilia |
+| Earthworm | Muscular contractions |
+| Leech | Muscular contractions |
+| Dolphin | Flippers |
+| Snail | Muscular foot |
+| Cobra | Muscular body |
+| Toad | Limbs |
+| Crow | Wings |
+| Cheetah | Limbs |
+| Human | Limbs |
+
+### Movement Mechanisms
+
+**Protozoans:**
+- **Amoeba** uses pseudopodia for locomotion
+- **Euglena** uses its flagella for locomotion
+- **Paramecium** uses its hair-like cellular organelles called cilia for locomotion
+
+**Vertebrates:**
+- **Human beings, cheetah and toad** use limbs for their locomotion
+- **Dolphin** uses flippers for their locomotion
+- **Birds such as crows** use wings for their locomotion
+
+**Invertebrates:**
+- **Animals like earthworm, leech, snail and cobra** do not have special appendages for their locomotion
+
+**Key Point:** Animals show locomotion and most of them use muscles for their movements.
+
+## Bones, Muscles and Joints
+
+### Support Systems
+
+**Invertebrates** use muscles while **vertebrates** use both muscles and bones for their movements.
+
+**Functions of Bones and Muscles:**
+- Help for movements
+- Help to maintain body shape
+- Provide rigidity (support)
+
+### Human Skeletal and Muscular Systems
+
+The human body has a complex system of bones and muscles that work together to enable movement and provide support.
+
+### Muscle Characteristics
+
+Let us consider the features of a muscle to understand how a muscle functions during a movement. Several features of muscles are given below:
+
+1. **Fiber Arrangement:** The cells in a muscle are arranged as fibres
+2. **Contraction Ability:** A muscle cell has the ability to contract or shorten
+3. **Relaxation Ability:** A muscle cell has the ability to relax
+4. **Recovery Ability:** When muscles are relaxed or contracted they have the ability to reach the original position again
+
+Let us do Activity 8.2 to study how muscles help to move a bone.
+
+### Elbow Joint Function
+
+**Activity 8.2:** Study about how the elbow joint works
+
+**Mechanism:**
+- **Elastic band A** represents the biceps muscle in the elbow joint
+- When biceps muscle is contracted, the hand bends and lifts up
+- **Elastic band B** represents the triceps muscle in the elbow joint
+- When triceps muscle is contracted, the hand is stretched
+- Then, the biceps muscle comes to its original resting position
+
+## Support and Movements of Plants
+
+### Support of Plants
+
+**Plant Tissues:** Just like in animals, tissues are present within plants for the purpose of mechanical support.
+
+**Non-Woody Plants (Herbs):**
+- Figure 8.5 shows the garden Balsam plant
+- On sunny days these plants get withered and the stem is bent down
+- This is due to lack of water supply to the plant
+- **Key Factor:** To keep non-woody plants erect and alive, it is vital to have water inside the plant
+
+**Woody Plants (Trees):**
+- Woody plants can be kept erect in low water percentages due to presence of various chemical substances such as cellulose, lignin
+- These substances are deposited in the walls in heartwood of the plant
+- They give rigidity to the plant (Figure 8.6)
+
+## Movements of Plants
+
+**Definition:** Growth of a part in a plant as a response to a stimulus or change of the location due to a turgor change, is known as movements of a plant.
+
+**Types of Plant Movements:**
+- **Tropic movements**
+- **Nastic movements**
+
+## Tropic Movements
+
+**Definition:** Tropic movements are growth or movement that occurs due to a direct influence between the direction of stimulus and direction of response.
+
+**Mechanism:** Tropic movements occur due to the effect of growth substances.
+
+**Response Types:**
+- **Response may be towards or away from the stimulus**
+- **Positive tropism** occurs towards the stimulus
+- **Negative tropism** occurs away from the stimulus
+
+### Types of Tropic Movements
+
+1. **Positive geotropism** - roots growing towards the ground
+2. **Negative geotropism** - stem of the plant growing away from the ground
+3. **Positive phototropism** - stem growing towards the light
+4. **Positive hydrotropism** - roots moving towards the water source
+5. **Positive chemotropism** - growth of the pollen along the tube towards the ovule
+6. **Positive thigmotropism** - clinging of the coiling of tendrils in Passion fruit with the support
+
+### Activity 8.3: Studying Tropic Movements
+
+**Observation:** In both pots, roots grow towards ground. That means:
+- Movement of a plant root is **positive geotropic**
+- Movement of a plant shoot is **negative geotropic**
+
+## Nastic Movements
+
+**Definition:** In Nastic movements, response direction does not depend on the direction of stimulus (The direction of these movements are specific).
+
+**Characteristics:**
+- Response is always towards a specific direction; irrespective of the direction of stimulus
+- This reaction is not related with growth substances triggered by external stimulus
+- Most of them are movements due to turgor change
+
+### Pulvinus Structure
+
+In legume plants, structure called **pulvinus** is located as a swelling at the base of a petiole or leaflet. It contains parenchyma cells, which move according to the changes in turgor pressure.
+
+### Types of Nastic Movements
+
+1. **Nyctinastic movements** - sleeping or shrinking of leaves of 'Kathurumurunga'/'Agaththi', tamarind, Mimosa and 'Nelli'/'Nellikkai' leaves when dark falls
+2. **Haptonastic movement** - sleeping or shrinking of Mimosa leaves, when the stimulus is touched
+3. **Seismonastic movement** - exhibiting sleeping movement during a shock
+4. **Photonastic movement** - blooming of flowers, with the sunrise
+
+### Activity 8.4: Studying Plant Responses
+
+**Materials:** Mimosa plants
+
+**Method:**
+1. Touch the leaves of a Mimosa plant
+2. Make a vibration without touching the leaves
+3. Report your observations
+4. Report if there are any special features in the plants for these movements
+
+**Results:**
+- When you touch a Mimosa plant, the leaves show the sleep movement. It is a **haptonastic movement**
+- When you create a vibration without touching, the leaves of the Mimosa plant show the sleep movement. It is a **seismonastic movement**
+
+**Structure Responsible:** The pulvinus located at each leaflet and petiole base help for these movements of the plant. Pulvini are also present in plants showing sleeping movement as dust with the decrease of sunlight.
+
+**Examples:** 'Kathurumurunga', Tamarind, 'Nelli'
+
+## In-situ Conservation
+
+**Key Difference:** Although plants show movements, they cannot locomote like animals. Animals can avoid external hazards by locomotion.
+
+**Plant Challenge:** Plants grow in a habitat, where all necessary external factors needed for growth are present. Hence plants can be destroyed in their habitat, due to external hazards.
+
+**Solution:** Therefore, it is essential to conserve plants in their own habitat.
+
+**Definition:** Conservation of an organism in its living environment is known as **in-situ conservation**.
+
+**Examples:**
+- Strictly reserved forests which protect indigenous plants like ebony, satinwood, vitex
+- These species of organisms can be protected by conserving sensitive zones of environments
+- 'Vilpattu' reserve is an example
+
+## Summary
+
+### Key Concepts
+
+1. **Movement Definition:** Process of changing location in response to stimulus
+2. **Animal Movement Types:**
+   - **Protozoans:** Pseudopodia, flagella, cilia
+   - **Vertebrates:** Limbs, wings, flippers
+   - **Invertebrates:** Muscular contractions
+3. **Support Systems:**
+   - **Vertebrates:** Bones and muscles
+   - **Invertebrates:** Muscles only
+4. **Plant Support:**
+   - **Non-woody:** Water-dependent
+   - **Woody:** Cellulose and lignin provide rigidity
+5. **Plant Movements:**
+   - **Tropic:** Direction-dependent, growth-related
+   - **Nastic:** Direction-independent, turgor-related
+
+### Movement Types Summary
+
+**Tropic Movements (Growth-dependent):**
+- Geotropism (gravity)
+- Phototropism (light)
+- Hydrotropism (water)
+- Chemotropism (chemicals)
+- Thigmotropism (touch)
+
+**Nastic Movements (Turgor-dependent):**
+- Nyctinastic (day/night)
+- Haptonastic (touch)
+- Seismonastic (shock)
+- Photonastic (light intensity)
+
+### Conservation Importance
+
+- **In-situ Conservation:** Protecting organisms in their natural habitat
+- **Plant Limitation:** Cannot move to avoid hazards
+- **Human Responsibility:** Conservation of sensitive environmental zones
+
+## Exercise
+
+### Question 1
+The appendages used by the snail for locomotion is:
+
+1. Flagellum
+2. Pseudopodia
+3. Cilia
+4. Muscular foot
+
+### Question 2
+What helps to maintain rigidity of non-woody plants?
+
+1. Water
+2. Air
+3. Different deposited materials
+4. Plant nutrients
+
+### Question 3
+Human movements need:
+
+1. Only the bones
+2. Only the muscles
+3. Both bones and muscles
+4. None of above
+
+### Question 4
+The leaves of Mimosa plant show sleep movement when touched. This movement is known as:
+
+1. Haptonastic movement
+2. Nyctinastic movement
+3. Photonastic movement
+4. Positive geotropic movement
+
+### Question 5
+The growth of the stem towards the light is a:
+
+1. Positive phototropic movement
+2. Negative geotropic movement
+3. Haptonastic movement
+4. Nyctinastic movement
+
+## Technical Terms
+
+| English | Sinhala | Tamil |
+|---------|---------|-------|
+| Support and movements | සහාය හා චලිත | uNṁSud $цώН Aø\p |
+| Locomotion | චලනය | Aø\p gßLø» |
+| Pseudopodia | අපයෝධෝඩිය | Aø\p Cp\øn |
+| Flagella | ප්‍රගතික | Aø\p rÒ{ø»U |
+| Cilia | සිලිය | PNώy |

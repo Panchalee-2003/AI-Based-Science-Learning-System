@@ -1,0 +1,326 @@
+Grade: 9
+Subject: Science
+Lesson: Electrolysis
+Source: Sri Lanka Government Textbook
+
+# 9.10 Electrolysis
+
+## Introduction
+
+There was a news item of a woman who has been cooking food keeping an aluminum pan on an electric leaky hot plate was struck with an electric shock when she was pouring coconut milk into the curry. She had got the shock even though she was not touching the pan. How would this have happened?
+
+**Explanation:** The leaking electric current should have passed through coconut milk and entered the woman's body. Your elders must have told you that connecting electric plugs with wet hands is dangerous. The reason for the electric leaks stated above should be the conduction of electricity through a liquid medium.
+
+## Activity 10.1: Testing Electrical Conductivity Through Liquids
+
+Let us do Activity 10.1 to find out whether electricity is conducted through any substance in liquid state.
+
+**Observation:** It is seen here that the ammeter deflects only when some liquids/solutions are used.
+
+### Table 10.1: Electrical Conductivity of Different Liquids
+
+| Liquids/solutions causing deflection in the ammeter | Liquids/solutions not causing deflection in the ammeter |
+|-----------------------------------------------------|--------------------------------------------------------|
+| Salt solution                                       | Kerosene                                              |
+| Copper sulphate solution                            | Distilled water                                       |
+| Acidified water                                     |                                                       |
+
+**Explanation:** The indicator of the ammeter deflects when a current passes through it. Therefore, a current has passed through the solutions resulting in a deflection in the ammeter.
+
+## Electrolytes and Non-electrolytes
+
+### Electrolytes
+
+**Definition:** The solutions of salt, copper sulphate and acidified water, all contain mobile ions. These solutions conduct electricity through these mobile ions. **Liquids or solutions which conduct electricity are called electrolytes.**
+
+### Non-electrolytes
+
+**Definition:** Since kerosene and distilled water do not conduct electricity, they do not bring about a deflection in the ammeter. Such liquids/solutions do not conduct electricity as they do not contain mobile ions. **Liquids/solutions which do not conduct electricity are referred to as non-electrolytes.**
+
+## Ionic Compounds and Electrical Conductivity
+
+### Properties of Ionic Compounds
+
+**Compounds such as sodium chloride and copper sulphate are known as ionic compounds.**
+
+**Characteristics:**
+- They exist in the solid state
+- They are made up of oppositely charged ions formed by the relevant atoms
+- You will be able to learn more about them in Grade 10
+
+### Conductivity in Different States
+
+**Solid State:**
+- Although there are ions in solid ionic compounds, they cannot move freely
+- Hence, those compounds do not conduct electricity in the solid state
+
+**Aqueous Solution:**
+- But, if an ionic compound is dissolved in water to give an aqueous solution, the ions in it become mobile
+- Thus, aqueous solutions of ionic compounds are good conductors of electricity
+
+**Fused State:**
+- When an ionic solid is heated and brought to the liquid state, it is called a fused substance
+- Ions in a fused liquid also can move
+- Accordingly, ionic compounds conduct electricity in the fused state
+
+## Changes Caused in a Solution by Electric Current
+
+### Electrodes
+
+**Definition:** When electricity is conducted through an electrolyte, the conductors through which the electric current enters the electrolyte and exits are called **electrodes**.
+
+**In Activity 10.1:** The electric current enters the solution by one carbon electrode and exits from the solution through the other carbon electrode.
+
+### Types of Electrodes
+
+- **Positive Electrode:** The electrode connected to the positive terminal of the external supply of electricity
+- **Negative Electrode:** The electrode connected to the negative terminal of the external supply of electricity
+
+### Activity 10.2: Chemical Changes During Electrolysis
+
+Let us engage in Activity 10.2 to study the changes brought about in a solution by an electric current.
+
+**Observations:**
+- Deposition of a reddish brown substance at the negative electrode
+- Liberation of gas bubbles at the positive electrode
+- A gradual decrease in the blue colour can also be observed in the solution
+
+**Conclusion:** Hence, it is clear that the compounds contained in the beaker undergo a chemical change.
+
+**Chemical Process:**
+- This chemical change is caused by the electric current passed through the solution
+- Here, copper is deposited on the negative electrode and oxygen gas is liberated at the positive electrode
+- Copper sulphate undergoing the chemical change has turned into copper, a simpler substance
+
+### Definition of Electrolysis
+
+**The chemical change effected by passing an electric current through an electrolyte is known as electrolysis.**
+
+**During this process:** The electrolyte is converted into simpler components.
+
+### Inert Electrodes
+
+**Definition:** A substance that doesn't react chemically with the electrolyte is referred to as **inert electrodes**.
+
+**Examples:** Carbon (graphite) and platinum electrodes are such examples.
+
+## Electrolysis of Acidulated Water
+
+### Purpose
+
+By Activity 10.2, we learnt that in an electrolysis, an electrolyte is converted into simpler products. To explore more about this, let us find out the products of the electrolysis of acidulated water. For this let us go ahead with Activity 10.3.
+
+### Activity 10.3: Electrolysis of Acidulated Water
+
+**Observations:**
+- Gas bubbles evolve at the electrodes
+- The gases evolved get collected in the test tubes
+- The volume of the gas collected at the negative electrode is approximately twice the volume of the gas collected at the positive electrode
+
+### Gas Identification
+
+**At Negative Electrode:**
+- It can be examined that hydrogen gas (H₂) evolves at the negative electrode
+- If the gas evolved at the negative electrode is separated and a lighted splint is put into it, the gas burns with a squeaky "pop" sound
+- This confirms that the gas evolved at the negative electrode is hydrogen
+
+**At Positive Electrode:**
+- It can be examined that oxygen gas (O₂) evolves at the positive electrode
+- If the gas evolved at the positive electrode is collected and tested with a glowing splint is put into it, the splint reignites
+- This verifies that the gas evolved at the positive electrode is oxygen
+
+**Overall Reaction:** Thus, during electrolysis, water is split into simpler substances, hydrogen and oxygen.
+
+## Applications of Electrolysis
+
+**Electrolysis is frequently used in various industries:**
+
+- **Extraction of various metals** e.g. sodium, aluminum
+- **Industrial manufacture of caustic soda** (sodium hydroxide)
+- **Electroplating**
+
+Let us now study electroplating which is an application of electrolysis.
+
+## Electroplating
+
+### Introduction
+
+Recall the observations of Activity 10.2. you would have observed the deposition of copper on the negative electrode. By engaging in Activity 10.4, let us investigate whether copper can be deposited on a certain object.
+
+### Activity 10.4: Electroplating Process
+
+**Observations:**
+- In Activity 10.4, you can observe that the copper plate gradually dissolves
+- Copper is deposited on the iron nail
+
+### Definition and Process
+
+**Definition:** The plating of a certain metal on another surface using electricity is referred to as **electroplating**.
+
+**Requirements for Electroplating:**
+- The metal that needs to be plated should be used as the positive electrode
+- The object that is plated should be used as the negative electrode
+- The electrolyte used needs to be a solution of a salt of the metal that should be plated
+
+### Quality of Electroplating
+
+**Observation:** Take the iron nail you used in Activity 10.4 to your hand and touch its plating with your fingers. You will observe that the copper plating will get removed from the nail and comes to your finger tips.
+
+**Conclusion:** This shows that the plating occurred in this way is not of good quality.
+
+### Characteristics of High Quality Electroplating
+
+Let us consider the characteristics of a high quality electroplating:
+
+- **The coating should firmly adhere** to the surface subjected to plating
+- **The coating should be of uniform thickness**
+- **The coating should be shiny**
+
+**Conditions for High Quality Plating:**
+- Such a high quality plating occurs when the electrochemical change take place very slowly
+- The electrolyte (salt solution) used for this has to be very dilute
+- The chemical change occurring can also be slowed down by passing a very low current through the solution
+- This can be effected by applying a low potential difference
+
+**Industrial Application:** In chemical industries, high quality electroplating is done by controlling the conditions appropriately.
+
+**Examples:**
+- Plating of metals like nickel and chromium on iron trays
+- This gives a beautiful silver appearance to the tray
+
+## Applications of Electroplating
+
+### Daily Life Examples
+
+**Pay your attention to vases, trays, cutlery and door locks offering a golden or silvery lustre which are being used at home.**
+
+**Explanation:** Very often the luster of these objects is due to a metal layer deposited on them.
+
+### Automotive Industry
+
+**Purpose:** In order to prevent rusting of the parts of motor vehicles, they are coated with a thin metallic layer by electroplating.
+
+**Common Metals:** Mostly metals like copper (Cu), silver (Ag), gold (Au), nickel (Ni) and chromium (Cr) are plated like this.
+
+### Benefits of Electroplating
+
+**In such instances, the metal plate has certain properties which are lacking in the metal which is subjected to plating.**
+
+**Properties include:**
+- Resistance to corrosion
+- Attractive colour
+- Luster
+- Good finish
+
+### Specific Examples
+
+**Iron Trays:**
+- Electroplating nickel metal on iron tray protects it from rusting
+- Also gives it an attractive appearance
+
+**Copper Jewellery:**
+- Electroplating a copper jewellery with gold adds value to it
+- Gives it a rich look
+
+**Figure 10.5:** Some copper jewellery subjected to electroplating
+**Figure 10.6:** Some electroplated kitchen equipment
+**Figure 10.7:** Some electroplated spare parts
+
+## Summary
+
+### Key Concepts
+
+1. **Electrolytes:** Liquids/solutions which conduct electricity are called electrolytes
+2. **Conductivity Reason:** The reason for the electrical conductivity of electrolytes is the presence of mobile ions in them
+3. **Non-electrolytes:** Liquids/solutions which do not conduct electricity are called non-electrolytes. They do not contain mobile ions
+4. **Ionic Compounds in Solid State:** Though ionic compounds contain ions, they cannot move in the solid state. Therefore, solid ionic compounds do not conduct electricity
+5. **Conductivity in Solution and Fused State:** Aqueous solutions and fused liquids of ionic compounds conduct electricity
+6. **Electrolysis Definition:** The chemical changes taking place at the electrodes when an electric current is passed through an electrolyte is referred to as electrolysis
+7. **Electrolysis Process:** During electrolysis, chemical compounds are split into simpler compounds or elements
+8. **Water Electrolysis:** By electrolyzing acidulated water, water can be turned into the elements, hydrogen and oxygen
+9. **Electroplating Definition:** Coating one metal with another metal by passing an electric current is called electroplating
+10. **Electroplating Setup:** When electroplating, always the metal that is subjected to plating should be kept as the negative electrode
+11. **Anode and Electrolyte:** During electrolysis the metal that is plated is kept the anode while a solution of a salt of that metal is used as the electrolyte
+12. **Quality Control:** A high quality plating occurs when the chemical changes at the electrodes occur very slowly
+13. **Industrial Control:** To obtain a high quality plating in chemical industry, conditions are appropriately controlled
+14. **Property Enhancement:** In electroplating, it is expected that the metal that is plated possesses superior qualities to that of the surface being plated
+
+## Exercises
+
+### Question 1
+What is the electrolyte, from the given liquids or solutions?
+
+1. Distilled water
+2. Sugar dissolved in distilled water
+3. Sodium chloride dissolved in distilled water
+4. Grease dissolved in kerosene
+
+### Question 2
+Petrol is not an electrical conductor because:
+
+1. It does not contain mobile electrons
+2. It does not contain mobile ions
+3. Its density is very low
+4. It is highly volatile
+
+### Question 3
+Select the correct statement, from the following statements:
+
+1. Solid sodium chloride (NaCl) is an electrical conductor
+2. Fused sodium chloride (NaCl) does not conduct electricity
+3. An aqueous solution of sodium chloride (NaCl) conducts electricity
+4. Solid sodium chloride (NaCl) consists of mobile ions
+
+### Question 4
+Which of the following statement is correct about electroplating?
+
+1. To make a high quality electroplating, the concentration of the electrolyte must be high
+2. To electroplate a copper ring with silver, the copper ring must be kept as the positive electrode
+3. To electroplate a copper ring with silver, a copper salt must be taken as the electrolyte
+4. When electroplating a copper ring with silver, the positive electrode erodes gradually
+
+### Question 5
+You are required to coat a silver bangle with gold. Which of the following set of substances is most suitable for it?
+
+1. A silver rod, a very dilute solution of a silver salt
+2. A gold rod, a very dilute solution of a silver salt
+3. A gold rod, a very dilute solution of a gold salt
+4. A gold rod, a concentrated solution of a gold salt
+
+### Question 6
+Which of the following is not an observation of the electrolysis of a copper sulphate solution?
+
+1. Decaying of the positive electrode
+2. Reducing the blue colour of the solution
+3. Deposition of copper on the negative electrode
+4. Liberation of gas bubbles at the positive electrode
+
+### Question 7
+**Give short answers:**
+
+1. Name three electrolytes
+2. Name three non-electrolytes
+3. Write three observations when electrolysis of a copper sulphate solution occurs using inert electrodes
+4. Name the gases liberated at the positive and negative electrodes during the electrolysis of acidulated water
+5. In addition to the liberation of gas bubbles at the electrodes, write an observation that can be made during this electrolysis
+6. Write a simple test to identify the gas liberated at each electrode
+
+### Question 8
+**Diagram Analysis:** The diagram shows an electrolytic cell used to electroplate a copper ring with silver.
+
+1. Name a metal that can be used as electrode
+2. What is the sign of the electrode A? (positive or negative?)
+3. Which solution of a salt of which metal can be used as solution B which is the electrolyte?
+4. What precautions can be taken to obtain a plating of high quality?
+
+## Technical Terms
+
+| English | Sinhala | Tamil |
+|---------|---------|-------|
+| Electrolysis | ඉлектрොලිසිස් | 6ßΗSώy |
+| Electrolyte | ඉлектрොලිසිට් | 6ßΗS6ΗNцÒ |
+| Non-electrolyte | ඉлектрොලිසිට් නොවන | 6ßΗPNώ6ΗNцÒ |
+| Positive electrode | ධන ඉлект්රෝඩය | 8μu6ßaNṁ |
+| Negative electrode | ඍණ ඉлект්රෝඩය | Døp6ßaNṁ |
+| Electroplating | ඉлект්රොප්ලේටින් | 6ß g»N6Ld |
+| Inert electrodes | නිෂ්ක්‍රියාශීලී ඉлект්රෝඩ | \Lzxa 6ßaNṁ |

@@ -1,0 +1,191 @@
+
+ 
+The cause of most changes around us is chemical reactions. Given below are some of those changes.
+	Rusting of iron
+	Ripening of fruits
+	Digestion of food
+	Manufacturing yoghurt from milk
+	Burning firewood
+	Reaction of zinc with a dilute acid
+	Reaction of sodium metal with water
+	Ignition of petrol
+	Blast of a cracker
+
+
+
+
+
+
+
+Fast reactions	Slow reactions
+i. ......................................	.......................................
+ii. .....................................	.......................................
+iii. ....................................	.......................................
+
+The speeds of various chemical reactions vary. Reactions like ripening of fruits, digestion of food and rusting of iron are slow. But combustion of petrol, reacting zinc with dilute acid and blasting of a cracker are comparatively fast.
+Accordingly, some reactions are instantaneous or rapid, while some others are very slow. There are reactions that take place in a second, in a minute, in an hour, during several days, during several months or even during several years.
+ 
+When a chemical reaction occurs, reactants are used up and new products are formed. This can be easily understood by considering the following reaction.
+
+CaCO3(s) + 2HCl(aq)	  CaCl2(aq) + H2O(l) + CO2(g)
+Reactants	Products
+The rate of this reaction can be determined by the speed of loss of reactants or by the speed of formation of products. What is observable easily in this reaction is the rate of disappearance of calcium carbonate or the rate of evolution of carbon dioxide.
+Rate of reaction is the amount of change occurred in unit time.
+
+ 
+That is ;
+Amount of reactants used up
+Rateof reaction=	Time taken
+ 
+
+or Amount of products formed Time taken
+ 
+
+
+How is the rate of a reaction determined ? There are two principal ways for this.
+i.	Measuring the amount of reactants used up or the amount of products formed during a given period of time
+ii.	Measuring the time taken for loss of a given amount of reactants or formation of a given amount of products
+
+17.1 Factors Affecting the Rate of Reactions
+When a chemical reaction occurs, the chemical bonds between the particles of reactants (atoms or molecules) are broken. Different products are formed as a result of building of new bonds.
+Particles of the reactants should collide with one another for this breaking and building of bonds.
+Factors that affect the rate of reactions are given below.
+	Surface area of reactants
+	Temperature at which the reaction occurs
+	Concenration of reactants (Pressure for gaseous reactants)
+	Presence of catalysts
+ 
+•	Surface area of reactants
+A large log of wood can easily be burnt when it is split into small splints. Physicians advise to chew food well for easy digestion. What is the reason for all this ?
+When a solid reacts with a liquid or a gas, the reaction occurs only on the surface of the solid. The reason for this is that the particles of reactants collide only on the surface of the solid. Let us carry out assignment 17.2, for futher clarification.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Surface area of one side of the large cube Total area of 6 sides	= 2 cm X 2 cm
+= 4 cm2 X 6	= 4 cm2
+= 24 cm2
+Surface area of one side of a small cube	= 1 cm X 1 cm	= 1 cm2
+Total area of 6 sides of one small cube	= 1 cm2 X 6	= 6 cm2
+The total surface area of 8 small cubes	= 6 cm2 X 8	= 48 cm2
+Accordingly it is clear that the surface area increases, when a large cube is divided into small cubes.
+Let us carry out the activity 17.1 to find out, how surface area of reactants affects
+the rate of a reaction.
+ 
+
+ 
+Gas bubbles evolve faster in the beaker with calcium carbonate powder. It is observable that calcium carbonate powder disappears faster than the chips. That is, the reaction occurs in a shorter period of time.
+Accordingly the rate of reactions in those two instances can be ascertained, comparing the time taken for equal amounts of reactants to be used up.
+
+Rate of reaction =	Amount of the reactants used up
+Time taken
+Above activity confirms that the rate of a reaction increases when calcium carbonate powder is used. Therefore it can be concluded that the rate of reactions increases when the surface area of the reactants is increased. The cause for this is that, the number of collisions between the particles of reactants increases when their surface area is increased.
+
+
+•	Temperature of the reaction
+Food spoils because of biochemical reactions. Refrigerators or deep freezers are used to keep food unspoilt for a long time. This implies that the rates of biochemical reactions are reduced at low temperatures.
+It is experienced that sugar dissolves more readily in hot water than in cold water.
+ 
+Let us engage in activity 17.2 to find out how temperature affects the rate of
+reactions.
+
+
+
+In the above activity, it is observed that the time taken to decolourise potassium permanganate solution at higher temperature is less. Therefore it can be concluded that the rate of reactions increases with the increase in temperature. At a higher temperature, the kinetic energy of the reacting particles is greater. This increases the number of collisions per unit time among them thus increasing the rate of the reaction.
+ 
+•	Concentration of reactants
+Let us carry out the activity 17.3 below, to find out how concentration of reactants
+affects the rate of reactions.
+
+It is observed that the speed of evolution of gas bubbles is higher when the concentration of hydrochloric acid is high. So, it is clear that the rate of reaction increases with the increase in concentration of hydrochloric acid.
+When the concentration of reactants is increased, the number of particles of reactants in a unit volume increases. Therefore the number of collisions of reactants per unit time increases. This is why the rate of a reaction increases, when the concentration of reactants is increased.
+•	Pressure of gaseous reactants
+When gaseous reactants are involved, the rate of reaction can be increased by inereasing the pressure. Consider the instances A and B illustrated in Fig.17.1.
+ 
+
+ 	 
+(A)	(B)
+High pressure condition   Low pressure condition
+Fig. 17.1
+Masses of reactants in the case of A and B are the same. But the pressure of the reactants in B is higher than that of A, as the volume of B is reduced. Then the rate of reaction in B is higher than that of A, because the number of collisions of reactants per unit time is higher in B.
+•	Catalysts
+Catalysts are the substances that increase the rate of a reaction, without being chemically consumed during the reaction. Given below is an activity to find out the effect of a catalyst on the rate of a chemical reaction.
+
+The speed of evolution of gas bubbles is higher in the test tube with manganese dioxide. Manganese dioxide has increased the rate of this reaction. Since the mass of manganege dioxide remains the same, it has not been consumed during the reaction. That is, manganese dioxide has acted as a catalyst for this reaction.
+In addition to the substances that speed up reactions, there are substances that reduce the rate of reactions. These are known as inhibitors.
+ 
+e.g. A few drops of sulphuric acid can be used to reduce the rate of dissociation of hydrogen peroxide.
+Small amount of a catalyst is sufficient for a large amount of reactants. Catalysts are specific for each reaction. The catalyst is not chemically changed during a reaction though its physical nature may change. Catalysts are widely used in various industries and in industrial processes. Some facts on this are given in Table 17.1.
+Table - 17.1
+Chemical industry	Catalyst used
+Haber process of manufacturing ammonia	Porous iron
+Contact method of manufacturing sulphuric acid	Vanadium pentoxide
+Manufacturing nitric acid by oxidizing ammonia	Platinum
+Manufacturing margarine by hydrogenation of unsaturated fats	Nickel
+
+
+
+
+
+
+
+
+Knowledge of the factors affecting rate of chemical reactions can be effectively used in day - to - day life as well as in various chemical industries.
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Time /min	1	2	3	4	5	6	7	8	9	10	11	12
+Mass of CaCO3 used up/g	Chips	2.1	2.9	3.5	3.9	4.2	4.4	4.5	4.6	4.7	4.8	4.8	4.8
+	Powder	3.1	4.0	4.4	4.6	4.7	4.8	4.8	4.8	4.8	4.8	4.8	4.8
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,161 @@
+Lesson 8.4: Properties of Matter Quiz
+
+1. What is matter?
+A) Only things that have mass
+B) Things that have mass and occupy space
+C) Only gases and liquids
+D) Things that are visible only
+Correct Answer: B
+Explanation: Matter includes anything that has mass and occupies space, including solids, liquids, and gases.
+
+2. Who first proposed the idea that matter is made of very small particles?
+A) Aristotle
+B) Democritus
+C) Newton
+D) Einstein
+Correct Answer: B
+Explanation: Democritus (460-370 B.C.) was the first Greek philosopher to propose that matter is made of very small particles.
+
+3. What is the discontinuous nature of matter?
+A) Matter is continuous without spaces
+B) Matter is made of particles with spaces among them
+C) Matter can only be solid
+D) Matter has no structure
+Correct Answer: B
+Explanation: The discontinuous nature means matter consists of particles with spaces among them, not continuous matter.
+
+4. Which state of matter has particles that are orderly arranged?
+A) Liquid
+B) Gas
+C) Solid
+D) Plasma
+Correct Answer: C
+Explanation: In solids, particles are orderly arranged and strongly bound to each other.
+
+5. What happens to the shape of a gas when placed in a container?
+A) It keeps its original shape
+B) It takes the shape of the occupied part of the container
+C) It spreads throughout the entire container
+D) It becomes liquid
+Correct Answer: B
+Explanation: Gases take the shape of the occupied part of the container because their particles move freely.
+
+6. Which property makes it difficult to compress solids and liquids?
+A) High density
+B) Strong binding forces between particles
+C) Low temperature
+D) Large particle size
+Correct Answer: B
+Explanation: Strong binding forces between particles make it difficult to compress solids and liquids.
+
+7. What is a pure substance?
+A) A mixture of different materials
+B) Matter containing only one component
+C) A substance with many properties
+D) Matter that can be seen
+Correct Answer: B
+Explanation: Pure substances contain only one component with definite properties.
+
+8. Which of these is an element?
+A) Water
+B) Sugar
+C) Iron
+D) Salt solution
+Correct Answer: C
+Explanation: Iron is an element - a pure substance that cannot be divided further into simpler substances.
+
+9. What is a compound?
+A) A single element
+B) Two or more elements chemically combined in a fixed ratio
+C) A mixture of elements
+D) A pure substance only
+Correct Answer: B
+Explanation: Compounds are homogeneous pure substances where two or more elements are chemically combined in a fixed ratio.
+
+10. What is density?
+A) The mass of a substance
+B) The volume of a substance
+C) The mass of a unit volume of a substance
+D) The weight of a substance
+Correct Answer: C
+Explanation: Density is defined as the mass of a unit volume of a given substance.
+
+11. What is the melting point of pure water at standard atmospheric pressure?
+A) 32°C
+B) 0°C
+C) 100°C
+D) -10°C
+Correct Answer: B
+Explanation: The melting point of pure water at standard atmospheric pressure is 0°C.
+
+12. What is the boiling point of pure water at standard atmospheric pressure?
+A) 50°C
+B) 90°C
+C) 100°C
+D) 120°C
+Correct Answer: C
+Explanation: Pure water boils at 100°C at standard atmospheric pressure.
+
+13. Which of these is a characteristic of metals?
+A) Brittle
+B) Poor electrical conductors
+C) Malleable
+D) Non-lustrous
+Correct Answer: C
+Explanation: Metals are malleable, meaning they can be hammered into sheets without breaking.
+
+14. What property allows metals to be drawn into wires?
+A) Malleability
+B) Brittleness
+C) Ductility
+D) Hardness
+Correct Answer: C
+Explanation: Ductility is the ability of metals to be drawn into wires without breaking.
+
+15. Which physical property can be used to test the purity of a substance?
+A) Color
+B) Smell
+C) Density
+D) Size
+Correct Answer: C
+Explanation: Density is a physical property that has a constant value for pure substances, making it useful for purity testing.
+
+16. What happens when ink is added to water?
+A) Water becomes cloudy only
+B) Ink particles spread among water particles
+C) Ink sinks to the bottom
+D) Nothing happens
+Correct Answer: B
+Explanation: When ink is added to water, ink particles move among water particles, demonstrating the discontinuous nature of matter.
+
+17. Which state of matter has the lowest density?
+A) Solid
+B) Liquid
+C) Gas
+D) Plasma
+Correct Answer: C
+Explanation: Gases have the lowest density because their particles are far apart with much space between them.
+
+18. What is sonority?
+A) The ability to conduct heat
+B) The ability to conduct electricity
+C) Emitting a lasting sound when struck
+D) The ability to be stretched
+Correct Answer: C
+Explanation: Sonority is the property of emitting a lasting sound when struck with an object, commonly seen in metals.
+
+19. Which statement about the three states of matter is TRUE?
+A) All have the same density
+B) All have definite shapes
+C) All are composed of particles
+D) All can be compressed easily
+Correct Answer: C
+Explanation: All three states of matter (solid, liquid, gas) are composed of particles, differing only in their arrangement.
+
+20. What is the main difference between elements and compounds?
+A) Elements are pure, compounds are mixtures
+B) Elements cannot be divided, compounds can be divided into elements
+C) Elements are always gases, compounds are always solids
+D) Elements have no properties, compounds have many properties
+Correct Answer: B
+Explanation: Elements cannot be divided into simpler substances, while compounds can be broken down into their constituent elements.

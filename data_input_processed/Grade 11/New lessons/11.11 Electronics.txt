@@ -1,0 +1,527 @@
+Grade: 11
+Subject: Science
+Lesson: Electronics
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Electronics has made a huge impact on our daily lives. We use many electronic devices in our day-to-day activities. Mobile phones, computers, televisions, and radios are some examples of such electronic devices.
+
+### Classification of Materials
+
+**Electrical conductors:** Materials that conduct electricity
+- **Examples:** Copper, aluminium, iron, lead, brass, nichrome, manganin
+- **Mechanism:** Free electrons in outer shells move freely within the conductor
+
+**Electrical insulators:** Materials that do not conduct electricity
+- **Examples:** Ebonite, polythene, plastic, dry wood, asbestos, glass
+- **Mechanism:** Strong covalent bonds between atoms, very few free electrons
+
+**Semiconductors:** Materials that conduct a small amount of electricity
+- **Examples:** Silicon (Si), germanium (Ge) in crystalline form
+- **Properties:** Belong to group IV of periodic table, have four electrons in outermost shell
+
+## 11.1 Semiconductors
+
+### Crystal Structure of Semiconductors
+
+**Silicon lattice structure:**
+- Four electrons in outermost shell of Si atoms
+- Form crystal lattice by sharing four electrons with four nearby atoms
+- Acquire stable configuration with eight electrons in outermost shell
+- Covalent bonds are weak and can be broken by thermal energy at room temperature
+
+### Intrinsic Semiconductors
+
+**Definition:** Pure semiconductor materials (Si, Ge) in crystalline form
+
+**Mechanism of conduction:**
+1. **Bond breaking:** Thermal energy breaks weak covalent bonds
+2. **Electron release:** Free electrons are released
+3. **Hole formation:** Electron deficiency creates "holes"
+4. **Charge carriers:** Both electrons (negative) and holes (positive) conduct electricity
+
+**Temperature effect on conduction:**
+- **Conductors:** Temperature increase → decreased conductivity (increased resistivity)
+- **Semiconductors:** Temperature increase → increased conductivity (decreased resistivity)
+
+### Extrinsic Semiconductors
+
+**Definition:** Semiconductors whose conductivity is increased by doping with other elements
+
+#### n-type Semiconductors
+
+**Doping:** Add group V elements (P, As, Sb) to intrinsic semiconductor
+
+**Mechanism:**
+- Group V elements have five electrons in outermost shell
+- Four electrons form bonds with nearby Si atoms
+- Fifth electron remains free and increases conductivity
+- **Charge carriers:** Negatively charged electrons
+- **Name:** n-type (negative type) semiconductors
+- **Donor atoms:** Group V elements that donate electrons
+
+#### p-type Semiconductors
+
+**Doping:** Add group III elements (B, Al, Ga, In) to intrinsic semiconductor
+
+**Mechanism:**
+- Group III elements have three electrons in outermost shell
+- Three electrons form bonds with nearby Si atoms
+- One electron deficiency creates a hole
+- **Charge carriers:** Positively charged holes
+- **Name:** p-type (positive type) semiconductors
+- **Acceptor atoms:** Group III elements that accept electrons
+
+**Majority and minority carriers:**
+- **p-type:** Holes (majority), electrons (minority)
+- **n-type:** Electrons (majority), holes (minority)
+
+## 11.2 p-n Junction
+
+### Formation of p-n Junction
+
+**Process:**
+1. Dope one side with group III element → p-type semiconductor
+2. Dope other side with group V element → n-type semiconductor
+3. Junction forms at the center → p-n junction
+
+### Junction Behavior
+
+#### Initial Formation
+- **Diffusion:** Free electrons from n-region diffuse to p-region
+- **Diffusion:** Holes from p-region diffuse to n-region
+- **Recombination:** Electrons and holes combine near junction
+- **Depletion layer:** Region near junction becomes charge-free
+- **Potential barrier:** Voltage difference develops across junction
+
+**Values:**
+- **Silicon p-n junction:** ~0.7 V potential barrier
+- **Germanium p-n junction:** ~0.3 V potential barrier
+
+### 11.2.1 Biasing a p-n Junction
+
+**Definition:** Applying external potential difference across p-n junction
+
+#### Reverse Bias
+**Connection:** 
+- Negative terminal to p-type semiconductor
+- Positive terminal to n-type semiconductor
+
+**Effect:**
+- Free electrons in n-region attracted to positive potential
+- Holes in p-region attracted to negative potential
+- **Depletion layer broadens**
+- **No current flow** across junction
+- Only leakage current flows
+
+#### Forward Bias
+**Connection:**
+- Positive terminal to p-type semiconductor
+- Negative terminal to n-type semiconductor
+
+**Effect:**
+- Holes in p-region repelled toward junction
+- Electrons in n-region repelled toward junction
+- **Depletion layer narrows**
+- **Current flows** when external voltage > potential barrier
+- **Condition:** V_external > 0.7V (Si) or 0.3V (Ge)
+
+## 11.3 p-n Junction Diode
+
+### Construction and Symbol
+
+**Definition:** Component consisting only of p-n junction
+
+**Structure:**
+- p-type and n-type semiconductors joined together
+- Two terminals: anode (A) and cathode (K)
+
+**Symbol:**
+- Triangle pointing to line (→|—)
+- Arrow shows current direction
+- Terminals: A (anode), K (cathode)
+
+### Physical Appearance
+
+**Characteristics:**
+- Cylindrical, black color
+- White/silver ring indicates cathode terminal
+- Part number printed on cylinder
+- Various types available in market
+
+### Diode Characteristics
+
+**Forward bias:**
+- Current flows readily
+- Voltage drop ~0.7V (Si) or ~0.3V (Ge)
+- Low resistance
+
+**Reverse bias:**
+- Very small current (leakage current)
+- High resistance
+- Acts as open switch
+
+## 11.4 Rectification of Alternating Currents
+
+### AC vs DC
+
+**Alternating Current (AC):**
+- Current changes direction periodically
+- Voltage/current varies with time
+- Produced by dynamos/generators
+
+**Direct Current (DC):**
+- Current flows in one direction only
+- Constant voltage/current
+- Required for most electronic devices
+
+### Definition of Rectification
+
+**Rectification:** Converting AC to DC that flows in one direction using diodes
+
+### 11.4.1 Half Wave Rectification
+
+**Circuit components:**
+- Step-down transformer (reduces voltage)
+- Single diode
+- Load resistor (R)
+
+**Operation:**
+- **Positive half cycle:** Diode forward biased → current flows
+- **Negative half cycle:** Diode reverse biased → no current
+- **Output:** Pulsating DC with only positive half cycles
+
+**Advantages:** Simple circuit, fewer components
+**Disadvantages:** Less efficient, high ripple
+
+### 11.4.2 Full Wave Rectification
+
+**Circuit components:**
+- Step-down transformer
+- Four diodes in bridge configuration
+- Load resistor (R)
+
+**Bridge Circuit Operation:**
+
+**Positive half cycle:**
+- Diodes D1 and D3 forward biased
+- Diodes D2 and D4 reverse biased
+- Current flows through load in one direction
+
+**Negative half cycle:**
+- Diodes D2 and D4 forward biased
+- Diodes D1 and D3 reverse biased
+- Current flows through load in same direction
+
+**Advantages:** Both half cycles utilized, more efficient
+**Disadvantages:** More components, complex circuit
+
+### 11.4.3 Smoothing
+
+**Purpose:** Reduce voltage variation in rectified output
+
+**Method:** Connect capacitor in parallel with output
+
+**Capacitor charging and discharging:**
+- **Charging:** Capacitor charges during voltage peaks
+- **Discharging:** Capacitor provides current during voltage drops
+- **Result:** Smoother DC output
+
+**Smoothing effectiveness:**
+- Larger capacitance → better smoothing
+- Full wave rectification → smoother than half wave
+- Typical values: 1000μF, 2000μF capacitors
+
+### 11.4.4 Circuit Protection
+
+**Application:** Protect DC appliances from reversed polarity
+
+**Circuit:**
+- Diode connected in series with appliance
+- Battery positive → diode anode → appliance → battery negative
+
+**Protection mechanism:**
+- **Correct connection:** Diode forward biased → current flows
+- **Reversed connection:** Diode reverse biased → no current → no damage
+
+### 11.4.5 Light Emitting Diode (LED)
+
+**Construction:** p-n junction made from gallium arsenide (GaAs)
+
+**Principle:** Light emitted when p-n junction is forward biased
+
+**Terminal identification:**
+- **Longer terminal:** Anode (positive)
+- **Shorter terminal:** Cathode (negative)
+- **Base with cut:** Cathode side
+
+**Operating characteristics:**
+- **Current:** 10-20 mA
+- **Voltage requirements vary by color:**
+
+| Color | Material | Minimum Voltage |
+|-------|----------|----------------|
+| Red | GaAs | 1.8V |
+| Orange | GaAsP | 2.0V |
+| Yellow | AlInGaP | 1.8V |
+| Green | GaP | 2.2V |
+| Blue | GaN | 5.0V |
+
+**Applications:**
+- **Early use:** Indicators
+- **Modern use:** 
+  - Large television screens
+  - Home lighting (white LEDs)
+  - Street lighting
+  - Flashlights/torches
+
+**Advantages:**
+- Very low power consumption
+- Long lifetime (~50,000 hours)
+- No harmful emissions
+- Various colors available
+
+### 11.4.6 Solar Cells
+
+**Construction:** p-n junction that allows light to fall on the junction
+
+**Principle:** Light energy generates voltage across silicon p-n junction
+
+**Applications:**
+- **Individual cells:** Low voltage, low current
+- **Solar panels:** Multiple cells in series/parallel for higher voltage and current
+
+**Development history:**
+- **Originally:** Expensive, used only in satellites
+- **Currently:** Low cost, widely used for home lighting
+
+**Advantages:**
+- **Free energy source:** Solar radiation
+- **Environmentally friendly:** No harmful emissions
+- **Long lifetime:** Original cells still operating
+- **Reliable:** No moving parts
+
+**Modern applications:**
+- House lighting connected to mains
+- Clocks and calculators
+- Solar-powered vehicles
+
+## 11.5 Transistors
+
+### Construction
+
+**Definition:** Component constructed using two p-n junctions
+
+**Structure:** Three semiconductor regions (p-n-p or n-p-n)
+
+**Terminals:**
+1. **Emitter (E):** Emits charge carriers
+2. **Collector (C):** Collects charge carriers
+3. **Base (B):** Controls carrier flow
+
+**Types:**
+1. **pnp transistor:** p-n-p structure
+2. **npn transistor:** n-p-n structure
+
+### Symbols and Identification
+
+**Symbols:**
+- **Arrow head:** Indicates emitter terminal
+- **Arrow direction:** Shows current flow from emitter to collector
+- **pnp:** Arrow points inward
+- **npn:** Arrow points outward
+
+**Terminal identification:**
+- No standard external identification method
+- Different transistors have different pin configurations
+- Examples: 2SC828, 2SD400, 2SC1061, 2SD313
+- **Note:** All examples are silicon npn transistors
+
+### Biasing Requirements
+
+**Conditions for transistor operation:**
+1. **Emitter-base junction:** Forward biased (~0.7V)
+2. **Base-collector junction:** Reverse biased (higher voltage)
+
+**Connection requirements:**
+
+**npn transistor:**
+- Collector (C) → Positive terminal
+- Emitter (E) → Negative terminal
+- Base (B) → Small positive voltage
+
+**pnp transistor:**
+- Emitter (E) → Positive terminal
+- Collector (C) → Negative terminal
+- Base (B) → Small negative voltage
+
+### 11.5.1 Amplifying Process
+
+#### Current Amplification
+
+**Basic principle:** Small input current controls large output current
+
+**Current definitions:**
+- **Base current (IB):** Small input current
+- **Collector current (IC):** Large output current
+- **Current gain (β):** IC/IB ratio
+
+**Amplification process:**
+1. Small base current flows
+2. Large collector current flows
+3. IC >> IB (typically 50-1000 times larger)
+4. Current amplification achieved
+
+#### Signal Amplification
+
+**Application:** Amplify audio frequency signals
+
+**Circuit components:**
+- Transistor
+- Biasing resistor (22kΩ)
+- Coupling capacitor (0.1μF)
+- Speaker (8Ω)
+- Power supply (3V)
+
+**Function:**
+- Capacitor blocks DC, passes AC signal
+- Resistor provides base bias voltage (0.7V)
+- Transistor amplifies audio signal
+- Speaker converts electrical signal to sound
+
+### 11.5.2 Switching Action
+
+**Principle:** Transistor acts as electronic switch
+
+**Operating regions:**
+1. **Cut-off region:** VBE < 0.7V → No collector current → Switch OFF
+2. **Active region:** VBE ≈ 0.7V → Collector current flows → Switch ON
+3. **Saturation region:** VBE > 0.7V → Maximum collector current → Switch fully ON
+
+**Switch characteristics:**
+- **VBE < 0.7V:** Open switch (no current)
+- **VBE ≈ 0.7V:** Current begins to flow
+- **VBE ≈ 0.8V:** Maximum current (fully ON)
+
+#### Practical Application: Light-Activated Switch
+
+**Components:**
+- Transistor (D400 or D313)
+- Light Dependent Resistor (LDR)
+- Variable resistor (VR - 10kΩ)
+- Load (bulb)
+- Power supply (3V)
+
+**LDR characteristics:**
+- **Light:** Low resistance (~1Ω)
+- **Dark:** High resistance (~100kΩ)
+
+**Operation:**
+1. **Light on LDR:** Low resistance → Low voltage at base → Transistor OFF → Bulb OFF
+2. **Darkness:** High resistance → High voltage at base → Transistor ON → Bulb ON
+
+**Voltage divider calculation:**
+```
+VB = Vsupply × (R2 / (R1 + R2))
+```
+Where R2 is LDR resistance and R1 is fixed resistor.
+
+**Switching threshold:**
+- When R2 = 3043Ω, VB = 0.7V
+- At this point, transistor begins to conduct
+- Further decrease in light increases R2, increases VB, increases IC
+
+## Summary
+
+### Key Concepts
+
+- **Semiconductors:** Materials with conductivity between conductors and insulators
+- **Intrinsic semiconductors:** Pure Si, Ge with equal electrons and holes
+- **Extrinsic semiconductors:** Doped semiconductors (n-type and p-type)
+- **p-n junction:** Interface between p-type and n-type semiconductors
+- **Diode:** Single p-n junction allowing current flow in one direction
+- **Transistor:** Two p-n junctions for current amplification and switching
+
+### Semiconductor Types
+
+| Type | Doping | Majority Carriers | Applications |
+|------|--------|-------------------|--------------|
+| n-type | Group V elements | Electrons | Electronic devices |
+| p-type | Group III elements | Holes | Electronic devices |
+| Intrinsic | Pure | Equal electrons/holes | Base material |
+
+### Diode Applications
+
+| Application | Function | Examples |
+|-------------|----------|----------|
+| Rectification | AC to DC conversion | Power supplies |
+| Protection | Reverse polarity protection | Circuit protection |
+| Lighting | Light emission | LEDs, displays |
+| Energy conversion | Light to electricity | Solar cells |
+
+### Transistor Applications
+
+| Function | Principle | Applications |
+|----------|-----------|--------------|
+| Current amplification | Small IB controls large IC | Amplifiers |
+| Signal amplification | AC signal amplification | Audio amplifiers |
+| Switching | Electronic switch | Digital circuits, automation |
+
+### Technical Specifications
+
+| Component | Forward Voltage | Typical Current | Application |
+|-----------|----------------|----------------|-------------|
+| Si Diode | 0.7V | mA range | General purpose |
+| Ge Diode | 0.3V | mA range | High frequency |
+| Red LED | 1.8V | 10-20mA | Indicators |
+| Blue LED | 5.0V | 10-20mA | Lighting |
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Semiconductor | Material with electrical conductivity between conductor and insulator |
+| Intrinsic semiconductor | Pure semiconductor with equal electrons and holes |
+| Extrinsic semiconductor | Doped semiconductor with increased conductivity |
+| Charge carrier | Electron or hole that carries electrical charge |
+| Hole | Positive charge carrier equivalent to electron deficiency |
+| Doping | Adding impurities to increase semiconductor conductivity |
+| Donor atom | Group V element that donates electrons in n-type semiconductor |
+| Acceptor atom | Group III element that accepts electrons in p-type semiconductor |
+| Depletion layer | Charge-free region near p-n junction |
+| Forward bias | Biasing that reduces depletion layer and allows current flow |
+| Reverse bias | Biasing that increases depletion layer and prevents current flow |
+| Junction diode | Component with single p-n junction |
+| Rectification | Converting AC to DC using diodes |
+| Light emitting diode | Diode that emits light when forward biased |
+| Solar cell | p-n junction that converts light to electricity |
+| Transistor | Three-terminal semiconductor device for amplification and switching |
+| Collector | Terminal that collects charge carriers |
+| Emitter | Terminal that emits charge carriers |
+| Base | Terminal that controls charge carrier flow |
+| Current amplification | Process where small input current controls large output current |
+| Signal amplification | Amplification of AC signals like audio |
+| Potential barrier | Voltage difference across p-n junction |
+
+## Exercises
+
+1. **Conduction mechanisms:**
+   - Explain how metals and semiconductors conduct electricity
+   - Describe temperature effects on conductivity
+
+2. **LED applications:**
+   - Why LED requires two dry cells instead of one
+   - Day-to-day LED applications
+   - Advantages of white LEDs over filament bulbs
+
+3. **Circuit design:**
+   - Design automatic garage door opener using car headlights
+   - Include 3V motor connection
+   - Draw complete circuit diagram
+
+4. **Rectifier analysis:**
+   - LED behavior in bridge rectifier circuit
+   - Current direction marking
+   - Effect of reversed battery connection
+   - Minimum voltage requirements for LED operation

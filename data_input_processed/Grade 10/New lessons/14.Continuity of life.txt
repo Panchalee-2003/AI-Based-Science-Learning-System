@@ -1,0 +1,441 @@
+Grade: 10
+Subject: Science
+Lesson: Continuity of life
+Source: Sri Lanka Government Textbook
+
+## 14.1 Introduction to Reproduction
+
+**Reproduction** is the life process that gives rise to a new generation from an existing generation. It is essential for maintaining the continuity of life.
+
+### Types of Reproduction:
+1. **Asexual Reproduction**
+2. **Sexual Reproduction**
+
+## 14.2 Asexual Reproduction
+
+### Definition:
+Reproduction that occurs without the fusion of gametes, using spores or vegetative parts.
+
+### Characteristics:
+- Single parent involved
+- Offspring genetically identical to parent
+- No gamete production
+- Rapid reproduction
+
+### Examples:
+- Binary fission in bacteria
+- Budding in yeast and hydra
+- Vegetative propagation in plants
+
+## 14.3 Sexual Reproduction
+
+### Definition:
+Reproduction that involves the fusion of two gametes (male and female).
+
+### Characteristics:
+- Two parents involved
+- Offspring show mixed characteristics
+- Gamete production required
+- Genetic variation introduced
+
+### Advantages of Sexual Reproduction:
+- Creates genetic diversity
+- Enhances adaptation to environment
+- Increases survival chances
+- Drives evolution
+
+## 14.4 Reproduction in Plants
+
+### Asexual Reproduction in Plants (Vegetative Propagation)
+
+#### Natural Vegetative Propagation:
+
+**1. By Roots:**
+- Examples: Curry leaves, Bread fruit, Guava, Blue lotus
+
+**2. By Leaves:**
+- Examples: Begonia, Akkapana, Queen of the night
+
+**3. By Suckers:**
+- Horizontal stems from base of plant
+- Examples: Banana, Pineapple, Chrysanthemum
+
+**4. By Runners:**
+- Surface stems that root at nodes
+- Examples: Gotukola, Sweet potato
+
+**5. By Bulbils:**
+- Modified buds for reproduction
+- Examples: Pineapple, Jute, Hondala
+
+**6. By Underground Stems:**
+- **Rhizome:** Ginger, Turmeric
+- **Corm:** Taro, Elephant foot yam
+- **Bulb:** Onion, Leeks
+- **Stem Tuber:** Potato
+
+#### Artificial Vegetative Propagation:
+
+**1. Stem Cuttings:**
+- Planting stem pieces
+- Examples: Rose, Hibiscus, Bougainvillea
+
+**2. Layering:**
+- **Ground layering:** Branch buried in soil
+- **Aerial layering:** Bark removed, wrapped with moist material
+- Examples: Jasmine, Lemon, Pomegranate
+
+**3. Grafting:**
+- **Stock:** Rooted plant providing root system
+- **Scion:** Desirable variety grafted onto stock
+- **Types:** Bud grafting, Twig grafting
+
+**4. Tissue Culture:**
+- Growing plant cells in laboratory
+- Produces identical clones
+- Used for rare or endangered species
+
+### Sexual Reproduction in Plants
+
+#### Flower Structure:
+**Parts of a Flower:**
+1. **Calyx:** Sepals (green, protective)
+2. **Corolla:** Petals (colorful, attractive)
+3. **Androecium:** Stamens (male parts)
+4. **Gynoecium:** Pistil (female parts)
+
+#### Types of Flowers:
+
+**1. Bisexual Flowers:**
+- Both male and female parts present
+- Examples: Hibiscus, Chilli, Kathurumurunga
+
+**2. Unisexual Flowers:**
+- **Staminate flowers:** Male only
+- **Pistilate flowers:** Female only
+- Examples: Pumpkin, Coconut, Corn
+
+#### Pollination
+
+**Definition:** Transfer of pollen from anther to stigma
+
+**Types of Pollination:**
+
+**1. Self-pollination:**
+- Pollen from same flower
+- No genetic variation
+- Examples: Pea, Bean
+
+**2. Cross-pollination:**
+- Pollen between different flowers
+- Genetic variation
+- Examples: Most flowering plants
+
+#### Agents of Pollination:
+
+**1. Insects:**
+- Bright colors, fragrance, nectar
+- Examples: Bees, Butterflies, Moths
+
+**2. Wind:**
+- Light, dry pollen
+- Examples: Grass, Corn, Rice
+
+**3. Water:**
+- Aquatic plants
+- Example: Vallisneria
+
+#### Adaptations to Prevent Self-pollination:
+
+**1. Unisexual flowers**
+**2. Self-sterility**
+**3. Herkogamy** (separate position of stamens and stigma)
+**4. Dichogamy** (different maturation times)
+
+#### Fertilization and Seed Formation:
+
+**Process:**
+1. Pollen germination
+2. Pollen tube growth
+3. Fertilization (fusion of gametes)
+4. Zygote development
+5. Seed and fruit formation
+
+#### Fruit and Seed Dispersal:
+
+**Methods:**
+1. **By Animals:** Edible fruits, hooks
+2. **By Wind:** Wings, parachutes
+3. **By Water:** Floating fruits
+4. **Explosive mechanism:** Sudden dehiscence
+
+#### Seed Germination:
+
+**Requirements:**
+1. Viable seed
+2. Water
+3. Oxygen
+4. Suitable temperature
+
+**Types:**
+1. **Hypogeal:** Cotyledons stay underground
+2. **Epigeal:** Cotyledons emerge above ground
+
+## 14.5 Reproduction in Humans
+
+### Puberty (Adolescence)
+
+**Definition:** Stage when sexual maturity is reached
+
+#### Secondary Sexual Characteristics:
+
+**Males (13-16 years):**
+- Facial, chest, pubic hair growth
+- Shoulder broadening
+- Voice deepening
+- Muscle development
+- Sperm production begins
+
+**Females (10-14 years):**
+- Armpit and pubic hair growth
+- Hip widening
+- Breast development
+- Fat deposition
+- Menstrual cycle begins
+
+### Male Reproductive System
+
+**Main Parts:**
+1. **Testes:** Sperm production
+2. **Epididymis:** Sperm storage
+3. **Vas deferens:** Sperm transport
+4. **Seminal vesicles, Prostate, Cowper's glands:** Fluid production
+5. **Penis:** Copulation organ
+
+**Functions:**
+- Sperm production
+- Testosterone production
+- Sperm ejaculation
+
+### Female Reproductive System
+
+**Main Parts:**
+1. **Ovaries:** Egg production
+2. **Fallopian tubes:** Fertilization site
+3. **Uterus:** Embryo development
+4. **Vagina:** Birth canal
+
+**Functions:**
+- Egg production (oogenesis)
+- Hormone production (estrogen, progesterone)
+- Embryo support and development
+
+### Menstrual Cycle
+
+**Duration:** Approximately 28 days
+
+**Phases:**
+
+**1. Follicular Phase (Days 1-14):**
+- FSH stimulates follicle development
+- Estrogen production
+- Uterine lining thickens
+
+**2. Ovulation (Day 14):**
+- LH surge triggers ovulation
+- Egg released from ovary
+
+**3. Luteal Phase (Days 15-28):**
+- Corpus luteum forms
+- Progesterone production
+- If no fertilization, menstruation occurs
+
+### Fertilization and Development
+
+**Process:**
+1. **Fertilization:** Sperm + Egg → Zygote
+2. **Implantation:** Zygote attaches to uterine wall
+3. **Embryonic development:** First 8 weeks
+4. **Fetal development:** 9 weeks to birth
+5. **Birth:** Approximately 280 days
+
+### Fetal Development Timeline:
+
+**Month 3:**
+- Human form established
+- Organ development begins
+- Heartbeat detectable
+
+**Month 4:**
+- Skeleton mineralization
+- Hair growth begins
+
+**Month 5:**
+- Fetal movements felt
+- Heartbeat audible
+
+**Month 6:**
+- Eyebrows, eyelashes develop
+- Lungs mature
+
+**Month 7:**
+- Eyes open
+- Subcutaneous fat deposits
+
+**Month 8-9:**
+- Full development
+- Ready for birth
+- Weight: 2.5-3.5 kg
+
+### Contraception
+
+**Methods:**
+1. **Barrier methods:** Condoms, diaphragms
+2. **Hormonal methods:** Pills, injections
+3. **Intrauterine devices:** IUDs
+4. **Surgical methods:** Sterilization
+5. **Natural methods:** Rhythm method
+
+### Sexually Transmitted Diseases
+
+**Examples:**
+1. **Gonorrhea:** Bacterial infection
+2. **Syphilis:** Bacterial infection
+3. **Herpes:** Viral infection
+4. **AIDS:** HIV infection
+
+**Prevention:**
+- Safe sexual practices
+- Regular testing
+- Education and awareness
+- Avoidance of risk factors
+
+## 14.6 Heredity and Genetics
+
+### Mendel's Experiments
+
+**Plant Used:** Garden pea (*Pisum sativum*)
+**Reasons:**
+- Easy to grow
+- Short generation time
+- Clear contrasting characteristics
+- Pure breeding varieties
+
+**Seven Contrasting Characters:**
+1. Flower color (Purple/White)
+2. Seed shape (Round/Wrinkled)
+3. Seed color (Yellow/Green)
+4. Pod shape (Inflated/Constricted)
+5. Pod color (Green/Yellow)
+6. Flower position (Axial/Terminal)
+7. Plant height (Tall/Short)
+
+### Mendel's Laws
+
+**1. Law of Segregation:**
+- Each trait is controlled by paired factors
+- Factors separate during gamete formation
+- One factor from each parent in offspring
+
+**2. Law of Independent Assortment:**
+- Factors for different traits assort independently
+- This applies to genes on different chromosomes
+
+### Genetic Terminology
+
+**Gene:** Unit of heredity
+**Allele:** Alternative forms of a gene
+**Genotype:** Genetic composition (e.g., TT, Tt, tt)
+**Phenotype:** Physical appearance (e.g., Tall, Short)
+**Homozygous:** Same alleles (TT or tt)
+**Heterozygous:** Different alleles (Tt)
+
+### Monohybrid Cross
+
+**Example: Height in Pea Plants**
+- T = Tall (dominant)
+- t = Short (recessive)
+
+**P Generation:** TT × tt
+**F₁ Generation:** All Tt (Tall)
+**F₂ Generation:** 1 TT : 2 Tt : 1 tt
+**Phenotype Ratio:** 3 Tall : 1 Short
+
+### Sex Determination
+
+**Human Chromosomes:**
+- Male: XY
+- Female: XX
+- Sex determined by father's sperm
+
+**Probability:**
+- 50% chance of male
+- 50% chance of female
+
+### Genetic Disorders
+
+**Examples:**
+1. **Hemophilia:** X-linked recessive
+2. **Color blindness:** X-linked recessive
+3. **Albinism:** Autosomal recessive
+4. **Thalassemia:** Autosomal recessive
+
+## 14.7 Applications of Genetics
+
+### Selective Breeding
+- Choosing desirable traits
+- Improving crops and livestock
+- Disease resistance
+- Higher yields
+
+### Genetic Engineering
+- Recombinant DNA technology
+- GMO crops
+- Medical applications
+- Industrial applications
+
+## Exercise
+
+**1.** What are the two main types of reproduction? Give one example each.
+
+**2.** Explain the difference between self-pollination and cross-pollination.
+
+**3.** Name four methods of artificial vegetative propagation.
+
+**4.** What are the main functions of the male and female reproductive systems?
+
+**5.** Explain Mendel's Law of Segregation with an example.
+
+**6.** How is sex determined in humans?
+
+**7.** What is the difference between genotype and phenotype?
+
+**8.** Name two sex-linked genetic disorders.
+
+## Summary
+
+• Reproduction ensures continuity of life
+• Asexual reproduction involves single parent, sexual reproduction involves two parents
+• Plants reproduce both asexually and sexually
+• Flowers contain male and female reproductive parts
+• Pollination is essential for sexual reproduction in plants
+• Human reproduction involves complex reproductive systems
+• Menstrual cycle prepares female body for pregnancy
+• Fertilization leads to embryonic and fetal development
+• Genetics explains how traits are inherited
+• Mendel's laws form the foundation of genetics
+• Applications of genetics improve agriculture and medicine
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Reproduction | ප්‍රජනනය | prajana |
+| Asexual reproduction | අලිංගික ප්‍රජනනය | alingika prajana |
+| Sexual reproduction | ලිංගික ප්‍රජනනය | lingika prajana |
+| Pollination | පරාග සම්ප්‍රේෂණය | paraga sampreshana |
+| Fertilization | පාරාග එක්වීම | paraga ekveema |
+| Heredity | පැතිරීම | pathirima |
+| Genetics | ජාන විද්‍යාව | jana vidyava |
+| Chromosome | නියෝක්‍රෝමසය | niyokromaasaya |
+| Gene | ජානය | janaya |

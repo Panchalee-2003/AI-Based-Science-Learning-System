@@ -1,0 +1,161 @@
+Lesson 8.13: Food Preservation Quiz
+
+1. What is the main cause of food spoilage?
+A) Physical damage only
+B) Growth and action of microorganisms
+C) Temperature changes only
+D) Chemical reactions only
+Correct Answer: B
+Explanation: Food spoils mainly due to the growth and action of microorganisms on food, such as bacteria, fungi, and yeasts.
+
+2. What is food preservation?
+A) Making food taste better
+B) Making food stay longer by artificially controlling spoilage factors
+C) Adding color to food
+D) Cooking food thoroughly
+Correct Answer: B
+Explanation: Food preservation is the process of making food stay longer by artificially controlling the factors affecting food spoilage.
+
+3. What are the traditional methods of food preservation?
+A) Freezing and refrigeration only
+B) Modern technology only
+C) Salting, smoking, and drying
+D) Chemical additives only
+Correct Answer: C
+Explanation: Traditional methods include salting, smoking, and drying, which have been used since ancient times.
+
+4. What is the advantage of solar heat driers over sun drying?
+A) Faster processing only
+B) More pure and dry food in shorter time, prevents contamination
+C) Lower cost only
+D) Better taste only
+Correct Answer: B
+Explanation: Solar heat driers provide a closed condition, producing more pure and dry food in shorter time while preventing contamination.
+
+5. What temperature is maintained in ordinary freezing chambers?
+A) Below 0°C
+B) Below 4°C
+C) Below 10°C
+D) Below -18°C
+Correct Answer: B
+Explanation: Ordinary freezing chambers maintain temperature below 4°C to control microorganism growth.
+
+6. What temperature is used for deep freezing?
+A) Below 0°C
+B) Below 4°C
+C) Below -10°C
+D) Below -18°C
+Correct Answer: D
+Explanation: Deep freezing uses temperatures below -18°C, which is adequate to prevent growth of most microorganisms.
+
+7. How does drying preserve food?
+A) By adding chemicals
+B) By removing water to prevent microorganism growth
+C) By cooling the food
+D) By adding preservatives
+Correct Answer: B
+Explanation: Drying removes water from food, and since microorganisms need water to grow, this prevents their growth.
+
+8. What is pasteurization?
+A) Adding preservatives to milk
+B) Heating milk to destroy pathogenic bacteria
+C) Freezing milk
+D) Adding colors to milk
+Correct Answer: B
+Explanation: Pasteurization destroys pathogenic bacteria in milk by heating it to 72°C for about 15 seconds.
+
+9. What are food additives?
+A) Only preservatives
+B) Chemical substances added to packaged food
+C) Only colors
+D) Only flavors
+Correct Answer: B
+Explanation: Additives are chemical substances added to packaged food during preservation, including preservatives, colors, flavors, etc.
+
+10. What is the function of preservatives?
+A) To add color only
+B) To add flavor only
+C) To prevent microorganism action and external factors
+D) To increase weight
+Correct Answer: C
+Explanation: Preservatives prevent the action of microorganisms causing food spoilage and the effect of other external and internal factors.
+
+11. What does the E number code represent?
+A) Energy content
+B) European Union approved food additives
+C) Expiry date
+D) Export quality
+Correct Answer: B
+Explanation: The E number code is adopted by the European Union to symbolize food additives approved for use and experimentally confirmed as safe.
+
+12. Which of these is a synthetic food preservative?
+A) Sugar
+B) Salt
+C) Sodium metabisulphite
+D) Vinegar
+Correct Answer: C
+Explanation: Sodium metabisulphite is one of the synthetic food preservatives from E 200 to E 299 range.
+
+13. What are processed foods?
+A) Foods eaten raw
+B) Foods packed after complex processing and addition of preservatives
+C) Foods cooked at home
+D) Foods frozen only
+Correct Answer: B
+Explanation: Processed foods are food types packed after subjecting to a complex process and addition of preservatives.
+
+14. What is an advantage of food preservation?
+A) Only taste improvement
+B) Preventing food spoilage and poisoning
+C) Only appearance improvement
+D) Only nutrient increase
+Correct Answer: B
+Explanation: Food preservation prevents food spoilage and food poisoning caused by consuming spoiled food.
+
+15. What is a disadvantage of food preservation?
+A) Preventing spoilage only
+B) Increasing nutritional value only
+C) Risk from non-permitted additives and artificial substances
+D) Making food last longer only
+Correct Answer: C
+Explanation: Disadvantages include running a risk of diseases from addition of non-permitted additives and artificial substances beyond prescribed limits.
+
+16. What information must be on food package labels?
+A) Only price
+B) Date of manufacture and expiry, net weight, standards
+C) Only the brand name
+D) Only the ingredients
+Correct Answer: B
+Explanation: Important label information includes date of manufacture, date of expiry, net weight, and standards certification.
+
+17. What does SLS logo indicate?
+A) Super Low Sugar
+B) Sri Lanka Standard certification
+C) Safe Labeling System
+D) Standard Light Salt
+Correct Answer: B
+Explanation: The SLS (Sri Lanka Standard) logo indicates that the food item is prepared according to standards prescribed by the Sri Lanka Standard Institute.
+
+18. How does smoking preserve food?
+A) By cooling the food
+B) By chemicals in smoke and water removal
+C) By adding salt
+D) By freezing
+Correct Answer: B
+Explanation: Smoking minimizes microbial activity due to chemicals in smoke and removes water from food through drying.
+
+19. What happens during self-degradation of food?
+A) Only physical changes
+B) Action of enzymes and chemical substances causing natural changes
+C) Only microbial action
+D) Only temperature effects
+Correct Answer: B
+Explanation: Self-degradation occurs due to action of various chemical substances such as enzymes present in food, causing natural changes like maturation and ripening.
+
+20. What is the purpose of concentration in food preservation?
+A) To add taste only
+B) To remove water and control microorganism growth
+C) To add color
+D) To increase weight
+Correct Answer: B
+Explanation: Concentration involves removing water from food, which increases concentration and controls microorganism growth.

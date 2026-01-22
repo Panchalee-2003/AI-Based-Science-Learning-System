@@ -1,0 +1,352 @@
+Grade: 8
+Subject: Science
+Lesson: Diversity and functions of plant parts
+Source: Sri Lanka Government Textbook
+
+# 8.3 Diversity and Functions of Plant Parts
+
+## Introduction
+
+Plants in our environment show enormous diversity, just like animals. The major reason for the beauty and wonder of a forest is the diversity of plants. Plants differ from each other in size and morphological features. The reason for this vast diversity is the adaptations of plants to survive in different environments.
+
+You have already learned the parts of a plant in Grade 7. Recall what you have learned and study further about the parts of a plant.
+
+Every flowering plant consists of fruits, leaves, stem and roots. But they do not appear the same in every plant. They have extensive diversity. Let us have a review about the diversity and the functions of leaves, stem and roots of a plant.
+
+## Plant Systems
+
+### Shoot System
+- Above-ground parts of the plant
+- Includes stems, leaves, flowers, and fruits
+
+### Root System
+- Below-ground parts of the plant
+- Includes various types of roots
+
+## Diversity and Functions of Plant Leaves
+
+Leaves are considered the most significant part of a plant. Most leaves are green in color. The main function of a leaf is photosynthesis.
+
+### Photosynthesis
+
+**Definition:** Food is produced in plants having chlorophyll by using carbon dioxide, water and solar energy.
+
+**Process:** Plants with chlorophyll use carbon dioxide, water, and solar energy to produce food through photosynthesis.
+
+Plant leaves are well adapted for efficient photosynthesis:
+- **Structure:** Typically flat and thin to expose to light over a broad area
+- **Light penetration:** Allow light to penetrate fully into the tissues
+- **Adaptation:** Thick and fleshy leaves can also be seen as an adaptation to adverse (arid) environmental conditions
+
+**Examples of arid adaptations:** Aloe, temple flower, yellow oleander (kaneru)
+
+### Parts of a Leaf
+
+Every leaf has different parts:
+- **Blade:** The flat, broad part of the leaf
+- **Petiole:** The stalk that attaches the leaf to the stem
+- **Veins:** The vascular tissue that runs through the leaf
+- **Margin:** The edge of the leaf
+- **Base:** The part of the leaf attached to the petiole
+- **Tip:** The end point of the leaf
+
+### Leaf Shape Diversity
+
+When you observe the blades of leaves, you will understand that they have different shapes. You would have observed that there is a wide variation in leaf structure due to their adaptations for the main function as well as various other functions.
+
+**Examples of leaf shapes:**
+- 'Gotukola'/'Vallarai'
+- Various tree leaves with different morphological features
+
+### Leaf Tip Diversity
+
+The tips of leaves show different forms:
+- Sharp
+- Curved
+- Pointed
+- Divided
+
+**Examples:**
+- 'Niyangala'/'Karthikaipoo'
+- 'Koboleela'/'Thiruvaththi'
+- Jak/'Bo' leaf/'Arasa ilai'
+- Temple trees
+
+### Leaf Margin Diversity
+
+The margins can be:
+- **Serrate:** Having a saw-like edge
+- **Smooth:** Having a smooth edge
+
+**Examples:**
+- Rose (serrate margin)
+- Hibiscus/Shoe Flower (serrate margin)
+- Temple trees (smooth margin)
+- Begonia
+- 'Akkapana' 
+- 'Sadaikaraichan'
+
+### Leaf Base and Petiole Diversity
+
+The bases and petioles of leaves have different forms:
+
+**Examples:**
+- 'Kohila'
+- Lotus
+- 'Bo' leaf
+- Shoe flower
+- Temple trees
+
+### Leaf Arrangement
+
+The leaves are fixed to the stem in a way to expose all the leaves to sunlight. The pattern of fixing the leaf to the stem of a plant is known as leaf arrangement. Leaf arrangement supports efficient photosynthesis.
+
+**Types of Leaf Arrangement:**
+
+1. **Alternate:** Leaves are on alternate sides of the stem
+2. **Opposite:** Leaf attachments paired at nodes and leaves in opposite directions
+3. **Whorled:** Three or more leaves attach at each node on the stem in a whirl
+4. **Spiral:** Leaves are attached in a spiral manner around the stem
+
+### Other Functions of Leaves
+
+#### 1. Transpiration
+
+**Definition:** Transpiration is the process of evaporation of water through stomata from plants.
+
+**Function:** Transpiration helps to transport water to the upper parts of the plant.
+
+**Internal structure:** Leaves contain stomata (tiny pores) that facilitate gas exchange and water vapor release.
+
+#### 2. Adaptations to Minimize Transpiration
+
+Plants in arid environments have leaves adapted to minimize transpiration:
+
+**Adaptations:**
+- **Thick, waxy cuticle:** Reduces water loss
+  - *Examples:* Temple trees, oleander
+- **Leaves reduced to spines:** Minimizes surface area
+  - *Examples:* Cactus
+- **Thin leaves:** Reduced water storage
+  - *Examples:* 'Kasa'/'Savukku'
+- **Reduced number of leaves:** Less surface area for transpiration
+  - *Examples:* 'Navahandi'/'Kally', 'Heerassa'/'Pirattai'
+
+#### 3. Water Storage
+
+Some leaves are adapted to store water. They have become fleshy because they have specialized tissues to conserve water.
+
+**Examples:**
+- 'Akkapana'
+- Aloe
+
+#### 4. Asexual Reproduction
+
+Some leaves produce new plants through asexual reproduction.
+
+**Examples:**
+- 'Akkapana'
+- Begonia
+
+## Diversity and Functions of Plant Stems
+
+### Basic Functions of Stems
+
+The basic functions of a stem are:
+- **Support:** Supporting and bearing leaves, buds, flowers, fruits, seeds of the plant
+- **Upright position:** Keeping the plant upright
+- **Transport:** Transporting water and minerals throughout the plant
+- **Location:** Most stems are found above the ground
+- **Underground stems:** Some stems grow underground and are known as underground stems
+
+### Specialized Functions and Adaptations
+
+In addition to the basic functions, stems have adapted to fulfill other functions:
+
+### 1. Propagative Stems
+
+Most stems produce new living tissues allowing plants to grow and reproduce. These stems are known as propagative stems.
+
+**Examples:**
+- **Runners/Stolon:** 'Gotukola', 'Undupiyaliya'/'Sirupulladi', 'Ambul ambiliya'/'Puliyarai'
+- **Suckers:** Banana, 'Kalanduru'/'Paalargu', Paddy
+
+### 2. Aerial Stems with Food Storage
+
+Some plants store food in aerial stems.
+
+**Examples:**
+- Sugar cane
+- 'Kithul'
+
+### 3. Underground Stems
+
+Some underground stems serve the functions of storage of food, perennation, and sexual propagation. During adverse seasons, the aerial parts get destroyed but the underground stem survives. During favorable seasons, new sprouts come out from the underground stem using stored food.
+
+**Examples:**
+- Turmeric
+- Ginger
+- Onion
+- Potato
+
+### 4. Photosynthetic Stems
+
+Some stems are green and photosynthetic. Such stems are called photosynthetic stems.
+
+**Examples:**
+- Cactus
+- 'Daluk'/'Sathurakkalli'
+
+### 5. Climbing Stems
+
+Some plants fix to a support to climb up and absorb sunlight efficiently. Such stems are called climbing stems.
+
+**Examples:**
+- 'Venival'/'Maramanjal'
+- Beans
+
+## Diversity and Functions of Plant Roots
+
+### Basic Function of Roots
+
+The basic function of root is to:
+- **Anchor:** Anchor the plant in the soil
+- **Absorb:** Absorb and transport water and minerals
+
+### Adventitious Roots
+
+There are some roots which are adapted to satisfy other functions. Other than the tap root and its branches, there are roots which arise from other parts of the plants. These roots are known as adventitious roots.
+
+### Specialized Root Functions
+
+There are roots that have adapted to fulfill many other functions:
+
+### 1. Tuberous Roots
+
+**Definition:** The roots that are swollen due to storage of food are known as tuberous roots. Some tuberous roots allow the plant to survive in unfavorable seasons.
+
+**Food storage locations:**
+- **Storage in tap root:** Carrot, Radish, Beet
+- **Storage in adventitious roots:** Manioc, Sweet potato, Dahlia
+
+### 2. Prop Roots
+
+**Definition:** Adventitious roots that arise from branches. They penetrate the soil and help to support branches.
+
+**Examples:**
+- Banyan Tree
+- 'Rath kadol'/'Sen kandal'
+
+### 3. Stilt Roots
+
+**Definition:** Adventitious roots arise from the stem, grow below the ground and support the stem.
+
+**Examples:**
+- 'Vetakeyya'/'Thalai'
+- 'Rampa'
+- 'Maha kadol'/'Perung kandal'
+
+### 4. Climbing/Clasping Roots
+
+**Definition:** Roots that help the climbing stem/creepers to fix to a surface/support.
+
+**Examples:**
+- Betel
+- Pepper
+
+### 5. Aerial Roots
+
+**Definition:** These roots absorb moisture from the atmosphere and supply the plant. These specialized roots can be found mostly in epiphytes.
+
+**Examples:**
+- Orchid
+- Vanilla
+
+### 6. Respiratory Roots
+
+**Definition:** These roots absorb air from the atmosphere and supply to the plant. They are specialized roots which can be found mostly in mangrove plants.
+
+**Examples:**
+- Sonneratia
+- 'Maha kadol'
+
+### 7. Propagative Roots
+
+**Definition:** These roots produce new plants.
+
+**Examples:**
+- Curry leaves
+- Guava
+- 'Beli'/'Vilvam'
+
+## Environmental Importance
+
+Plants play a vital role in the environment. Therefore, it is your duty to explore and collect specimens with minimum damage to the environment.
+
+## Exercise
+
+Match the following plants with their specialized root types:
+
+**Plants:**
+i. Cactus
+ii. Carrot
+iii. Banyan
+iv. Aloe
+v. Sweet potato
+vi. Pepper
+vii. Begonia
+viii. 'Navahandi'
+ix. 'Niyangala'
+x. Orchid
+xi. Guava
+xii. 'Rampa'
+
+**Root Types:**
+- Tuberous roots (storage)
+- Prop roots
+- Climbing roots
+- Aerial roots
+- Propagative roots
+
+## Summary
+
+Plant diversity reflects adaptations to different environments and functions:
+
+**Leaf Adaptations:**
+- **Photosynthesis:** Flat, thin structure for maximum light exposure
+- **Water conservation:** Thick, waxy cuticles, reduced leaves, spines
+- **Water storage:** Fleshy leaves with specialized tissues
+- **Reproduction:** Some leaves can produce new plants
+
+**Stem Adaptations:**
+- **Propagation:** Runners, suckers for asexual reproduction
+- **Storage:** Underground stems for food storage and perennation
+- **Photosynthesis:** Green stems that can produce food
+- **Support:** Climbing stems for reaching sunlight
+
+**Root Adaptations:**
+- **Storage:** Tuberous roots for food storage
+- **Support:** Prop roots and stilt roots for structural support
+- **Climbing:** Clasping roots for attachment
+- **Specialized functions:** Aerial roots for moisture absorption, respiratory roots for air absorption
+- **Reproduction:** Propagative roots that produce new plants
+
+Each plant part shows remarkable diversity in structure and function, demonstrating the incredible adaptability of plants to different environments and survival strategies.
+
+## Key Terms
+
+- **Diversity of leaves:** Wide variation in leaf structure and function
+- **Diversity of stems:** Different stem types and their specialized functions
+- **Diversity of roots:** Various root types adapted for different purposes
+- **Photosynthetic stems:** Green stems that can perform photosynthesis
+- **Climbing stems:** Stems that climb supports to reach sunlight
+- **Propagative stems:** Stems that help in plant reproduction
+- **Underground stems:** Stems that grow below ground
+- **Tuberous stems:** Swollen stems that store food
+- **Tuberous roots:** Swollen roots that store food
+- **Prop roots:** Roots that support branches
+- **Stilt roots:** Roots that support the main stem
+- **Aerial roots:** Roots that absorb moisture from air
+- **Respiratory roots:** Roots that absorb air
+- **Storage roots:** Roots specialized for food storage
+- **Propagation:** Process of producing new plants

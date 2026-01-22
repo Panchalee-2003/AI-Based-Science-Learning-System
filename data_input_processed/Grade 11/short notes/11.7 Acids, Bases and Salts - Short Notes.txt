@@ -1,0 +1,37 @@
+# Grade 11 Science - Short Notes
+## Acids, Bases and Salts
+
+### Definition and Importance
+Acids, bases, and salts are chemical compounds that play fundamental roles in chemistry, biology, and daily life. Acids taste sour and can donate hydrogen ions (H⁺), bases taste bitter and can accept hydrogen ions or donate hydroxide ions (OH⁻), and salts are ionic compounds formed when acids and bases react together. These compounds are essential for understanding chemical reactions, maintaining biological processes, industrial applications, and many everyday phenomena from digestion to cleaning products.
+
+### Key Components and Properties
+**Acids:**
+- **Properties**: Sour taste, turn litmus paper red, pH less than 7, release H⁺ ions in solution
+- **Examples**: Hydrochloric acid (HCl) in stomach, citric acid in citrus fruits, acetic acid in vinegar
+- **Strong acids**: Completely dissociate in water (HCl, H₂SO₄, HNO₃)
+- **Weak acids**: Partially dissociate in water (CH₃COOH, H₂CO₃)
+
+**Bases:**
+- **Properties**: Bitter taste, slippery feel, turn litmus paper blue, pH greater than 7, release OH⁻ ions
+- **Examples**: Sodium hydroxide (NaOH), calcium hydroxide, ammonia (NH₃), baking soda (NaHCO₃)
+- **Strong bases**: Completely dissociate (NaOH, KOH, Ca(OH)₂)
+- **Weak bases**: Partially dissociate (NH₃, organic bases)
+
+**Salts:**
+- **Formation**: Product of acid-base neutralization reactions
+- **Properties**: Ionic compounds, crystalline solids, conduct electricity when dissolved
+- **Examples**: Sodium chloride (NaCl), calcium carbonate (CaCO₃), ammonium nitrate (NH₄NO₃)
+
+### Real-Life Applications and Functions
+In the human body, stomach acid (HCl) helps digest food, while pancreatic bases neutralize acid in the small intestine. Batteries use acidic and basic electrolytes to produce electricity. Fertilizers contain salts like ammonium nitrate to provide plants with essential nutrients. Cleaning products use bases to dissolve grease and fats. Antacids neutralize excess stomach acid to relieve heartburn. Swimming pools use salts and pH adjusters to maintain proper water chemistry.
+
+### Important Examples and Reactions
+- **Neutralization**: HCl + NaOH → NaCl + H₂O (stomach antacid reaction)
+- **Photosynthesis**: Plants use CO₂ and H₂O to produce glucose, involving acid-base chemistry
+- **Rainwater**: Slightly acidic (pH ~5.6) due to dissolved CO₂, can become more acidic from pollution
+- **Ocean pH**: Maintained around 8.1 by carbonate buffer system, crucial for marine life
+- **Food preservation**: Acidic conditions inhibit bacterial growth in pickles and fermented foods
+- **Industrial processes**: Sulfuric acid production, soap making (saponification), water treatment
+
+### Overall Significance
+Understanding acids, bases, and salts is crucial for chemistry, medicine, agriculture, and industry. This knowledge helps us maintain proper pH in biological systems, develop effective medicines, create useful materials, and protect the environment. From preserving food to treating diseases, these compounds are fundamental to modern life and scientific advancement. Their proper handling and application continue to drive innovations in health care, environmental protection, and technological development.

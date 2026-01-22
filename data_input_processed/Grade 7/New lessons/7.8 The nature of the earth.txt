@@ -1,0 +1,473 @@
+Grade: 7
+Subject: Science
+Lesson: The Nature of the Earth
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+The Earth we live on is the third planet from the sun in the solar system. When compared to other planets of the solar system, the earth looks more beautiful because there are mountains, rivers, oceans, flora and forests on it. Since they are favorable environmental conditions, there is life on earth. The other planets are lifeless because of the non-existence of such environmental conditions.
+
+[Note: Figure 8.2 shows different types of environments on the earth]
+
+## Why is Earth Special?
+
+**Key Question:** What is the nature of the inner part of this beautiful earth?
+
+**Answer:** Geologists obtain information about the nature of the inner part of earth using different methods.
+
+==================================================
+INVESTIGATING EARTH'S INTERNAL STRUCTURE
+==================================================
+
+## Methods to Study Earth's Interior
+
+### 1. Volcanic Eruptions
+**Observation:** In times of volcanic eruptions, different types of rocks are brought to the surface of the earth. By examining them, geologists obtain information about the inner part of the earth.
+
+**Value:** These volcanic rocks provide direct samples from deep within the Earth.
+
+### 2. Seismology (Earthquake Study)
+**Key Insight:** Geologists receive more information about the nature of the inner part by examining earthquakes.
+
+**Process:** During earthquakes, huge rock movements within the earth give rise to **seismic waves**. These waves reach the surface of the earth by running through various layers of the earth.
+
+### 3. Seismometer Networks
+**Technology:** Seismometers are installed in different stations of the earth. Seismic waves are automatically marked by these seismometers.
+
+**Important Note:** A Seismometer is installed in Pallekelle, Sri Lanka.
+
+**Principle:** The speed of seismic waves running through various layers of the earth are different. Information about internal layers of the earth can be obtained by measuring those speeds.
+
+### Discovery
+That information has helped to discover that the inner part of the earth consists of several layers different from each other.
+
+## Earth's Three-Layer Structure
+
+As shown in Figure 8.3, the inner part of the earth can be divided into three layers. They are **core**, **mantle**, and **crust**.
+
+[Note: Figure 8.3 shows cross section of the Earth]
+
+## The Hard-Boiled Egg Analogy
+
+[Note: Figure 8.4 shows cross section of a hard boiled egg]
+
+**Comparison:** It is a replica of a hard boiled egg cut across from top to bottom. The inner parts of earth can be compared to this replica of an egg.
+
+**Analogy Details:**
+- **Egg shell** = Earth's crust (thin, solid outer layer)
+- **Egg white (albumen)** = Earth's mantle (thicker, denser layer)
+- **Egg yolk** = Earth's core (dense, hot center)
+
+==================================================
+DETAILED LAYERS OF THE EARTH
+==================================================
+
+## 8.1 The Crust
+
+**Definition:** The surface of the earth where life exists is the crust.
+
+**Thickness:** When compared with the size of the earth, it is a thin layer.
+
+### Crust Thickness Variations
+- **Oceanic crust:** At the bottom of the oceans, its thickness is about **5 km**
+- **Continental crust:** On land, its thickness is about **35 km**
+
+**Key Fact:** The continental crust is about 7 times thicker than the oceanic crust.
+
+### Composition of the Crust
+**Materials:** The earth's crust consists of rocks and soil.
+
+**Main Elements:** It is made up of basic elements like:
+- **Oxygen** (most abundant)
+- **Silicon** 
+- **Aluminum**
+
+### Importance of the Crust
+**Human Resources:** The earth's crust provides most of the elements necessary for our sustenance:
+
+1. **Construction materials** - Sand, stone, gravel
+2. **Metals** - Iron, aluminum, copper, gold
+3. **Fossil fuel** - Coal, oil, natural gas
+4. **Soil for agriculture** - Fertile land for food production
+
+## 8.2 The Mantle
+
+**Position:** Underneath the earth's crust lies the mantle.
+
+**Thickness:** About **2900 km**
+
+### Mantle Composition
+**Materials:** It consists of rocks that contain:
+- **Oxygen**
+- **Silicon**
+- **Magnesium**
+- **Iron**
+
+### Mantle Structure
+**Upper Mantle:**
+- **Composition:** Consists of solid rocks
+- **Reason:** Despite high temperature, the extreme pressure keeps it solid
+
+**Lower Mantle:**
+- **Composition:** Made up of molten rocks
+- **Reason:** Due to extreme hot environment
+
+**Important Concept:** The mantle is not completely solid or liquid, but behaves like a thick, slow-moving fluid over long periods.
+
+## 8.3 The Core
+
+**Position:** The innermost part of the earth is the core.
+
+**Thickness:** About **3500 km**
+
+### Core Structure
+
+#### Outer Core
+**Composition:** The upper part is made up of molten iron and nickel metals.
+
+**Temperature:** Between **4400°C - 5000°C**
+
+**State:** Liquid due to high temperature but lower pressure.
+
+#### Inner Core
+**Composition:** Due to high pressure, the lower part of the core remains hard.
+
+**Temperature:** More than **5000°C** 
+
+**Amazing Fact:** This temperature is as high as the temperature on the surface of the sun.
+
+**State:** Solid despite extremely high temperatures due to immense pressure.
+
+[Note: Figure 8.5a shows inner nature of the earth and Figure 8.5b shows thickness of the inner layers of the earth]
+
+## Table 8.1: Complete Layers of the Earth
+
+| Part of the earth | Thickness | Composition | Elements present | Special Information |
+|-------------------|-----------|-------------|------------------|-------------------|
+| **Crust** | Deep bottom of oceans: 5km<br>Land: 35km | Rocks and Soil | Silicon<br>Aluminum<br>Oxygen | Very thin layer compared to Earth's size |
+| **Mantle** | 2900km | Solid Rocks and Molten Rocks | Silicon<br>Magnesium<br>Iron<br>Oxygen | Upper part consists of solid rocks due to high pressure<br>Molten rocks are in the lower part due to extreme heat |
+| **Core** | 3500km | Upper part consists of molten iron and nickel metals | Iron<br>Nickel | Temperature between 4400-5000°C<br>Lower part remains solid due to high pressure |
+
+==================================================
+HANDS-ON ACTIVITIES
+==================================================
+
+## Activity 8.1: 2D Replica of Earth's Internal Structure
+
+**Objective:** Create a flat model showing Earth's layers
+
+**You will need:**
+- 35 x 35 cm piece of cardboard
+- Saw dust in three different colors
+- Paint (optional, if not using colored sawdust)
+- Glue
+
+**Method:**
+1. Draw a circle with a radius of 1 cm at the centre of the cardboard
+2. Draw a circle with a radius of 7 cm which is concentric with the above circle
+3. Draw another circle with a radius of 13 cm which is concentric with the above two circles
+4. Now you will get a figure like 8.5b
+5. Put saw dust in three different colors
+6. Paste them on three layers and name them
+7. Now show your creation to the teacher
+
+**Color Coding:**
+- **Inner circle (1 cm)** = Core (red/orange)
+- **Middle circle (7 cm)** = Mantle (yellow/green)  
+- **Outer circle (13 cm)** = Crust (brown/gray)
+
+## Activity 8.2: 3D Replica of Earth's Internal Structure
+
+**Objective:** Create a three-dimensional model showing Earth's layers
+
+**You will need:**
+- Clay in three different colors
+- A sharp knife
+
+**Method:**
+1. Make a globe of the size of a lime using clay of one color (representing the core)
+2. Taking a half of the diameter of the previous globe, paste a separate colored layer of clay on the top of the globe (representing the mantle)
+3. On the top of the second clay layer, paste a different color of clay layer which is thin as much as possible (representing the crust)
+
+[Note: Figure 8.6 shows model of the internal structure of the earth]
+
+4. Use a sharp knife and cut the clay globe you made into two equal halves
+5. The above cross section of the clay globe shows how inner layers are placed
+6. Show it to your teacher
+
+**3D Model Benefits:**
+- Shows the spherical nature of Earth's layers
+- Better represents the proportional thickness
+- Allows for better visualization of the complete structure
+
+## Assignment 8.1: Alternative Materials
+
+**Task:** Prepare the model made in Activity 8.2 using clay/polystyrene/paper pulp.
+
+**Instructions:**
+1. Use any of the suggested materials
+2. Cut them into two equal halves
+3. Examine the cross section of the models
+4. Compare the different materials used
+5. Discuss which material best represents Earth's structure
+
+**Alternative Materials:**
+- **Polystyrene balls** - Easy to cut and paint
+- **Paper pulp** - Biodegradable option
+- **Playdough** - Safe for younger students
+- **Clay** - Traditional modeling material
+
+==================================================
+TECTONIC PLATES AND PLATE TECTONICS
+==================================================
+
+## 8.2 Introduction to Plate Tectonics
+
+**Real-World Example:** Figure 8.7 shows an earth map of a strong earthquake on 25th April 2015 in Kathmandu, Nepal.
+
+**Impact:** Thousands of people died and thousands of people got injured, while thousands of people were left homeless. This earthquake occurred on the Eurasian and Indian plate margins.
+
+**Historical Context:** Two destructive earthquakes have been recorded in the years 1905 and 1934 in this area.
+
+**Source:** News on Internet
+
+## How Tectonic Plates Move
+
+Tectonic plates move relatively to each other in three ways:
+
+### Type 1: Divergent Boundaries
+[Note: Figure 8.9a shows plates moving apart]
+
+**Description:** Two plates move apart.
+
+**Result:** As a result, a deep gulf could occur.
+
+**Example:** Mid-Atlantic Ridge where new oceanic crust is formed.
+
+### Type 2: Convergent Boundaries (Subduction)
+[Note: Figure 8.9b shows plates moving upward]
+
+**Description:** One plate moves upward by pressing down the other.
+
+**Result:** An earthquake could occur in this instance.
+
+**Example:** Oceanic plates subducting under continental plates, forming mountain ranges.
+
+### Type 3: Transform Boundaries
+[Note: Figure 8.9c shows plates sliding past each other]
+
+**Description:** Two plates slide past each other.
+
+**Result:** Earthquakes could occur in this instance too.
+
+**Example:** San Andreas Fault in California.
+
+## Plate Movement Speed Tectonic plates move very slowly. It is **1 -
+
+**Speed:** 2 cm per year**.
+
+**Comparison:** This is about the same speed as your fingernails grow!
+
+**Recognition:** Plate movements can be recognized on plate margins.
+
+**Location:** Most of the plate boundaries or margins are at the bottom of the sea. When they occur on land they can be easily recognized.
+
+## Famous Plate Boundary: San Andreas Fault
+
+**Location:** One such plate margin is located in North America. It is known as **San Andreas Fault**.
+
+**Visibility:** It is visible in a bird's eye view/an aerial view as a fracture of 1000 km in length in the state of California.
+
+**Plates Involved:** The North American Plate and the Pacific Plate are situated on either side of this tectonic boundary.
+
+**Movement:** These two plates slide past each other for about 2.5 cm per year.
+
+**Earthquake Activity:** On these tectonic boundary earthquakes occur frequently.
+
+## Why Do Tectonic Plates Move?
+
+**Floating Principle:** Tectonic plates float on the molten rocks of the lower mantle.
+
+**Convection Currents:** Because of the movement on the molten rocks, plate tectonics also move.
+
+**Driving Force:** Heat from Earth's core creates convection currents in the mantle, which drag the plates along.
+
+## Activity 8.3: Demonstrating Plate Tectonics
+
+**Objective:** Understand plate movement through a simple model
+
+**You will need:**
+- A yellow colored orange with a thick skin
+- A knife
+
+**Method:**
+1. Cut the orange with the skin into different shapes
+2. Keep the orange between the two palms
+3. Then slowly press the orange while observing the movement of parts of the peels
+
+[Note: Figure 8.12 shows replicate plate tectonics using an orange]
+
+**Learning Outcome:** This activity demonstrates how tectonic plates move relative to each other and how stress builds up at plate boundaries.
+
+## Extra Knowledge: Sri Lanka and Tsunami
+
+**Historical Event:** In 2004, Tsunami brought severe destruction to the coastal areas of Sri Lanka.
+
+**Cause:** This happened because of an earthquake occurred near the Sumatra Island due to collision of tectonic plates.
+
+**Lesson:** Now you can understand that the earth's crust where we live is not an immovable thing.
+
+**Scientific Understanding:** The Earth's surface is dynamic and constantly changing, though the changes are usually very slow.
+
+==================================================
+EARTHQUAKES AND THEIR CAUSES
+==================================================
+
+## Earthquake Formation
+
+**Primary Cause:** Most earthquakes occur at plate boundaries where tectonic plates interact.
+
+**Types of Plate Interactions:**
+1. **Collision** - Two plates pushing against each other
+2. **Separation** - Two plates pulling apart  
+3. **Sliding** - Two plates sliding past each other
+
+## Major Earthquake-Prone Regions
+
+### Pacific Ring of Fire
+- **Location:** Around the Pacific Ocean
+- **Activity:** Contains 75% of the world's active volcanoes
+- **Earthquakes:** Experiences 90% of the world's earthquakes
+
+### Other Major Zones
+- **Himalayan region** - Eurasian and Indian plate collision
+- **Mediterranean region** - African and Eurasian plate interaction
+- **Mid-Atlantic Ridge** - North American and Eurasian plate separation
+
+## Earthquake Prediction and Safety
+
+### Warning Systems
+- **Seismometer networks** - Detect seismic waves
+- **Early warning systems** - Provide seconds to minutes of warning
+- **Tsunami warning systems** - For earthquake-generated tsunamis
+
+### Safety Measures
+- **Building codes** - Earthquake-resistant construction
+- **Emergency preparedness** - Response plans and supplies
+- **Education** - Teaching people what to do during earthquakes
+
+==================================================
+RESOURCES FROM EARTH'S CRUST
+==================================================
+
+## Essential Resources
+
+### 1. Construction Materials
+**Examples:**
+- **Sand and gravel** - Concrete production
+- **Limestone** - Cement and building stone
+- **Granite** - Countertops, monuments
+- **Clay** - Bricks and ceramics
+
+### 2. Metals
+**Examples:**
+- **Iron** - Steel production, tools
+- **Aluminum** - Lightweight metal products
+- **Copper** - Electrical wiring, plumbing
+- **Gold** - Jewelry, electronics
+- **Silver** - Photography, electronics
+
+### 3. Fossil Fuels
+**Examples:**
+- **Coal** - Electricity generation
+- **Oil (Petroleum)** - Transportation fuel, plastics
+- **Natural gas** - Heating, electricity
+
+### 4. Agricultural Resources
+**Examples:**
+- **Topsoil** - Crop cultivation
+- **Fertilizer minerals** - Potassium, phosphorus
+- **Water** - Irrigation and drinking
+
+## Sustainable Use of Resources
+
+**Challenge:** Earth's resources are finite and must be used wisely.
+
+**Solutions:**
+- **Recycling** - Reduce need for new raw materials
+- **Alternative energy** - Reduce fossil fuel dependence
+- **Conservation** - Use resources more efficiently
+- **Renewable resources** - Solar, wind, hydro power
+
+==================================================
+SRI LANKA'S GEOLOGICAL POSITION
+==================================================
+
+## Tectonic Plate Location
+
+**Question:** On which tectonic plate is Sri Lanka situated?
+
+**Answer:** Sri Lanka is situated on the **Indian Plate**.
+
+## Earthquake Frequency in Sri Lanka
+
+**Question:** Why do severe earthquakes not occur in Sri Lanka?
+
+**Answer:** 
+1. **Plate location** - Sri Lanka is in the interior of the Indian Plate, not at a plate boundary
+2. **Distance from boundaries** - Major plate boundaries are far from Sri Lanka
+3. **Geological stability** - The Indian Plate is relatively stable in this region
+4. **Historical data** - Limited major earthquake activity in recorded history
+
+**Note:** While Sri Lanka experiences some seismic activity, it is generally much less severe than regions near active plate boundaries.
+
+==================================================
+SUMMARY
+==================================================
+
+• The Earth consists of three main layers: crust, mantle, and core
+• The crust is the thin, solid outer layer where life exists
+• The mantle is a thick layer of hot rock that flows slowly over time
+• The core consists of a liquid outer core and a solid inner core
+• Geologists study Earth's interior using volcanic rocks and seismic waves
+• The Earth's crust is divided into large pieces called tectonic plates
+• Tectonic plates move very slowly (1-2 cm per year) and cause earthquakes
+• Most earthquakes occur at plate boundaries where plates interact
+• Sri Lanka is located on the stable interior of the Indian Plate
+• Earth's crust provides essential resources like metals, fuels, and building materials
+• The hard-boiled egg analogy helps us understand Earth's layered structure
+• Scientists use seismometers to detect and measure seismic waves from earthquakes
+• Plate tectonics explains many geological phenomena including earthquakes and mountain formation
+
+==================================================
+EXERCISE
+==================================================
+
+### 1. Analogy Questions
+
+**Question:** A cross section of an avocado is shown here. A cross section of the earth consists of core, mantle and crust. Which sections of the avocado correspond with above three areas?
+
+**Avocado-Earth Comparison:**
+- **Avocado pit** = Earth's core (dense center)
+- **Avocado flesh** = Earth's mantle (thick middle layer)
+- **Avocado skin** = Earth's crust (thin outer layer)
+
+### 2. Resource Identification
+
+**Question:** Name four resources obtained by humans from the earth's crust.
+
+**Answer:**
+1. **Metals** (iron, aluminum, copper)
+2. **Fossil fuels** (coal, oil, natural gas)
+3. **Construction materials** (sand, stone, limestone)
+4. **Agricultural soil** (topsoil for farming)
+
+### 3. Sri Lanka's Geological Position
+
+**Question:** On which tectonic plate is Sri Lanka situated? Why do severe earthquakes not occur in Sri Lanka?
+
+**Answer:**
+- **Tectonic Plate:** Sri Lanka is situated on the Indian Plate
+- **Reasons

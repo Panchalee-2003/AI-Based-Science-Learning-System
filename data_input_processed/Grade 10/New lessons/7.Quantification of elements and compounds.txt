@@ -1,0 +1,207 @@
+Grade: 10
+Subject: Science
+Lesson: Quantification of elements and compounds
+Source: Sri Lanka Government Textbook
+
+## 7.1 Relative Atomic Mass (Ar)
+
+To measure very small particles like atoms, we need special units. Regular units like kilogram or gram are too large for atomic masses.
+
+**Example:** The mass of a hydrogen atom is 1.674×10⁻²⁴ g (0.000000000000000000000001674 g)
+
+Instead of using such small numbers, scientists use relative atomic mass.
+
+### Atomic Mass Unit
+The mass of ¹⁄₁₂ of a carbon-12 isotope is used as the atomic mass unit.
+
+**Formula:**
+```
+Relative atomic mass (Ar) = Mass of an atom of the element
+                            ───────────────────────────────
+                            ¹⁄₁₂ × mass of a ¹²C atom
+```
+
+### Examples:
+1. **Oxygen atom:**
+   - True mass = 2.66 × 10⁻²³ g
+   - ¹⁄₁₂ × mass of ¹²C = 1.67 × 10⁻²⁴ g
+   - Relative atomic mass = 2.66 × 10⁻²³ ÷ 1.67 × 10⁻²⁴ = 16
+
+2. **Element A:** 
+   - Mass is 8 times the mass of ¹²C isotope
+   - Relative atomic mass = 8 × 12 = 96
+
+### Relative Atomic Masses of Some Elements
+
+| Atomic Number | Element | Symbol | Relative Atomic Mass |
+|---------------|---------|--------|---------------------|
+| 1 | Hydrogen | H | 1 |
+| 6 | Carbon | C | 12 |
+| 7 | Nitrogen | N | 14 |
+| 8 | Oxygen | O | 16 |
+| 11 | Sodium | Na | 23 |
+| 17 | Chlorine | Cl | 35.5 |
+| 19 | Potassium | K | 39 |
+| 20 | Calcium | Ca | 40 |
+
+## 7.2 Relative Molecular Mass (Mr)
+
+Molecules are formed by joining atoms. The relative molecular mass shows how many times a molecule weighs compared to ¹⁄₁₂ of carbon-12.
+
+**Formula:**
+```
+Relative molecular mass (Mr) = Mass of a molecule
+                               ────────────────────────
+                               ¹⁄₁₂ × mass of a ¹²C atom
+```
+
+### Examples:
+1. **Carbon dioxide (CO₂):**
+   - Mass of CO₂ molecule = 7.31 × 10⁻²³ g
+   - Mass of ¹²C atom = 1.99 × 10⁻²³ g
+   - Mr = 7.31 × 10⁻²³ ÷ (¹⁄₁₂ × 1.99 × 10⁻²³) = 44
+
+2. **Water (H₂O):**
+   - Mr = (2 × 1) + 16 = 18
+
+### Calculating Molecular Mass from Formula
+The relative molecular mass equals the sum of relative atomic masses of all atoms in the molecule.
+
+**Examples:**
+- H₂ = 2 × 1 = 2
+- N₂ = 2 × 14 = 28
+- O₂ = 2 × 16 = 32
+- CO₂ = 12 + (2 × 16) = 44
+- C₆H₁₂O₆ = (6 × 12) + (12 × 1) + (6 × 16) = 180
+
+### Formula Mass
+For ionic compounds that don't exist as molecules (like NaCl), we calculate formula mass:
+- NaCl = 23 + 35.5 = 58.5
+
+## 7.3 Avogadro Constant
+
+When we take a mass equal to the relative atomic mass of any element in grams, it contains the same number of atoms.
+
+Similarly, when we take a mass equal to the relative molecular mass of any substance in grams, it contains the same number of molecules.
+
+**Avogadro Constant (L) = 6.022 × 10²³**
+
+This constant represents the number of atoms in 12g of carbon-12.
+
+## 7.4 Mole
+
+A mole is the amount of substance that contains as many basic units (atoms, molecules, ions) as there are atoms in exactly 12.00g of carbon-12.
+
+### Key Points:
+- 1 mole = 6.022 × 10²³ particles
+- Relative atomic mass in grams = 1 mole of atoms
+- Relative molecular mass in grams = 1 mole of molecules
+
+### Examples:
+- 23g of sodium = 1 mole of sodium atoms
+- 180g of glucose (C₆H₁₂O₆) = 1 mole of glucose molecules
+
+### Molar Mass
+Molar mass is the mass of one mole of any substance.
+
+**Units:** grams per mole (g mol⁻¹)
+
+**Examples:**
+- Sodium (Na): 23 g mol⁻¹
+- Carbon dioxide (CO₂): 44 g mol⁻¹
+- Sodium chloride (NaCl): 58.5 g mol⁻¹
+
+### Formula for Amount of Substance
+```
+n = m/M
+```
+
+Where:
+- n = amount of substance (moles)
+- m = mass (grams)
+- M = molar mass (g mol⁻¹)
+
+## Worked Examples
+
+### Example 1: Number of atoms
+**Question:** Find the number of atoms in 4 mol of carbon.
+
+**Solution:**
+- 1 mol of carbon = 6.022 × 10²³ atoms
+- 4 mol of carbon = 6.022 × 10²³ × 4 = 2.409 × 10²⁴ atoms
+
+### Example 2: Molecules in a compound
+**Question:** Find the number of molecules in 0.1 mol of CO₂.
+
+**Solution:**
+- 1 mol of CO₂ = 6.022 × 10²³ molecules
+- 0.1 mol of CO₂ = 6.022 × 10²³ × 0.1 = 6.022 × 10²² molecules
+
+### Example 3: Amount from mass
+**Question:** Find the amount of carbon in 10g (M = 12 g mol⁻¹).
+
+**Solution:**
+- n = m/M = 10g ÷ 12 g mol⁻¹ = 0.83 mol
+
+### Example 4: Mass from amount
+**Question:** Find the mass of 2 mol of urea CO(NH₂)₂ (M = 60 g mol⁻¹).
+
+**Solution:**
+- m = n × M = 2 mol × 60 g mol⁻¹ = 120g
+
+## 7.5 Important Calculations
+
+### Converting Between Mass and Moles
+1. **Mass to moles:** n = m/M
+2. **Moles to mass:** m = n × M
+
+### Converting Between Moles and Number of Particles
+1. **Moles to particles:** Number = n × 6.022 × 10²³
+2. **Particles to moles:** n = Number ÷ 6.022 × 10²³
+
+### Finding Number of Atoms in Compounds
+For a compound with formula AₓBᵧCᵤ:
+- Total atoms = (x + y + z) × number of molecules
+
+## Exercise
+
+**1.** Calculate the relative molecular mass of:
+   a) CH₃OH (Methyl alcohol)
+   b) C₈H₁₈ (Octane)
+   c) HNO₃ (Nitric acid)
+
+**2.** Find the molar mass of:
+   a) CO₂
+   b) CaCO₃
+   c) AlCl₃
+
+**3.** Calculate the number of molecules in:
+   a) 5 mol of water
+   b) 0.2 mol of oxygen gas
+
+**4.** Find the mass of:
+   a) 3 mol of sodium
+   b) 0.5 mol of glucose
+
+**5.** Convert to moles:
+   a) 64g of oxygen gas
+   b) 180g of water
+
+## Summary
+
+• Relative atomic mass compares atom mass to ¹⁄₁₂ of carbon-12
+• Relative molecular mass is the sum of relative atomic masses in a molecule
+• Avogadro constant (6.022 × 10²³) represents particles in one mole
+• A mole contains Avogadro number of particles
+• Molar mass = mass of one mole of substance
+• Calculations use n = m/M formula
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Relative atomic mass | සාපේක්‍ෂ පරමාණුක කාන්දුව | sapeksha paramanu kaanduva |
+| Relative molecular mass | සාපේක්‍ෂ අණුක කාන්දුව | sapeksha anu kaanduva |
+| Avogadro constant | අවෝගාද්‍රෝ නියතය | avogadro niyata |
+| Mole | මෝල් | mol |
+| Molar mass | මෝලාර් ස්කන්ධය | molar skandhaya |

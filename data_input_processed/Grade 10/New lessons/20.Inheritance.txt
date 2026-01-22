@@ -1,0 +1,425 @@
+Grade: 10
+Subject: Science
+Lesson: Inheritance
+Source: Sri Lanka Government Textbook
+
+## 20.1 Introduction to Inheritance
+
+**Inheritance** is the transmission of characteristics from parents to offspring. This process ensures the continuity of species and maintains the characteristics that define each species.
+
+### Importance of Inheritance:
+- **Species continuity:** Maintains characteristics across generations
+- **Individual variation:** Creates diversity within species
+- **Evolutionary development:** Drives adaptation and evolution
+- **Medical understanding:** Helps explain genetic diseases
+
+## 20.2 Variation in Living Organisms
+
+### Definition:
+**Variation** refers to the differences that exist between individuals of the same species.
+
+### Types of Variation:
+
+#### 1. **Continuous Variation:**
+- Shows a range of values
+- **Examples:** Height, weight, intelligence
+- **Characteristics:** Affected by multiple genes and environment
+- **Distribution:** Forms a normal distribution curve
+
+#### 2. **Discontinuous Variation:**
+- Shows distinct categories
+- **Examples:** Blood groups, eye color, gender
+- **Characteristics:** Controlled by single genes
+- **Distribution:** Forms discrete categories
+
+### Sources of Variation:
+
+#### 1. **Genetic Variation:**
+- **Gene combinations:** Different alleles from parents
+- **Crossing over:** Exchange of genetic material during meiosis
+- **Independent assortment:** Random distribution of chromosomes
+
+#### 2. **Environmental Variation:**
+- **Nutrition:** Affects growth and development
+- **Climate:** Influences physical characteristics
+- **Education:** Affects intellectual development
+
+## 20.3 Chromosomes and Genes
+
+### Chromosomes:
+- **Definition:** Thread-like structures carrying genetic information
+- **Number:** Specific to each species
+  - Human: 46 chromosomes (23 pairs)
+  - Fruit fly: 8 chromosomes (4 pairs)
+  - Rice: 24 chromosomes (12 pairs)
+
+### Structure of Chromosomes:
+- **Centromere:** Central region where sister chromatids join
+- **Telomeres:** Protective ends of chromosomes
+- **Genes:** Segments of DNA that code for specific traits
+
+### Genes:
+- **Definition:** Units of heredity located on chromosomes
+- **Function:** Control the development of specific characteristics
+- **Alleles:** Different forms of the same gene
+- **Location:** Specific positions (loci) on chromosomes
+
+### Types of Genes:
+1. **Dominant genes:** Expressed even when heterozygous
+2. **Recessive genes:** Expressed only when homozygous
+3. **Codominant genes:** Both alleles expressed in heterozygote
+
+## 20.4 Gregor Mendel - Father of Genetics
+
+### Mendel's Experiments:
+**Plant Used:** Garden pea (*Pisum sativum*)
+**Reasons for Choice:**
+- Easy to grow and study
+- Short generation time
+- Clear contrasting characteristics
+- Pure breeding varieties available
+
+### Seven Contrasting Characters:
+1. **Seed shape:** Round vs Wrinkled
+2. **Seed color:** Yellow vs Green
+3. **Flower color:** Purple vs White
+4. **Pod shape:** Inflated vs Constricted
+5. **Pod color:** Green vs Yellow
+6. **Flower position:** Axial vs Terminal
+7. **Plant height:** Tall vs Short
+
+### Mendel's Laws:
+
+#### 1. **Law of Segregation:**
+- Each trait is controlled by paired factors (alleles)
+- During gamete formation, these factors separate
+- Each gamete receives only one factor
+- Offspring receive one factor from each parent
+
+#### 2. **Law of Independent Assortment:**
+- Factors for different traits assort independently
+- Applies to genes on different chromosomes
+- Creates new combinations of traits
+
+## 20.5 Monohybrid Cross
+
+### Definition:
+**Cross involving one pair of contrasting characteristics.**
+
+### Example: Seed Shape
+- **Round (R):** Dominant allele
+- **Wrinkled (r):** Recessive allele
+
+#### Parental Generation (P):
+- **Homozygous round:** RR
+- **Homozygous wrinkled:** rr
+
+#### F₁ Generation:
+- **Cross:** RR × rr
+- **Result:** All Rr (Round)
+
+#### F₂ Generation:
+- **Cross:** Rr × Rr
+- **Genotypic ratio:** 1 RR : 2 Rr : 1 rr
+- **Phenotypic ratio:** 3 Round : 1 Wrinkled
+
+### Punnett Square Method:
+
+```
+    R     r
+R  RR   Rr
+r  Rr   rr
+```
+
+### Genetic Terminology:
+
+#### Genotype:
+- **Homozygous dominant:** TT
+- **Heterozygous:** Tt
+- **Homozygous recessive:** tt
+
+#### Phenotype:
+- **Dominant phenotype:** Expressed in TT and Tt
+- **Recessive phenotype:** Expressed only in tt
+
+## 20.6 Dihybrid Cross
+
+### Definition:
+**Cross involving two pairs of contrasting characteristics.**
+
+### Example: Seed Shape and Color
+- **Round (R) vs Wrinkled (r):** Shape
+- **Yellow (Y) vs Green (y):** Color
+
+#### Parental Generation:
+- **Homozygous round yellow:** RRYY
+- **Homozygous wrinkled green:** rryy
+
+#### F₁ Generation:
+- **All RrYy** (Round and Yellow)
+
+#### F₂ Generation:
+- **Genotypic ratio:** 1:2:1:2:4:2:1:2:1
+- **Phenotypic ratio:** 9:3:3:1
+
+### F₂ Phenotypes:
+- 9 Round Yellow
+- 3 Round Green
+- 3 Wrinkled Yellow
+- 1 Wrinkled Green
+
+## 20.7 Sex Determination
+
+### Human Chromosomes:
+- **Autosomes:** First 22 pairs (same in male and female)
+- **Sex chromosomes:** 23rd pair
+
+#### Male: XY
+- **X chromosome:** Larger, carries more genes
+- **Y chromosome:** Smaller, carries male-determining genes
+
+#### Female: XX
+- **Both chromosomes similar in size**
+- **Both carry similar sets of genes**
+
+### Sex Determination Process:
+1. **Male produces two types of gametes:** X and Y
+2. **Female produces only X gametes**
+3. **Fertilization:**
+   - X + X → Female (XX)
+   - X + Y → Male (XY)
+
+### Sex-linked Inheritance:
+- **X-linked genes:** Located on X chromosome
+- **Y-linked genes:** Located on Y chromosome
+- **Examples:** Color blindness, hemophilia (X-linked)
+
+## 20.8 Human Genetics
+
+### Inherited Characteristics in Humans:
+
+#### Physical Features:
+- **Eye color:** Brown (dominant) vs Blue (recessive)
+- **Hair color:** Dark (dominant) vs Light (recessive)
+- **Hair type:** Curly (dominant) vs Straight (recessive)
+- **Earlobes:** Free (dominant) vs Attached (recessive)
+
+#### Other Traits:
+- **Tongue rolling ability:** Dominant trait
+- **Widow's peak:** Dominant trait
+- **Dimples:** Dominant trait
+- **Ability to taste PTC:** Dominant trait
+
+### Genetic Disorders:
+
+#### 1. **Autosomal Recessive Disorders:**
+- **Albinism:** Lack of melanin production
+- **Sickle cell anemia:** Abnormal hemoglobin
+- **Cystic fibrosis:** Mucus membrane defects
+
+#### 2. **Autosomal Dominant Disorders:**
+- **Huntington's disease:** Progressive brain disorder
+- **Marfan syndrome:** Connective tissue disorder
+
+#### 3. **Sex-linked Recessive Disorders:**
+- **Hemophilia:** Blood clotting disorder
+- **Color blindness:** Red-green color blindness
+- **Duchenne muscular dystrophy:** Muscle weakness
+
+## 20.9 Applications of Genetics
+
+### 1. **Selective Breeding:**
+- **Purpose:** Improve crop yields and animal productivity
+- **Methods:** Choose parents with desirable traits
+- **Examples:**
+  - High-yield rice varieties
+  - Disease-resistant crops
+  - High milk-producing cattle
+
+### 2. **Genetic Engineering:**
+- **Definition:** Direct manipulation of an organism's genes
+- **Techniques:**
+  - Gene insertion
+  - Gene deletion
+  - Gene modification
+
+#### Applications:
+- **GM crops:** Insect-resistant, herbicide-tolerant
+- **Medical applications:** Insulin production, gene therapy
+- **Industrial applications:** Enzymes, biofuels
+
+### 3. **Genetic Counseling:**
+- **Purpose:** Help families understand genetic risks
+- **Services:** Risk assessment, testing, counseling
+- **Applications:** Family planning, prenatal diagnosis
+
+### 4. **DNA Fingerprinting:**
+- **Principle:** Unique genetic patterns
+- **Applications:**
+  - Paternity testing
+  - Criminal identification
+  - Species identification
+
+## 20.10 Evolution and Natural Selection
+
+### Relationship between Inheritance and Evolution:
+- **Variation:** Provides raw material for evolution
+- **Inheritance:** Passes beneficial variations to offspring
+- **Selection:** Determines which variations survive
+
+### Darwin's Theory of Natural Selection:
+1. **Variation exists** within populations
+2. **Struggle for survival** due to limited resources
+3. **Survival of the fittest** - best adapted individuals survive
+4. **Inheritance** of successful traits
+5. **Gradual change** in populations over time
+
+### Evidence for Evolution:
+- **Fossil record:** Shows progression of life forms
+- **Comparative anatomy:** Homologous structures
+- **Embryology:** Similar developmental patterns
+- **Molecular evidence:** DNA and protein similarities
+
+## 20.11 Modern Genetics
+
+### Molecular Genetics:
+
+#### DNA Structure:
+- **Double helix:** Discovered by Watson and Crick
+- **Base pairs:** A-T, G-C
+- **Genetic code:** Sequence of bases determines proteins
+
+#### Gene Expression:
+- **Transcription:** DNA → RNA
+- **Translation:** RNA → Protein
+- **Regulation:** Genes can be turned on/off
+
+### Biotechnology Applications:
+
+#### 1. **Gene Therapy:**
+- **Principle:** Replace or correct defective genes
+- **Methods:** Viral vectors, direct injection
+- **Applications:** Genetic disorders, cancer treatment
+
+#### 2. **Cloning:**
+- **Somatic cell nuclear transfer:** Create genetically identical organisms
+- **Applications:** Livestock breeding, endangered species
+
+#### 3. **Genome Projects:**
+- **Human Genome Project:** Mapped human DNA
+- **Agricultural genomics:** Crop improvement
+- **Pharmacogenomics:** Personalized medicine
+
+### Ethical Considerations:
+- **Genetic testing:** Privacy and discrimination
+- **Gene editing:** Safety and unintended consequences
+- **GM organisms:** Environmental impact
+- **Human enhancement:** Social implications
+
+## 20.12 Problem Solving
+
+### Monohybrid Cross Problems:
+
+#### Example 1:
+**Question:** In humans, brown eyes (B) are dominant over blue eyes (b). If a homozygous brown-eyed person marries a blue-eyed person, what are the possible eye colors of their children?
+
+**Solution:**
+- **Parent 1:** BB (homozygous brown)
+- **Parent 2:** bb (blue)
+- **F₁:** All Bb (brown eyes)
+- **Answer:** All children will have brown eyes
+
+#### Example 2:
+**Question:** Two brown-eyed parents have a blue-eyed child. What are the genotypes of the parents?
+
+**Solution:**
+- **Child:** bb (blue eyes - recessive)
+- **Parents:** Must both carry 'b' allele
+- **Genotypes:** Both parents are Bb
+- **Answer:** Both parents are heterozygous
+
+### Sex-linked Problems:
+
+#### Example 3:
+**Question:** Color blindness is X-linked recessive. A color-blind man marries a woman with normal vision whose father was color-blind. What are the possible genotypes of their children?
+
+**Solution:**
+- **Man:** XcY (color blind)
+- **Woman:** XCXc (carrier, normal vision)
+- **Children:**
+  - 50% XcXc (girls, color blind)
+  - 50% XcY (boys, color blind)
+  - 50% XCXC (girls, normal)
+  - 50% XCY (boys, normal)
+
+## 20.13 Biotechnology and Society
+
+### Benefits:
+- **Improved crops:** Higher yields, better nutrition
+- **Medical advances:** New treatments, diagnostics
+- **Environmental solutions:** Pollution cleanup, renewable energy
+- **Scientific understanding:** Basic research, education
+
+### Concerns:
+- **Safety:** Unknown long-term effects
+- **Ethics:** Playing with nature
+- **Equity:** Access to benefits
+- **Environment:** Unintended consequences
+
+### Regulation:
+- **Government oversight:** Safety testing, approval processes
+- **International cooperation:** Global standards
+- **Public participation:** Community involvement
+- **Scientific research:** Continued monitoring
+
+## Exercise
+
+**1.** Define inheritance and explain its importance.
+
+**2.** What is the difference between continuous and discontinuous variation?
+
+**3.** Name the seven contrasting characteristics Mendel studied in pea plants.
+
+**4.** State Mendel's Law of Segregation.
+
+**5.** In humans, the ability to roll the tongue (R) is dominant over inability (r). If both parents are heterozygous tongue rollers, what percentage of their children will be unable to roll their tongues?
+
+**6.** Explain how sex is determined in humans.
+
+**7.** Name two X-linked genetic disorders.
+
+**8.** What are the main applications of genetic engineering?
+
+**9.** Explain the relationship between inheritance and evolution.
+
+**10.** What are the ethical concerns regarding genetic engineering?
+
+## Summary
+
+• Inheritance transmits characteristics from parents to offspring
+• Variation creates diversity within species
+• Chromosomes carry genes that control traits
+• Mendel's laws explain inheritance patterns
+• Monohybrid and dihybrid crosses show genetic ratios
+• Sex determination involves X and Y chromosomes
+• Human genetics explains inherited disorders
+• Applications include selective breeding and genetic engineering
+• Evolution relies on inheritance and variation
+• Modern genetics has both benefits and ethical concerns
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Inheritance | පැතිරීම | pathirima |
+| Variation | විවිධත්වය | vividhathvaya |
+| Chromosome | නියෝක්‍රෝමසය | niyokromaasaya |
+| Gene | ජානය | janaya |
+| Allele | ඇලීලය | aleelaya |
+| Dominant | ප්‍රමුඛ | pramukha |
+| Recessive | පසුපස | pasupasa |
+| Genotype | ජෙනොටයිප් | genotype |
+| Phenotype | ෆීනොටයිප් | phenotype |
+| Genetics | ජාන විද්‍යාව | jana vidyava |
+| Punnett square | පැනට් වර්ග රූපය | panat varga ruupa |
+| Sex-linked | ලිංගික-බන්ධනය | lingika-bandhana |

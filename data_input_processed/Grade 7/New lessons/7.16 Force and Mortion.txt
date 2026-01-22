@@ -1,0 +1,431 @@
+Grade: 7
+Subject: Science
+Lesson: Force and Motion
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Force and motion are fundamental concepts that describe how objects move and interact in our physical world. From the simple act of walking to the complex motion of vehicles, these principles govern everything around us.
+
+**Key Scenario:** Imagine that you have a chance to go on a trip during your school vacation. Can you suggest a method to find the distance to the places that you expect to visit during that trip?
+
+**Learning Objectives:**
+- Understand the difference between distance and displacement
+- Learn about force and its effects on objects
+- Explore various applications of force in daily life
+- Study the measurement and properties of force
+- Apply concepts of force and motion to real-world situations
+
+## Activity 16.1: Distance and Displacement Investigation
+
+**Objective:** Compare distance traveled vs. straight-line distance between cities
+
+### Table 16.1: Distance Comparison Between Cities
+
+| Two Cities | Distance to travel between the two cities | Straight distance between the two cities |
+|------------|------------------------------------------|------------------------------------------|
+| Colombo to Kandy | | |
+| Colombo to Galle | | |
+| Colombo to Matara | | |
+| Colombo to Kurunegala | | |
+| Colombo to Puttalam | | |
+| Colombo to Trincomalee | | |
+| Colombo to Jaffna | | |
+
+**Key Observation:** It will be clear to you that the straight distance between the two cities is always less than the distance to travel between them.
+
+**Real-World Example:** Recall an instance where there is a staircase and an escalator to go to the top floor of a multi-storeyed building. It may be clear to you that the path of the escalator is linear and is shorter than the path of the staircase.
+
+**Applications:**
+- You may travel from one place to another when you go on a trip
+- A person may go from one floor to another in a multi-storeyed building
+- An escalator goes up and down in a straight path
+
+==================================================
+UNDERSTANDING MOTION
+==================================================
+
+## Definition of Motion
+
+**Key Concept:** The change of position, with time, of living or non-living objects is known as **motion**.
+
+**Examples of Motion:**
+- Walking to school
+- Driving a car
+- Flying an airplane
+- Running in a race
+- Objects falling due to gravity
+
+## Understanding Distance and Displacement
+
+### Distance
+
+**Definition:** **Distance** is the total length of the path of a motion. Here, the direction of motion may or may not change from time to time. Therefore, distance has not a definite direction.
+
+**Key Characteristics:**
+- Scalar quantity (magnitude only)
+- Always positive
+- Path-dependent
+- Measured along the actual route taken
+
+### Displacement
+
+**Definition:** **Displacement** is the linear length between the starting and ending positions of a motion. When mentioning displacement, the direction of motion should always be indicated.
+
+**Key Characteristics:**
+- Vector quantity (magnitude and direction)
+- Can be zero
+- Path-independent (depends only on start and end points)
+- Measured as straight-line distance
+
+**Application to Activity 16.1:** You may have understood that the length of the road between two cities is known as the **distance** and the straight distance is known as the **displacement**.
+
+**Direction Specification:** Geographical directions or the direction from one city towards the other can be used to mention the direction between the two cities. The same way, motion along a staircase is the distance and motion of an escalator is the displacement. The direction of the displacement is the direction of the motion of the lift.
+
+## Practical Comparison: 100m vs 400m Races
+
+To find out more about distance and displacement, let us consider the following facts. Recall the 100 metre and 400 metre running events of a sports meet.
+
+[Note: Figure 16.1a shows 100 metres track and Figure 16.1b shows 400 metres track]
+
+**Observation:** Both events are short distance races. But, there are some clear differences between them.
+
+### Table 16.2: Comparison of 100m vs 400m Races
+
+| Differences | 100 metres | 400 metres |
+|-------------|------------|------------|
+| 01. Direction of motion | Direction does not change | Direction changes from time to time |
+| 02. Total length of the path | 100 metres | 400 metres |
+| 03. Linear length between the points of start and end | 100 metres | 0 metre (zero) |
+
+**Analysis:**
+- **100m Race:** The distance (distance of the motion) of the runner in the 100 metre event is 100 metres
+- **400m Race:** The distance (distance of the motion) of the runner in the 400 metre event is 400 metres
+- **Displacement of 100m runner:** The distance between start and end points of the 100 metre runner is 100 metres. Therefore, his displacement is 100 metres
+- **Displacement of 400m runner:** The 400 metre runner ends his event at the same point where he started. So, his displacement is zero
+
+## Units of Measurement
+
+**Common Units:** As both distance and displacement are lengths, the unit of measuring distance and displacement are the units of measuring length.
+
+**Length Units:**
+- Millimetre (mm)
+- Centimetre (cm)
+- Metre (m)
+- Kilometre (km)
+
+**International Standard:** You already know that millimetre, centimetre, metre and kilometre are used to measure length. Out of those, the international unit of measuring length is **metre**. Therefore, the international unit of measuring both distance and displacement is **metre (m)**.
+
+**Important Note:** Displacement has a definite direction, therefore it has to be mentioned when reporting displacement values.
+
+## Problem-Solving Examples
+
+### Example 1: Route from A to B
+
+**Scenario:** The route of the motion of an object from A to B is shown in Figure 16.2.
+
+**Given Information:**
+- The distance traveled from A to B or the total length of the route passed is **120 m**
+- The displacement from A to B or the linear length between the initial and final points of motion is **40 m towards the direction AB (South-east)**
+
+[Note: Figure 16.2 shows the route from A to B]
+
+### Self Assessment - 1
+
+**Scenario:** A route for a child to travel from his home to a tank is shown in Figure 16.3.
+
+**Questions:**
+i. What is the distance travelled by the child?
+ii. What is the displacement of the child?
+
+**Answers:**
+i. **400 m**
+ii. **100 m towards north-east**
+
+[Note: Figure 16.3 shows the child's route from home to tank]
+
+### Example 2: Vehicle Journey
+
+**Scenario:** Let us consider a man travelling from P to R via Q by a motor vehicle as shown in Figure 16.4.
+
+**Questions:**
+iii. What is the total distance travelled during this motion?
+iv. What is the displacement of the vehicle during this motion?
+
+**Answers:**
+iii. **70 km**
+iv. **50 km towards north-east**
+
+**Route Details:**
+- P to Q: 40 km
+- Q to R: 30 km
+- Total distance: 70 km
+- Displacement: 50 km towards north-east
+
+[Note: Figure 16.4 shows the vehicle route from P to R via Q]
+
+**Key Understanding:** Now, it is clear to you that distance is a quantity with a magnitude, and displacement is a quantity with both magnitude and definite direction.
+
+==================================================
+UNDERSTANDING FORCE
+==================================================
+
+## Daily Actions and Force
+
+We engage in various actions in our day-to-day life. Some of them are given below:
+
+### Examples of Force Applications:
+- **Pushing a table** - Force applied to move the table
+- **Pulling a table** - Force applied to drag the table
+- **Riding a bicycle** - Force applied through pedals
+- **Applying brakes of a bicycle** - Force applied to stop motion
+- **Drawing water from a well** - Force applied to lift the bucket
+- **Turning a tap** - Force applied to open/close water flow
+- **Hitting a ball** - Force applied to change ball's motion
+- **Brushing teeth** - Force applied to clean teeth
+- **Erasing pencil lines drawn in a book** - Force applied to remove marks
+- **Lifting a bag** - Force applied against gravity
+- **Writing with a pen** - Force applied to create marks
+
+**Key Question:** What do we do during these actions? You may have understood that a **pull or a push** is applied during all these actions.
+
+[Note: Figure 16.5 shows examples of pulling a table, pushing a table, and riding a bicycle]
+
+## Activity 16.2: Identifying Pulls and Pushes
+
+**Objective:** Find out more about pulls and pushes
+
+**Method:** Classify the following actions as pull or push
+
+### Table 16.3: Action Classification
+
+| Action done | Is it a pull or a push |
+|-------------|------------------------|
+| Pushing a table | Push |
+| Drawing water from a well | Pull |
+| Lifting a bag | Pull |
+| Riding a bicycle | Push |
+| Turning a tap | Push |
+| Hitting a ball | Push |
+| Writing with a pen | Push |
+| Brushing teeth with a toothbrush | Push |
+| Erasing pencil lines drawn in a book | Push |
+| Applying brakes of a bicycle | Push |
+
+**Key Definition:** **Pulling or pushing is known as applying a force.**
+
+## Activity 16.3: Measuring Force Amount
+
+**Objective:** Find out about the amount of force applied on an object
+
+**Materials Needed:**
+- Two similar size wooden blocks
+- A rubber band
+- A Newton spring balance
+
+**Method:**
+1. Place a wooden block on a table and pull it using a rubber band attached
+2. Place the other wooden block on the first block and pull again using the same rubber band
+3. When the motion starts, the rubber band will stretch longer. That means the force applied later is larger
+4. Repeat the activity using a Newton spring balance instead of the rubber band
+5. Record the readings of the Newton balance in both occasions
+
+**Observations:**
+- The rubber band is stretched less when there is one wooden block
+- It is stretched more when there are two wooden blocks
+- That means, more force is applied at the second occasion
+- When you compare the readings in the spring balance, it can be understood properly
+
+**Conclusion:** The amount of force applied can be obtained numerically.
+
+## Understanding Force
+
+**Real-World Example:** When pulling a car, the rope attached is pulled and a force is applied on the car. What is done by the child when pushing the trolley is the forward application of force. A large force should be applied to push a heavier table than to push a lighter one.
+
+[Note: Figure 16.6 shows a child pulling a car and pushing a trolley]
+
+## Force Measurement
+
+**International Unit:** International unit of measuring force is **newton**.
+
+**Symbol:** Symbol of newton is **N**.
+
+**Measuring Instrument:** The equipment used to measure force is **Newton spring balance**.
+
+[Note: Figure 16.7 shows a Newton spring balance]
+
+## Activity 16.5: Force Direction Investigation
+
+**Objective:** Study the direction of force application
+
+**Materials Needed:**
+- A spring balance
+- A piece of thread
+- A wooden block
+
+**Method:**
+1. Attach a Newton spring balance using a piece of thread to a wooden block kept on a polished table
+2. Pull the block using the Newton balance
+3. Observe the direction of the motion of the wooden block and the direction of pulling the thread
+4. Push the wooden block while it is on the table
+5. The direction of pushing is the direction of applying the force
+6. Observe the direction of pushing the wooden block and the direction of the motion
+
+**Key Observations:**
+- The thread in Figure 16.8 shows the direction of the pull
+- Newton spring balance shows the magnitude of the force
+- The wooden block has moved to the direction of the force applied in the above pulling and pushing
+
+**Conclusion:** Thus, it is clear that a force has a magnitude (amount) and a definite direction.
+
+## Activity 16.6: Mass and Weight Relationship
+
+**Objective:** Study the relationship between mass and weight
+
+### Table 16.4: Mass and Weight Comparison
+
+| Object weighted | Mass (kg) | Weight (N) |
+|-----------------|-----------|------------|
+| Wooden block | | |
+| Stone | | |
+| Book | | |
+
+**Note:** This table can be filled with actual measurements using a spring balance.
+
+## Effects of Force
+
+There are various effects of a force. Let us find out some of them:
+
+### 1. Starting and Stopping Motion
+
+**Effect:** An object can be moved by applying a force. At the same time, moving object can be stopped by applying a force.
+
+**Examples:**
+- **Starting Motion:**
+  - An arrow at rest can be moved by applying a force to a bow
+  - Vehicle at rest can be moved by applying a force by its engine
+  - Ball at rest can be moved by hitting it with a bat
+  
+**Key Point:** Thus, living as well as non-living objects, at rest, can be moved by applying a force.
+
+### 2. Changing Speed
+
+**Effect:** The speed of an object can be changed by applying a force.
+
+**Examples:**
+- **Increasing Speed:** The speed of motion of a bicycle can be increased by increasing the force applied on its pedal
+- **Decreasing Speed:** The speed can be decreased by applying brakes
+- **Animal Motion:** An animal can change its speed of moving by changing the force applied on its limbs
+- **Vehicle Speed:** Speed of a vehicle can be increased by pressing the accelerator and it can be decreased by applying brakes
+
+### 3. Changing Direction
+
+**Effect:** Direction of motion can be changed by applying a force.
+
+**Examples:**
+- **Sports:** In Figure 16.12, a cricketer can change the direction of the ball by hitting it
+- **Team Activities:** In the event of pulling rope, each team tries to change the direction of motion of the rope
+- **Animals:** Two puppies are applying force to drag the bone towards itself
+
+[Note: Figure 16.12 shows various examples of changing direction through force application]
+
+### 4. Rotation and Turning
+
+**Effect:** Rotation or a turning effect can be resulted by applying a force
+
+**Examples:**
+- **Taps:** When a force is applied to a tap, it turns
+- **Steering:** A steering wheel also turns when a force is applied
+- **Bicycles:** How do you turn a bicycle when you are riding? It is done by applying a force on the bicycle
+
+[Note: Figure 16.13 shows examples of rotation and turning effects]
+
+### 5. Changing Shape
+
+**Effect:** The shape of an object can be changed by applying a force.
+
+**Examples:**
+- **Metal Working:** Bending iron bars is done in various displays. Then the shape of the iron bar changes
+- **Clay Modeling:** Various goods are shaped with clay by applying force
+- **Plastic Deformation:** The shape of plastic goods can be temporarily changed by pressing them
+
+**Key Point:** Changing the shape due to the force applied on it occurs in such occasions.
+
+## For Extra Knowledge: Gravitational Force
+
+**Important Concept:** A force is exerted by the centre of the earth on all the objects on the earth. This force is known as **gravitational force**.
+
+**Weight Definition:** The weight of an object is the gravitational force exerted on the mass of the object.
+
+**Key Principles:**
+- Though the mass of an object is always constant, its weight may slightly change from place to place because of the change of gravitational force
+- The gravitational force of the moon is about one sixth of that of the earth
+- Therefore, the weight of an object on moon is one sixth of the weight of that object on the earth
+
+**Example Calculation:**
+- The weight of a man whose mass is 60 kg is 600 N on the earth
+- The weight of the same man on the moon will be 100 N
+- But, his mass will remain unchanged as 60 kg on the moon
+
+**Important Distinction:**
+- **Mass** (kg) - Amount of matter, constant everywhere
+- **Weight** (N) - Force due to gravity, varies with location
+
+## Assignment 16.2: Force Collection Project
+
+**Objective:** Collect pictures, photographs and diagrams of the instances of applying forces in day-to-day life and make a collection of information on forces.
+
+**Suggested Areas:**
+- Transportation (cars, bicycles, airplanes)
+- Sports activities (running, jumping, throwing)
+- Household activities (cooking, cleaning, lifting)
+- Industrial applications (construction, manufacturing)
+- Nature (gravity, wind, water flow)
+
+==================================================
+SUMMARY
+==================================================
+
+### Key Concepts Learned:
+
+• **Motion:** The change of position, with time, of living or non-living objects
+
+• **Distance:** Total length of the path of motion (scalar quantity, magnitude only)
+
+• **Displacement:** Linear length between starting and ending positions (vector quantity, magnitude and direction)
+
+• **Force:** Pulling or pushing action (has magnitude and definite direction)
+
+• **Unit of Force:** Newton (N), measured using Newton spring balance
+
+• **Effects of Force:**
+  - Can start or stop motion
+  - Can change speed of moving objects
+  - Can change direction of motion
+  - Can cause rotation or turning
+  - Can change the shape of objects
+
+• **Gravitational Force:** Force exerted by Earth's center on all objects
+
+• **Weight vs. Mass:** Weight varies with gravity, mass remains constant
+
+• **International Units:** Metre (m) for distance/displacement, Newton (N) for force
+
+### Real-World Applications:
+- Transportation systems rely on force and motion principles
+- Sports activities demonstrate various force effects
+- Daily activities involve continuous force applications
+- Engineering and construction utilize force principles
+- Understanding gravity and weight relationships
+
+==================================================
+EXERCISE
+==================================================
+
+### Multiple Choice Questions
+
+**01. What is the international unit of measuring distance?**
+1. Millimetre
+2. Centimetre

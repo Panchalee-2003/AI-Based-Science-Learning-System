@@ -1,0 +1,329 @@
+Grade: 10
+Subject: Science
+Lesson: Work, energy and power
+Source: Sri Lanka Government Textbook
+
+## 18.1 Introduction to Work
+
+**Work** is done when a force moves an object through a distance.
+
+### Definition:
+**Work = Force × Distance moved in the direction of force**
+```
+W = F × d
+```
+
+### Units:
+- **SI unit:** Joule (J)
+- **Formula units:** Newton-meter (N·m)
+- **Conversion:** 1 J = 1 N·m
+
+### Conditions for Work:
+1. **Force must be applied**
+2. **Object must move**
+3. **Movement must be in the direction of force**
+
+### Examples of Work:
+1. **Lifting a book:** Force upward, distance upward
+2. **Pushing a cart:** Force in direction of movement
+3. **Climbing stairs:** Force against gravity
+
+### Examples of No Work:
+1. **Pushing against a wall:** Force applied but no movement
+2. **Carrying a book while walking horizontally:** Force upward, movement horizontal
+3. **Satellite orbiting Earth:** Gravity provides force but no displacement in direction of force
+
+## 18.2 Energy
+
+**Energy** is the capacity to do work.
+
+### Types of Energy:
+
+#### 1. Kinetic Energy
+**Definition:** Energy possessed by a moving object
+
+**Formula:**
+```
+KE = ½mv²
+```
+
+Where:
+- KE = Kinetic energy (J)
+- m = mass (kg)
+- v = velocity (m/s)
+
+**Examples:**
+- Moving car
+- Flying airplane
+- Falling object
+
+#### 2. Potential Energy
+**Definition:** Energy possessed by an object due to its position or configuration
+
+**Gravitational Potential Energy:**
+```
+PE = mgh
+```
+
+Where:
+- PE = Potential energy (J)
+- m = mass (kg)
+- g = acceleration due to gravity (10 m/s²)
+- h = height (m)
+
+**Examples:**
+- Book on a shelf
+- Water in a reservoir
+- Compressed spring
+
+#### 3. Other Forms of Energy:
+- **Chemical energy:** In fuels, food
+- **Thermal energy:** Heat
+- **Light energy:** From sun, bulbs
+- **Sound energy:** From vibrations
+- **Electrical energy:** From batteries, generators
+
+## 18.3 Conservation of Energy
+
+### Law of Conservation of Energy:
+**Energy cannot be created or destroyed; it can only be transformed from one form to another.**
+
+### Energy Transformations:
+
+#### 1. Pendulum Motion:
+- **Highest point:** Maximum potential energy, zero kinetic energy
+- **Lowest point:** Maximum kinetic energy, zero potential energy
+- **Continuous transformation:** PE ↔ KE
+
+#### 2. Falling Object:
+- **Starting position:** Maximum potential energy
+- **During fall:** PE converts to KE
+- **Just before hitting ground:** Maximum KE
+
+#### 3. Roller Coaster:
+- **Top of hill:** High PE
+- **Bottom of hill:** High KE
+- **Up next hill:** KE converts back to PE
+
+### Energy Efficiency:
+- **Useful energy output ÷ Total energy input × 100%**
+- **No process is 100% efficient** (some energy always lost as heat)
+
+## 18.4 Power
+
+**Power** is the rate of doing work or transferring energy.
+
+### Definition:
+```
+Power = Work / Time
+P = W / t
+```
+
+### Units:
+- **SI unit:** Watt (W)
+- **Formula units:** Joule per second (J/s)
+- **1 W = 1 J/s**
+
+### Alternative Formula:
+```
+P = Force × Velocity
+P = F × v
+```
+
+### Common Units:
+- **Watt (W):** 1 J/s
+- **Kilowatt (kW):** 1000 W
+- **Horsepower (hp):** 746 W
+
+### Examples of Power:
+1. **Light bulb:** 60 W, 100 W
+2. **Electric kettle:** 2000 W (2 kW)
+3. **Car engine:** 100 kW or more
+
+## 18.5 Work-Energy Theorem
+
+### Statement:
+**The net work done on an object equals its change in kinetic energy.**
+
+### Formula:
+```
+W_net = ΔKE = KE_final - KE_initial
+```
+
+### Applications:
+- **Braking a car:** Work done by brakes = loss in kinetic energy
+- **Accelerating a car:** Work done by engine = gain in kinetic energy
+- **Collisions:** Work done by impact forces
+
+## 18.6 Efficiency
+
+### Definition:
+**Efficiency is the ratio of useful output energy to total input energy.**
+
+```
+Efficiency = (Useful output energy / Total input energy) × 100%
+```
+
+### Types of Losses:
+1. **Friction:** Heat generation
+2. **Air resistance:** Energy loss
+3. **Sound:** Acoustic energy loss
+4. **Electrical resistance:** Heat generation
+
+### Examples of Efficiency:
+- **Incandescent bulb:** ~5% efficient (most energy lost as heat)
+- **LED bulb:** ~90% efficient
+- **Electric motor:** ~85% efficient
+- **Car engine:** ~25% efficient
+
+## 18.7 Applications in Daily Life
+
+### 1. Transportation:
+
+#### Automobiles:
+- **Engine power:** Determines acceleration and speed
+- **Braking system:** Converts kinetic energy to heat
+- **Regenerative braking:** Converts kinetic energy back to electrical energy
+
+#### Aircraft:
+- **Jet engines:** Convert chemical energy to kinetic energy
+- **Lift generation:** Overcomes gravitational potential energy
+
+### 2. Household Appliances:
+
+#### Electrical Appliances:
+- **Microwave:** Converts electrical energy to thermal energy
+- **Washing machine:** Mechanical work to agitate clothes
+- **Refrigerator:** Work done to remove heat
+
+#### Heating Systems:
+- **Water heater:** Electrical/gas energy to thermal energy
+- **Space heater:** Convection and radiation
+
+### 3. Sports and Recreation:
+
+#### Human Body:
+- **Metabolic energy:** Chemical energy from food
+- **Muscle work:** Mechanical energy output
+- **Efficiency:** ~25% (most energy lost as heat)
+
+#### Sports Equipment:
+- **Bicycles:** Mechanical advantage for work output
+- **Gym equipment:** Calorie counting based on work done
+
+## 18.8 Renewable Energy Sources
+
+### 1. Solar Energy:
+- **Photovoltaic cells:** Convert light to electrical energy
+- **Solar thermal:** Convert sunlight to heat
+- **Applications:** Water heating, electricity generation
+
+### 2. Wind Energy:
+- **Wind turbines:** Convert kinetic energy of wind to electrical energy
+- **Applications:** Electricity generation, water pumping
+
+### 3. Hydroelectric Energy:
+- **Dams:** Convert potential energy of water to kinetic energy
+- **Turbines:** Convert kinetic energy to electrical energy
+
+### 4. Biomass Energy:
+- **Combustion:** Chemical energy to thermal energy
+- **Biogas:** Anaerobic digestion
+- **Applications:** Cooking, electricity generation
+
+## 18.9 Problem Solving
+
+### Work Problems:
+
+#### Example 1: Basic Work Calculation
+**Question:** A force of 50 N moves an object 20 m. Calculate the work done.
+**Solution:**
+- W = F × d = 50 N × 20 m = 1000 J
+
+#### Example 2: Work Against Gravity
+**Question:** A 2 kg book is lifted 1.5 m. Calculate the work done.
+**Solution:**
+- Force = mg = 2 kg × 10 m/s² = 20 N
+- Work = F × d = 20 N × 1.5 m = 30 J
+
+### Energy Problems:
+
+#### Example 3: Kinetic Energy
+**Question:** A 1000 kg car moves at 20 m/s. Calculate its kinetic energy.
+**Solution:**
+- KE = ½mv² = ½ × 1000 × (20)² = 200,000 J
+
+#### Example 4: Potential Energy
+**Question:** A 5 kg object is at height of 10 m. Calculate its potential energy.
+**Solution:**
+- PE = mgh = 5 kg × 10 m/s² × 10 m = 500 J
+
+### Power Problems:
+
+#### Example 5: Power Calculation
+**Question:** A motor does 1000 J of work in 5 seconds. Calculate the power.
+**Solution:**
+- P = W/t = 1000 J ÷ 5 s = 200 W
+
+## 18.10 Energy and Environment
+
+### Environmental Impact:
+
+#### Energy Consumption:
+- **Fossil fuels:** CO₂ emissions, climate change
+- **Renewable energy:** Cleaner alternatives
+- **Energy conservation:** Reduce overall consumption
+
+#### Sustainable Practices:
+- **Energy efficiency:** Use energy more effectively
+- **Green technology:** Environmentally friendly options
+- **Conservation:** Preserve energy resources
+
+### Future Technologies:
+- **Battery technology:** Better energy storage
+- **Fusion power:** Clean, abundant energy
+- **Hydrogen fuel cells:** Alternative transportation fuel
+
+## Exercise
+
+**1.** Calculate the work done when a 20 N force moves an object 5 m.
+
+**2.** A 3 kg object is at height of 4 m. Find its potential energy.
+
+**3.** What is the kinetic energy of a 1500 kg car moving at 15 m/s?
+
+**4.** A motor does 2000 J of work in 10 seconds. What is its power?
+
+**5.** Explain the energy transformations in a pendulum.
+
+**6.** Why are energy-efficient appliances important?
+
+**7.** Calculate the efficiency if a machine uses 500 J of input energy and produces 350 J of useful output energy.
+
+**8.** Name three renewable energy sources and their applications.
+
+## Summary
+
+• Work = Force × Distance (W = F × d)
+• Energy is the capacity to do work
+• Kinetic energy depends on mass and velocity (KE = ½mv²)
+• Potential energy depends on mass and height (PE = mgh)
+• Energy is conserved but can be transformed
+• Power is the rate of doing work (P = W/t)
+• Work-energy theorem relates work to kinetic energy changes
+• Efficiency measures how well energy is converted
+• Understanding energy principles helps solve practical problems
+• Renewable energy sources offer sustainable alternatives
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Work | කාර්යය | karyaya |
+| Energy | ශක්තිය | shakthiya |
+| Power | බලය | balaya |
+| Kinetic energy | චල ශක්තිය | chala shakthiya |
+| Potential energy | විභව ශක්තිය | vibhava shakthiya |
+| Efficiency | කාර්යක්ෂමත්වය | karyakashmathvaya |
+| Conservation of energy | ශක්ති සංරක්‍ෂණය | shakthi samrakshana |
+| Renewable energy | පුනර්ජනනීය ශක්තිය | punarjananiya shakthiya |

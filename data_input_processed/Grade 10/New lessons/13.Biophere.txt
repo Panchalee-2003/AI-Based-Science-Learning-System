@@ -1,0 +1,362 @@
+Grade: 10
+Subject: Science
+Lesson: Biosphere
+Source: Sri Lanka Government Textbook
+
+## 13.1 Introduction to Biosphere
+
+The **biosphere** is the zone of Earth where life exists. It includes all living organisms and their interactions with the physical environment.
+
+### Importance of the Biosphere:
+- Supports all life on Earth
+- Maintains ecological balance
+- Provides ecosystem services
+- Regulates climate and atmosphere
+
+## 13.2 Classification of Organisms
+
+### Need for Classification:
+Life originated about 3.6 billion years ago. Today, approximately 8.7 million species exist on Earth. Classification helps:
+- Easy study of organisms
+- Identify characteristics
+- Understand relationships
+- Discover new species
+- Economic applications
+
+### Methods of Classification:
+1. **Artificial Classification**
+2. **Natural Classification**
+
+## 13.3 Artificial Classification
+
+### Definition:
+Grouping organisms based on external features or habitat without considering evolutionary relationships.
+
+### Examples:
+- **Plants:** Ornamental, herbal, poisonous
+- **Animals:** With wings, without wings, domestic, wild
+
+### Limitations:
+- Birds and insects both have wings but are unrelated
+- Doesn't reflect evolutionary relationships
+- Arbitrary grouping
+
+## 13.4 Natural Classification
+
+### Definition:
+Grouping organisms based on evolutionary relationships using morphological, physiological, cytological, and molecular features.
+
+### Advantages:
+- Shows natural relationships
+- Reflects evolutionary history
+- Based on fundamental characteristics
+- More scientific approach
+
+### Taxonomic Hierarchy:
+1. **Domain**
+2. **Kingdom**
+3. **Phylum/Division**
+4. **Class**
+5. **Order**
+6. **Family**
+7. **Genus**
+8. **Species**
+
+### Example: Human Classification
+| Level | Classification |
+|-------|----------------|
+| Domain | Eukarya |
+| Kingdom | Animalia |
+| Phylum | Chordata |
+| Class | Mammalia |
+| Order | Primates |
+| Family | Hominidae |
+| Genus | Homo |
+| Species | Homo sapiens |
+
+## 13.5 Three Domain System
+
+### Introduction by Carl Woese (1990):
+Modern classification uses three domains based on cellular organization and molecular characteristics.
+
+### The Three Domains:
+
+#### 1. Domain Archaea
+**Characteristics:**
+- Prokaryotic cells (no organized nucleus)
+- Extreme environment dwellers
+- Not sensitive to most antibiotics
+- Unique cell membrane composition
+
+**Examples:**
+- Methanogens (produce methane)
+- Halophiles (salt-loving)
+- Thermophiles (heat-loving)
+
+**Habitats:**
+- Hot springs
+- Salt lakes
+- Ocean depths
+- Extreme conditions
+
+#### 2. Domain Bacteria
+**Characteristics:**
+- Prokaryotic cells
+- Most abundant organisms
+- Sensitive to antibiotics
+- Found everywhere
+
+**Examples:**
+- Bacteria
+- Cyanobacteria (blue-green algae)
+
+**Importance:**
+- **Harmful:** Cause diseases (TB, pneumonia, tetanus)
+- **Beneficial:** Food production, nitrogen fixation, decomposition
+
+#### 3. Domain Eukarya
+**Characteristics:**
+- Eukaryotic cells (organized nucleus)
+- Complex cellular organization
+- Not sensitive to antibiotics
+- Four kingdoms
+
+## 13.6 Kingdoms of Domain Eukarya
+
+### Kingdom Protista
+**Characteristics:**
+- Eukaryotic, mostly unicellular
+- Aquatic environments
+- Some photosynthetic, some heterotrophic
+
+**Examples:**
+- **Algae:** Ulva, Chlamydomonas
+- **Protozoa:** Amoeba, Paramecium
+
+**Importance:**
+- Primary producers in food chains
+- Form lichens with fungi
+- Source of agar and alginic acid
+- Some cause diseases (malaria, amoebiosis)
+
+### Kingdom Fungi
+**Characteristics:**
+- Eukaryotic with chitinous cell walls
+- Heterotrophic nutrition
+- Decomposers
+- Reproduce by spores
+
+**Examples:**
+- Yeast, Mushroom, Penicillium
+
+**Importance:**
+- **Beneficial:** Food, antibiotics, decomposition
+- **Harmful:** Plant/animal diseases, food spoilage
+
+### Kingdom Plantae
+**Characteristics:**
+- Multicellular eukaryotes
+- Autotrophic (photosynthetic)
+- Cell walls with cellulose
+- Chlorophyll present
+
+**Classification:**
+1. **Non-flowering plants**
+   - Seedless (ferns, mosses)
+   - Seed plants (gymnosperms)
+2. **Flowering plants (Angiosperms)**
+   - Monocotyledons
+   - Dicotyledons
+
+### Kingdom Animalia
+**Characteristics:**
+- Multicellular eukaryotes
+- Heterotrophic nutrition
+- No cell walls
+- Most can move
+
+**Classification:**
+1. **Invertebrates** (no backbone)
+2. **Vertebrates** (with backbone)
+
+## 13.7 Invertebrate Phyla
+
+### Phylum Cnidaria
+**Examples:** Hydra, Sea anemone, Jellyfish
+**Characteristics:**
+- Aquatic, mostly marine
+- Diploblastic (two cell layers)
+- Radial symmetry
+- Stinging cells (nematocysts)
+
+### Phylum Annelida
+**Examples:** Earthworm, Leech, Nereis
+**Characteristics:**
+- Segmented worms
+- Triploblastic
+- Coelom present
+- Bilateral symmetry
+
+### Phylum Mollusca
+**Examples:** Snail, Octopus, Clam
+**Characteristics:**
+- Soft-bodied
+- Muscular foot
+- Often have shells
+- Bilateral symmetry
+
+### Phylum Arthropoda
+**Examples:** Insects, Spiders, Crabs
+**Characteristics:**
+- Jointed appendages
+- Exoskeleton of chitin
+- Segmented body
+- Largest animal phylum (75% of species)
+
+### Phylum Echinodermata
+**Examples:** Starfish, Sea urchin, Sea cucumber
+**Characteristics:**
+- Marine animals
+- Water vascular system
+- Radial symmetry (pentaradial)
+- Tube feet for locomotion
+
+## 13.8 Vertebrate Classes
+
+### Class Pisces (Fish)
+**Characteristics:**
+- Aquatic
+- Gills for respiration
+- Fins for swimming
+- Cold-blooded
+- Two types: Cartilaginous (shark) and Bony fish
+
+### Class Amphibia
+**Examples:** Frog, Toad, Salamander
+**Characteristics:**
+- Live both on land and water
+- Moist skin
+- Metamorphosis
+- Cold-blooded
+
+### Class Reptilia
+**Examples:** Snake, Lizard, Crocodile, Tortoise
+**Characteristics:**
+- Terrestrial adaptation
+- Dry scaly skin
+- Internal fertilization
+- Cold-blooded
+
+### Class Aves (Birds)
+**Examples:** Eagle, Sparrow, Penguin
+**Characteristics:**
+- Feathers for flight
+- Warm-blooded
+- Beak instead of teeth
+- Light bones
+
+### Class Mammalia
+**Examples:** Human, Dog, Whale, Bat
+**Characteristics:**
+- Hair/fur covering
+- Mammary glands
+- Warm-blooded
+- Internal fertilization
+
+## 13.9 Nomenclature
+
+### Binomial Nomenclature
+**System:** Two-word naming system
+**Introduced by:** Carolus Linnaeus (1753)
+**Rules:**
+- First word = genus (capitalized)
+- Second word = species (lowercase)
+- Both in Latin/Greek
+- Italicized when printed, underlined when handwritten
+
+**Examples:**
+- *Mangifera indica* (Mango)
+- *Homo sapiens* (Human)
+
+## 13.10 Biodiversity and Conservation
+
+### Importance of Biodiversity:
+- Ecosystem stability
+- Food security
+- Medicine sources
+- Economic value
+- Cultural significance
+
+### Threats to Biodiversity:
+- Habitat destruction
+- Pollution
+- Climate change
+- Overexploitation
+- Invasive species
+
+### Conservation Strategies:
+- Protected areas
+- Sustainable practices
+- Species reintroduction
+- Habitat restoration
+- International cooperation
+
+## 13.11 Ecosystem Interactions
+
+### Food Chains and Webs:
+- Energy flow through organisms
+- Producer → Consumer relationships
+- Decomposers recycle nutrients
+
+### Ecological Succession:
+- Primary succession (new land)
+- Secondary succession (disturbed areas)
+- Climax communities
+
+### Human Impact:
+- Agriculture
+- Urbanization
+- Industrialization
+- Resource extraction
+
+## Exercise
+
+**1.** Name the three domains of life and give one example from each.
+
+**2.** What is the difference between artificial and natural classification?
+
+**3.** List the taxonomic hierarchy from domain to species.
+
+**4.** Name five invertebrate phyla with one example each.
+
+**5.** What are the main characteristics of mammals?
+
+**6.** Why is binomial nomenclature important in biology?
+
+**7.** Name three threats to biodiversity and suggest one solution for each.
+
+**8.** What is the difference between prokaryotic and eukaryotic cells?
+
+## Summary
+
+• Biosphere encompasses all life on Earth
+• Classification helps organize and study living organisms
+• Natural classification reflects evolutionary relationships
+• Three domain system is modern classification approach
+• Domain Eukarya contains four kingdoms
+• Invertebrates and vertebrates show diverse adaptations
+• Binomial nomenclature provides universal naming system
+• Biodiversity is essential for ecosystem functioning
+• Conservation efforts protect Earth's biological heritage
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Biosphere | ජීව ගෝලය | jeeva golaya |
+| Classification | වර්ගීකරණය | vargikarana |
+| Taxonomy | ජීව විද්‍යා වර්ගීකරණය | jeeva vidya vargikarana |
+| Biodiversity | ජෛව විවිධත්වය | jaiva vividhathvaya |
+| Conservation | සංරක්‍ෂණය | samrakshana |
+| Ecosystem | පරිසර පද්ධතිය | parihara padhathiya |
+| Taxonomy | වර්ගීකරණ විද්‍යාව | vargikarana vidyava |

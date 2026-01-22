@@ -1,0 +1,86 @@
+Lesson Name: 8.8 Changes in Matter
+
+--------------------------------------------------------------------------------
+Section A: Multiple Choice Questions (MCQs)
+1. Which of the following is defined as a change in which the composition of matter does not change, even though its nature of existence might?
+    ◦ A) Chemical change
+    ◦ B) Physical change
+    ◦ C) Neutralization
+    ◦ D) Combustion
+    ◦ Answer: B
+2. The transition of a solid directly into a gas without passing through the liquid state is known as:
+    ◦ A) Vaporization
+    ◦ B) Condensation
+    ◦ C) Sublimation
+    ◦ D) Fusion
+    ◦ Answer: C
+3. According to the Law of Conservation of Mass, which statement is true regarding a chemical reaction?
+    ◦ A) The mass of products is always greater than the reactants.
+    ◦ B) The total mass of reactants is equal to the total mass of products.
+    ◦ C) Mass is lost if a gas is produced in a closed system.
+    ◦ D) Mass increases if heat is applied in a closed system.
+    ◦ Answer: B
+4. Incomplete combustion occurs when there is an inadequate supply of oxygen, producing which of the following in addition to water?
+    ◦ A) Only Carbon dioxide
+    ◦ B) Carbon monoxide and unburnt carbon particles
+    ◦ C) Pure Oxygen and Nitrogen
+    ◦ D) Magnesium oxide
+    ◦ Answer: B
+5. What are the primary products of a neutralization reaction between an acid and a base?
+    ◦ A) Magnesium and Oxygen
+    ◦ B) Salt and Water
+    ◦ C) Lead nitrate and Hydrogen
+    ◦ D) Carbon dioxide and Heat
+    ◦ Answer: B
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Distinguish between reactants and products in a chemical reaction.
+    ◦ Answer: Reactants are the substances that undergo change during a chemical reaction, while products are the new substances formed as a result of that reaction.
+2. Name three factors essential for combustion to occur.
+    ◦ Answer: The three factors are the presence of a combustible substance, access to a supporter of combustion (Oxygen), and heating the substance to its ignition temperature.
+3. What are the two essential factors required for the rusting of iron?
+    ◦ Answer: Oxygen and water vapour (moisture) are both essential for iron to rust.
+4. Identify four pieces of evidence that suggest a chemical reaction has taken place.
+    ◦ Answer: Evidence includes evolution of gases, change in colour, change in temperature, formation of precipitates, or the production of light/sound/odour.
+5. What is a "closed system" in the context of chemical experiments?
+    ◦ Answer: A closed system is one in which substances cannot be exchanged between the system and the environment, ensuring mass is neither gained nor lost.
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Explain the different zones of a candle flame and their respective temperatures.
+    ◦ Answer: A candle flame consists of three main zones: (1) The inner non-luminous zone, which contains wax vapour and has a relatively low temperature. (2) The luminous zone, where unburnt carbon particles emit yellow light; its temperature is higher than the inner zone. (3) The outer zone (invisible zone), where complete combustion occurs, which has the highest temperature of the three.
+2. Describe the process of neutralization and provide three examples from daily life.
+    ◦ Answer: Neutralization occurs when an acid and a base react, causing their acidic and basic properties to disappear and forming neutral substances like salt and water. Daily examples include: (1) Taking milk of magnesia (a base) to neutralize excess stomach acid. (2) Applying lime (a base) to neutralize acidic bee stings. (3) Applying vinegar (an acid) to neutralize basic wasp stings.
+3. Discuss various methods used to protect iron from rusting and how they work.
+    ◦ Answer: Protection methods work by preventing iron from contacting air and water. These include applying paint or grease to create a barrier. Galvanizing involves coating iron with zinc; this is highly effective even if scratched. Tin coating is used for food containers, though iron will rust quickly if the tin layer is scratched.
+4. Explain the Law of Conservation of Mass and why it may appear to be violated in "open systems."
+    ◦ Answer: The law states that the total mass of reactants equals the total mass of products. In an open system, mass may seem to increase if the substance reacts with something in the environment (like iron wool reacting with oxygen) or decrease if products (like smoke or gas) escape into the surroundings.
+5. Describe the changes of state in matter as physical changes.
+    ◦ Answer: Changes of state are physical changes because the composition of the matter remains the same. These include melting (fusion) and freezing, vaporization (liquid to gas) and condensation (gas to liquid), and sublimation, where a solid turns directly into a gas or vice versa without becoming a liquid.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. Case Study: A student burns iron wool on a balance in an open room and notices the mass increases. Why does this not disprove the Law of Conservation of Mass?
+    ◦ Answer: The mass increases because the iron reacts with oxygen from the air to form a new product. In an open system, the mass of the oxygen added from the environment is measured on the balance after it combines with the iron, whereas the Law of Conservation of Mass applies to the entire system (reactants + environment).
+2. Problem Solving: If someone’s clothes catch fire, why is it dangerous for them to run? What should they do instead?
+    ◦ Answer: Running supplies more oxygen to the fire, causing it to spread faster. Instead, they should roll on the ground to break the connection between the combustible material and the air (supporter of combustion).
+3. Case Study: A gardener treats his soil with lime after a test shows it is too acidic. Explain the chemical reasoning behind this.
+    ◦ Answer: This is a neutralization reaction. The lime is a base that reacts with the acids in the soil to neutralize them, making the soil pH more suitable for plant growth.
+4. Problem Solving: You are given two test tubes—one with boiled water and a layer of oil, the other with fresh tap water. In which tube will a submerged iron nail rust faster?
+    ◦ Answer: The nail in the fresh tap water will rust. The nail in the boiled water will not rust because boiling expels dissolved air (oxygen), and the oil layer prevents new air from dissolving into the water.
+5. Case Study: A chef uses a Bunsen burner. He notices the flame is yellow and leaving soot on his pans. How should he adjust the burner, and why?
+    ◦ Answer: He should open the air pores to allow more oxygen in. A yellow flame indicates incomplete combustion and unburnt carbon particles (soot). Increasing the oxygen supply will lead to complete combustion, creating a cleaner, hotter blue flame.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied
+1. How can you experimentally prove that energy is released during the reaction between zinc and hydrochloric acid?
+    ◦ Answer: By measuring the temperature of the solution before and after the reaction; a rise in temperature indicates that heat energy has been exchanged.
+2. Describe a simple test to determine if a liquid is acidic, basic, or neutral.
+    ◦ Answer: Use litmus paper: an acid turns blue litmus red; a base turns red litmus blue. Alternatively, pH paper can be used; a value of 7 is neutral, less than 7 is acidic, and more than 7 is basic.
+3. Outline an experiment to prove that water is a product of fuel combustion.
+    ◦ Answer: Use an aspirator to draw the gases from a burning candle through a U-tube containing white anhydrous copper sulphate. If the crystals turn blue, it confirms the presence of water vapour produced by the flame.
+4. How can you demonstrate the sublimation of iodine in a laboratory?
+    ◦ Answer: Heat iodine crystals in a crucible with an inverted funnel placed over it. The solid iodine will turn directly into a purple gas, and upon cooling on the funnel surface, it will turn back into solid crystals without ever becoming a liquid.
+5. Describe the "Fire Triangle" and how it is used to decide the method for extinguishing a fire.
+    ◦ Answer: The Fire Triangle represents the three factors needed for fire: fuel, oxygen, and heat. To extinguish a fire, you must remove one: spraying water removes heat; covering with sand or a wet gunny bag removes the oxygen supply.

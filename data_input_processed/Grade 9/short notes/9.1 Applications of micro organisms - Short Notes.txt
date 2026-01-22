@@ -1,0 +1,18 @@
+Grade 9 - Applications of Micro organisms - Short Notes
+
+DEFINITION:
+Micro-organisms are tiny living organisms that cannot be seen clearly with the naked eye. They include bacteria, fungi, algae, protozoa, and viruses. These organisms are crucial in science because they play vital roles in agriculture, medicine, industry, and environmental conservation, making them essential for human welfare and ecological balance.
+
+KEY COMPONENTS:
+Micro-organisms are categorized into five main groups: bacteria (unicellular with various shapes), fungi (unicellular or multicellular that thrive on moist surfaces), protozoa (unicellular organisms with structures for locomotion), algae (possess chlorophyll for photosynthesis), and viruses (display both living and non-living characteristics). They can survive in diverse environments from soil and water to extreme conditions like hot springs and even within living organisms.
+
+REAL-WORLD APPLICATIONS:
+Micro-organisms serve as nature's recycling agents and industrial partners. In agriculture, they fix atmospheric nitrogen through bacteria like Rhizobium in legume root nodules, making soil nitrogen available to plants. They decompose organic matter to produce compost and create bio-fertilizers. In medicine, fungi and bacteria produce life-saving antibiotics like penicillin, while weakened or killed microbes create vaccines against diseases like polio and tetanus. Industries use them to produce dairy products, biogas, alcohol, and even extract metals from low-grade ores through bio-leaching.
+
+EXAMPLES:
+1. Yogurt production: Lactobacillus bacteria ferment lactose in milk, creating lactic acid that preserves the product and gives it tangy flavor.
+2. Golden Rice development: Scientists inserted genes from Erwinia uredovora bacteria into rice plants to produce vitamin A, addressing malnutrition in developing countries.
+3. Bio-remediation: Pseudomonas bacteria are used to clean up oil spills by breaking down petroleum hydrocarbons in ocean water.
+
+SIGNIFICANCE:
+Understanding micro-organisms is fundamental to modern biotechnology, sustainable agriculture, and environmental protection. They enable us to develop resistant crops, create renewable energy, produce medicines, and clean up environmental pollution. Their applications continue to expand, making them essential for solving global challenges like food security, disease prevention, and environmental conservation in the 21st century.

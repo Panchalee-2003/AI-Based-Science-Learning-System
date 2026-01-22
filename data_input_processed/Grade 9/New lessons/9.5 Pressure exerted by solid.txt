@@ -1,0 +1,382 @@
+Grade: 9
+Subject: Science
+Lesson: Pressure Exerted by Solid
+Source: Sri Lanka Government Textbook
+
+# 9.5 Pressure Exerted by Solid
+
+## 5.1 Introduction to Pressure
+
+You may have experienced that, when the strap of your school bag is narrow, it is uncomfortable to the shoulder. When it is broad it is not that uncomfortable.
+
+### School Bag Example
+
+There are two school bags of equal weight:
+- The shoulder strap of one is **narrow**
+- The shoulder strap of the other is **broad**
+
+**Key Observation:** Though the strap is narrow or broad, the force exerted by the weight of school bag is the same. But:
+- When the strap is narrow, the **contact area is less**
+- When the strap is broad, that area is **more**
+
+**Conclusion:** Thus it is clear that, though the force is the same, the pressure against the shoulder differs with the area of contact of the strap.
+
+### Weight Comparison Example
+
+Consider two bags having the straps of the same breadth and different weights of books:
+- The bag with more weight gives **more pressure** against the shoulder
+
+**Force Distribution:** The force exerted by the weight of the school bag is distributed throughout the area of contact. It is the distributed force, that is felt by the shoulder.
+
+**Pressure Distribution:** When the strap of the bag is broad, the force is distributed over a large area. Hence, the pressure felt by the shoulder is less. In these instances, it is useful to know the force exerted over a unit area.
+
+## Definition of Pressure
+
+**The force exerted over a unit area is known as the pressure.**
+
+## Factors Affecting Pressure
+
+Let us do Activity 5.1 to study the factors affecting the pressure.
+
+## Activity 5.1: Studying Force Effect on Pressure
+
+### Materials Required
+- Several cakes of soap
+- Thin metal wire
+- Several bags of sand with the weight of 10 N each
+- A piece of plank which is longer than the length of the cake of soap and similar in breadth
+- A stop watch
+
+### Procedure
+1. Place the cake of soap on the plank which is kept on two tables as shown in figure 5.3
+2. Hang one sand bag on the wire which is sent around the cake of soap
+3. Observe what happens
+4. Increase the number of sand bags one by one using a new cake of soap in each instance
+5. Measure the time taken to pass the metal wire through each cake of soap
+
+### Results Table
+
+**Table 5.1: Force Effect on Cutting Time**
+
+| Instance | No. of sand bags hung | Weight of sand bags (N) | Time taken to cut through the cake of soap (s) |
+|----------|----------------------|------------------------|------------------------------------------------|
+| 01 | 01 | 10 | - |
+| 02 | 02 | 20 | |
+| 03 | | | |
+| 04 | | | |
+
+### Analysis
+
+In Activity 5.1, sometimes one sand bag will not be enough for the wire to cut through the cake of soap. If it is so, the reason is that the force exerted by the weight of one sand bag is not enough to cut the cake of soap. When the number of sand bags are being increased, time taken for the wire to cut through the cake of soap becomes less.
+
+### Conclusions
+
+**Two facts are revealed by this activity:**
+1. **Force affects the pressure** exerted on a solid object
+2. **Pressure increases with the increase of force**
+
+These facts are confirmed by Activity 5.2.
+
+## Activity 5.2: Studying Force and Pressure Relationship
+
+### Materials Required
+- A piece of plank with the size of 15 cm × 10 cm × 1 cm
+- A piece of plank with the size of 20 cm × 15 cm × 1 cm
+- A wooden block with the size of 15 cm × 10 cm × 5 cm
+- A piece of sponge with the size of 15 cm × 10 cm × 5 cm
+- Four 1" nails
+- A ruler of 15cm or scale
+- Weight of 2 kg
+- Weight of 5 kg
+- A hammer
+- A Newton spring balance
+
+### Procedure
+
+#### Step 1: Setup
+- Fix the planks of the sizes 20 cm × 15 cm × 1 cm and 15 cm × 10 cm × 1 cm as shown in figure 5.4a, with nails
+- Paste the scale of 15 cm along the 20 cm long vertical side of the plank
+
+#### Step 2: Initial Measurements
+- Place the piece of sponge on the horizontal plank as shown in figure 5.4b
+- Note down the reading of the scale, which is relevant to the upper horizontal edge of the piece of sponge
+
+#### Step 3: Adding Weight
+- Weigh the wooden block of 15 cm × 10 cm × 5 cm using the Newton spring balance
+- Place this wooden block on the piece of sponge, as shown in figure 5.4c
+- Note down the new reading of scale at the upper edge of the piece of sponge
+
+#### Step 4: Progressive Weight Addition
+- Place the weight of 2 kg on the wooden block as shown in figure 5.4d and take the reading of the upper edge of the piece of sponge as before
+- Remove the weight of 2 kg and place the weight of 5 kg on the wooden block and take the reading
+
+### Results Table
+
+**Table 5.2: Force and Sponge Compression**
+
+| Instance | Force exerted on the piece of sponge (N) | Reading at the upper edge of the piece of sponge (cm) | Reduction of the height of sponge (cm) |
+|----------|------------------------------------------|------------------------------------------------------|--------------------------------------|
+| Sponge only | | | |
+| Wooden block on the sponge | | | |
+| Wooden block and weight of 2 kg on the sponge | | | |
+| Wooden block and weight of 5 kg on the sponge | | | |
+
+### Analysis and Conclusion
+
+In every instance of the above activity, the area of the wooden block, in contact with the piece of sponge is the same. The force exerted on the piece of sponge is increased gradually. Accordingly, the contraction of the sponge is also increased. Thus, it is clear that the pressure on the piece of sponge is increased gradually.
+
+**Therefore, it can be concluded that the pressure increases with the increase of force.**
+
+## Activity 5.3: Studying Area Effect on Pressure
+
+### Materials Required
+- A cake of soap
+- A piece of thin wire with the diameter of 0.2 mm
+- A piece of thick wire with the diameter of 1.5 mm
+- A sand bag of the weight of 20N
+- A piece of plank which is similar in breadth to the cake of soap
+
+### Procedure
+1. Place the piece of plank between two table-tops and keep the cake of soap on the plank as shown in figure 5.5
+2. Send the thick wire around the cake of soap and hang the sand bag of 20 N weight
+3. Observe what happens
+4. Remove the thick wire and repeat the above step using the thin wire
+5. Observe what happens again
+
+### Observations and Analysis
+
+In Activity 5.3 above, same weight is used in both instances; with the thick wire as well as with the thin wire. Hence, the force exerted on the cake of soap is the same in both instances. But, the cake of soap is cut through easily when the thin wire is used.
+
+**Reason:** The force acted on unit area of the cake of soap is greater when the thin wire is used. That means, the pressure is greater when thin wire is used, than when the thick wire is used. Cutting through the cake of soap is easier when more pressure is exerted.
+
+## Activity 5.4: Confirming Area-Pressure Relationship
+
+### Materials Required
+- A piece of plank with the size of 15 cm × 10 cm × 1 cm
+- A piece of plank with the size of 20 cm × 15 cm × 1 cm
+- A wooden block (A) with the size of 15 cm × 10 cm × 5 cm
+- A piece of sponge (B) with the size of 15 cm × 10 cm × 5 cm
+- A piece of sponge (C) with the size of 15 cm × 5 cm × 5 cm
+- A piece of sponge (D) with the size of 10 cm × 5 cm × 5 cm
+- Four 1" nails
+- A scale of 15 cm
+- A hammer
+- A Newton spring balance
+
+### Procedure
+
+#### Step 1: Setup and Initial Measurement
+- Weigh the wooden block using the spring balance
+- Paste the scale of 15 cm on to the L shaped frame made as in Activity 5.2
+
+#### Step 2: Testing Different Contact Areas
+
+**Test with Sponge B (15 cm × 10 cm):**
+- Place the sponge B on the plank
+- Note down the reading of the scale relevant to the upper horizontal edge of the sponge
+- Place the 15 cm × 10 cm surface of the wooden block on the sponge as shown in figure 5.6a
+- Note down the new reading of the scale relevant to the upper horizontal edge of the sponge
+
+**Test with Sponge C (15 cm × 5 cm):**
+- Remove the sponge B and place the sponge C on the plank (place the 15 cm × 5 cm surface horizontally)
+- Note down the reading of the scale relevant to the upper horizontal edge of the sponge
+- Place the 15 cm × 5 cm surface of the wooden block on the sponge
+- Note down the reading of the scale relevant to the upper horizontal edge of the sponge
+
+**Test with Sponge D (10 cm × 5 cm):**
+- Remove the sponge C and place the sponge D on the plank (place the 10 cm × 5 cm surface horizontally)
+- Note down the reading relevant to the upper horizontal edge
+- Place the 10 cm × 5 cm surface of the wooden block on the 10 cm × 5 cm surface of the sponge
+- Take the reading of the upper edge of the sponge
+
+### Results Table
+
+**Table 5.3: Area Effect on Pressure**
+
+| Instance | Force exerted on the surface (N) | Contact surface area (cm²) | Height of the sponge (cm) | Reduction of the height of sponge (cm) |
+|----------|----------------------------------|---------------------------|---------------------------|--------------------------------------|
+| Sponge B only | | | | |
+| When wooden block contacts its 15 cm × 10 cm surface | | | | |
+| Sponge C only | | | | |
+| When wooden block contacts its 15 cm × 5 cm surface | | | | |
+| Sponge D only | | | | |
+| When wooden block contacts its 10 cm × 5 cm surface | | | | |
+
+### Analysis and Conclusions
+
+During this activity, same wooden block is kept on all sponges. Therefore, the force exerted on all different sponges is the same. But, the contact area of the wooden block on each piece of sponge is changed.
+
+**Key Observations:**
+- When the contact area is large, the contraction of the sponge is less
+- When that area is less, the contraction of sponge is higher
+
+**Therefore, it is clear that:**
+- The pressure is less when the contact area is high
+- The pressure is high when the contact area is low
+
+### Final Conclusions
+
+**The pressure exerted by a solid object on a solid surface depends on two factors:**
+1. **Perpendicular force acting on the surface**
+2. **Surface area on which the force is acting**
+
+**Additional Conclusions:**
+- The pressure exerted by a solid object on a solid surface depends on the surface area on which the force is acting
+- Higher the surface area on which the force is acting, pressure becomes low
+- Lower the surface area on which the force is acting, pressure becomes high
+
+## Mathematical Definition of Pressure
+
+**Pressure is defined as the perpendicular force acting normally on a unit area.**
+
+**Pressure exerted by a solid object on a solid surface can be calculated according to the following formula:**
+
+```
+Pressure = Perpendicular force / Surface area on which the force is acting
+```
+
+## Units of Pressure
+
+Units of pressure can be deduced by using the above relationship of pressure:
+
+- The standard unit of measuring force is **N (Newton)**
+- The standard unit of measuring surface area is **m² (square metre)**
+
+**Therefore:**
+```
+Pressure = N / m² = Nm⁻² (Newtons per square meter)
+```
+
+The standard unit of measuring pressure is **Nm⁻²**. It is also known as **Pascal (Pa)**. In honour of the French mathematician Blaise Pascal, the unit of pressure was named after him.
+
+**Important Relationship:** 1 Nm⁻² = 1 Pa
+
+## Solved Examples
+
+### Example 1
+**Problem:** What is the pressure exerted on a surface of 2 m², when a normal force of 300 N is acting on it?
+
+**Solution:**
+```
+Pressure = Perpendicular force / Surface area on which the force is acting
+         = 300 N / 2 m²
+         = 150 Nm⁻² or 150 Pa
+```
+
+### Example 2
+**Problem:** Weight of a cubic box is 400 N. It is kept on a horizontal plane surface. Pressure exerted by the box on the surface is 200 Pa. What is the contact area of the surface of the box?
+
+**Solution:**
+```
+Pressure = Perpendicular force / Surface area
+Surface area = Perpendicular force / Pressure
+Surface area = 400 N / 200 Pa
+Surface area = 2 m²
+```
+
+## Practical Applications of Pressure Principles
+
+### Increasing Pressure
+
+**Sharpening Knives:**
+When cutting something it is easier if the knife is well sharpened. When sharpening, the knife-edge becomes very thin. It can exert a high pressure on the object. So, the object can be cut thinner and easier.
+
+**Ice Skating:**
+The bottom of the skates used by skiers is made sharp like a knife-edge. Because of this, a high pressure is exerted on ice, when the skater is skating. That high pressure makes the ice liquify and form a slippery surface.
+
+### Decreasing Pressure
+
+**Heavy Vehicles:**
+Roads can be easily damaged because of the high pressure exerted by heavily loaded trucks and container carriers. To avoid this, such vehicles are made with a large number of wheels. Then, the contact area with the road is increased and the pressure is decreased. Hence, the damages to the roads are minimized.
+
+## Summary
+
+### Key Concepts
+
+1. **Definition:** Pressure is the force exerted over a unit area
+2. **Formula:** Pressure = Force ÷ Area
+3. **Units:** Pascal (Pa) = Nm⁻²
+4. **Factors Affecting Pressure:**
+   - **Force:** Pressure increases with increase in force
+   - **Area:** Pressure decreases with increase in contact area
+5. **Practical Applications:**
+   - **Increase Pressure:** Sharp knives, ice skates
+   - **Decrease Pressure:** Wide tires, broad bag straps
+
+### Important Relationships
+
+- **Direct Proportionality:** Pressure ∝ Force (when area is constant)
+- **Inverse Proportionality:** Pressure ∝ 1/Area (when force is constant)
+
+## Exercise
+
+### Question 1
+What is the unit of measuring pressure?
+1. Nm²
+2. Nm
+3. Nm⁻¹
+4. Nm⁻²
+
+### Question 2
+What is the unit of measuring pressure, that indicates specific name?
+1. Newton
+2. Joule
+3. Pascal
+4. Watt
+
+### Question 3
+Consider the following statements about pressure:
+
+a. Pressure is equal to the ratio, Perpendicular force / Surface area
+b. Pressure increases when perpendicular force is increased
+c. Pressure increases when surface area is increased
+
+Which of the above statements are true?
+1. a and b only
+2. a and c only
+3. b and c only
+4. a, b and c
+
+### Question 4
+A perpendicular force of 60 N was applied on an area of 3 m². What is the pressure exerted on the surface?
+1. 60 N × 3 m²
+2. 3 m² / 60 N
+3. 60 N / 3 m²
+4. 60 N × 3 m²
+
+### Question 5
+The pressure was 50 Pa, when a perpendicular force was applied on a surface area of 2.5 m². The force applied was:
+1. 1/25 N
+2. 1/20 N
+3. 20 N
+4. 125 N
+
+### Question 6
+In which of these instances, the devices are applied to decrease pressure?
+[Four options showing different devices would be displayed here]
+
+### Question 7
+**Short Answer Questions:**
+1. (a) What are the units of pressure?
+   (b) Mention the factors affecting pressure.
+   (c) Write down a relationship for pressure in terms of those factors.
+
+2. (a) Write two examples where the factor, area is practically used to increase pressure.
+   (b) Mention two examples where the factor, area is practically used to decrease pressure.
+   (c) State two examples where the factor, perpendicular force is practically used to increase pressure.
+
+### Question 8
+The length, breadth and height of the cuboid shown in the figure are 2 m, 1 m and 1 m respectively. Its weight is 400 N.
+
+(a) The cuboid is kept on a horizontal surface as shown in the figure. How much is the pressure acting on the surface?
+
+(b) While the cuboid is in the position as in part (a), an object weighing 150 N is kept on it. Then, what is the pressure acting on the horizontal surface.
+
+(c) The object weighing 150 N is removed and the cuboid is kept to contact its surface B with the horizontal surface. Then, what is the pressure exerted on the horizontal surface?
+
+## Technical Terms
+
+| English | Sinhala | Tamil |
+|---------|---------|-------|
+| Pressure | පීඩනය | AgUPD |
+| Perpendicular force | ඍජ

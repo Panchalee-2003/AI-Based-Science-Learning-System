@@ -1,0 +1,195 @@
+Grade: 10
+Subject: Science
+Lesson: Resultant force
+Source: Sri Lanka Government Textbook
+
+## 9.1 Introduction to Resultant Force
+
+When multiple forces act on an object, their combined effect is called the resultant force. The resultant force determines whether an object will move and in what direction.
+
+### Example:
+When one person pushes a car, it may not move. When three people push together, the car moves because the forces combine to create a larger resultant force.
+
+## 9.2 Resultant of Two Collinear Forces
+
+Collinear forces act along the same line of action.
+
+### Forces Acting in the Same Direction
+When forces act in the same direction, they add up:
+
+**Formula:** F_resultant = F₁ + F₂
+
+**Example:**
+- Force 1 = 8 N
+- Force 2 = 6 N
+- Resultant = 8 N + 6 N = 14 N
+
+### Forces Acting in Opposite Directions
+When forces act in opposite directions, they subtract:
+
+**Formula:** F_resultant = F₁ - F₂ (taking direction into account)
+
+**Example:**
+- Force 1 = 10 N (positive direction)
+- Force 2 = 4 N (opposite direction)
+- Resultant = 10 N - 4 N = 6 N (in the direction of the larger force)
+
+### Equilibrium
+When forces are equal and opposite:
+- Resultant force = 0
+- Object remains at rest or moves with constant velocity
+
+## 9.3 Resultant of Two Parallel Forces
+
+Parallel forces act in parallel lines but may not be collinear.
+
+### Same Direction
+When two parallel forces act in the same direction:
+
+**Formula:** F_resultant = F₁ + F₂
+
+**Example:**
+- Force 1 = 150 N
+- Force 2 = 200 N
+- Resultant = 350 N
+
+### Experimental Verification
+Using a wooden strip with three holes and Newton balances:
+- Forces at holes A and B
+- Balancing force at hole C
+- Result: F_A + F_B = F_C
+
+## 9.4 Resultant of Two Inclined Forces
+
+When forces act at an angle to each other, the resultant can be found using:
+1. Parallelogram method
+2. Triangle method
+
+### Direction of Resultant
+- The resultant always lies between the two forces
+- Direction depends on the relative magnitudes of the forces
+
+## 9.5 Vector Addition
+
+Force is a vector quantity, meaning it has both magnitude and direction.
+
+### Vector Addition Rules:
+1. Forces in same direction: Add magnitudes
+2. Forces in opposite directions: Subtract magnitudes
+3. Forces at angles: Use parallelogram or triangle method
+
+### Graphical Methods:
+
+#### Parallelogram Method:
+1. Draw forces to scale
+2. Complete the parallelogram
+3. Diagonal represents resultant
+
+#### Triangle Method:
+1. Draw first force
+2. Draw second force from end of first
+3. Resultant goes from start of first to end of second
+
+## 9.6 Practical Applications
+
+### Daily Life Examples:
+1. **Team pulling:** Multiple people pulling in same direction
+2. **Rope pulling:** Forces on both ends of rope
+3. **Vehicle movement:** Multiple forces acting on vehicle
+
+### Advantages of Resultant Force:
+- Combines small forces into effective large force
+- Easier to achieve desired motion
+- More efficient use of available force
+
+## 9.7 Problem Solving
+
+### Steps to Find Resultant Force:
+1. Identify all forces acting on object
+2. Choose positive direction
+3. Add forces in positive direction
+4. Subtract forces in negative direction
+5. Calculate net force
+
+### Example Problem:
+Two forces act on a block:
+- Force A: 15 N to the right
+- Force B: 8 N to the left
+
+**Solution:**
+- Choose right as positive direction
+- Net force = 15 N - 8 N = 7 N to the right
+
+## 9.8 Special Cases
+
+### Zero Resultant:
+- Forces cancel each other
+- Object in equilibrium
+- No acceleration
+
+### Maximum Resultant:
+- All forces in same direction
+- Forces add completely
+- Maximum acceleration possible
+
+## 9.9 Force Combination Rules
+
+### For Multiple Forces:
+1. **Same direction:** Add all forces
+2. **Opposite directions:** Subtract smaller from larger
+3. **Mixed directions:** Group by direction, then combine
+
+### Example with Three Forces:
+- Force 1: 12 N right
+- Force 2: 8 N right  
+- Force 3: 5 N left
+
+Net force = (12 + 8) - 5 = 15 N right
+
+## 9.10 Applications in Technology
+
+### Mechanical Systems:
+1. **Cranes:** Multiple cables supporting loads
+2. **Bridges:** Forces distributed across structure
+3. **Vehicles:** Combined forces for motion
+
+### Safety Considerations:
+- Resultant forces must not exceed material strength
+- Multiple small forces preferred over single large force
+- Force distribution prevents damage
+
+## Exercise
+
+**1.** Two forces of 12 N and 8 N act in the same direction. Find the resultant.
+
+**2.** Forces of 15 N and 20 N act in opposite directions. Calculate the resultant.
+
+**3.** A 10 N force acts east, and a 6 N force acts north. What is the resultant?
+
+**4.** Three forces act on an object: 5 N north, 12 N south, and 8 N north. Find the net force.
+
+**5.** When is the resultant force zero? Give two examples.
+
+**6.** A box requires 25 N of force to move. Two people push with forces of 10 N and 12 N in the same direction. Will the box move?
+
+## Summary
+
+• Resultant force is the combined effect of multiple forces
+• Collinear forces act along the same line
+• Parallel forces act in parallel lines
+• Forces in same direction add; opposite directions subtract
+• Vector addition methods are used for forces at angles
+• Resultant force determines motion of objects
+• Multiple small forces can combine to produce large effects
+• Understanding resultant forces helps solve practical problems
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Resultant force | ප්‍රතිඵල බලය | prathiphala balaya |
+| Collinear forces | එක් රේඛීය බල | eka reekhiya bala |
+| Parallel forces | සමාන්තර බල | samana thara bala |
+| Equilibrium | සමතුලිතභාවය | samathulitha bhavaya |
+| Vector | වෙක්ටරය | vectariya |
+| Net force | පිරිමිත බලය | pirimitha balaya |

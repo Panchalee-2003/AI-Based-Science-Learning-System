@@ -1,0 +1,520 @@
+Grade: 11
+Subject: Science
+Lesson: Power and energy of electric appliances
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+We use electric energy to do various jobs in our daily lives conveniently. On all these occasions, we convert electric energy into another form of energy to suit our requirements. This energy conversion takes place in various electric appliances. The instruments used for these energy conversions are known as electric appliances.
+
+### Common Energy Conversions in Electric Appliances
+
+| Appliance | Energy Conversion |
+|-----------|------------------|
+| Fluorescent light | Electric energy → Light |
+| Television set | Electric energy → Light, sound |
+| Radio set | Electric energy → Sound |
+| Electric oven | Electric energy → Heat |
+| Microwave oven | Electric energy → Heat |
+| Induction cooker | Electric energy → Heat |
+| Electric heater | Electric energy → Heat |
+| Electric motor | Electric energy → Kinetic energy |
+
+## 10.1 Power Output of an Electric Appliance
+
+### Definition of Power
+
+**Power** is the rate of doing work or the energy consumed in a unit time.
+
+For electric appliances:
+- Power is the work done in a unit time
+- Power is the energy consumed in a unit time
+
+### Power Formula
+
+When an electric appliance operates with a potential difference V and draws a current I, the power P is given by:
+
+```
+P = VI
+```
+
+Where:
+- P = Power (Watts, W)
+- V = Voltage (Volts, V)
+- I = Current (Amperes, A)
+
+### Worked Examples
+
+**Example 1:** Filament bulb connected to 12V with 2A current
+```
+P = VI
+P = 12 × 2 W
+P = 24 W
+```
+The power of the bulb is 24 W.
+
+**Example 2:** Electric oven with 230V supply and 2000W output
+```
+P = VI
+2000 = 230 × I
+I = 2000/230 = 8.69 A
+```
+The current drawn by the oven is 8.69 A.
+
+### Energy Conversion in Appliances
+
+- **Heating appliances:** All electric energy converted to heat
+- **Other appliances:** Part converted to desired energy, part lost as heat due to internal resistance
+
+## 10.2 Electric Energy Consumed by Electric Appliances
+
+### Relationship Between Power and Energy
+
+Since power is the rate of energy consumption:
+- Energy consumed in unit time = P
+- Total energy consumed in time t = Pt
+
+### Energy Formula
+
+```
+E = Pt
+```
+
+Since P = VI:
+```
+E = VIt
+```
+
+Where:
+- E = Electrical energy (Joules, J)
+- P = Power (Watts, W)
+- V = Voltage (Volts, V)
+- I = Current (Amperes, A)
+- t = Time (seconds, s)
+
+### Worked Examples
+
+**Example 1:** Car headlight (50W) operated for 1.5 hours
+```
+E = Pt
+E = 50 × 1.5 × 60 × 60 J
+E = 270,000 J
+```
+The energy consumed is 270,000 J.
+
+**Example 2:** 6V bicycle bulb with 0.6A current for 5 minutes
+```
+E = VIt
+E = 6 × 0.6 × 5 × 60
+E = 1,080 J
+```
+Total electric energy consumed is 1,080 J.
+
+## 10.3 Efficiency of Electric Appliances and Energy Conservation
+
+### Definition of Efficiency
+
+**Efficiency** is the ratio of useful energy output to total energy input, expressed as a percentage.
+
+```
+Efficiency = (Useful energy output / Total energy input) × 100%
+```
+
+### Energy-Saving Appliances Comparison
+
+**Table 10.1 - Power and Lifetimes of Various Bulb Types**
+
+| Light Source | Power | Life Time | Efficiency |
+|--------------|-------|-----------|------------|
+| Filament bulbs | 60 W | 1,200 h | Low |
+| Fluorescent tubes | 22 W | 3,000 h | Medium |
+| CFL bulbs | 11-13 W | 8,000 h | High |
+| LED lights | 6-8 W | 50,000 h | Very High |
+
+**Advantages of LED bulbs:**
+- Lowest power consumption
+- Longest lifespan
+- Most efficient lighting solution
+- **Limitation:** High initial cost in Sri Lanka
+
+### Cooking Appliance Efficiency
+
+#### Efficiency Rankings (Highest to Lowest)
+1. **Immersion heater:** Highly efficient for water heating
+   - All heat transferred to water
+   - No heat loss to surroundings
+
+2. **Induction cookers:** Very efficient
+   - Variable magnetic field generates heat only at utensil bottom
+   - No heat loss to surroundings
+
+3. **Microwave ovens:** Very efficient for suitable foods
+   - Heat produced inside food items
+   - No heat loss to surroundings
+
+4. **Rice cookers with hot plates:** More efficient than open heaters
+   - Less heat loss from enclosed design
+
+5. **Old heating coil cookers:** Least efficient
+   - Significant heat loss to surroundings
+
+### Energy Conservation Tips
+
+#### Efficient Usage Practices
+1. **Batch processing:** Iron all weekly clothes in one session
+   - Saves electricity used in initial heating
+
+2. **Switch off unused lights:** Turn off all unwanted lights
+
+3. **Use efficient bulbs:** CFL and LED bulbs instead of filament bulbs
+
+4. **Choose appropriate fans:** Table fans more efficient than ceiling fans for cooling
+
+5. **Maximize appliance efficiency:** Use most efficient device for each purpose
+
+#### Example Calculation
+If 40% of energy is lost as heat:
+- **Efficiency = 60%**
+- **Energy waste = 40%**
+
+## 10.4 Home Electric Circuits
+
+### Electric Power Distribution
+
+Electric energy for homes comes from the national electric grid:
+
+1. **Generation:** Power stations generate electricity
+2. **Step-up:** Voltage raised to 132 kV or 220 kV using transformers
+3. **Distribution:** High voltage distributed throughout island
+4. **Step-down:** Reduced to 33 kV or 11 kV at distribution centers
+5. **Final step-down:** Reduced to 230V for household supply
+6. **Supply:** Alternating current at 50 Hz frequency
+
+### 10.4.1 Components of a Domestic Electric Circuit
+
+#### Distribution System Components
+
+**A - Distribution wire:** Main power line from grid
+**B - Supply cable:** Connection to house
+**C - Overload circuit breaker (Service fuse):** Main protection
+**D - Electric meter:** Records energy consumption
+**E - Isolator (Main switch with fuse):** Disconnects household circuit
+**F - RCCB (Residual Current Circuit Breaker):** Shock protection
+**G - MCBs (Miniature Circuit Breakers):** Individual circuit protection
+**H - Switch:** Controls individual appliances
+**I - Plug socket:** Connection point for appliances
+**J - Earth wire:** Safety grounding
+**K - Light bulb:** Lighting appliance
+
+#### Detailed Component Functions
+
+##### 1. Overload Circuit Breaker (Service Fuse)
+**Function:** Main household protection
+- **Current limit:** Maximum 40 A
+- **Operation:** Disconnects power if current exceeds limit
+- **Location:** First component after distribution wire
+- **Connection:** Only live wire is disconnected
+- **Reset:** Manual lever operation
+
+**Alternative:** Service fuse (older systems)
+- **Material:** Lead-tin alloy wire
+- **Operation:** Wire melts when overheated by excessive current
+- **Housing:** Ceramic tube or mount
+
+##### 2. Electricity Meter
+**Function:** Records energy consumption for billing
+- **Unit:** Kilowatt hours (kWh)
+- **Connection:** Between overload breaker and main switch
+- **Ownership:** Belongs to electricity provider
+- **Location:** After overload circuit breaker
+
+##### 3. Isolator (Main Switch with Main Fuse)
+**Function:** Disconnects household circuit for maintenance
+- **Current limit:** 30 A maximum
+- **Type:** Dual pole switch (disconnects both live and neutral)
+- **Alternative:** Main switch with 30A fuse (older systems)
+- **Purpose:** Safety disconnection for repairs
+
+##### 4. Residual Current Circuit Breaker (RCCB/Trip Switch)
+**Function:** Protects residents from electric shocks
+- **Current sensitivity:** 35 mA leakage detection
+- **Operation:** Automatically disconnects on current leak
+- **Additional protection:** Disconnects at 30 A (short circuit)
+- **Type:** Dual pole switch
+- **Principle:** Electromagnetic induction
+
+**Operating Conditions:**
+- Current leakage to ground or appliance casing
+- Short circuit with high current flow
+- Lightning activity (sometimes)
+
+##### 5. Distribution Box
+**Function:** Distributes electricity to different circuits
+**Circuit Types:**
+- **Lighting circuits:** Maximum 6 A current
+- **Plug circuits:** Maximum 13 A current
+
+**Components:**
+- **Bus bars:** Current distribution rails
+- **MCBs/Fuses:** Individual circuit protection
+
+##### 6. Miniature Circuit Breakers (MCBs) and Fuses
+**Function:** Protect individual circuits from overcurrent
+
+**Current Ratings:**
+- **Lighting circuits:** 6 A MCB (5 A fuse in older systems)
+- **Plug circuits:** 13 A MCB (15 A fuse in older systems)
+
+**MCB Advantages:**
+- **Automatic operation:** Disconnects when current exceeds limit
+- **Easy reset:** Manual lever operation
+- **Selective protection:** Only disconnects affected circuit
+- **Reusable:** No replacement needed
+
+**Fuse Characteristics:**
+- **One-time use:** Wire melts and needs replacement
+- **Older technology:** Being replaced by MCBs
+- **Protection:** Only against overcurrent, not shock
+
+##### 7. Consumer Unit
+**Function:** Modern integrated protection system
+**Components:** Isolator, RCCB, and distribution box in one unit
+
+##### 8. Switches and Plug Sockets
+
+**Switches:**
+- **Function:** Control individual appliances
+- **Types:** Single switch, multiple switches on same board
+- **Connection:** Always connected to live wire
+- **Safety:** No shock risk when switch is off
+
+**Plug Sockets:**
+- **Three-pin sockets:** Live, neutral, and earth connections
+- **Two-pin sockets:** Live and neutral only (modern plastic appliances)
+- **Earth connection:** Larger terminal for appliance metal casing
+- **Safety function:** RCCB activation through earth connection
+
+##### 9. Connecting Wires
+
+**Wire Specifications:**
+- **1 mm² cross-section:** For 5-6 A currents
+- **1.5 mm² effective cross-section:** For 13-15 A currents
+- **Material:** Copper wires with PVC insulation
+
+**Color Coding (Current Standard):**
+- **Brown:** Live wire
+- **Blue:** Neutral wire
+- **Green:** Earth wire
+
+**Older Color Coding:**
+- **Red:** Live wire
+- **Black:** Neutral wire
+- **Green:** Earth wire
+
+### 10.4.2 Domestic Electric Circuit Configuration
+
+#### Circuit Arrangement
+- **Connection type:** Parallel connection for all bulbs and plugs
+- **Switch connection:** All switches connected to live wire
+- **Safety principle:** No shock risk when switch is off
+
+#### Circuit Types
+
+##### Lighting Circuits
+- **Current limit:** 6 A maximum
+- **Connections:** Bulbs and two 6A plugs
+- **Protection:** 6 A MCB or 5 A fuse
+
+##### Plug Circuits
+- **Current limit:** 13 A maximum
+- **Connections:** Only plugs (no bulbs)
+- **Protection:** 13 A MCB or 15 A fuse
+- **Usage:** Kitchen and high-power appliances
+
+##### Ring Circuits
+**Advantage:** Smaller diameter cables can be used
+**Reason:** Each plug receives current through two wires
+
+### 10.4.3 Live and Neutral Wires
+
+#### Live Wire
+**Definition:** Cable that is not grounded
+**Voltage:** 230V potential relative to ground
+**Risk:** Touching causes electric shock
+**Purpose:** Essential for RCCB operation
+**Protection:** RCCB disconnects if live wire grounds
+
+#### Neutral Wire
+**Definition:** Grounded cable
+**Voltage:** 0V potential relative to ground
+**Safety:** Touching from ground causes no shock
+**Function:** Completes electrical circuit
+
+#### RCCB Operation Principle
+- **Normal operation:** Equal current in live and neutral wires
+- **Fault condition:** Leakage current creates imbalance
+- **Detection:** Electromagnetic induction detects imbalance
+- **Action:** Automatically disconnects circuit
+
+### 10.4.4 Protective Measures in Domestic Circuits
+
+#### Primary Protection Systems
+
+##### 1. Residual Current Circuit Breaker (RCCB)
+**Protects against:**
+- Current leakage from appliances
+- Electric shock to persons
+- Fire from overheated main cables (30A overcurrent)
+
+**Operation sequence for power restoration:**
+1. Turn OFF overload circuit breaker
+2. Turn ON RCCB lever (upward position)
+3. Turn ON overload circuit breaker
+
+##### 2. Fuses/MCBs
+**Protects against:**
+- Large currents in circuits
+- Short circuits
+- Overloaded circuits
+
+**Limitations:**
+- No protection against current leakage
+- No protection against electric shock
+
+#### Safety Precautions
+
+##### Electrical Safety Rules
+1. **Appropriate fuses:** Use correct 6A and 13A fuses only
+2. **Multi-plug limitations:** Don't exceed socket capacity
+3. **Proper plugs:** Use only suitable plugs for sockets
+4. **No wire insertion:** Never insert wires into sockets
+
+##### Personal Safety Measures
+1. **Rubber protection:** Use rubber slippers/carpet with electric iron
+2. **Bathroom safety:** Turn off power before changing bulbs
+3. **Unplug unused appliances:** Disconnect when not in use
+4. **Wet conditions:** Don't use electrical devices when wet
+5. **Wet hands:** Don't operate switches with wet hands
+
+##### Lightning Protection
+1. **Unplug devices:** During strong lightning activity
+2. **Avoid usage:** Refrain from using non-essential devices
+3. **RCCB limitation:** Doesn't protect against lightning damage
+
+##### Emergency Procedures
+1. **Power failure:** Don't turn on appliance switches
+2. **Fire situation:** Disconnect using overload circuit breaker
+3. **Maintenance:** Only trained electricians should perform work
+4. **RCCB testing:** Check function every few days using test button
+
+## 10.5 Measuring Electric Energy in Kilowatt Hours
+
+### Commercial Unit of Electric Energy
+
+**Unit:** Kilowatt hour (kWh)
+**Definition:** Energy consumed by 1 kW appliance in 1 hour
+
+### Relationship Between Units
+
+```
+1 kWh = 1 kW × 1 h
+1 kWh = 1000 W × 3600 s
+1 kWh = 3,600,000 J = 3.6 MJ
+```
+
+### Energy Calculation Formula
+
+```
+Number of kWh = (Power in Watts / 1000) × Number of hours
+```
+
+### Worked Examples
+
+**Example 1:** Monthly electricity consumption calculation
+
+Given:
+- 4 bulbs × 100W × 3 hours daily
+- 5 bulbs × 60W × 4 hours daily
+- Calculate monthly consumption (30 days)
+
+**Solution:**
+```
+Energy from 100W bulbs = 100 × 4 × 3 = 1,200 Wh daily
+Energy from 60W bulbs = 60 × 5 × 4 = 1,200 Wh daily
+Total daily energy = 1,200 + 1,200 = 2,400 Wh
+Monthly energy = 2,400 × 30 = 72,000 Wh = 72 kWh
+```
+
+### Billing Calculations
+
+**Example:** Tiered pricing structure
+- First 60 units: Rs. 7.50 per unit
+- Next 30 units: Rs. 10.00 per unit
+- For 75 units consumption:
+
+**Calculation:**
+```
+First 60 units: 60 × 7.50 = Rs. 450
+Next 15 units: 15 × 10.00 = Rs. 150
+Total bill: Rs. 450 + Rs. 150 = Rs. 600
+```
+
+## Summary
+
+### Key Concepts
+
+- **Power (P):** Rate of energy consumption, P = VI
+- **Energy (E):** Total consumption, E = VIt = Pt
+- **Efficiency:** Useful output/Total input × 100%
+- **Circuit protection:** RCCB (shock) + MCB/Fuse (overcurrent)
+- **Energy unit:** Kilowatt hour (kWh) for billing
+
+### Circuit Components and Functions
+
+| Component | Function | Protection Type |
+|-----------|----------|----------------|
+| Overload breaker | Main house protection | Overcurrent (40A) |
+| Electric meter | Energy measurement | Billing |
+| Isolator | Circuit disconnection | Safety (30A) |
+| RCCB | Shock protection | Leakage current (35mA) |
+| Distribution box | Circuit distribution | Individual circuits |
+| MCB/Fuse | Circuit protection | Overcurrent (6A/13A) |
+
+### Energy Conservation Principles
+
+1. **Choose efficient appliances:** LED over filament bulbs
+2. **Batch processing:** Minimize heating cycles
+3. **Switch off unused devices:** Eliminate standby losses
+4. **Proper maintenance:** Ensure efficient operation
+5. **Smart usage:** Use appropriate appliances for tasks
+
+### Safety Priorities
+
+1. **Professional installation:** Qualified electrician work
+2. **Regular testing:** RCCB function verification
+3. **Proper protection:** Correct fuse/MCB ratings
+4. **Emergency preparedness:** Know shutdown procedures
+5. **Weather awareness:** Lightning protection measures
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Power | Rate of energy consumption or work done per unit time |
+| Efficiency | Ratio of useful output to total input energy |
+| Electric circuit | Complete path for current flow |
+| Overload circuit breaker | Main protection device against excessive current |
+| RCCB | Residual Current Circuit Breaker for shock protection |
+| MCB | Miniature Circuit Breaker for circuit protection |
+| Live wire | Ungrounded wire carrying 230V potential |
+| Neutral wire | Grounded wire completing the circuit |
+| Earth wire | Safety grounding connection |
+| Kilowatt hour (kWh) | Commercial unit of electrical energy |
+| Consumer unit | Integrated electrical protection system |
+
+## Exercises
+
+### Power and Energy Calculations
+
+1. **Motor Current Calculation:**
+   - 750

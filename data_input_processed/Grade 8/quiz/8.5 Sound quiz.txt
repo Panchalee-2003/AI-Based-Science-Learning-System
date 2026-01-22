@@ -1,0 +1,161 @@
+Lesson 8.5: Sound Quiz
+
+1. What produces sound?
+A) Moving objects only
+B) Vibrating objects
+C) Silent objects
+D) Large objects only
+Correct Answer: B
+Explanation: Sound is produced by vibrating objects, whether they are strings, membranes, or air columns.
+
+2. What are the three main categories of sound sources?
+A) Solid, liquid, gas
+B) Natural, artificial, musical
+C) Vibrating membranes, air columns, strings/bars
+D) High, medium, low frequency
+Correct Answer: C
+Explanation: Sound sources are categorized by what part vibrates: membranes, air columns, or strings/bars.
+
+3. What is frequency of vibration?
+A) The loudness of sound
+B) The number of vibrations per unit time
+C) The type of sound produced
+D) The duration of vibration
+Correct Answer: B
+Explanation: Frequency is the number of vibrations of an object per unit time, measured in Hertz (Hz).
+
+4. If an object vibrates 50 times per second, what is its frequency?
+A) 50 Hz
+B) 50 seconds
+C) 50 vibrations
+D) 50 decibels
+Correct Answer: A
+Explanation: Frequency of 50 vibrations per second equals 50 Hz.
+
+5. How does the frequency change when a drum membrane is stretched tighter?
+A) Frequency decreases
+B) Frequency increases
+C) Frequency stays the same
+D) Frequency becomes zero
+Correct Answer: B
+Explanation: When the membrane is stretched tighter, the frequency of sound produced increases, making it sharper and higher.
+
+6. What happens to the frequency when the length of air column in a flute increases?
+A) Frequency increases
+B) Frequency decreases
+C) Frequency remains the same
+D) Frequency becomes zero
+Correct Answer: B
+Explanation: As the length of the vibrating air column increases, the frequency decreases, producing lower sounds.
+
+7. Which musical instrument produces sound by vibrating bars?
+A) Guitar
+B) Flute
+C) Xylophone
+D) Drum
+Correct Answer: C
+Explanation: Xylophone produces sound by vibrating plates/bars of different lengths.
+
+8. What type of sound is produced by methodical or formal vibrations?
+A) Noise
+B) Musical tones
+C) Artificial sound
+D) Natural sound
+Correct Answer: B
+Explanation: Musical tones are rhythmical sounds produced by methodical or formal vibrations and are pleasant to our ears.
+
+9. What is the range of frequencies that human ears can hear?
+A) 10 Hz to 10,000 Hz
+B) 20 Hz to 20,000 Hz
+C) 50 Hz to 50,000 Hz
+D) 100 Hz to 100,000 Hz
+Correct Answer: B
+Explanation: Human ears can hear frequencies from 20 Hz to 20,000 Hz.
+
+10. What is the main difference between musical tones and noise?
+A) Volume level
+B) Pleasantness to ears
+C) Source of production
+D) Frequency range
+Correct Answer: B
+Explanation: Musical tones are pleasant to our ears while noise is unpleasant, regardless of frequency.
+
+11. Which factor affects the frequency of sound from a vibrating string?
+A) Color of the string
+B) Length and tension of the string
+C) Material of the instrument
+D) Age of the instrument
+Correct Answer: B
+Explanation: Frequency changes with the length and tension of vibrating strings - shorter, tighter strings produce higher frequencies.
+
+12. What type of sound source includes drums and tabala?
+A) Vibrating strings
+B) Vibrating air columns
+C) Vibrating membranes
+D) Vibrating bars
+Correct Answer: C
+Explanation: Drums and tabala produce sound through vibrating membranes.
+
+13. Which traditional Sri Lankan instrument is mentioned in the lesson?
+A) Guitar
+B) Piano
+C) Daula (large drum)
+D) Violin
+Correct Answer: C
+Explanation: Daula (large drum) is mentioned as a traditional Sri Lankan instrument used in religious places.
+
+14. What is musical therapy?
+A) Playing music loudly
+B) Using music to heal mental stress and improve health
+C) Learning to play instruments
+D) Listening to music only
+Correct Answer: B
+Explanation: Musical therapy uses music to improve quality of life, heal mental stress, and provide spiritual happiness.
+
+15. How can the sound of a guitar be changed?
+A) By changing its color
+B) By adjusting string length and tension
+C) By changing the wood type
+D) By altering its size only
+Correct Answer: B
+Explanation: Guitar sound is changed by adjusting the length and tension of strings, which affects frequency.
+
+16. What happens when you tap shorter plates on a xylophone compared to longer plates?
+A) Same sound is produced
+B) Lower sound is produced
+C) Higher sound is produced
+D) No sound is produced
+Correct Answer: C
+Explanation: Tapping shorter plates produces higher frequency sounds compared to longer plates.
+
+17. Which animal can hear frequencies up to 70,000 Hz?
+A) Dog
+B) Human
+C) Bat
+D) Cat
+Correct Answer: C
+Explanation: Bats can hear sounds of higher frequencies up to 70,000 Hz.
+
+18. What is the unit used to measure frequency?
+A) Decibels
+B) Meters
+C) Hertz
+D) Seconds
+Correct Answer: C
+Explanation: Frequency is measured in Hertz (Hz), the international (SI) unit.
+
+19. Which of these produces natural sounds?
+A) Factory machines
+B) Vehicle engines
+C) Birds calling
+D) Electric guitars
+Correct Answer: C
+Explanation: Birds calling is an example of natural sound, while the others are artificial sounds.
+
+20. What is the characteristic of sounds below 20 Hz or above 20,000 Hz for humans?
+A) They are very loud
+B) They are pleasant to hear
+C) They cannot be heard by humans
+D) They are always musical tones
+Correct Answer: C
+Explanation: Humans cannot hear sounds with frequencies below 20 Hz or above 20,000 Hz.

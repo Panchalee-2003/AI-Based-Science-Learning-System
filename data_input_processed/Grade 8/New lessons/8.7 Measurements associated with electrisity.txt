@@ -1,0 +1,325 @@
+Grade: 8
+Subject: Science
+Lesson: Measurements associated with electrisity
+Source: Sri Lanka Government Textbook
+
+# 8.7 Measurements Associated with Electricity
+
+## Introduction
+
+Electricity is one of the main sources of energy used in day-to-day life. Recalling what we have studied about electricity in lower grades, let us do Activity 7.1.
+
+**Basic Circuit Operation:**
+The electric current produced in the cells when the switch is closed flows through the conductors of the circuit. The bulb is illuminated because current flows through it.
+
+## Electric Current
+
+### Activity 7.2: Studying Flow of Electric Current
+
+**Objective:** To study the flow of electric current through a conductor
+
+**Method:**
+1. Set up a circuit with an electric motor
+2. Observe the direction of motor rotation
+3. Change the terminals of the cells
+4. Record observations
+
+**Observations Table:**
+
+| Step | Observations | Observations after changing terminals of cells |
+|------|--------------|---------------------------------------------|
+| 1. Connect the electric motor | Rotates to one direction | Rotates to opposite direction |
+
+**Key Finding:** The direction of current flow changes when the terminals of the cells are changed. The reason for the change of rotational direction of the motor is the change of the direction of current.
+
+### Identifying Current Direction
+
+**Instruments Used:**
+- Center-zero galvanometer
+- Center-zero ammeter/milliammeter
+
+These instruments can be used to identify the direction of an electric current.
+
+### Activity 7.3: Further Study of Current Direction
+
+**Observation:** When changing the connecting terminals to the battery, the direction of motion of ammeter-indicator and the rotational direction of the motor are changed.
+
+**Reason:** The change of the direction of current causes these changes.
+
+## Measuring Electric Current
+
+### Why Measure Electric Current?
+
+Physical quantities are measured in various instances using different measuring equipment and units. Electric current is also a physical quantity that needs to be measured accurately.
+
+### Ammeter and Milliammeter
+
+**Basic Features:**
+- Two terminals: positive and negative
+- Positive terminal is usually red
+- Negative terminal is usually black
+
+**Important Rules:**
+- When using an ammeter in a circuit, terminals should be connected correctly
+- To measure current, ammeter or milliammeter must be connected in series to the circuit
+
+### Activity 7.4: Measuring Current in a Circuit
+
+**Materials Needed:**
+- Two dry cells
+- Six torch bulbs
+- Bulb holders
+- Connecting wires
+- Switches
+- An ammeter
+- A milliammeter
+
+**Method:**
+1. Prepare the circuit as shown in Figure 7.8
+2. Connect the milliammeter to the circuit
+3. Measure the current flowing through the bulb while it is illuminating
+4. Draw the circuit with symbols showing the milliammeter connection
+5. Connect the ammeter instead of the milliammeter and take readings again
+6. Compare which instrument makes it easier to take readings
+
+**Observations:**
+- Electric current flow through the circuit is less than one ampere (1A)
+- Milliammeter is suitable to measure small currents
+- Ammeter is suitable to measure large currents
+
+**Discussion:** Milliammeter makes it easier to take readings for small currents because its scale is more sensitive and easier to read accurately.
+
+## Potential Difference
+
+### Understanding Potential Difference
+
+**Analogy with Water Systems:**
+You may have seen ponds and waterfalls designed in modern houses, which function with the help of water pumps:
+- Pond water has less potential energy
+- When water is pumped up to the waterfall, more potential energy is stored
+
+**Electric Circuit Analogy:**
+The process in an electric circuit takes place in the same manner:
+- Dry cell provides electric potential energy to electric charges
+- At positive (+) terminal, potential energy is higher than at negative (-) terminal
+
+### Definition
+
+**Potential Difference (Voltage):** The difference of electric potential energy between the two terminals of the cell.
+
+**Current Flow:** Electric current flows from higher electric potential to lower electric potential.
+
+### Voltage Markings
+
+The voltage between positive terminal and negative terminal of electric cells and batteries is marked on them.
+
+## Measuring Potential Difference
+
+### Voltmeter
+
+**Basic Features:**
+- Positive and negative terminals (red and black respectively)
+- Similar terminal coloring to ammeter
+
+### Activity 7.5: Identifying Voltages of Common Cells and Batteries
+
+**Materials Needed:**
+- Several dry cells
+- A button cell
+- A voltmeter
+- Connecting wires
+
+**Method:**
+1. Observe how voltages are marked on collected cells and batteries
+2. Connect cells or batteries to the circuit as shown in Figure 7.12
+3. Measure voltage between terminals using voltmeter
+4. Compare measured values with marked values
+5. Tabulate observations
+
+**Observations Table:**
+
+| Cell/Battery | Marked Voltage (V) | Measured Voltage (V) |
+|--------------|-------------------|---------------------|
+| Dry cell | 1.5 | [Measured value] |
+| Lead acid accumulator | 12 | [Measured value] |
+| Button cell | [Marked value] | [Measured value] |
+
+**Important Facts:**
+- Voltage of a normal dry cell is 1.5 V
+- Voltage between terminals of a car battery containing six cells is 12 V
+
+### Activity 7.6: Measuring Potential Difference in Circuits
+
+**Objective:** To measure potential difference between two points of a circuit using voltmeter
+
+**Method:**
+1. Connect voltmeter in parallel to the part of circuit being measured
+2. Ensure correct polarity (positive to positive, negative to negative)
+3. Read the voltage value
+
+**Result:** You now have the ability to measure potential difference between two points of any electrical circuit.
+
+## Practical Applications of Electrical Measurements
+
+### Day-to-Day Life Applications
+
+There are instances in day-to-day life where accurate measurements of current and voltage must be taken:
+
+1. **Voltage Verification:** To ensure voltages supplied to houses and factories are of the accurate voltage
+
+2. **Appliance Diagnosis:** To detect defects of electrical appliances by measuring the current they consume
+
+3. **Power Generation:** To take measurements associated with electricity in power houses and electrical generators
+
+4. **Repair and Maintenance:** To identify whether parts of electrical appliances are functioning properly when repairing
+
+## Resistance of a Conductor
+
+### Factors Affecting Current Flow
+
+We have observed that current flows when a potential difference is applied to the ends of a conductor. Let us investigate whether there are other factors affecting the flow of current through a conductor.
+
+### Activity 7.7: Studying Different Conductors
+
+**Materials Needed:**
+- Two dry cells
+- An ammeter
+- A torch bulb
+- A bulb holder
+- A switch
+- Three wires of iron, nichrome, and copper (same length ~50 cm, same diameter)
+
+**Method:**
+1. Prepare a circuit as shown in the figure
+2. Connect each piece of wire separately to A and B terminals
+3. Switch on the circuit
+4. Record observations in Table 7.3
+5. Discuss reasons for observations
+
+**Observations Table:**
+
+| Type of wire | Nature of illumination of bulb | Ammeter reading (Ampere) |
+|--------------|--------------------------------|-------------------------|
+| Copper | Illuminates brightly | [Reading] |
+| Iron | [Observation] | [Reading] |
+| Nichrome | [Observation] | [Reading] |
+
+### Key Findings
+
+**Explanation:** The difference in illumination of the bulb is because the current flowing through the circuit changes depending on the type of conductor used.
+
+**Important Facts:**
+- Electric current flowing through a conductor depends on the material it is made of
+- The obstacle for flowing electric current is different from conductor to conductor
+- This obstacle is called resistance
+
+### Resistance Measurements
+
+**Symbol:** R
+**Unit:** Ohm (Ω)
+
+### Resistors
+
+**Definition:** Electrical parts that possess the property called resistance are known as resistors.
+
+**Types:** Various types of resistors are available with different resistance values.
+
+**Application:** Current flowing through a circuit can be reduced by connecting resistors to increase the resistance of the circuit.
+
+## Summary
+
+### Key Concepts
+
+1. **Electric Current:** Flow of electrical charges through a conductor
+2. **Unit and Measurement:** Unit is Ampere (A), measured using ammeter
+3. **Connection:** Ammeter should be connected in series with correct terminal polarity
+
+4. **Potential Difference:** Necessary for current flow between two points
+5. **Voltage:** Potential difference between terminals of an electric source
+6. **Unit and Measurement:** Unit is Volt (V), measured using voltmeter
+7. **Connection:** Voltmeter should be connected in parallel to measure potential difference across circuit parts
+
+8. **Resistance:** Obstruction of electric current flow through a conductor
+9. **Unit:** Ohm (Ω)
+10. **Application:** Resistors of various values can change current flowing through a circuit
+
+### Measurement Guidelines
+
+**For Current Measurement:**
+- Use ammeter for large currents (≥1A)
+- Use milliammeter for small currents (<1A)
+- Connect in series with circuit
+- Ensure correct polarity
+
+**For Voltage Measurement:**
+- Use voltmeter for any voltage range
+- Connect in parallel across component
+- Ensure correct polarity
+
+**For Resistance:**
+- Different materials have different resistance values
+- Copper has low resistance (good conductor)
+- Iron and nichrome have higher resistance
+- Resistors control current flow in circuits
+
+### Practical Importance
+
+Accurate electrical measurements are essential for:
+- **Safety:** Ensuring proper voltage levels
+- **Efficiency:** Optimizing electrical system performance
+- **Troubleshooting:** Diagnosing electrical problems
+- **Quality Control:** Verifying electrical component specifications
+- **Energy Management:** Monitoring power consumption
+
+## Exercise
+
+### Part A: Fill in the Blanks
+
+1. Electric current flows from __________ potential to __________ potential.
+
+2. To measure current, an ammeter should be connected in __________ to the circuit.
+
+3. To measure voltage, a voltmeter should be connected in __________ to the circuit.
+
+4. The unit of resistance is __________.
+
+5. Materials that offer high resistance to electric current are called __________.
+
+### Part B: True or False
+
+1. Ammeter is connected in parallel to measure current. ( )
+
+2. Voltmeter has positive and negative terminals. ( )
+
+3. Copper wire has high resistance compared to iron wire. ( )
+
+4. Electric current flows from negative to positive terminal. ( )
+
+5. Milliammeter is used to measure large currents. ( )
+
+### Part C: Short Answers
+
+1. Name two instruments used to measure electric current.
+
+2. What is the voltage of a normal dry cell?
+
+3. Why is it easier to use a milliammeter for small currents?
+
+4. Name three factors that affect the resistance of a conductor.
+
+5. What happens to current flow when resistance increases?
+
+## Key Terms
+
+- **Electric current:** Flow of electric charges through a conductor
+- **Electricity:** Form of energy associated with charged particles
+- **Electric potential:** Energy per unit charge at a point
+- **Voltage:** Potential difference between two points
+- **Resistance:** Property that opposes electric current flow
+- **Resistor:** Component designed to provide specific resistance
+- **Circuit:** Complete path for electric current
+- **Conductor:** Material that allows electric current to flow easily
+- **Voltmeter:** Instrument for measuring voltage
+- **Switch:** Device for controlling electric current flow
+- **Ammeter:** Instrument for measuring current
+- **Milliammeter:** Instrument for measuring small currents

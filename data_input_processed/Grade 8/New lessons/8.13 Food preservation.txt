@@ -1,0 +1,479 @@
+Grade: 8
+Subject: Science
+Lesson: Food preservation
+Source: Sri Lanka Government Textbook
+
+# 8.13 Food Preservation
+
+## Need for Food Preservation
+
+### Causes of Food Spoilage
+
+**Primary Cause:** Food spoils mainly due to growth and action of microorganisms
+
+**Examples of Microbial Spoilage:**
+- Coagulation of milk
+- Growth of mold on bread
+- Spoilage of fish
+- Coconut oil going rancid
+
+**Secondary Cause:** Damage by macroorganisms (weevils, grain borers)
+
+**Examples:**
+- Weevils spoiling cereals and pulses (paddy, gram, green gram)
+
+**Processing Damage:**
+- Food, especially vegetables, fruits, and cereals become unsuitable for consumption
+- Not following correct technological methods during processing
+- From harvesting to market, subjected to bruises, cuts, lacerations, squashes, and bumps
+- Microorganisms readily act on damaged food, causing fast spoilage
+
+**Natural Changes:**
+- Action of various chemical substances such as enzymes
+- Called self-degradation
+- **Examples:** Maturation, ripening, and putrefaction of fruits
+
+### Activity 13.1: Distinguishing Preserved Food
+
+**Observation Table:**
+
+| Food type | Observation |
+|-----------|-------------|
+| Fresh milk | Changes color, odor, texture within hours |
+| Fresh fish | Spoils quickly, changes rapidly |
+| Sealed bottled milk ('kalkiri') | No observable changes |
+| 'Atukos' | No observable changes |
+| Dried fish | No observable changes |
+| 'Lunudehi' | No observable changes |
+| Dried sprats | No observable changes |
+
+**Conclusion:** 
+- Fresh foods (cow milk, fresh fish) change properties (color, odor, texture) within hours
+- Preserved foods show no observable changes in properties
+
+### Definition and Aims
+
+**Food Preservation Definition:** The process of making food stay longer by artificially controlling factors affecting food spoilage
+
+**Key Principle:** During food preservation, attempts are made to preserve nutritional value and other characteristics of food items
+
+**Aims of Food Preservation:**
+1. **Reduction of food spoilage**
+2. **Prevention of food poisoning**
+3. **Usage of excess food processing** to be used in off seasons
+
+## Food Preservation Methods
+
+### Control Measures
+
+To preserve food, factors causing food spoilage should be controlled:
+
+1. **Preventing microorganisms** from getting to the food
+2. **Controlling temperature and water content** to minimize microbial activity
+3. **Prevention of damage** caused by macroorganisms
+
+### Traditional Methods of Food Preservation
+
+**Historical Context:** From distant past, humans have adopted various methods to preserve food. Even today, they are used with minor changes.
+
+**Examples of Traditional Methods:**
+- Salting (e.g., mango)
+- Smoking (e.g., fish)
+
+### Modern Methods of Food Preservation
+
+#### 1. Drying
+
+##### Solar Heat Drying
+
+**Modern Approach:** Solar heat drier is used to dry food
+
+**Advantages:**
+- Closed condition prevails within drier
+- More pure and dry food obtained within shorter period
+- Prevents mixing of wastes
+- Prevents damage by animals and rain
+- Can preserve food items like chillies, fruits, vegetables
+
+**Components:**
+- Solar ray absorber
+- Black lining
+- Glass or plastic cover
+- Air current
+- Cloth lining
+- Stove
+- Stand (table or chair)
+
+##### Stove Drying
+
+**Advantage:** Ability to give appropriate temperature for food being dried
+
+**Types:** Stoves using electricity, gas, and mineral oil
+
+**Applications:** Can preserve food items like chillies, fruits, mushrooms
+
+##### Spray Drying
+
+**Process:** Water is removed from milk to become dry powder
+- Hot milk sprayed onto heated cylinder with high pressure
+- Microorganisms do not grow
+
+**Example:** Machine producing milk powder
+
+#### 2. Temperature Control
+
+**Principle:** Favorable temperature (40°C) is essential for microorganism growth
+
+**Method:** Control microorganism growth by reducing temperature to unfavorable value
+
+##### Freezing
+
+**Temperature:** Food material kept at temperature lower than surrounding
+**Requirement:** Maintain temperature below 4°C in freezing chambers
+
+**Applications:** Vegetables and fruits
+
+##### Deep Freezing
+
+**Temperature:** Below -18°C prevailing in deep freezers
+**Effect:** Adequate to prevent growth of most microorganisms
+**Benefits:** Natural color, taste, and nutritive value of food can be protected to large extent
+
+**Applications:** Meat, fish, and ice cream
+
+#### 3. Concentration
+
+**Method:** In canning and bottling, water in food is removed, increasing concentration
+
+**Effects:**
+- Controls growth of microorganisms
+- Microbial activity further suppressed by addition of preservatives
+
+**Applications:** Jam, cordial
+
+### Summary of Preservation Methods
+
+**Table 13.2: Reasons for Food Preservation**
+
+| Preservation method | Reason for preservation |
+|---------------------|-------------------------|
+| **Drying** | Microorganisms do not grow on food due to removal of water |
+| **Control of temperature** (freezing and deep freezing) | Control of microorganism growth due to unfavorable temperature |
+| **Concentration/immersing in honey** | Control of microorganism growth due to water removal and destruction |
+| **Smoking** | Minimizing microbial activity due to chemicals in smoke and water removal |
+| **Adding chemicals** (preservatives) | Control and destruction of microorganisms |
+
+## Special Preservation Techniques
+
+### Pasteurization
+
+**Definition:** Process of keeping liquid milk longer
+
+**Process:**
+- Pathogenic bacteria causing diseases are destroyed
+- Milk heated for about 15 seconds at 72°C
+- Pasteurized milk can be kept for about two weeks in refrigerator
+
+### Ultra Pasteurization
+
+**Process:** 
+- Milk subjected to temperature as high as 138°C for 1-2 seconds
+- **Result:** Milk can be kept in refrigerators for about 2-3 months when stored in closed containers
+
+### Sterilization
+
+**Definition:** Milk available as 'Kalkiri' (sterilized milk)
+
+**Process:**
+- All microorganisms destroyed
+- Milk heated for 15-20 minutes at 120°C
+- **Storage:** Need not be kept in refrigerator, but once opened, should be kept in refrigerator
+
+## Food Preservatives
+
+### Definition
+
+**Additives:** Chemical substances added to packaged food in preservation
+
+**Types of Additives:**
+
+1. **Thickeners:** Pectin
+2. **Flavours:** Glucose, Saccharin
+3. **Antioxidants:** Citric acid, Carotin
+4. **Preservatives:** Sodium metabisulphite, Benzoic acid
+5. **Colourings:** Riboflavin, Carotin
+
+**Preservatives:** Substances used to prevent action of microorganisms causing food spoilage and effects of other external and internal factors
+
+### Classification
+
+**E Number System:** Code adopted by European Union to symbolize food additives approved for use and experimentally confirmed as safe
+
+**Range:** E 200 to E 299 allowed as synthetic food additives
+- Mainly acids and salts
+
+**Common Chemical Substances:**
+- Sodium metabisulphite
+- Sodium bisulphite
+- Benzoic acid
+- Sodium chloride
+- Sodium nitrite and sodium nitrate
+- Acetic acid
+
+### Safety Guidelines
+
+**Requirements:**
+- Additives should be those prescribed by food act in Sri Lanka
+- Important to add in prescribed quantities
+- Preserved food items not suitable for children should be clearly stated on label
+
+## Types of Preserved Food
+
+### 1. Ready-to-Consume Preserved Food
+
+**Examples:**
+- Chutney
+- Jam
+- Sauce
+- Fruit drinks
+
+### 2. Processed (Pre-cooked) Food
+
+**Definition:** Food types packed after complex processing and addition of preservatives
+
+**Examples:**
+- Meat balls
+- Sausages
+- Noodles
+- Macaroni
+- Coconut milk powder
+- Cordial
+
+### 3. Food Requiring Cooking
+
+**Examples:**
+- Dried fish
+- Cereals
+
+## Activity 13.2: Preparing Jam
+
+**Objective:** Study preparation of jam as preserved food
+
+**Materials:**
+- 500g fruits (mango, pineapple, orange)
+- 500g sugar
+- 1g citric acid
+- 10-15g pectin
+- About 0.25g sodium metabisulphite
+
+**Process:** Follow detailed jam-making procedure with ingredients
+
+## Advantages and Disadvantages of Food Preservation
+
+### Advantages
+
+1. **Ability to prevent food spoilage**
+   - Food poisoning and ailments caused by consumption of spoiled food can be prevented
+
+2. **Ability to select according to appetite**
+   - Same source of food prepared in different ways
+
+3. **Ability to impart attractive appearance** for food
+
+4. **Ability to increase nutritional value**
+   - Some food types (yoghurt, cheese) by changing existing nature
+
+5. **Utilize surplus effectively**
+
+6. **Ability to keep for off-season consumption**
+
+7. **Minimize damage** caused by insects and other animals
+
+### Disadvantages
+
+1. **Running risk of diseases**
+   - Addition of non-permitted additives
+   - Addition beyond prescribed limits
+
+2. **Increase risk of diseases**
+   - Cancer, diabetes, heart diseases due to artificial additives (flavors, colorings)
+
+3. **Possibility of destroying vitamins and other nutrients**
+
+4. **Tendency to change characteristic flavor, smell, and color** of food
+
+5. **Reduce desire for natural food**
+   - Getting used to consumption of instant food
+
+## Information in Food Package Labels
+
+### Activity 13.3: Studying Package Labels
+
+**Objective:** Study facts to consider as customers when buying packaged food items
+
+**Method:**
+1. Study packets/cartons of food items and their labels
+2. List information relevant to ensure quality
+
+**Table 13.3: Package Information**
+
+| Number | Packaged Food | Method of preservation | Additives | Date of manufacture | Date of expiry |
+|--------|---------------|----------------------|-----------|-------------------|---------------|
+| 1 | [Example] | [Method] | [Additives] | [Date] | [Date] |
+
+### Important Label Information
+
+#### 1. Date of Manufacture and Date of Expiry
+
+**Principle:** Food can be packed only for limited period protecting nutritional quality
+
+**Changes over time:**
+- Physical and chemical changes may take place
+- Food may get spoiled due to microbial activity
+
+#### 2. Net Weight/Total Weight
+
+**Purpose:** Consumer should be aware of amount of substance in package
+
+#### 3. Standard
+
+**Sri Lanka Standards:**
+- If prepared according to SLS standards
+- Cover should have SLS logo with relevant numbers
+
+**International Standards:**
+- If prepared according to international standards
+- Package should have ISO logo with relevant numbers
+
+**Quality Certification:** Food items with standard certification considered high in quality
+
+#### 4. Details of Manufacturer
+
+**Importance:** Information about manufacturer or country important for legal action in case unexpected results due to consumption
+
+#### 5. Environment Friendliness/Consumer Friendliness of Wrapper
+
+**Problem:** Some food types contain flavors, colorings, preservatives that may react with packing and form substances injurious for health
+
+**Concerns:** Wrappings harmful for personal health and environment
+
+**Important:** When buying packaged food, pay attention not only to quality of food but also to all information in labels
+
+### Importance of Proper Packaging
+
+**Advantages:**
+1. **Prevention of entry** of microorganisms and macroorganisms
+2. **Protection from external factors** (air, water/moisture, light, heat)
+3. **Maintenance of quality and quantity** of food
+4. **Facilitation of transport and storage**
+
+### Recommendation
+
+During food preservation, synthetic flavors and colorings are often added and food is subjected to complex processing. Therefore, it is very important to get used to consume natural food.
+
+## Summary
+
+### Key Concepts
+
+1. **Food Spoilage Causes:** Microorganisms, macroorganisms, processing damage, natural enzymatic changes
+
+2. **Preservation Definition:** Process of making food stay longer by artificially controlling spoilage factors
+
+3. **Aims:** Reduce spoilage, prevent poisoning, utilize excess food for off-seasons
+
+4. **Traditional Methods:** Salting, smoking (used since distant past)
+
+5. **Modern Methods:**
+   - **Drying:** Solar, stove, spray drying
+   - **Temperature Control:** Freezing (4°C), deep freezing (-18°C)
+   - **Concentration:** Removing water to increase concentration
+
+6. **Special Techniques:** Pasteurization, ultra pasteurization, sterilization
+
+7. **Preservatives:** Chemical substances to prevent microorganism action (E 200-E 299)
+
+8. **Types of Preserved Food:**
+   - Ready-to-consume (chutney, jam)
+   - Processed/pre-cooked (noodles, sausages)
+   - Requires cooking (dried fish, cereals)
+
+9. **Label Information:** Dates, weight, standards, manufacturer details, packaging safety
+
+10. **Balanced Approach:** Important to consume natural food despite preservation benefits
+
+### Preservation Effectiveness
+
+**Controlling Factors:**
+- Water removal (drying, concentration)
+- Temperature reduction (freezing)
+- Chemical intervention (preservatives, smoking)
+- Physical barriers (proper packaging)
+
+## Exercise
+
+### Part A: Multiple Choice
+
+1. **The correct method of preserving food:**
+   - Salting ✓
+   - Smoking ✓
+   - Freezing ✓
+   - Immersing in honey ✓
+   - **Answer:** All are correct methods
+
+2. **Some aims of adding additives to food:**
+   - A: Adding flavor to food ✓
+   - B: Keeping food viscous ✓
+   - C: Preventing food from reacting with oxygen ✓
+   - **Answer:** A, B and C
+
+3. **An example for pre-cooked food:**
+   - Powdered coconut milk ✓
+   - Chutney ✗
+   - Jam ✗
+   - Fruit drink ✗
+   - **Answer:** Powdered coconut milk
+
+4. **Which is a disadvantage of food preservation:**
+   - Prevention of food spoilage ✗
+   - Imparting attractive appearance ✗
+   - Increasing nutritional value ✗
+   - Reducing appetite for natural food ✓
+   - **Answer:** Reducing appetite for natural food
+
+5. **Which food does not spoil fast:**
+   - Cow milk ✗
+   - Bread ✗
+   - Dry green gram ✓
+   - Fish ✗
+   - **Answer:** Dry green gram
+
+### Part B: True/False
+
+1. **Cow milk is a food which spoils faster.** ✓
+2. **Use of food added with synthetic colorings or flavors is not very appropriate for consumption.** ✓
+3. **It is not faulty to wash and reuse food wrappings.** ✗
+4. **It is compulsory to state the date of preparation of food in the label of a bottled food.** ✓
+5. **Change in nutritional quality of food due to drying prevents microbial action.** ✓
+
+## Key Terms
+
+- **Food preservation:** Process of making food stay longer by controlling spoilage factors
+- **Preservatives:** Substances preventing microorganism action and external factors
+- **Processed foods:** Food subjected to complex processing and preservatives
+- **Traditional methods:** Ancient preservation techniques still in use
+- **Technological methods:** Modern preservation techniques
+- **Artificial colorings:** Synthetic substances added for color
+- **Standards:** Quality benchmarks (SLS, ISO)
+- **Food flavors:** Substances added for taste enhancement
+- **Natural foods:** Foods without artificial additives
+- **Additives:** Chemical substances added to food
+- **Quality:** Standard of excellence
+- **Date of expiry:** Last date for consumption
+- **Date of manufacture:** Production date
+- **Net weight:** Actual weight of food content
+- **Constituents:** Components of food
+- **Nutrients:** Substances providing nourishment
+- **Pasteurization:** Heat treatment to destroy pathogens
+- **Sterilization:** Complete destruction of microorganisms
+- **Ultra pasteurization:** High-temperature short-time treatment
+- **Self-degradation:** Natural enzymatic breakdown of food

@@ -1,0 +1,563 @@
+Grade: 11
+Subject: Science
+Lesson: Biological processes in human body
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Many different biological processes take place in the human body. These processes involve specialized systems that work together to maintain life. The main biological processes include digestion, respiration, excretion, blood circulation, and coordination. This lesson will discuss these processes and the systems specialized to perform them.
+
+## 6.1 Digestion of Food
+
+### What is Digestion?
+
+Energy is required for different biological processes that take place in human body. Energy is obtained through food that we take into the body. Food contains nutrients such as carbohydrates, lipids, and proteins. These are complex organic molecules that do not dissolve in water and cannot be absorbed into the human body. Therefore, they should be broken down into small particles.
+
+**Definition:** The process by which complex organic compounds are converted into simple organic products to be absorbed into the human body is called digestion of food.
+
+### Types of Digestion
+
+**1. Mechanical Process:** The physical nature of the food is altered.
+- **Example:** Breaking down of food into small pieces by teeth inside mouth
+
+**2. Chemical Process:** The insoluble complex compounds are broken down into simple molecules by the action of enzymes.
+- **Example:** Starch is converted into maltose by ptyalin (salivary amylase) enzyme inside mouth
+
+### Nutrients That Don't Need Digestion
+
+Some nutrients can be used by the body without digestion:
+- Mineral salts
+- Some vitamins
+- Glucose
+- Fructose
+- Galactose
+
+### Human Digestive System
+
+The organs involved in food digestion are collectively called the digestive system. The human digestive system is a single tube that runs from mouth to anus. According to the requirement, the structure has changed at different places, and the glands (salivary glands, pancreas, liver) that supply enzymes and other substances (bile) connect at different sites.
+
+**Functions of the digestive system:**
+1. Food digestion
+2. Absorption of digested end products
+3. Removal of undigested materials from the body
+
+### Structures of the Digestive Tract
+
+#### Mouth (Buccal Cavity)
+- Opens the buccal cavity to the environment
+- Surrounded by muscular lips
+- Made up of upper and lower jaws (only lower jaw moves)
+- Contains teeth in both jaws
+- Surrounded by cheeks
+- Tongue attached to floor of buccal cavity
+- Three salivary glands present
+
+**Functions of the mouth:**
+- Taste identification
+- Mixing food with saliva
+- Swallowing
+
+**Chemical Digestion in Mouth:**
+- Ptyalin enzyme (salivary amylase) acts on starch
+- Starch → Maltose (sweet taste)
+- Digestion of food starts in the mouth
+
+#### Pharynx
+- Common area to both respiratory and digestive systems
+- Contains epiglottis (movable organ above trachea opening)
+- When bolus is swallowed, epiglottis moves down to close trachea opening
+- Prevents food entering trachea
+
+#### Oesophagus
+- Constricted tube
+- Food moved by peristaltic movements
+- Muscular contractions and relaxations create wave-like motions
+- Propels bolus forward to stomach
+
+#### Stomach
+- Dilated sac-like organ
+- Peristaltic activity breaks down bolus into chyme
+- Gastric juice contains:
+  - Hydrochloric acid (HCl)
+  - Pepsin enzyme
+  - Renin (in infants - causes milk coagulation)
+
+**Functions of stomach:**
+- HCl activates pepsin
+- Pepsin starts protein digestion to produce polypeptides
+- Chyme released into duodenum part by part
+
+**Hunger sensation:**
+- Empty stomach contracts more frequently
+- High contraction rate causes pain
+- Signal indicating need for food
+
+#### Small Intestine
+**Length:** About 7 meters
+**Structure:**
+- Proximal part is C-shaped (duodenum)
+- Pancreatic duct and gall bladder open into duodenum via single pore
+
+**Pancreatic Juice:**
+- Contains three main enzymes:
+  - Trypsin (protein digestion)
+  - Amylase (starch digestion)
+  - Lipase (lipid digestion)
+
+**Bile:**
+- Produced in liver, stored in gall bladder
+- Contains: bile pigments, bile salts, bicarbonate ions, water
+- **Function:** Emulsification of lipids (breaks down into small droplets)
+- Increases surface area for enzyme action
+
+**Intestinal Juice:**
+- Secreted by intestinal wall
+- Contains: maltase, sucrase, lactase, peptidase, mucous
+- Mucous lubricates food and helps movement
+
+**Table 6.1 - Enzymes in Food Digestion in Small Intestine**
+
+| Organ | Enzyme | Substrate/Food | End Products |
+|-------|--------|----------------|--------------|
+| **Pancreas** (Pancreatic juice) | Trypsin | Protein | Polypeptides |
+|  | Amylase | Starch | Maltose |
+|  | Lipase | Lipids | Fatty acids and glycerol |
+| **Small Intestine** (Intestinal juice) | Maltase | Maltose | Glucose |
+|  | Sucrase | Sucrose | Glucose and Fructose |
+|  | Lactase | Lactose | Glucose and Galactose |
+|  | Peptidase | Polypeptides | Amino acids |
+
+**End Products of Digestion:**
+- **Carbohydrates:** Monosaccharides (Glucose/Fructose/Galactose)
+- **Proteins:** Amino acids
+- **Lipids:** Fatty acids and Glycerol
+
+### Absorption in Small Intestine
+
+**Adaptations for efficient absorption:**
+- Long tube structure
+- Circular folds in inner wall
+- Finger-like projections called villi
+- Microvilli in epithelial cells of villi
+- Thin epithelial lining on villi
+- Highly vascularized villi
+
+**Absorption into blood capillaries:**
+- Amino acids
+- Vitamins
+- Mineral salts
+- Monosaccharides (Glucose/Galactose/Fructose)
+
+**Absorption into lacteals:**
+- Fatty acids and glycerol
+- Enter blood circulatory system later
+
+**Glucose Storage:**
+- High glucose concentration → converted to glycogen → stored in liver
+- Low glucose concentration → glycogen breaks down to glucose → added to blood
+
+### Large Intestine
+
+**Length:** About 1.5 meters
+**Structure:**
+- Starts with caecum
+- Ends at anus
+- Dilated part is rectum
+- Appendix: small blind-ended tubular structure
+
+**Main Function:**
+- Absorb water from received matter
+- Make it semi-solid
+- Pass out from rectum as fecal matter
+
+**Note:** Feces contain undigested cellulose and water, not excretory materials (digestion occurs within digestive system, not in cells)
+
+### Diseases and Disorders of Digestive System
+
+#### Gastritis
+**Definition:** Inflammation of inner lining of mucosa
+**Common name:** Acidity
+**Symptoms:**
+- Regurgitation of acid to mouth
+- Burning feeling and pain in stomach
+- Ulcers in severe cases
+- Possible bleeding
+
+**Causes:**
+- Skipping meals
+- Consumption of acidic and spicy food
+- Excessive smoking and alcohol consumption
+- Mental stress
+
+**Prevention:** Healthy food diets and good habits
+
+#### Constipation
+**Definition:** Difficulty in defecation due to hardening of fecal matter
+**Causes:**
+- Consumption of food with low dietary fibers
+- Not taking required volume of water
+- Postponing defecation
+- Some medicines
+
+**Prevention:** Avoid bad habits, consume adequate water and fiber
+
+#### Typhoid
+**Causative agent:** Bacterium
+**Transmission:** Through contaminated food or water
+**Symptoms:**
+- Pain in arms and legs
+- Headache and fever
+- Constipation initially
+- Tongue covered by plaque
+- Stomachache and diarrhea later
+- Ulcers in small intestine causing bleeding
+
+**Prevention:**
+- Boiled water consumption
+- Cover food to prevent fly contamination
+- Avoid open-place food
+- Water seal latrines
+- Hand washing with soap
+- Typhoid vaccine
+
+#### Diarrhea
+**Causative agents:** Virus, bacteria, or parasite
+**Transmission:** Through feces of infected person
+**Symptoms:**
+- Release of fecal matter in liquid state
+- Poor water absorption in large intestine
+- Dehydration due to fluid loss
+
+**Prevention:**
+- Same as typhoid prevention measures
+- Consult doctor if dehydration worsens
+
+## 6.2 Process of Respiration
+
+### Definition and Stages
+
+Respiration is a biological process that occurs in three stages:
+1. Gas exchange between external environment and lungs
+2. Gas exchange in alveoli
+3. Cellular respiration
+
+### Respiratory System
+
+**Main parts:**
+- Nasal cavity
+- Pharynx
+- Trachea
+- Larynx
+- Bronchi
+- Bronchioles
+- Alveoli
+
+### Functions of Nasal Cavity
+
+**Internal surface covered with:**
+- Mucus (keeps lining moist)
+- Numerous cilia (rhythmic movement)
+
+**Functions:**
+- **Moisturizing/Humidifying** inhaled air
+- **Warming up** inhaled air
+- **Removal of wastes** from inhaled air (bacteria, dust stick to mucus)
+
+**Cilia action:** Send waste materials to pharynx for removal with saliva
+
+### Breathing Process
+
+#### Inspiration
+**Process:**
+1. Volume of thoracic cavity increases
+2. Inter-costal muscles contract → ribs move up, sternum moves forward
+3. Diaphragm contracts and reduces curvature
+4. Volume of lungs increases
+5. Air enters through nose
+
+#### Expiration
+**Process:**
+1. Volume of thoracic cavity decreases
+2. Inter-costal muscles relax → sternum and ribs return to original position
+3. Diaphragm relaxes and becomes curved
+4. Volume of lungs decreases
+5. Gas moves out through trachea and nasal cavity
+
+### Gas Exchange in Alveoli
+
+**Process:**
+1. Inhaled air reaches alveoli through nasal cavity → trachea → bronchi → bronchioles
+2. O₂ concentration in alveoli > blood capillaries → O₂ diffuses into blood
+3. CO₂ and H₂O concentration in blood > alveoli → diffuse into exhaled air
+
+**Respiratory surface:** Wall of alveoli
+
+**Characteristics of Respiratory Surface:**
+- Moistened and permeable for gas exchange
+- Thin for diffusion of gases
+- Large surface area for efficient gas exchange
+- Highly vascularized
+
+**Adaptations of Alveoli:**
+- Blood capillary network around alveoli
+- Thin alveolar wall
+- Moist alveolar surface
+- Large number of alveolar sacs
+
+### Cellular Respiration
+
+**Definition:** Process of oxidation of simple foods within living cells to produce energy
+
+**Word Equation:**
+```
+Glucose + Oxygen → Carbon dioxide + Water + Energy
+```
+
+**Balanced Chemical Equation:**
+```
+C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP (energy)
+```
+
+### Types of Respiration
+
+#### Aerobic Respiration
+- Takes place in presence of oxygen
+- Complete breakdown of glucose
+- Higher energy production
+
+#### Anaerobic Respiration
+- Takes place without oxygen
+- Incomplete breakdown of glucose
+- Lower energy production
+
+**In Plants (Alcohol Fermentation):**
+```
+Glucose → Ethyl alcohol + Carbon dioxide + Energy
+```
+
+**In Animals (Lactic Acid Fermentation):**
+```
+Glucose → Lactic acid + Energy
+```
+
+**Example:** Muscle pain and cramp after 100m race due to lactic acid accumulation
+
+### Functions of ATP (Adenosine Tri-Phosphate)
+- Storage of energy
+- Release of energy
+- Act as an energy carrier
+
+### Diseases Associated with Respiratory System
+
+#### Common Cold
+**Causative agent:** Virus
+**Symptoms:** Headache, sneezing, running nose, cough
+**Treatment:** No medical treatment (viral infection), treat symptoms
+**Prevention:** Avoid dust and mist conditions
+
+#### Pneumonia
+**Causative agents:** Bacterium or virus
+**Symptoms:** Lungs infected, fluid accumulation, prolonged cold and cough
+
+#### Asthma
+**Cause:** Inflammation
+**Causative agents:** Dust, pollen, saw dust, fur, smoke
+**Effects:** Bronchioles inflamed, cross-sectional area reduced, difficulty breathing
+
+#### Bronchitis/Bronchiolar Inflammation
+**Cause:** Viral or bacterial infections
+**Symptoms:** Heavy cough, difficulty breathing, voice changes if larynx infected
+
+#### Tuberculosis
+**Causative agent:** Bacterium
+**Effects:** Tissue multiplication in lungs, tissue damage, perforation
+**Symptoms:**
+- Tiredness
+- Loss of appetite
+- Fever
+- Blood during coughing
+- Weight loss
+
+**Prevention:** Vaccines and proper treatment
+
+### Diseases Associated with Smoking
+
+**Effects of Smoking:**
+- Carbon monoxide (CO) binds with hemoglobin → reduces O₂ carrying capacity
+- Nicotine increases heart rate temporarily
+- Destruction of cilia → bronchioles swell, inflammation, breathing difficulty
+- Abnormal cell formation → cancer development
+- Passive smokers also affected
+
+#### Silicosis
+**Cause:** Inhalation of silicon compounds (quarries, coal mines, glass industry)
+**Effect:** Accumulation in alveoli, gradual lung tissue deterioration
+
+#### Asbestosis
+**Cause:** Inhalation of asbestos particles and fibers
+**Effect:** Respiratory tract tissue destruction
+
+## 6.3 Process of Excretion
+
+### Definition and Metabolism
+
+**Metabolism:** Sum of biochemical reactions that take place in living body
+**Examples:**
+- Production of CO₂, H₂O and energy during cellular respiration
+- Production of urea, uric acid in protein catabolism in liver
+
+**Excretion:** Removal of excretory products produced during metabolism from the body
+
+### Excretory Materials and Organs
+
+**Table 6.2 - Different Excretory Materials**
+
+| Excretory Material | Excretory Organ | Form of Excretion |
+|-------------------|-----------------|-------------------|
+| CO₂, water vapor | Lungs | Exhaled air |
+| Urea, uric acid, Salts, water | Kidney | Urine |
+| Urea, uric acid, NaCl, water | Skin | Sweat |
+
+**Note:** Fecal matter is not an excretory substance because:
+- It's undigested material from digestion process
+- Digestion occurs within digestive system, not in cells
+- Bile pigments released with feces are excretory substances
+
+### Urinary System
+
+**Main organs:**
+- Pair of kidneys
+- Pair of ureters
+- Urinary bladder
+- Urethra
+
+**Function:** Main organ for nitrogenous excretion
+
+### Structure of Kidney
+
+**Structural and functional unit:** Nephron (microscopic, ~1 million per kidney)
+
+**Main parts of nephron:**
+- Glomerulus
+- Bowman's capsule
+- Proximal convoluted tubule
+- Loop of Henle
+- Distal convoluted tubule
+- Collecting duct
+
+### Process of Urine Formation
+
+#### 1. Ultrafiltration
+**Process:**
+- Afferent arteriole enters Bowman's capsule
+- Divides into capillary network (glomerulus)
+- High blood pressure due to smaller efferent arteriole diameter
+- Blood filtered through glomerulus and Bowman's capsule wall
+- Large molecules (proteins, blood cells) not filtered
+
+**Glomerular filtrate composition:**
+- Water
+- Glucose
+- Amino acids
+- Vitamins
+- Medicine
+- Various ions
+- Hormones
+- Urea
+
+#### 2. Selective Reabsorption
+**Process:**
+- Glomerular filtrate moves along nephron
+- 90% of water reabsorbed
+- 100% of glucose reabsorbed
+- Part of amino acids, vitamins, salts reabsorbed
+- Some urea and uric acid reabsorbed
+
+**Normal filtrate volume:** 120 cm³/minute in healthy adult
+**Reabsorption:** 95% of filtrate reabsorbed
+
+**Diabetes:** Glucose not totally reabsorbed → glucose in urine
+
+#### 3. Secretion
+**Process:**
+- Materials from blood capillaries secreted into nephron tubules
+- **Examples:** H⁺, K⁺, NH₄⁺, Creatinine, Medicine, Vitamin B
+
+### Removal of Urine from Body
+
+**Pathway:** Pelvis → Ureters → Bladder → Urethra
+
+**Table 6.3 - Composition of Urine in Healthy Person**
+
+| Component | Amount/Characteristics |
+|-----------|----------------------|
+| Water | 95% |
+| Urea | 1.8-2.5% |
+| Uric acid | 0.05% |
+| Creatinine | 0.1% |
+| Sodium chloride | 0.9% |
+| Other salts | 0.6% |
+
+### Diseases Associated with Urinary System
+
+#### Renal Failure
+**Definition:** Weakening of urine filtration process in nephrons
+**Causes:** Infections, heavy metals (mercury, arsenic), medicines, CCl₄
+**Symptoms:** Oedema, increased blood pressure, decreased blood pH
+**Treatment:** Immediate treatment, healthy lifestyle, dialysis, kidney transplant
+
+#### Nephritis
+**Definition:** Swelling of kidney
+**Causes:** Infections, toxins, changes in body
+**Effects:** Glomerulus and tubules affected, reduced blood flow, decreased urine formation
+**Symptoms:** Red blood cells and proteins in filtrate, essential protein loss
+**Treatment:** Immediate medical advice
+
+#### Kidney and Bladder Stones (Calculi)
+**Cause:** Crystallization of calcium oxalate
+**Symptoms:** Terrible pain when stones block ureters
+**Treatment:** Drugs, surgery, Lithotripsy (laser crushing)
+**Prevention:** Good feeding habits, regular urination
+
+## 6.4 Process of Blood Circulation
+
+### Blood Composition
+
+Blood is a special connective tissue consisting of:
+- **Plasma (55%):** Pale yellow fluid
+- **Corpuscles (45%):** Dark red materials
+
+### Blood Corpuscles
+
+#### Red Blood Cells (Erythrocytes)
+**Count:** ~5 million per cubic millimeter
+**Features:**
+- Red colored, biconcave disc-like cells
+- Formed in red bone marrow
+- Life span: ~4 months
+- No nucleus (large surface area for oxygen absorption)
+- Contain hemoglobin (forms oxyhemoglobin for oxygen transport)
+
+#### White Blood Cells (Leukocytes)
+**Count:** 4,000-11,000 per cubic millimeter
+**Features:**
+- Larger than RBC, fewer in number
+- Colorless, with nuclei
+- Form in bone marrow
+- Ratio RBC:WBC = 600:1
+
+**Types of WBC:**
+
+**Granulocytes (50-70%):**
+- Neutrophils (50-70%)
+- Eosinophils (1-4%)
+- Basophils (0-1%)
+
+**Non-granulocytes (30-50%):**
+- Lymphocytes (20-40%)
+- Monocytes (2-8%)
+
+**Functions of WBC:**
+- Destroy infectious particles by phagocytosis
+- Produce antibodies
+- Increase in percentage

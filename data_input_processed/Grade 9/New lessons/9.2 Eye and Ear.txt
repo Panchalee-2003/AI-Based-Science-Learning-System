@@ -1,0 +1,478 @@
+Grade: 9
+Subject: Science
+Lesson: Eye and Ear
+Source: Sri Lanka Government Textbook
+
+# 9.2 Eye and Ear
+
+## Introduction
+
+The skin can perceive changes that occur in our environment through touch. However, for visual and auditory perception, we have specialized sensory organs. Let us study about the structure and functions of the eye and the ear.
+
+## Structure and Function of the Human Eye
+
+### Overview
+
+The eye is the optical sensory organ in our body. Let us take a look at the structure of the eye to study how we see things.
+
+### Activity 2.1: Observing Eye Structure
+
+**Materials:**
+- Model of the eye in the laboratory or a diagram
+
+**Method:**
+- Observe the eye model or the diagram well
+- Identify the parts of the eye
+- Get the help of a labelled diagram of the eye
+
+### Eye Anatomy
+
+A cross section of human eye shows the following structure:
+
+**Main Components:**
+- Eye muscles
+- Sclerotic layer
+- Choroid layer
+- Retina
+- Iris
+- Pupil
+- Cornea
+- Lens
+- Ciliary muscle
+- Fovea (Yellow spot)
+- Blind spot
+- Optic nerve
+- Aqueous humour
+- Vitreous humour
+
+### Eye Location and Movement
+
+**Location:** Eyes are situated inside the orbits in the skull.
+
+**Muscle Attachment:** Eyes are fixed with six eye muscles in the orbits.
+
+**Movement Capability:** Therefore, eye ball can move in:
+- Vertical plane
+- Horizontal plane
+- Circular plane
+
+### Table 2.1: Information About the Major Parts of the Human Eye
+
+| Part of the Structure | Information |
+|----------------------|-------------|
+| **Sclerotic layer** | • Tough, white outermost layer of the eye<br>• Light does not penetrate through it |
+| **Cornea** | • The sclerotic layer in front of the iris becomes thin, transparent and forms the cornea |
+| **Choroid layer** | • Inside the sclerotic layer is the choroid layer<br>• Supplies blood to the eye |
+| **Retina** | • Inside the Choroid layer is the retina<br>• The light sensitive rod cells and cone cells are located in this layer |
+| **Aqueous humour** | • A transparent watery liquid<br>• Fills the space between the lens and cornea |
+| **Lens** | • Transparent biconvex lens that has the ability to change its curvature<br>• Focuses the images on retina |
+| **Iris** | • Controls the amount of light entering the eye |
+| **Pupil** | • The hole in the centre of the iris<br>• It allows light to enter and pass through the lens |
+| **Ciliary muscle** | • Supports to hold the lens<br>• Helps to change the curvature of the lens, when necessary |
+| **Vitreous humour** | • A transparent jelly-like substance, which fills the rear cavity of the lens<br>• Helps to maintain the spherical shape of the eye |
+| **Fovea/Yellow spot** | • The sensitive part of the retina, where the sharp images formed |
+| **Blind spot** | • The area of the retina, where light sensitive cells not located<br>• Though, light is focused no vision is possible |
+| **Optic nerve** | • The nerve that connects the eye and the brain<br>• Convey the visual stimulus from the retina to the brain for interpretation of images |
+
+## How the Eye Perceives Vision
+
+### Process of Vision
+
+To see an object clearly, light rays must be entered to the eye from the object. The rays refract through the lens and converge onto the retina, forming an inverted image. Then, the nerve endings on the retina get stimulated and send the message about the image to the brain through optic nerve. Optical area of brain interprets it as an upright one.
+
+### Light Refraction Through Lenses
+
+### Convex Lens
+
+**Activity 2.2:** Study the refraction of light through convex and concave lenses.
+
+**Convex Lens Characteristics:**
+- Eye lens is convex
+- After refraction the light rays get converged to a point
+- The point that collects light rays in front of a convex lens is called the focal point of the lens
+- The distance between lens and focus is focal length
+
+### Concave Lens
+
+**Concave Lens Characteristics:**
+- A parallel beam of light falls on a concave lens
+- After refraction through the lens gets diverged
+- The rays after refraction appear to come from a point called focus
+
+### Focusing Distant and Close Objects
+
+**Key Principle:** An image of a close object forms far from the convex lens, while far object forms an image close to the lens.
+
+**Activity 2.3:** Study this concept.
+
+**Verification:** You can confirm that the image distance is more when the object is located close by than it is located far away.
+
+### Accommodation
+
+**Challenge:** Considering the eye, the distance from the lens to the retina (image distance) cannot be changed. Then, how can we clearly see the objects close by and far away?
+
+**Solution:** The lens of the eye has the ability to increase or decrease its curvature to the required size.
+
+**Activity 2.4:** Study about the image formation of a distant object and nearby object without changing the image distance.
+
+### Focal Length and Curvature
+
+**Key Relationship:**
+- Focal length is comparatively high in low-convex lenses (lens with less curvature)
+- Focal length is relatively low in higher convex lenses (lenses with higher curvature)
+
+### Conclusion from Activity 2.4
+
+To get a clear image without changing the image distance:
+- **Distant object:** The curvature of the eye lens should be reduced
+- **Close object:** The curvature of the eye lens should be increased
+
+### Ray Diagrams
+
+#### Far Object on Retina
+
+**Characteristics:**
+- Rays that reach from far object can be considered as parallel rays
+- Rays get refracted through the lens and converged onto the retina making image on it
+
+#### Close Object on Retina
+
+**Characteristics:**
+- Rays that reach from close object can be considered as diverged rays
+- Rays get refracted through the lens and converged onto the retina making an image on it
+
+## Defects of Vision
+
+### Overview
+
+Two eye defects can be identified in vision due to the eye ball becoming short or long and inability to adjust the focal length of the eye lens to desired level:
+
+1. **Long sight (hypermetropia)**
+2. **Short sight (myopia)**
+
+## Long Sight (Hypermetropia)
+
+### Symptoms
+
+A person having this defect is able to see far objects clearly, but close objects become unclear.
+
+### Causes
+
+This happens because either:
+- Inability to increase the curvature of the eye lens
+- Eye ball being too short
+
+### Correction
+
+This defect can be corrected by using a convex lens.
+
+### Process in Long Sight
+
+**Distant Objects:**
+- The person can focus the rays coming from a distant object on the retina to form a sharp image
+- So, they can see distant objects clearly
+
+**Close Objects:**
+- The light rays from the nearby object cannot be brought to focus on the retina to give a distinct image
+- In this case the image is formed behind the retina, as the rays get focused behind the retina
+
+### Correcting Long Sight
+
+**Method:** This defect can be corrected by using a convex meniscus lens.
+
+**Process:**
+- The convex meniscus lens receives the light rays and converges them
+- The eye lens converges the rays again to focus the image at the retina
+
+### Activity 2.5: Understanding Long Sight Correction
+
+**Materials:**
+- Two convex lenses
+- Candle
+- Screen
+
+**Method:**
+1. Using one convex lens get a clear image of a distant object on the screen
+2. Get a clear image of a somewhat far object on the screen
+3. Light the candle in front of the lens without changing the distance between the lens and the screen
+4. Observe the blurred image
+5. Place the other convex lens between the first lens and the screen
+6. Move it until a clear image of the candle is focused on the screen
+
+**Conclusion:** From the activity 2.5 you can understand that when nearby objects cannot be seen clearly, convex lenses can be used to make the image clear.
+
+## Short Sight (Myopia)
+
+### Symptoms
+
+A person sees nearby objects clearly while distant objects appear blurred.
+
+### Causes
+
+This defect arises because of:
+- Inability to reduce the curvature of the eye lens
+- Elongation of the eye ball
+
+### Correction
+
+This defect can be corrected by using a concave lens.
+
+### Process in Short Sight
+
+**Close Objects:**
+- The rays coming from close objects can be focused on the retina
+- So, the close objects can be seen clearly
+
+**Distant Objects:**
+- The rays coming from distant objects are focused in front of the retina
+- So, the image of a distant object is formed in front of the retina and cannot be seen clearly
+
+### Correcting Short Sight
+
+**Method:** This defect can be corrected by using concave meniscus lens.
+
+**Process:**
+- The rays from the object are diverged through the concave meniscus lens
+- The eye lens converges them to a point on retina to make the image clear
+
+### Activity 2.6: Understanding Short Sight Correction
+
+**Purpose:** To understand what happens after correcting the short sight.
+
+**Conclusion:** From the activity 2.6 it can be understood that when distant objects cannot be seen clearly concave lenses can be used to get a clear image of a distant object.
+
+## Binocular Vision and Stereoscopic Vision
+
+### Binocular Vision Animals
+
+**Animals with Binocular Vision:**
+- Human
+- Monkey
+- 'Rilava'/'Mandi'
+- Chimpanzee
+- Gorilla
+- Loris
+
+**Characteristics:** The eyes of these animals are located in front position of the skull. So, there is a greater chance of seeing the same area with both animals.
+
+### Animals Without Binocular Vision
+
+**Animals:** Cattle, dog, tiger
+
+**Characteristics:** These mammals have no ability to look at the same area using both eyes. But, they have the ability to look more areas separately using each eye.
+
+### Definition
+
+**Binocular Vision:** The ability to maintain visual focus on an object with both eyes creating a single visual image is known as binocular vision.
+
+**Human Advantage:** The human has a broader range of binocular vision.
+
+### Range Comparison
+
+- **Human:** Broader range of binocular vision
+- **Dog:** More limited range of binocular vision
+
+### Activity 2.7: Identifying Range of Binocular Vision
+
+**Observation:** Your eyes can see the objects which lie in the range of the stretched hands. It is your binocular range.
+
+**Limitation:** When both eyes are opened the objects seen to the left of the left hand can be seen only by the left eye. Similarly the objects to the right of the right hand can be seen only by the right eye.
+
+### Stereoscopic Vision
+
+**Definition:** Due to the binocular vision humans have got the stereoscopic vision and the ability to determine the distance of an object.
+
+**Stereoscopic Vision:** The ability of eye to determine the depth of an object or the height of it.
+
+**Activity 2.8:** Study this further.
+
+**Practical Example:** It is easier to insert the pen into the clip by seeing through both eyes rather than seeing through one eye. This is because of the stereoscopic vision of the eye.
+
+## Eye Diseases
+
+### Overview
+
+There are two common eye defects that can be identified today:
+
+1. **Cataract**
+2. **Glaucoma**
+
+## Cataract
+
+### Definition
+
+A cataract is a cloudiness or opacity in normally transparent crystalline lens of the eye. It is because of the denaturing of proteins in the eye. Then, eye lens turns to milky colour.
+
+### Symptoms
+
+**Healthy Eye:** The lens of a healthy eye is transparent
+
+**Diseased Eye:** The lens of a diseased eye is not transparent
+
+### Effect
+
+Cataract prevents the light rays coming from an object focusing properly on the retina. Then, all the objects are seen blurred.
+
+### Causes
+
+Generally, cataract may occur with:
+- Age
+- Genetic factors
+- **Environmental:** Ultraviolet rays reach the Earth through holes of the ozone layer affect towards the occurrence of cataracts in eye
+
+## Glaucoma
+
+### Definition
+
+Glaucoma is a disease that gradually reduces the visual range of the eye and leads for blindness due to damage of the optic nerve.
+
+### Characteristics
+
+- By detecting at the first stage further increase of glaucoma can be controlled
+- Glaucoma is usually the result of high blood pressure inside the eye
+- A person with diabetes has an increased risk of developing glaucoma
+- The damage caused to the eye, cannot be reversed again
+
+### Progression
+
+**Stages of Glaucoma:**
+- **A:** Healthy eye sees the objects clearly
+- **B:** First stage of glaucoma
+- **C:** Middle stage of glaucoma
+- **D:** Final stage of glaucoma (leads to vision loss or blindness)
+
+## Eye Infections
+
+### "Sore Eyes"
+
+**Symptoms:**
+- Reddening of eye
+- Secretion of tears
+
+**Transmission:** The disease spreads through insects ('Konduruwa') and by contact.
+
+**Treatment:** It can be cured by medical treatments.
+
+## Precautionary Measures for Eye Health
+
+### Protection Guidelines
+
+- **Light Protection:** Protect your eyes from harmful light rays
+- **Solar Eclipse:** Do not look at the sun directly at a solar eclipse and necessary safety methods should be used to look at the sun in such situations
+- **Welding:** Be sure to wear safety glasses when doing welding
+- **Medical Advice:** Do not use eye drops or any other liquids into the eye without medical advice
+- **Spectacles:** Do not use someone else's spectacles
+- **Sunglasses:** When using sunglasses follow medical advices
+- **Hygiene:** Should care for personal hygiene
+- **Screen Time:** Do not watch television and use computers continuously or take precautions to minimize the damage
+
+## Structure and Function of the Human Ear
+
+### Overview
+
+Audio sensory organ of the body is the ear. Let us take a look at the structure of the ear.
+
+### Activity 2.9: Observing Ear Structure
+
+**Materials:**
+- A model of the human ear in the laboratory or a diagram
+
+**Method:**
+- Observe the model or the diagram well
+- Identify the parts of the human ear
+- Get the help of named diagram of the human ear
+
+### Ear Anatomy
+
+The human ear consists of three main sections:
+
+1. **Outer ear**
+2. **Middle ear**
+3. **Inner ear**
+
+### Table 2.2: Information About the Major Parts of the Human Ear
+
+| Area | Part of the Organ | Information |
+|------|------------------|-------------|
+| **Outer ear** | **Pinna/Ear lobe** | • A cartilaginous organ<br>• Directs sound waves towards the auditory canal |
+| | **External auditory canal** | • Direct the sound to tympanic membrane |
+| | **Tympanic membrane** | • Vibrates in response to the sound wave and acquires the auditory senses |
+| **Middle ear** | **Ossicles** | • Three bones named malleus, incus and stapes<br>• Sound related vibration is transmitted to the cochlea |
+| | **Eustachian tube** | • An open tube connected to pharynx<br>• Controls the pressure on either sides of the tympanic membrane |
+| **Inner ear** | **Cochlea** | • The nerve endings of the auditory nerve is connected to cochlea<br>• Auditory senses are transmitted to the auditory nerve |
+| | **Auditory nerve** | • Auditory senses are taken to the relevant part of the brain<br>• The sound is interpreted by the relevant part of the brain |
+| | **Semi-circular canals** | • Contributes to maintain the balance of body |
+
+## How the Ear Perceives Auditory Senses
+
+### Process of Hearing
+
+### Activity 2.10: Demonstrating Membrane Vibration
+
+**Materials:**
+- Two funnels
+- Sheath of a balloon
+- 2m length rubber tube
+- Thread
+- Tuning fork
+
+**Method:**
+1. Tighten well the balloon sheath to the mouth of a funnel
+2. Join the two funnels to the open ends of the 2m length rubber tube
+3. Keep the funnel with the balloon sheath to one of the student's ear and vibrate the tuning fork near the other funnel
+4. Report your observations
+
+**Result:** When the folk is vibrated the rubber sheath too vibrates and hear the sound better. Similarly, corresponding to the sound wave the tympanic membrane vibrates.
+
+### Steps in Hearing Process
+
+1. **Sound Wave Entry:** The sound waves created by the vibrations of the objects in the external environment, travels to tympanic membrane along the external auditory canal.
+
+2. **Tympanic Membrane Vibration:** The tympanic membrane is vibrated accordingly.
+
+3. **Ossicle Transmission:** The vibrations are then transmitted to cochlea through ossicles.
+
+4. **Cochlea Processing:** The nerve endings connected to cochlea take the auditory senses to the auditory nerve.
+
+5. **Brain Interpretation:** The auditory nerve transmits the impulse to the relevant part of the brain. The sound is interpreted by the auditory area of the brain.
+
+## Defects of Ear
+
+### Common Disorders
+
+**Types of Disorders:**
+- Impaired hearing
+- Deafness
+- Hardening of ossicles
+- Congenital disorders (from birth)
+
+### Deafness and Speech
+
+**Observation:** People who are deaf from birth are also dumb (cannot speak).
+
+### Hearing Aids
+
+**Remedy:** Hearing aids can be used as a remedy for loss of hearing.
+
+### Audibility Range
+
+**Human Hearing Range:** You know that 20 Hz - 20,000 Hz is the audibility range of the human ear.
+
+**Sound Intensity:** There is also a limited intensity of sound in this range that the ear can tolerate. Sounds beyond this range can damage the ear.
+
+## Precautionary Measures for Ear Health
+
+### Protection Guidelines
+
+- **Foreign Objects:** Avoid inserting foreign objects into the ear
+- **Noise Exposure:** Refrain from exposing to loud noises
+- **Medical Advice:** Do not put any medicines for the ear without medical advice
+- **Diving Safety:** Avoid diving in deep waters without wearing safety equipment (As pressure is very high in deep water)
+- **Physical Protection:** Avoid slapping the ear and dragging by the ear lobe
+
+## Summary
+
+### Eye Functions
+
+- **Optical Sensory Organ:** Optical sensory organ of the body is the eye
+- **Vision Process:** Images that are real,

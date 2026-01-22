@@ -1,0 +1,319 @@
+Grade: 6
+Subject: Science
+Lesson: Wonders of Living World
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Let's explore the components of our environment. You can observe many different things in the environment as well as in the classroom. Different environments consist of different components. Let's find out the things that you can see in various environments.
+
+[Note: Figure 1.1 shows different environments]
+
+==================================================
+UNDERSTANDING LIVING AND NON-LIVING THINGS
+==================================================
+
+## Identifying Growth in Components
+
+Can you wear a pair of shoes that you used when you were a baby? No, you can't. Why is that?
+
+Now, the size of your body is larger than earlier. The increase in size, height or amount is called growth.
+
+Can you see growth in everything in the environment? Let's do the following activity to find out about it.
+
+**Activity: Identifying Growth**
+Complete the table below:
+
+| Things that grow | Things that do not grow |
+|------------------|-------------------------|
+|                  |                         |
+|                  |                         |
+
+It is clear that there is growth in some components while there is no growth in some components.
+
+- Components with growth are called **living things** or **living organisms**.
+- The components without growth are called **non-living things**.
+
+==================================================
+CLASSIFICATION OF LIVING ORGANISMS
+==================================================
+
+Let's do the following activity to study more about living things/organisms.
+
+It is easily understood that the two main categories are plants and animals. Therefore, it's clear that living things can be divided into two main groups: plants and animals.
+
+### Main Groups of Living Organisms
+
+**Plants Examples:**
+- Coconut, Jak, Bamboo, Papaya
+- [Note: Figure 1.4 shows some plants]
+
+**Animals Examples:**
+- Fish, Parrot, Deer, Butterfly, Snail
+- [Note: Figure 1.5 shows some animals]
+
+### Are there other organisms besides plants and animals?
+
+When you observe water samples under the microscope, you will be able to observe some tiny organisms. These organisms that cannot be observed with the naked eye are called **micro-organisms**.
+
+[Note: Figure 1.6 shows micro-organisms that can be observed in pond water]
+
+Accordingly, organisms can be divided into three main groups:
+1. Plants
+2. Animals  
+3. Micro-organisms
+
+==================================================
+CHARACTERISTICS OF LIVING ORGANISMS
+==================================================
+
+## 1. Growth
+
+The photographs show how the size of plants and animals increases with age. This increase in size, height or amount is called growth. Growth is a common feature of organisms. There is no growth in non-living things.
+
+### Activity 1.5: Studying Plant Growth
+
+**You will need:**
+- Few yogurt cups with wet soil
+- Some green gram seeds
+- A measuring tape
+
+**Method:**
+1. Soak the seeds in water for one day
+2. Plant the seeds in the yogurt cups with wet soil (make some holes at the bottom)
+3. When the seeds germinate and grow to a certain height, start measuring the height daily
+4. Observe the nature of the leaves daily (get your teacher's help)
+5. Repeat for two weeks
+6. Fill in the observation grid
+
+**Observation Grid:**
+| Date | Height of green gram plants | Number of leaves |
+|------|------------------------------|------------------|
+|      |                              |                  |
+|      |                              |                  |
+|      |                              |                  |
+
+You can observe the growth of the plants over time. [Note: Figure 1.9 shows germination and growth of a seed]
+
+## 2. Nutrition
+
+All organisms including humans need food for survival. Satisfying the food requirements of organisms is called nutrition.
+
+### Autotrophic Nutrition
+Most green plants produce food within themselves. Hence, these plants are called **autotrophic**.
+- They use carbon dioxide from air, soil water and sunlight to produce food
+- This process is called **photosynthesis**
+- [Note: Figure 1.10 shows photosynthesis]
+
+### Heterotrophic Nutrition
+Animals can't produce their own food. They depend on plants directly or indirectly. Therefore, animals are considered **heterotrophic**.
+
+**Direct dependence:** Animals such as deer, cows, etc. take plants as food
+**Indirect dependence:** Animals such as tiger, lion take flesh as food but depend on plants indirectly
+
+## 3. Movement
+
+Showing different movements is a common feature of living organisms. Apart from movements, some animals can move from place to place.
+
+### Locomotion
+Animals moving from one place to another is called **locomotion**. There are special appendages for animals for locomotion.
+
+[Note: Figure 1.12 shows several locomotions of animals: Swimming, Creeping, Running]
+
+### Movement in Stationary Animals
+There are some animals that cannot move, but they show different movements. Sea Anemone and Coral Polyp living in oceans are such animals.
+
+[Note: Figure 1.13 shows examples]
+
+### Movement in Plants
+After a touch, the leaves of a touch-me-not (Mimosa) plant show a sleeping movement. Also, Albizia, Sesbania (Kathurumurunga/Agathi), and Tamarind leaves show sleeping movements in the evening.
+
+[Note: Figure 1.14 shows touch-me-not plant (Mimosa)]
+
+Although plants show many other movements, they cannot be observed during a short period of time.
+
+**Important:** Non-living things do not move on their own. Non-living things will move only when an external force is applied.
+
+## 4. Respiration
+
+When a person is lying in a relaxed position, you will see that their chest and stomach move up and down. Why?
+
+It is because we take air in (inhale) and release air out (exhale). Oxygen in the air, once breathed in, reacts with the food stored in the body and produces energy. This process is called **respiration**.
+
+### Respiration Process
+- In the process of respiration, oxygen is used and carbon dioxide is released
+- Oxygen needed to breathe is taken in by inhaling
+- The produced carbon dioxide is released by exhaling
+- The chest moves up and down because of the process of inhaling and exhaling
+- These movements are called **respiratory movements**
+
+### Respiration in Plants
+Plants too breathe, but they do not show respiratory movements as animals.
+
+**Important:** Respiration is a common feature of every organism. There is no respiration in non-living things.
+
+### Experiment: Testing for Carbon Dioxide
+Let's do the following experiment to find out whether exhaled air contains carbon dioxide.
+
+**Observation:** You will see that the colorless calcium hydroxide changes to off-white. This happens due to the presence of carbon dioxide. Hence, the exhaled air contains carbon dioxide.
+
+## 5. Reproduction
+
+It is obvious that every organism dies one day or another. So, for the continuation of the living world, it is essential to have new generations.
+
+A matured living being producing new members of the same species is known as **reproduction**.
+
+[Note: Figure 1.17 shows reproduction of some plants and animals]
+
+Reproduction of organisms occurs in different methods. Reproduction is essential for the existence of living organisms. It's common for all organisms. Reproduction does not occur in non-living things.
+
+==================================================
+DIFFERENCES BETWEEN ANIMALS AND PLANTS
+==================================================
+
+## Diversity of Plants
+
+There is a vast diversity among plants and animals in the environment.
+
+### Plant Categories
+Based on the nature of plants, they can be categorized as:
+- Plants
+- Trees
+- Shrubs
+- Creepers
+
+### Morphological Diversity
+There is diversity among plants in relation to morphological features such as:
+- Roots
+- Stem
+- Leaves
+- Flowers
+- Shape, size and color of fruits and seeds
+
+### Growing Environments
+Plants grow not only in terrestrial environments but also in:
+- Aquatic environments
+- Coastal environments
+- Mangrove environments
+
+## Diversity of Animals
+
+The following figure shows that there is a vast diversity among animals too.
+
+### Classification Based on Locomotion
+- Walking
+- Swimming
+- Flying
+- Creeping
+
+### Classification Based on Living Environment (Habitat)
+- Terrestrial
+- Aquatic
+- Air
+
+### Classification Based on Feeding Mechanism
+- Chew & swallow
+- Swallow without chewing
+- Chew, suck
+
+### Classification Based on External Characteristics
+- Color
+- Shape
+- Appendages
+
+### Classification Based on Type of Food
+- Carnivores
+- Omnivores
+- Herbivores
+
+### Environmental Importance
+You will learn more about the diversity among animals and plants in your upper grades. Diversity among animals and plants is a very important factor for the environment. It increases the beauty of nature too. So, it is our responsibility to care for and conserve animals and plants.
+
+**Environmental Responsibility:**
+You must not discharge harmful materials to the environment. Hence, you too can take part in protecting the wonder of nature.
+
+## Comparison Table: Plants vs Animals
+
+| Characteristics of Plants | Characteristics of Animals |
+|---------------------------|----------------------------|
+|                           |                            |
+|                           |                            |
+
+**Note:** Compare this table with the one you completed above.
+
+**Key Difference:**
+- Growth in animals visibly stops after a certain period of time
+- Growth is visible during the entire life span in plants
+
+==================================================
+DICHOTOMOUS KEYS
+==================================================
+
+It is very easy to use dichotomous keys to classify and identify organisms.
+
+### What is a Dichotomous Key?
+Categorization of organisms using the presence or absence of a characteristic feature is known as a **dichotomous key**. It is more suitable to use external features that can be easily observed.
+
+### Using Dichotomous Keys
+The following figure shows how a dichotomous key is used to classify and identify some leaves.
+
+The following dichotomous key shows a classification of some animals.
+
+### Assignment 1.7
+Select 6 plants from the school garden and prepare a dichotomous key to classify them. Show your dichotomous key to your teacher.
+
+==================================================
+SUMMARY
+==================================================
+
+• There are living things (organisms) as well as non-living things in our environment
+• Organisms can be classified into 3 major groups: plants, animals and micro-organisms
+• Growth, nutrition, respiration, movements and reproduction are the main characteristics of living organisms
+• There are many differences between plants and animals
+• There is a vast diversity among animals as well as among plants
+• Dichotomous key can be used to classify and identify plants and animals
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Select the most suitable answer.
+
+(i) A characteristic that is not common to all living organisms.
+a) respiration    b) photosynthesis    c) growth    d) reproduction
+
+(ii) The process that creates energy in organisms is
+a) growth    b) nutrition    c) reproduction    d) respiration
+
+(iii) The chemical that can be used to identify carbon dioxide in the laboratory is
+a) copper sulphate    b) calcium hydroxide    c) water    d) coconut oil
+
+(iv) The gas emitted during the process of photosynthesis is
+a) oxygen    b) carbon dioxide    c) nitrogen    d) hydrogen
+
+(v) The most suitable equipment to observe the micro-organisms in water is
+a) telescope    b) compound microscope    c) magnifying glass    d) binocular
+
+### 02. Select the most suitable word and fill in the blank.
+
+(i) The energy needed for photosynthesis is supplied by _____________. (sun/man)
+
+(ii) There _____________ a limit of growth within plants. (is/isn't)
+
+(iii) Most of the animals are _____________. (autotrophic/heterotrophic)
+
+(iv) A characteristic which can be seen in animals but cannot be seen in most plants is _______________. (locomotion/reproduction)
+
+(v) An essential requirement for photosynthesis is _______________. (oxygen/carbon dioxide)
+
+### 03. Classification Exercise
+Use a dichotomous key to classify the given plants: grass, mango, guava, hibiscus, coconut
+
+### 04. Classification Exercise  
+Use a dichotomous key to classify the given animals: cat, butterfly, cock, cow, rat, snake, leech
+
+==================================================
+END OF LESSON
+==================================================

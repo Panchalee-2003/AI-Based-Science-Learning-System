@@ -1,0 +1,454 @@
+Grade: 7
+Subject: Science
+Lesson: Sound
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Sound is a fundamental phenomenon that surrounds us in our daily lives. From the melodious chirping of birds to the mechanical sounds of radio and television, we are constantly surrounded by various types of sounds that provide information, entertainment, and communication.
+
+**Key Observation:** We hear various sounds frequently in our day-to-day life, including sounds of birds, radio, television, and many other sources.
+
+**Learning Objectives:**
+- Understand how sound is produced through vibration
+- Investigate the role of vibration in sound generation
+- Explore different types of sound sources and instruments
+- Study how sound travels through different media
+- Compare the speed of sound in various substances
+
+==================================================
+PRODUCTION OF SOUND
+==================================================
+
+## Understanding Sound Generation
+
+**Fundamental Principle:** Sound is generated due to the vibration of an object. This is a universal principle that applies to all sound sources, from musical instruments to human voice.
+
+**Key Concept:** When an object vibrates rapidly, it creates sound waves that travel through a medium to reach our ears.
+
+## Activity 11.1: Demonstrating Sound Production
+
+**Objective:** Investigate the relationship between vibration and sound production
+
+**Materials Needed:**
+- Speaker
+- Pieces of polystyrene
+- Connecting wire
+- Dry cells (batteries)
+
+**Method:**
+1. Connect the wires to the terminals of the speaker
+2. Place the pieces of polystyrene on the speaker
+3. Connect one of the two free ends of wires to the dry cell
+4. Touch the other free end of the wires with the other terminal of the dry cell and remove at once (do not keep the wires connected to the dry cell)
+5. Keep on touching and removing one end of the wires to the dry cell and record your observations
+
+**Observation:** It is observed that pieces of polystyrene are thrown up only when the speaker is connected to the dry cell.
+
+**Key Finding:** Pieces of polystyrene are thrown up only when the speaker produces sound. This happens because of the to and fro movement of the speaker cone.
+
+**Scientific Definition:** This type of speedy to and fro movement is known as **vibration**.
+
+**Conclusion:** Sound is generated due to the vibration of an object.
+
+## Activity 11.2: Tuning Fork Vibration
+
+**Objective:** Further investigate sound generation through vibration
+
+**Method:**
+1. Strike a tuning fork to make it vibrate
+2. Bring a polystyrene ball closer to the vibrating tuning fork
+3. Observe the movement of the polystyrene ball
+
+**Observation:** It is observed that the polystyrene ball moves towards the vibrated tuning fork when it is brought closer. The polystyrene ball moves only when there are vibrations in the tuning fork.
+
+**Conclusion:** Sound production is directly linked to vibration of the sound source.
+
+## Human Vocal Sound Production
+
+## Activity 11.3: Voice Production Investigation
+
+**Objective:** Understand how human vocal sound is produced
+
+**Method:**
+1. Place fingers gently on your throat
+2. Speak slowly and feel the sensation
+3. Increase your voice volume and observe changes
+
+**Observation:** A light trembling is felt in the fingers when speaking slowly. This trembling increases when the voice is increased.
+
+**Scientific Explanation:** This type of trembling is felt because of the vibration of membranes in the throat which are known as **vocal cords**.
+
+**Key Finding:** Our vocal sound is produced because of the vibration of vocal cords in the throat.
+
+**Biological Insight:** The human voice mechanism relies on the vibration of vocal cords, similar to how musical instruments produce sound through vibrating components.
+
+==================================================
+SOUND SOURCES AND MUSICAL INSTRUMENTS
+==================================================
+
+## Categorization of Musical Instruments
+
+Musical instruments can be categorized according to the part that vibrates to produce sound. This classification helps us understand the diverse ways in which sound can be generated.
+
+## Activity 11.4: Instrument Vibration Study
+
+**Objective:** Identify which parts of musical instruments vibrate to produce sound
+
+**Materials Needed:**
+- Guitar
+- Drum
+- Flute
+- Tabla
+
+**Method:**
+1. Produce sound using each of the provided instruments
+2. Observe the part of each sound source that vibrates when sound is produced
+3. Tabulate your findings
+
+### Table 11.1: Sound Sources and Vibrating Parts
+
+| Sound Source/Instrument | Part that Vibrates |
+|-------------------------|-------------------|
+| Guitar | Strings |
+| Drum | Membranes |
+| Flute | Air |
+| Tabla | Membranes |
+
+**Conclusion:** Various musical instruments produce sound in various ways, and they can be categorized according to the part that vibrates to produce sound.
+
+## Types of Sound-Producing Instruments
+
+### 1. String Instruments
+**Characteristics:** Produce sound through vibration of strings
+**Examples:** Guitar, violin, piano, sitar
+**Mechanism:** When strings are plucked, struck, or bowed, they vibrate and create sound waves
+
+[Note: Figure 11.5 shows instruments that produce sound by vibrating strings]
+
+### 2. Membrane Instruments
+**Characteristics:** Produce sound through vibration of membranes (drum heads)
+**Examples:** Drum, tabla, kanjira
+**Mechanism:** When membranes are struck, they vibrate rapidly, producing sound
+
+[Note: Figure 11.6 shows instruments that produce sound by vibrating membranes]
+
+### 3. Air Column Instruments
+**Characteristics:** Produce sound through vibration of air
+**Examples:** Flute, trumpet, saxophone
+**Mechanism:** When air is blown across or through the instrument, it creates vibrations in the air column
+
+[Note: Figure 11.7 shows instruments that produce sound by vibrating air]
+
+## Assignment 11.2: Environmental Sound Survey
+
+**Objective:** Apply knowledge of sound production to real-world examples
+
+**Task:** Listen carefully to some natural and artificial sounds heard in the environment and list them out, noting the part that vibrates when producing sound.
+
+### Table 11.3: Environmental Sounds Survey
+
+| Sounds Heard | Part that Vibrates | Method of Producing Sound |
+|--------------|-------------------|---------------------------|
+| School bell | Metal bell | Vibration of solid metal |
+| Car horn | Membrane/speaker | Vibration of electronic speaker |
+| Bird chirping | Vocal cords | Vibration of biological membranes |
+| Wind through trees | Air | Vibration of air molecules |
+| Water flowing | Water molecules | Vibration of liquid medium |
+
+==================================================
+PROPAGATION OF SOUND
+==================================================
+
+## Understanding Sound Travel
+
+**Definition:** Sound which is produced from a sound source travels from where it originated, known as **propagation of sound**.
+
+**Key Question:** Does sound travel only through air? Let us investigate this through experiments.
+
+## The Need for a Medium
+
+**Scientific Principle:** A medium is essential for sound to propagate. Sound cannot travel through empty space (vacuum).
+
+## Activity 11.5: Sound in Vacuum Experiment
+
+**Objective:** Demonstrate that sound needs a medium to travel
+
+**Materials Needed:**
+- Bell jar
+- Vacuum pump
+- Electric bell
+- Dry cells
+- Connecting wire
+- Switch
+
+**Method:**
+1. Fix the electric bell in the bell jar as shown in the figure
+2. Connect it to dry cells and to a switch to supply electricity
+3. Connect a vacuum pump to the bell jar so that the jar can be evacuated
+4. First, switch on the electric bell and record your observations
+5. Then switch on the electric bell again while evacuating the air in the bell jar using the vacuum pump
+6. Record your observations
+
+**Observations:**
+- Ringing of the electric bell can be heard when the bell jar is filled with air
+- When the air in the bell jar is gradually evacuated, the ringing of the bell gradually fades
+- When the air in the bell jar is completely evacuated, ringing completely fades off
+
+**Key Finding:** It is clear that ringing of the bell is heard only when there is air in the bell jar. Sound is not heard in a space where there is no air (in a vacuum).
+
+**Conclusion:** Sound does not travel in an empty space and sound needs a medium to travel.
+
+### Real-World Applications
+
+**Classroom Example:** We hear the voice of the teacher in the classroom because sound travels through air towards our ears.
+
+**Space Communication:** Two astronauts in space cannot hear each other because there is no air in space for sound to travel through.
+
+## Sound Propagation Through Liquids
+
+## Activity 11.6: Sound in Water Experiment
+
+**Objective:** Investigate whether sound propagates through liquid medium
+
+**Materials Needed:**
+- Three plastic funnels
+- Pieces of rubber tubes
+- Balloon membranes
+- Basin
+- Y tube
+- Water
+
+**Method:**
+1. Assemble the equipment as shown in the figure
+2. Hold funnels A and B on your ears and dip funnel C in the basin of water
+3. Make a sound near the funnel in water
+4. Record your observations
+
+[Note: Figure 11.10 shows the experimental setup]
+
+**Observation:** Sound made in water can be heard well through funnels A and B.
+
+**Conclusion:** Sound travels through liquids like water.
+
+### Practical Example: Flooded Roads
+
+**Real-World Application:** When shallow grounds are flooded, the sound of vehicles traveling on nearby roads can be heard louder than other days. The reason for this is that sound travels through liquids faster than through air.
+
+**Scientific Explanation:** Water is a better medium for sound transmission than air, allowing sound waves to travel more efficiently.
+
+## Sound Propagation Through Solids
+
+## Activity 11.7: Sound Through String Experiment
+
+**Objective:** Test whether sound travels through solid medium
+
+**Method:**
+1. Stretch a thread between two people
+2. One person speaks at one end while the other listens at the other end
+3. Record observations
+
+**Observation:** You can hear your friend clearly through the thread.
+
+**Conclusion:** Sound propagates through the thread (solid medium).
+
+## Activity 11.8: Sound Through Table Experiment
+
+**Objective:** Further test sound propagation through solid medium
+
+**Method:**
+1. Place your ear against a table
+2. Have someone make a 'tic' sound with a clock
+3. Compare the sound heard through the table versus through air
+
+**Observation:** The 'tic' sound of the clock can be heard through the table more clearly than through the air.
+
+**Conclusion:** Sound propagates faster through solid medium than gaseous medium.
+
+### Marine Life Example
+
+**Dolphin Communication:** Dolphins communicate more intensely when we are underwater. But the same sound emitted by them above water is heard very lightly. The reason for this is that sound travels faster through water than through air.
+
+**Scientific Insight:** This demonstrates the superior sound-transmitting properties of liquid media compared to gaseous media.
+
+==================================================
+SPEED OF SOUND
+==================================================
+
+## Speed Variation in Different Media
+
+**Key Principle:** The speed of propagation of sound through solid, liquid, and gaseous media is different from each other.
+
+**General Rule:** Sound propagates faster through solids than through liquids and gases. Speed of sound is least in gaseous medium.
+
+### Table 11.2: Speed of Sound According to Medium
+
+| Medium | Speed of Sound (Meters per second) |
+|--------|-------------------------------------|
+| Air (gas) | 330 |
+| Water (liquid) | 1500 |
+| Steel (solid) | 4500 |
+
+**Scientific Analysis:**
+- **Steel (solid):** 4500 m/s - Fastest propagation due to tightly packed molecules
+- **Water (liquid):** 1500 m/s - Medium speed due to moderate molecular spacing
+- **Air (gas):** 330 m/s - Slowest propagation due to widely spaced molecules
+
+## Lightning and Thunder Example
+
+**Natural Phenomenon:** During lightning, thundering sound and light are emitted at the same time. However, we hear the sound after a few seconds of seeing the light.
+
+**Scientific Explanation:** The reason for this time difference is that the speed of sound (330 m/s) is much slower than the speed of light (300,000,000 m/s).
+
+**Practical Application:** This principle allows us to estimate the distance of a lightning strike by counting the seconds between seeing the flash and hearing the thunder.
+
+**Calculation Method:** 
+- Count seconds between lightning and thunder
+- Divide by 3 to get approximate distance in kilometers
+- Example: 6 seconds = 2 kilometers away
+
+==================================================
+PRACTICAL APPLICATIONS OF SOUND
+==================================================
+
+## Sound in Technology
+
+### Communication Systems
+- **Telephones:** Convert sound waves to electrical signals and back to sound
+- **Radio and Television:** Broadcast sound through electromagnetic waves
+- **Public Address Systems:** Amplify and distribute sound in large spaces
+
+### Medical Applications
+- **Ultrasound:** Uses high-frequency sound waves for medical imaging
+- **Stethoscope:** Amplifies body sounds for medical diagnosis
+- **Hearing Aids:** Enhance sound for people with hearing difficulties
+
+### Industrial Applications
+- **Non-destructive Testing:** Use sound waves to detect flaws in materials
+- **Ultrasonic Cleaning:** Remove contaminants using high-frequency sound
+- ** SONAR:** Sound navigation and ranging for underwater detection
+
+## Sound in Nature
+
+### Animal Communication
+- **Birds:** Use songs for territory marking and mating calls
+- **Whales:** Communicate over long distances through ocean water
+- **Dogs:** Use barking, growling, and whining for communication
+- **Bats:** Use echolocation (sound waves) for navigation and hunting
+
+### Environmental Monitoring
+- **Noise Pollution:** Monitoring sound levels in urban areas
+- **Seismic Activity:** Detecting earthquakes through sound waves in the earth
+- **Weather Prediction:** Sound propagation changes indicating atmospheric conditions
+
+==================================================
+SUMMARY
+==================================================
+
+• **Sound Production:** Sound is generated due to the vibration of an object. This to and fro movement is called vibration.
+
+• **Vocal Sound:** Human vocal sounds are produced by the vibration of vocal cords in the throat.
+
+• **Musical Instruments:** Various musical instruments produce sound through vibration of different parts:
+  - String instruments (guitar, violin) - Strings vibrate
+  - Membrane instruments (drum, tabla) - Membranes vibrate  
+  - Air column instruments (flute, trumpet) - Air vibrates
+
+• **Medium Requirement:** Sound needs a medium to travel. Sound does not travel in vacuum.
+
+• **Media Comparison:** Sound travels through:
+  - **Solids** - Fastest speed (e.g., steel: 4500 m/s)
+  - **Liquids** - Medium speed (e.g., water: 1500 m/s)
+  - **Gases** - Slowest speed (e.g., air: 330 m/s)
+
+• **Real-World Examples:** 
+  - Astronauts cannot hear each other in space (no medium)
+  - Dolphins communicate better underwater (better medium)
+  - Lightning and thunder occur simultaneously but reach us at different times (different speeds)
+
+• **Practical Applications:** Sound technology is used in communication, medicine, industry, and navigation systems.
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Fill in the Blanks
+
+Select the appropriate word from the brackets and fill in the blanks:
+
+1. **Sound is generated due to the** _________________ **of an object** (vibration/rotation)
+2. **Sound travels fastest through** _________________ **medium** (solid/liquid/gas)
+3. **Human vocal sounds are produced by the vibration of** _________________ (vocal cords/eardrums)
+4. **Sound does not travel in** _________________ **because there is no medium** (space/air/vacuum)
+5. **The speed of sound in air is approximately** _________________ **m/s** (330/1500/4500)
+
+### 02. Multiple Choice Questions
+
+1. **Which part vibrates in a guitar to produce sound?**
+   - a) Body of the guitar
+   - b) Strings
+   - c) Bridge
+   - d) Headstock
+
+2. **What happens when air is completely removed from the bell jar in the vacuum experiment?**
+   - a) Sound becomes louder
+   - b) Sound remains the same
+   - c) Sound disappears completely
+   - d) Sound becomes high-pitched
+
+3. **Why can we hear thunder a few seconds after seeing lightning?**
+   - a) Thunder is produced later than lightning
+   - b) Sound travels slower than light
+   - c) Sound needs more energy than light
+   - d) Lightning is brighter than thunder
+
+4. **Which of the following instruments produces sound by vibrating air?**
+   - a) Guitar
+   - b) Drum
+   - c) Flute
+   - d) Piano
+
+### 03. Short Answer Questions
+
+1. **Explain why sound cannot travel in space. What would happen if two astronauts tried to talk to each other in space?**
+
+2. **Compare the speed of sound in steel, water, and air. Explain why there is a difference.**
+
+3. **Describe the three main categories of musical instruments based on what vibrates to produce sound.**
+
+4. **How can you estimate the distance of a lightning strike using sound? Explain the method.**
+
+### 04. Practical Application Questions
+
+1. **A student hears thunder 8 seconds after seeing lightning. How far away is the lightning strike?**
+
+2. **Design an experiment to demonstrate that sound travels better through solids than through air.**
+
+3. **Explain why voices sound louder in a swimming pool compared to the same voices heard outside the pool.**
+
+4. **How do dolphins use sound for communication and navigation underwater?**
+
+### 05. Creative Thinking
+
+1. **Invent a new musical instrument and explain which part would vibrate to produce sound.**
+
+2. **Design a communication system for space explorers that doesn't rely on sound waves.**
+
+3. **Explain how the principle of sound speed differences is used in medical ultrasound technology.**
+
+4. **Compare the advantages and disadvantages of using sound versus light for communication.**
+
+### 06. Critical Analysis
+
+1. **Analyze why sound travels fastest through solids and slowest through gases, considering the arrangement of molecules in each state.**
+
+2. **Evaluate the impact of noise pollution on urban environments and suggest solutions.**
+
+3. **Discuss the evolution of sound technology from basic musical instruments to modern electronic communication systems.**
+
+4. **Compare sound-based navigation systems (like SONAR) with other navigation technologies.**
+
+---
+*End of Lesson 7.11: Sound*

@@ -1,0 +1,485 @@
+Grade: 7
+Subject: Science
+Lesson: Acids and Bases
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+In our daily lives, we encounter various substances with different properties. Some taste sour, others feel slippery, and some have no particular taste or feel. These different characteristics help us classify substances into categories based on their chemical properties.
+
+Understanding acids and bases is crucial because they play essential roles in:
+- **Food and digestion** - Our stomach produces acid to digest food
+- **Household cleaning** - Many cleaning products are basic
+- **Agriculture** - Soil pH affects plant growth
+- **Medicine** - Many medications work by balancing acid-base levels in the body
+
+==================================================
+IDENTIFICATION OF ACIDS AND BASES
+==================================================
+
+## Why Do Fruits Have Different Tastes?
+
+**Question:** Did you ever think why fruits have different tastes?
+
+**Answer:** Fruits have different tastes because they contain different chemical compounds. Fruits such as oranges, pineapples, lemon, tamarind and flavors such as vinegar, lime, tomatoes are sour in taste. The reason for this sour taste is containing **acids** in them.
+
+## Understanding Basic Compounds
+
+**Medical Applications:**
+- **Sodium bicarbonate** is used as a treatment for bee stings
+- **Milk of magnesia tablets** are taken for gastritis
+- **Lime** is added to reduce the acidity of soil
+
+**Key Concept:** Sodium bicarbonate, milk of magnesia and lime contain chemical compounds called **bases**. Bases can be used to reduce the problems occurring due to acids. Bases have a soapy nature.
+
+## Neutral Substances
+
+**Definition:** Water, alcohol, salt solution, kerosene do not show the properties of acids or bases. They are called **neutral substances**.
+
+**Examples of Neutral Substances:**
+- Pure water (H₂O)
+- Common salt solution
+- Alcohol
+- Kerosene
+- Sugar solution
+
+## Classification System
+
+The substances we use at home as well as the chemicals we use in the laboratory can be classified as acids, bases and neutral substances according to their properties.
+
+### Quick Reference Table
+
+| Category | Properties | Examples | Taste | Feel |
+|----------|------------|----------|-------|------|
+| **Acids** | Sour taste, pH < 7 | Lemon juice, vinegar | Sour | Sharp |
+| **Bases** | Bitter taste, pH > 7 | Soap, baking soda | Bitter | Slippery |
+| **Neutral** | Neither acidic nor basic, pH = 7 | Water, salt solution | None | Normal |
+
+==================================================
+ACTIVITY 5.1: IDENTIFYING SUBSTANCES
+==================================================
+
+Let's do Activity 5.1 to identify substances as acids, bases and neutral substances.
+
+## Using Natural Indicators
+
+**Question:** How can we identify acids, bases, and neutral substances without tasting them?
+
+**Answer:** We use indicators - substances that change color when added to acids, bases, or neutral solutions.
+
+### Table: Testing with Shoe Flower Solution
+
+| Solution | Acid/Base/Neutral | Color with Shoe Flower Solution |
+|----------|-------------------|--------------------------------|
+| Lime juice | Acid | |
+| Vinegar | Acid | |
+| Soap water | Base | |
+| Lime water | Base | |
+| Ash dissolved water | Base | |
+| Common salt solution | Neutral | |
+| Water | Neutral | |
+
+**Key Observation:** You will observe that acids give one color while bases give another color with shoe flower solution.
+
+## What Are Indicators?
+
+**Definition:** The solutions/things that give different colors with acids and bases are known as **indicators**.
+
+**Types of Indicators:**
+1. **Natural indicators** - Made from plants and flowers
+2. **Synthetic indicators** - Made in laboratories
+3. **Universal indicators** - Work across a wide pH range
+
+==================================================
+ACTIVITY 5.2: USING LITMUS PAPER
+==================================================
+
+Litmus is such an indicator that can be found in the laboratory. There are two types of litmus. They are red and blue.
+
+[Note: Figure 5.3 shows Blue litmus and Red litmus paper]
+
+## Litmus Paper Behavior
+
+### Table: Litmus Paper Color Changes
+
+| Type of Litmus | Color with Acids | Color with Bases | Color with Neutral Substances |
+|----------------|------------------|------------------|-------------------------------|
+| **Red litmus** | Red (no change) | Blue | Red (no change) |
+| **Blue litmus** | Red | Blue (no change) | Blue (no change) |
+
+## Litmus Rules
+
+**In the presence of:**
+- **Acids:** Blue litmus turns into red and red litmus does not change the color
+- **Bases:** Red litmus turns into blue and blue litmus does not change the color
+- **Neutral substances:** Both blue and red litmus do not change the color
+
+### Memory Aid: "Blue turns red with acid"
+
+**Blue litmus** → **Red** (in acid)
+**Red litmus** → **Blue** (in base)
+
+==================================================
+NATURAL INDICATORS
+==================================================
+
+You can prepare indicators by using some materials in the natural environment. Given below are some of them:
+
+## List of Natural Indicators
+
+### From Flowers
+- **Shoe flower** (Hibiscus) boiled water
+- **"Girithilla"/"Seendukodi"** flower extraction
+- **"Nil katarolu"/"Nela Kakkattan"** flower extraction
+
+### From Food and Plants
+- **Arecanut** boiled water
+- **Turmeric** boiled water
+- **Red cabbage** boiled water
+
+## Activity 5.3: Testing Natural Indicators
+
+Prepare some of the above indicators. Add some drops of those indicators to the solutions given in the following table and record the color you observe.
+
+### Table 5.2: Testing Various Liquids with Natural Indicators
+
+| Liquids/Solutions | Turmeric Boiled Water | Red Cabbage Water | Shoe Flower Water | Classification |
+|-------------------|----------------------|-------------------|------------------|----------------|
+| Lime juice | | | | Acid |
+| Vinegar | | | | Acid |
+| Lime water | | | | Base |
+| Soap water | | | | Base |
+| Shampoo | | | | Base |
+| Soda water | | | | Acid |
+| Colorless soft drink | | | | Acid/Neutral |
+| Common salt solution | | | | Neutral |
+| Sugar solution | | | | Neutral |
+| Glucose solution | | | | Neutral |
+| Kerosene | | | | Neutral |
+
+**Task:** Classify the liquids/solutions as acids, bases and neutral substances depending on the color change with the indicators.
+
+## Assignment 5.1: Laboratory Investigation
+
+**Objective:** Identify the acidic and basic substances in the school laboratory.
+
+**Method:**
+1. Collect samples from the laboratory
+2. Test each sample with litmus paper
+3. Record observations
+4. Classify substances as acid, base, or neutral
+
+==================================================
+LABORATORY ACIDS AND BASES
+==================================================
+
+## Common Laboratory Acids
+
+Some acids that are used frequently in the laboratory:
+
+### Strong Acids
+- **Hydrochloric acid (HCl)**
+- **Sulphuric acid (H₂SO₄)**
+- **Nitric acid (HNO₃)**
+
+### Weak Acids
+- **Acetic acid (CH₃COOH)** - found in vinegar
+- **Carbonic acid (H₂CO₃)** - found in carbonated drinks
+- **Citric acid** - found in citrus fruits
+
+## Common Laboratory Bases
+
+Some strong bases that are used frequently in the laboratory:
+
+### Strong Bases
+- **Sodium hydroxide (NaOH)**
+- **Calcium hydroxide Ca(OH)₂**
+- **Potassium hydroxide (KOH)**
+
+### Weak Bases
+- **Ammonia (NH₃)**
+- **Sodium bicarbonate (NaHCO₃)**
+
+## Safety Precautions
+
+**Important Safety Rules:**
+- Always wear safety goggles and gloves
+- Never taste laboratory chemicals
+- Add acid to water, never water to acid
+- Work in well-ventilated areas
+- Know the location of safety equipment
+
+==================================================
+ADVANCED INDICATORS
+==================================================
+
+Apart from litmus, the following indicators can be used to identify acidic, basic and neutral substances in the laboratory:
+
+1. **pH papers**
+2. **Phenolphthalein indicator**
+3. **Methyl orange indicator**
+
+## Table 5.3: Indicator Color Changes
+
+| Indicator | Nature of the Indicator | Color with Acidic Substances | Color with Basic Substances |
+|-----------|------------------------|------------------------------|----------------------------|
+| **Blue litmus** | A kind of blue colored paper strips | Red | Blue (no color change) |
+| **Red litmus** | A kind of red colored paper strips | Red (no color change) | Blue |
+| **pH papers** | A kind of yellow colored paper strips | Red, orange, yellow | Dark green, blue, violet |
+| **Phenolphthalein** | White powder dissolved in ethanol. Solution is colorless | Colorless | Pink |
+| **Methyl orange** | Yellow powder dissolved in water. Solution is yellow | Red | Yellow |
+
+### pH Scale (1-14)
+
+[Note: Figure 5.6 shows pH scale from 1-14]
+
+**pH Scale Interpretation:**
+- **Acidic substances:** Show in the range of 1-6 colors
+- **Bases or basic substances:** Show in the range of 8-14 colors
+- **Neutral substances:** Show the color 7 of the pH paper
+
+### Phenolphthalein Indicator
+
+[Note: Figure 5.7 shows phenolphthalein powder and solution]
+
+**Properties:**
+- **Powder form:** White crystalline solid
+- **Solution:** Colorless in neutral and acidic conditions
+- **Color change:** Becomes pink in basic conditions
+
+### Methyl Orange Indicator
+
+[Note: Figure 5.8 shows methyl orange powder and solutions]
+
+**Properties:**
+- **Powder form:** Yellow crystalline solid
+- **Solution:** Yellow in neutral and basic conditions
+- **Color change:** Becomes red in acidic conditions
+
+==================================================
+ACTIVITY 5.4: USING pH PAPERS
+==================================================
+
+**Objective:** Identify acidic, basic and neutral substances using pH papers.
+
+**Method:**
+1. Dip pH paper into the test solution
+2. Compare the color with the pH chart
+3. Record the pH value
+4. Classify based on pH range
+
+### pH Value Guide
+
+| pH Range | Classification | Examples |
+|----------|----------------|----------|
+| 1-3 | Strong acid | Battery acid, stomach acid |
+| 4-6 | Weak acid | Lemon juice, vinegar |
+| 7 | Neutral | Pure water, blood |
+| 8-10 | Weak base | Seawater, baking soda |
+| 11-14 | Strong base | Soap, bleach |
+
+==================================================
+ACTIVITY 5.5: COMPREHENSIVE TESTING
+==================================================
+
+**You will need:**
+- Dilute Hydrochloric acid
+- Dilute Sulphuric acid
+- Dilute sodium chloride solution
+- Dilute calcium hydroxide solution
+
+**Method:**
+Use pH papers, red litmus, blue litmus, phenolphthalein, methyl orange indicators with above solutions to identify the acids and bases. Get the help of your teacher.
+
+### Expected Results
+
+| Solution | pH Paper | Red Litmus | Blue Litmus | Phenolphthalein | Methyl Orange |
+|----------|----------|------------|-------------|-----------------|---------------|
+| HCl (acid) | 1-3 | Red | Red | Colorless | Red |
+| H₂SO₄ (acid) | 1-3 | Red | Red | Colorless | Red |
+| NaCl (neutral) | 7 | Red | Blue | Colorless | Yellow |
+| Ca(OH)₂ (base) | 11-14 | Blue | Blue | Pink | Yellow |
+
+==================================================
+REAL-WORLD APPLICATIONS
+==================================================
+
+## Acids in Daily Life
+
+### Food and Cooking
+- **Citric acid** - Preserves food, adds tartness
+- **Acetic acid** - Vinegar for cooking and pickling
+- **Lactic acid** - Gives sour taste to yogurt and cheese
+
+### Health and Medicine
+- **Stomach acid (HCl)** - Helps digest food
+- **Acetylsalicylic acid** - Active ingredient in aspirin
+- **Ascorbic acid** - Vitamin C supplement
+
+### Industry
+- **Sulphuric acid** - Car batteries, fertilizer production
+- **Phosphoric acid** - Soft drinks, rust removal
+- **Hydrochloric acid** - Cleaning products, metal processing
+
+## Bases in Daily Life
+
+### Cleaning Products
+- **Sodium hydroxide** - Drain cleaners, soap making
+- **Ammonia** - Glass cleaners, floor cleaners
+- **Sodium bicarbonate** - Baking soda, deodorizing
+
+### Personal Care
+- **Soap** - Made from bases, cleans skin
+- **Shampoo** - Often slightly basic for hair care
+- **Toothpaste** - Basic to neutralize mouth acids
+
+### Agriculture
+- **Lime (calcium hydroxide)** - Reduces soil acidity
+- **Ammonia** - Nitrogen fertilizer
+- **Sodium hydroxide** - Soil pH adjustment
+
+## pH in Nature
+
+### Human Body
+- **Stomach acid:** pH 1.5-3.5
+- **Blood:** pH 7.35-7.45 (slightly basic)
+- **Urine:** pH 4.6-8.0
+- **Saliva:** pH 6.2-7.6
+
+### Natural Waters
+- **Rain water:** pH 5.6 (slightly acidic due to CO₂)
+- **Ocean water:** pH 8.1 (slightly basic)
+- **Fresh water lakes:** pH 6.5-8.5
+
+### Soil
+- **Acidic soil:** pH < 7, suitable for acid-loving plants
+- **Neutral soil:** pH = 7, suitable for most plants
+- **Basic soil:** pH > 7, suitable for alkaline-loving plants
+
+==================================================
+ENVIRONMENTAL IMPACT
+==================================================
+
+## Acid Rain
+
+**Cause:** Burning fossil fuels releases sulphur dioxide and nitrogen oxides that form acids in the atmosphere.
+
+**Effects:**
+- Damages buildings and monuments
+- Acidifies lakes and streams
+- Harms aquatic life
+- Damages forests
+
+**Prevention:**
+- Use cleaner energy sources
+- Install scrubbers in factories
+- Reduce vehicle emissions
+
+## Ocean Acidification
+
+**Cause:** Excess CO₂ dissolves in ocean water forming carbonic acid.
+
+**Effects:**
+- Harms coral reefs
+- Affects shell-forming marine life
+- Disrupts marine food chains
+
+## Soil pH Management
+
+**Problems of Acidic Soil:**
+- Reduces nutrient availability
+- Harms beneficial soil organisms
+- Limits crop growth
+
+**Solutions:**
+- Add lime to neutralize acidity
+- Use pH-appropriate fertilizers
+- Practice sustainable farming
+
+==================================================
+SUMMARY
+==================================================
+
+• We use acidic, basic and neutral substances regularly in our day-to-day activities and also in the laboratory
+• Identifying acidic and basic substances makes our day-to-day activities easier
+• Different kinds of indicators are used to identify acidic, basic and neutral substances
+• Lemon, vinegar, tamarind, gambodge are some of the acids that can be found at home
+• Sulphuric acid, hydrochloric acid, acetic acid are some of the acids that can be found in the laboratory
+• Bases have a soapy nature and can neutralize acids
+• pH scale measures how acidic or basic a substance is (0-14)
+• Natural indicators can be made from plants and flowers
+• Safety precautions are essential when handling acids and bases
+• Acids and bases have important roles in health, agriculture, and industry
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Multiple Choice Questions
+
+**(01) Which answer contains only acidic substances?**
+1. lemon, soap, common salt
+2. lime water, common salt, vinegar
+3. vinegar, lemon, tamarind
+4. Common salt, vinegar, lemon
+
+**(02) _______ turns red litmus into blue.**
+1. Common salt solution
+2. Lime water
+3. Orange juice
+4. Water
+
+**(03) An indicator that is used in the laboratory is**
+1. Sodium hydroxide
+2. Methyl orange
+3. Sulphuric acid
+4. Calcium hydroxide
+
+**(04) What is the colour of pH papers that are used to identify acidic and basic substances?**
+1. Yellow
+2. Blue
+3. Red
+4. Violet
+
+**(05) What is the solution that turns phenolphthalein into pink?**
+1. Dilute Sulphuric acid
+2. Sodium hydroxide
+3. Dilute Nitric acid
+4. Soda water
+
+### 02. Classification Exercise
+
+**Three containers named as A, B and C contain an acidic, a basic and a neutral solution. The following table shows the resulting observations when different indicators are used:**
+
+| Container | Red Litmus | Blue Litmus | Phenolphthalein | pH Value |
+|-----------|------------|-------------|-----------------|----------|
+| A | Red | Red | Colorless | 2 |
+| B | Blue | Blue | Pink | 12 |
+| C | Red | Blue | Colorless | 7 |
+
+**Questions:**
+a) Which container contains the acidic solution?
+b) Which container contains the basic solution?
+c) Which container contains the neutral solution?
+d) What is the pH range of acids?
+e) What is the pH range of bases?
+
+### 03. Short Answer Questions
+
+a) Why do citrus fruits taste sour?
+b) How can you distinguish between an acid and a base using litmus paper?
+c) What is the pH of pure water at 25°C?
+d) Name three natural indicators and give examples of their color changes.
+e) Why is it important to add acid to water and not water to acid when diluting?
+
+### 04. Application Questions
+
+a) A farmer wants to grow blueberries which require acidic soil. How can he test and adjust the soil pH?
+
+b) Why do we feel a slippery sensation when we touch soap?
+
+c) Explain how acid rain affects the environment.
+
+d) Design an experiment to

@@ -1,0 +1,382 @@
+Grade: 8
+Subject: Science
+Lesson: Main biological processes in plants
+Source: Sri Lanka Government Textbook
+
+# 8.11 Main Biological Processes in Plants
+
+## Introduction
+
+Plants are considered the main living component that contributes much for the proper existence and security of the environment. Plants carry out a number of biological processes for their existence. Let us study about such biological processes that take place inside plants.
+
+## Photosynthesis
+
+### What is Photosynthesis?
+
+**Definition:** Plants are autotrophic, which means they can produce their own food. Hence, plants contribute for the existence of themselves as well as animals.
+
+**Key Organ:** Leaf is the main organ that produces food.
+
+### Essential Factors for Photosynthesis
+
+The factors necessary for photosynthesis and their sources:
+
+| Factor | Source | Method of Obtaining |
+|--------|--------|-------------------|
+| **Carbon dioxide** | Atmosphere | Enters leaf through stomata |
+| **Water** | Soil | Root hairs absorb water, transported through xylem |
+| **Chlorophyll** | Within cells | Green pigment found in chloroplasts |
+| **Light energy** | Sunlight | Chloroplasts absorb light energy |
+
+### Chemical Process
+
+**Location:** Food is produced in chloroplasts, found in plant cells
+
+**Definition:** Photosynthesis is the process of producing food in chlorophyll-containing cells, using CO₂ and water by absorbing light energy from sunlight.
+
+**Products:** Glucose and oxygen
+
+**Word Equation:**
+
+```
+Carbon dioxide + Water 
+        ↓
+   Light energy (Chlorophyll)
+        ↓
+   Glucose + Oxygen
+```
+
+### Glucose Transformation
+
+Glucose produced in leaves is:
+1. **Converted to starch** in the leaves
+2. **Later converted to sucrose** 
+3. **Transported** to necessary places (growing parts and storage organs)
+
+### Activity 11.1: Testing for Photosynthesis
+
+**Objective:** Test whether photosynthesis has taken place in leaves by checking for starch presence
+
+**Materials:**
+- Beaker
+- Watch glass
+- Tripod
+- Bunsen burner
+- Sun-exposed leaves (sunflower/chilli/drumstick)
+- Alcohol
+- Boiling tube
+- Iodine solution
+- Forceps
+
+**Method:**
+1. Dip leaves in hot water and boil
+2. Put into boiling tube with alcohol and boil in water bath until leaves become colorless
+3. Take leaves away and wash well
+4. Keep on watch glass and put iodine drops on leaves
+5. Note observations
+
+**Observation:** Leaves turn dark blue when iodine is added
+
+**Conclusion:** Iodine is an indicator that turns dark blue in presence of starch. This demonstrates that leaves perform photosynthesis and produce starch when necessary conditions are supplied.
+
+### Activity 11.2: Proving Oxygen Production
+
+**Objective:** Study that oxygen is produced during photosynthesis
+
+**Materials:**
+- Funnel
+- Aquatic plants
+- Water
+- Trough
+- Boiling tube
+- Glowing splinter
+
+**Method:**
+1. Fill jar with water and keep Hydrilla plants
+2. Place funnel as shown in Figure 11.4
+3. Close free end of funnel with boiling tube filled with water
+4. Expose setup to sunlight
+5. Note observations
+6. Take boiling tube out carefully and insert glowing splinter
+
+**Observations:**
+- Air bubbles released from plants and collected in test tube
+- Glowing splinter reignites and bursts into flame
+
+**Conclusion:** Presence of oxygen inside test tube proves that oxygen is produced during photosynthesis.
+
+**Real-world Example:** Air bubbles coming out from fish tank during daytime are oxygen, a product of photosynthesis.
+
+### Global Importance of Photosynthesis
+
+**Key Functions:**
+1. **Controls global warming** by absorbing carbon dioxide
+2. **Main food source** for living beings
+3. **Produces oxygen** for respiration of living beings
+4. **Reduces carbon dioxide** addition to environment
+
+## Transportation
+
+### Definition
+
+**Transportation:** Plants taking raw materials for different biological processes and taking products of these processes to appropriate places of the plant.
+
+**Examples:**
+- Transportation of atmospheric air through stomata to leaf cells
+- Transportation of water and minerals from soil to leaves through root hairs
+- Transportation of food produced by photosynthesis from leaves to other parts
+
+### Mechanisms for Transportation
+
+### Diffusion
+
+**Activity 11.3: Studying Diffusion**
+
+**Observation:** When cube of condis is put into water, more particles of condis can be seen around the cube (high concentration) with fewer particles in upper part of water (low concentration).
+
+**Process:** Condis particles move randomly from region of higher concentration to region of lower concentration.
+
+**Real Examples:**
+- Smell of peeled orange can be felt from distance (volatile materials move through air)
+- Spreading smell of joss sticks and perfumes
+
+**Definition:** The process in which there is movement of a substance from an area of higher concentration to an area of lower concentration.
+
+**Applications in Plants:**
+- Diffusion of carbon dioxide from atmosphere to plant leaves through stomata for photosynthesis
+- Diffusion of oxygen through stomata to leaves for respiration
+- Oxygen (product of photosynthesis) diffusing out through stomata to atmosphere
+- Products of respiration (carbon dioxide and water vapor) diffusing from stomata to atmosphere
+
+### Osmosis
+
+**Activity 11.4: Demonstrating Osmosis**
+
+**Observation:** After few minutes, level of liquid in funnel rises up and color of condis fades.
+
+**Explanation:**
+- Concentration of water molecules is higher in beaker compared to solution in thistle funnel
+- Water molecules tend to move from higher concentration (beaker) to lower concentration (thistle funnel) across cellophane
+- Cellophane allows only water molecules to pass across but prevents salt and condis molecules
+
+**Semipermeable Membrane:** Allows only some selected molecules to pass across it
+
+**Examples:** Cellophane and egg membrane are semipermeable membranes
+
+**Definition:** Diffusion of water molecules through a semipermeable membrane from area of higher water potential to area of lower water potential.
+
+### Water Absorption and Transport
+
+**Process:**
+1. Many minerals dissolved in soil water
+2. Root hairs absorb water particles by osmosis
+3. From root hair up to xylem, water particles move from cell to cell by osmosis
+4. Cell membrane inside cell wall acts as semipermeable membrane
+
+**Energy Requirements:**
+- **Water absorption:** No energy needed
+- **Mineral absorption:** Energy required
+
+### Mass Flow
+
+**Process:** Food produced in leaves is transported to other parts through phloem tissues
+
+**Method:** Photosynthetic products transported as a unit along phloem tissues
+
+**Definition:** This process is known as mass flow
+
+### Summary of Transportation Methods
+
+1. **Diffusion**
+2. **Osmosis** 
+3. **Mass flow**
+
+## Transpiration
+
+### Activity 11.5: Demonstrating Transpiration
+
+**Observation:** Droplets appear in polythene bag covering plant
+
+**Test:** Add anhydrous copper sulphate crystals to droplets - crystals turn from white to blue
+
+**Conclusion:** Droplets are water droplets mainly coming out from leaves
+
+### Definition
+
+**Transpiration:** The process of giving off water vapor by evaporation through aerial parts of a plant, mainly through stomata in leaves
+
+### Activity 11.6: Water Absorption Study
+
+**Objective:** Show that plants absorb water to fill gap due to transpiration
+
+**Materials:**
+- Leafy shoot (cut under water)
+- Coconut oil
+- Rubber cork
+- Grease/paraffin
+- U-tube
+- Water
+
+**Method:**
+1. Fill U-tube with water
+2. Cut leafy shoot under water
+3. Fix to rubber cork and fix cork to one arm of U-tube
+4. Seal using grease
+5. Put coconut oil in other arm and mark water level
+6. After one hour, observe water level in arm with coconut oil
+
+**Observation:** Water level in free arm of U-tube decreases
+
+**Explanation:** Shoot loses water through transpiration and absorbs same amount from U-tube
+
+### Functions of Transpiration
+
+1. **Transpiration Pull:** Responsible for continuous ascent of water and nutrients from roots to topmost parts
+2. **Cooling Effect:** As water evaporates, transpiration helps plant cooling
+3. **Water Cycle:** Maintains water cycle by evaporating water
+
+**Conclusion:** Transpiration is favorable not only for plants but also for environment
+
+### Factors Affecting Transpiration Rate
+
+**Increase Transpiration:**
+- Severe heat
+- Strong wind
+- Strong light
+
+**Problem:** Transpiration during dry conditions may cause plants to dry
+
+### Plant Adaptations to Minimize Transpiration
+
+**Examples of Adaptations:**
+
+| Adaptation | Example Plants |
+|------------|----------------|
+| Thick epidermis in aerial parts | Temple trees |
+| Leaves reduced to spines | Cactus |
+| Leaves turned to scale leaves | 'Kasa'/'Savukku' |
+| Reducing size of leaves | 'Navahandi'/'Kally' |
+| Hairs on epidermis | Sunflower, Pumpkin |
+| Sunk stomata | Oleander |
+| Leaves falling during dry season | Rubber, Teak |
+| Fleshy leaves | Aloe |
+| Rolled leaves during dry seasons | 'Maha ravana reula'/'Ravanan meesai', 'Bim thamburu'/'Vatralai' |
+
+## Guttation
+
+### Observation
+
+When humidity is high at nights, margins and tips of leaves in some plants (anthurium, acacia) ooze liquid drops.
+
+### Explanation
+
+At night, percentage of water vapor in atmosphere is high and transpiration occurs very rarely. Therefore, margins and tips of leaves in small plants secrete water in liquid form.
+
+### Definition
+
+**Guttation:** The process of water being exuded in liquid form from hydathodes of the leaves
+
+### Plants Showing Guttation
+
+**Tips:** 'Habarala'/'nersshembu', anthurium, grass
+**Margins:** Potato, tomato
+
+### Daytime Changes
+
+- Water in droplets gets evaporated during daytime
+- Salt gets left behind and can burn leaf tips
+- You may have seen such burns in 'habarala'
+
+### Comparison: Transpiration vs Guttation
+
+| Aspect | Transpiration | Guttation |
+|--------|---------------|-----------|
+| **Form** | Water released as vapor | Water released as drops/liquid |
+| **Location** | Mainly through stomata | Through hydathodes |
+| **Content** | Only water released | Water and salts released |
+| **Timing** | Both day and night | Mostly at night |
+| **Humidity Effect** | Increased humidity decreases rate | High humidity increases guttation |
+
+## Summary
+
+### Key Concepts
+
+1. **Plants as Environment Contributors:** Plants are main living component contributing for proper existence and security of environment
+
+2. **Biological Processes:** Plants ensure existence through biological processes including:
+   - Photosynthesis
+   - Transportation
+   - Transpiration
+
+3. **Transportation Importance:** 
+   - Transport water (raw material of photosynthesis) to leaves
+   - Transport starch (product of photosynthesis) to necessary parts
+
+4. **Transport Mechanisms:**
+   - **Diffusion, Osmosis:** Help plants absorb water from soil through root hairs
+   - **Mass Flow:** Used to transport produced food along phloem
+
+5. **Transpiration and Guttation:** Important for transportation efficiency within plants
+
+6. **Environmental Adaptations:** Plants in xeric environments show many adaptations to minimize transpiration
+
+7. **Environmental Conservation:** Existence of plants ensures conservation of environment
+
+### Process Interconnections
+
+**Photosynthesis → Glucose → Starch → Sucrose → Transportation**
+**Water Absorption → Osmosis → Xylem Transport → Transpiration → Cooling**
+
+## Exercise
+
+### Part A: Concept Map
+
+Fill the blanks using suitable words:
+
+**Transportation Methods:**
+- Through root hairs → Osmosis
+- Through stomata → Diffusion
+- Through tissues → Mass flow
+
+**Photosynthesis:**
+- Factors needed → Light + Energy
+- Products → Glucose + Oxygen
+- Glucose turns into → Starch
+- Starch gives → Blue color with iodine
+- Oxygen gets diffused to atmosphere through → Stomata
+
+### Part B: Multiple Choice
+
+1. **About transpiration:**
+   - A: Loss of water as vapor to atmosphere ✓
+   - B: Occurs only during night ✗
+   - C: Mainly occurs through stomata ✓
+   - **Answer:** A and C only
+
+2. **Plant with reduced scale leaves:**
+   - **Answer:** 'Kasa' (option 3)
+
+3. **Biological process demonstration:**
+   - **Answer:** Transpiration (option 4)
+
+4. **Plants showing guttation:**
+   - **Answer:** Anthurium, tomato, acacia (option 2)
+
+5. **Osmosis demonstration:**
+   - **Answer:** Water and sugar solution (option 2)
+
+## Key Terms
+
+- **Photosynthesis:** Process of food production in plants using CO₂, water, and light energy
+- **Transportation:** Movement of materials within plants
+- **Osmosis:** Diffusion of water through semipermeable membrane
+- **Diffusion:** Movement from higher to lower concentration
+- **Mass flow:** Transportation of food products along phloem
+- **Transpiration:** Loss of water vapor through aerial parts
+- **Guttation:** Exudation of water in liquid form from hydathodes
+- **Chlorophyll:** Green pigment that absorbs light energy
+- **Stomata:** Pores in leaves for gas exchange
+- **Hydathodes:** Structures for liquid water excretion
+- **Xylem:** Tissue for water and mineral transport
+- **Phloem:** Tissue for food transport
+- **Semipermeable membrane:** Membrane allowing only selected molecules to pass

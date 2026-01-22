@@ -1,0 +1,555 @@
+Grade: 11
+Subject: Science
+Lesson: Hydrocarbons and their derivatives
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Hydrocarbons are organic compounds consisting entirely of hydrogen and carbon atoms. They form the foundation of organic chemistry and are found abundantly in nature, particularly in fossil fuels. The study of hydrocarbons and their derivatives is crucial for understanding modern chemistry, petroleum industry, and numerous chemical processes.
+
+### Importance of Hydrocarbons
+
+**Natural sources:**
+- **Petroleum:** Crude oil contains various hydrocarbons
+- **Natural gas:** Primarily methane and ethane
+- **Coal:** Contains complex hydrocarbon structures
+- **Living organisms:** Basic building blocks of organic matter
+
+**Industrial significance:**
+- **Fuel sources:** Gasoline, diesel, natural gas
+- **Raw materials:** For chemical synthesis
+- **Everyday products:** Plastics, synthetic fibers, medicines
+
+## 14.1 Classification of Hydrocarbons
+
+### 14.1.1 Based on Carbon-Carbon Bonds
+
+#### Saturated Hydrocarbons (Alkanes)
+**Definition:** Hydrocarbons containing only single bonds between carbon atoms
+
+**General formula:** CnH₂n+2
+
+**Characteristics:**
+- **Single bonds only:** C-C and C-H single bonds
+- **Maximum hydrogen:** Maximum possible hydrogen atoms
+- **Generally unreactive:** Less reactive than unsaturated compounds
+- **Commonly known as:** Paraffins
+
+**Examples:**
+
+| Carbon atoms | Name | Formula | Molecular Formula |
+|--------------|------|---------|-------------------|
+| 1 | Methane | CH₄ | CH₄ |
+| 2 | Ethane | CH₃-CH₃ | C₂H₆ |
+| 3 | Propane | CH₃-CH₂-CH₃ | C₃H₈ |
+| 4 | Butane | CH₃-CH₂-CH₂-CH₃ | C₄H₁₀ |
+
+#### Unsaturated Hydrocarbons
+
+**Definition:** Hydrocarbons containing carbon-carbon double or triple bonds
+
+**Types:**
+
+**1. Alkenes (Olefins)**
+- **General formula:** CnH₂n
+- **Bond type:** Carbon-carbon double bond (C=C)
+- **Characteristics:** More reactive than alkanes
+
+**2. Alkynes**
+- **General formula:** CnH₂n-2
+- **Bond type:** Carbon-carbon triple bond (C≡C)
+- **Characteristics:** Highly reactive
+
+#### Aromatic Hydrocarbons
+**Definition:** Hydrocarbons containing benzene ring structure
+
+**Characteristics:**
+- **Benzene ring:** Six-membered ring with alternating double bonds
+- **Resonance stabilization:** Enhanced stability
+- **Characteristics:** Distinctive properties and reactions
+
+### 14.1.2 Based on Carbon Chain Structure
+
+#### Straight Chain Hydrocarbons
+**Examples:**
+- n-Pentane: CH₃-CH₂-CH₂-CH₂-CH₃
+- n-Hexane: CH₃-CH₂-CH₂-CH₂-CH₂-CH₃
+
+#### Branched Chain Hydrocarbons
+**Example:**
+- 2-Methylpropane: (CH₃)₂CH-CH₃
+
+#### Cyclic Hydrocarbons
+**Examples:**
+- Cyclohexane: C₆H₁₂ (saturated ring)
+- Cyclohexene: C₆H₁₀ (unsaturated ring)
+
+## 14.2 Alkanes
+
+### 14.2.1 Nomenclature of Alkanes
+
+#### IUPAC Rules for Alkanes
+
+**1. Find the longest carbon chain (parent chain)**
+- Number of carbons determines root name
+- meth- (1C), eth- (2C), prop- (3C), but- (4C), pent- (5C), hex- (6C)
+
+**2. Number the chain from the end giving lowest numbers**
+- Start numbering from end nearest to substituents
+
+**3. Name and number all substituents**
+- Use prefixes: methyl-, ethyl-, propyl-, etc.
+
+**4. Write complete name**
+- Substituents in alphabetical order
+- Combine prefix with parent name + suffix "-ane"
+
+#### Examples
+
+**1. Straight chain:**
+- CH₃-CH₂-CH₂-CH₃ → Butane
+
+**2. Branched chain:**
+- CH₃-CH(CH₃)-CH₂-CH₃ → 2-Methylbutane
+
+**3. Complex structure:**
+- CH₃-CH₂-C(CH₃)₂-CH₂-CH₃ → 3,3-Dimethylpentane
+
+### 14.2.2 Physical Properties of Alkanes
+
+#### State at Room Temperature
+| Carbon atoms | State | Examples |
+|--------------|-------|----------|
+| 1-4 | Gas | Methane, ethane, propane, butane |
+| 5-16 | Liquid | Pentane to hexadecane |
+| 17+ | Solid | Long-chain alkanes |
+
+#### Boiling Points
+**Trends:**
+- **Increases with molecular size:** Larger molecules have higher boiling points
+- **Increases with branching:** Straight chains have higher boiling points than branched isomers
+
+#### Solubility
+- **Water:** Insoluble (nonpolar compounds)
+- **Organic solvents:** Soluble
+- **Density:** Less than water (float on water)
+
+### 14.2.3 Chemical Properties of Alkanes
+
+#### Combustion
+**Complete combustion:**
+```
+CₓHᵧ + (x + y/4)O₂ → xCO₂ + (y/2)H₂O + heat
+```
+
+**Examples:**
+- CH₄ + 2O₂ → CO₂ + 2H₂O + heat
+- 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O + heat
+
+**Significance:**
+- Main source of energy
+- Important for fuel properties
+
+#### Substitution Reactions
+**Halogenation:**
+```
+R-H + X₂ → R-X + H-X (in presence of light)
+```
+
+**Mechanism:**
+1. **Initiation:** Light breaks X₂ bond → 2X•
+2. **Propagation:** X• attacks R-H → R• + HX
+3. **Termination:** Two radicals combine
+
+**Example:**
+CH₄ + Cl₂ → CH₃Cl + HCl (in presence of UV light)
+
+### 14.2.4 Important Alkanes and Their Uses
+
+#### Methane (CH₄)
+**Sources:**
+- Natural gas
+- Biogas from organic matter decomposition
+- Marsh gas
+
+**Properties:**
+- **Boiling point:** -161.5°C
+- **Colorless gas**
+- **Odorless**
+
+**Uses:**
+- **Fuel:** Cooking gas, electricity generation
+- **Chemical feedstock:** For hydrogen and methanol production
+
+#### Propane (C₃H₈)
+**Properties:**
+- **Boiling point:** -42.1°C
+- **Colorless gas**
+- **Easily liquefied under pressure**
+
+**Uses:**
+- **Fuel:** LPG (liquefied petroleum gas)
+- **Chemical feedstock:** For propylene production
+
+#### Butane (C₄H₁₀)
+**Properties:**
+- **Boiling point:** -0.5°C
+- **Easily liquefied**
+
+**Uses:**
+- **Fuel:** Lighter fluid, camping stoves
+- **Chemical feedstock:** For isobutylene production
+
+## 14.3 Alkenes
+
+### 14.3.1 Structure and Nomenclature
+
+#### Nomenclature Rules for Alkenes
+
+**1. Find longest chain containing double bond**
+- Parent chain must include double bond
+
+**2. Number chain to give double bond lowest possible number**
+- Double bond position indicated by lower number
+
+**3. Use suffix "-ene" instead of "-ane"**
+
+**4. Name substituents normally**
+
+#### Examples
+
+**1. Simple alkenes:**
+- CH₂=CH₂ → Ethene (Ethylene)
+- CH₃-CH=CH₂ → Propene (Propylene)
+
+**2. Branched alkenes:**
+- CH₃-CH=CH-CH₃ → 2-Butene
+- CH₂=C(CH₃)-CH₃ → 2-Methylpropene
+
+### 14.3.2 Physical Properties of Alkenes
+
+**Similar to alkanes:**
+- **States:** Gases (C₂-C₄), liquids (C₅+)
+- **Solubility:** Insoluble in water
+- **Density:** Less than water
+- **Boiling points:** Increase with molecular size
+
+**Differences from alkanes:**
+- **Slightly higher boiling points** for same molecular weight
+- **Higher polarity** due to double bonds
+
+### 14.3.3 Chemical Properties of Alkenes
+
+#### Addition Reactions
+
+**1. Hydrogenation (Addition of H₂)**
+```
+R-CH=CH-R' + H₂ → R-CH₂-CH₂-R' (catalyst: Pt, Pd, Ni)
+```
+
+**Example:**
+CH₂=CH₂ + H₂ → CH₃-CH₃
+
+**2. Halogenation (Addition of X₂)**
+```
+R-CH=CH-R' + X₂ → R-CHX-CHX-R'
+```
+
+**Example:**
+CH₂=CH₂ + Br₂ → CH₂Br-CH₂Br
+
+**Test for unsaturation:** Bromine water decolorization
+
+**3. Addition of Hydrogen Halides**
+```
+R-CH=CH-R' + HX → R-CHX-CH₂-R' (Markovnikov's rule)
+```
+
+**Markovnikov's Rule:** H adds to carbon with more H atoms
+
+**Example:**
+CH₃-CH=CH₂ + HBr → CH₃-CHBr-CH₃
+
+#### Oxidation Reactions
+
+**1. Cold KMnO₄ (dilute)**
+```
+R-CH=CH-R' → R-CH(OH)-CH(OH)-R'
+```
+
+**Produces:** Vicinal diols
+
+**2. Hot KMnO₄ (concentrated)**
+```
+R-CH=CH-R' → R-COOH + R'-COOH
+```
+
+**Produces:** Carboxylic acids (if terminal alkene)
+
+### 14.3.4 Important Alkenes and Their Uses
+
+#### Ethene (Ethylene) - C₂H₄
+**Sources:**
+- **Petroleum cracking**
+- **Natural processes:** Ripening of fruits
+
+**Uses:**
+- **Polyethylene:** Most important polymer
+- **Chemical feedstock:** For ethylene oxide, ethanol, PVC
+- **Ripening agent:** Controlled fruit ripening
+
+#### Propene (Propylene) - C₃H₆
+**Sources:**
+- **Petroleum refining**
+- **Natural gas processing**
+
+**Uses:**
+- **Polypropylene:** Major plastic material
+- **Chemical feedstock:** For acetone, isopropanol
+- **Synthetic rubber:** For various elastomers
+
+## 14.4 Aromatic Hydrocarbons
+
+### 14.4.1 Benzene Structure
+
+#### Kekulé Structure
+**Proposed structure:**
+- **Hexagonal ring:** Six-membered carbon ring
+- **Alternating double bonds:** Three double bonds
+- **Resonance:** Actual structure is hybrid of resonance forms
+
+#### Modern Understanding
+**Resonance stabilization:**
+- **Delocalized electrons:** π electrons spread over entire ring
+- **Enhanced stability:** More stable than expected
+- **Equal bond lengths:** All C-C bonds are equivalent
+
+### 14.4.2 Nomenclature of Aromatic Compounds
+
+#### Monosubstituted Benzenes
+**Systematic naming:**
+- **Substituent + benzene**
+- **Examples:** Methylbenzene, chlorobenzene
+
+**Common names (accepted):**
+- Toluene (methylbenzene)
+- Phenol (hydroxybenzene)
+- Aniline (aminobenzene)
+
+#### Disubstituted Benzenes
+**Position isomers:**
+- **Ortho (o-):** Adjacent positions (1,2-)
+- **Meta (m-):** Positions 1 and 3
+- **Para (p-):** Opposite positions (1,4-)
+
+**Examples:**
+- 1,2-Dimethylbenzene (o-xylene)
+- 1,3-Dimethylbenzene (m-xylene)
+- 1,4-Dimethylbenzene (p-xylene)
+
+### 14.4.3 Physical Properties of Aromatic Compounds
+
+**General characteristics:**
+- **Pleasant odors:** Many have characteristic smells
+- **Liquid states:** Most common aromatics are liquids
+- **Density:** Greater than water
+- **Solubility:** Insoluble in water, soluble in organic solvents
+- **Boiling points:** Higher than expected due to resonance
+
+### 14.4.4 Chemical Properties of Aromatic Compounds
+
+#### Electrophilic Aromatic Substitution
+
+**General mechanism:**
+1. **Electrophile generation**
+2. **Electrophile attack** on aromatic ring
+3. **Aromaticity restoration**
+
+**Types of reactions:**
+
+**1. Halogenation**
+```
+C₆H₆ + X₂ → C₆H₅X + HX (FeX₃ catalyst)
+```
+
+**2. Nitration**
+```
+C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (H₂SO₄ catalyst)
+```
+
+**3. Sulfonation**
+```
+C₆H₆ + H₂SO₄ → C₆H₅SO₃H + H₂O
+```
+
+**4. Friedel-Crafts Alkylation**
+```
+C₆H₆ + RCl → C₆H₅R + HCl (AlCl₃ catalyst)
+```
+
+**5. Friedel-Crafts Acylation**
+```
+C₆H₆ + RCOCl → C₆H₅COR + HCl (AlCl₃ catalyst)
+```
+
+#### Orientation Effects
+
+**Activating groups (ortho-para directors):**
+- **-OH, -NH₂, -OCH₃, -CH₃**
+- **Electron-donating groups**
+- **Increase electron density** at ortho and para positions
+
+**Deactivating groups (meta directors):**
+- **-NO₂, -COOH, -CN, -SO₃H**
+- **Electron-withdrawing groups**
+- **Decrease electron density** at all positions
+
+### 14.4.5 Important Aromatic Compounds
+
+#### Benzene (C₆H₆)
+**Sources:**
+- **Coal tar distillation**
+- **Petroleum reforming**
+
+**Properties:**
+- **Colorless liquid**
+- **Boiling point:** 80.1°C
+- **Sweet smell**
+
+**Uses:**
+- **Chemical feedstock:** For many organic compounds
+- **Solvent:** For certain applications
+
+#### Toluene (Methylbenzene)
+**Structure:** C₆H₅CH₃
+
+**Properties:**
+- **Colorless liquid**
+- **Boiling point:** 110.6°C
+- **Sweet smell**
+
+**Uses:**
+- **Solvent:** In paints and varnishes
+- **Chemical feedstock:** For TNT, benzoic acid
+- **Fuel additive:** Octane booster
+
+#### Phenol (Hydroxybenzene)
+**Structure:** C₆H₅OH
+
+**Properties:**
+- **Colorless solid**
+- **Boiling point:** 181.7°C
+- **Characteristic odor**
+
+**Uses:**
+- **Chemical feedstock:** For plastics, dyes
+- **Disinfectant:** Antiseptic properties
+- **Raw material:** For aspirin synthesis
+
+## 14.5 Hydrocarbon Derivatives
+
+### 14.5.1 Classification by Functional Groups
+
+#### Hydroxyl Compounds (Alcohols)
+**General formula:** R-OH
+
+**Classification by carbon type:**
+- **Primary alcohol:** R-CH₂-OH
+- **Secondary alcohol:** R₂CH-OH
+- **Tertiary alcohol:** R₃C-OH
+
+**Examples:**
+- Methanol (CH₃OH)
+- Ethanol (CH₃CH₂OH)
+- Isopropanol ((CH₃)₂CHOH)
+
+#### Carbonyl Compounds
+
+**Aldehydes:**
+- **General formula:** R-CHO
+- **Example:** Formaldehyde (HCHO), Acetaldehyde (CH₃CHO)
+
+**Ketones:**
+- **General formula:** R-CO-R'
+- **Example:** Acetone (CH₃COCH₃), Butanone (CH₃COCH₂CH₃)
+
+#### Carboxylic Acids
+**General formula:** R-COOH
+
+**Examples:**
+- Formic acid (HCOOH)
+- Acetic acid (CH₃COOH)
+- Benzoic acid (C₆H₅COOH)
+
+#### Halogenated Compounds
+**General formula:** R-X (X = F, Cl, Br, I)
+
+**Examples:**
+- Chloroform (CHCl₃)
+- Carbon tetrachloride (CCl₄)
+- Vinyl chloride (CH₂=CHCl)
+
+### 14.5.2 Important Reactions of Derivatives
+
+#### Oxidation Reactions
+
+**Alcohols:**
+- **Primary → Aldehyde → Carboxylic acid**
+- **Secondary → Ketone**
+- **Tertiary → No oxidation**
+
+**Aldehydes:**
+- **Strong oxidizing agents** → Carboxylic acids
+- **Tollens' test:** Silver mirror formation
+
+#### Esterification
+**Reaction:**
+```
+R-COOH + R'-OH → R-COO-R' + H₂O
+```
+
+**Catalyst:** Concentrated H₂SO₄
+
+**Example:**
+CH₃COOH + CH₃CH₂OH → CH₃COOCH₂CH₃ + H₂O
+
+#### Hydrolysis
+**Ester hydrolysis:**
+```
+R-COO-R' + H₂O → R-COOH + R'-OH
+```
+
+**Mechanism:** Acid or base catalyzed
+
+## 14.6 Polymer Chemistry
+
+### 14.6.1 Addition Polymerization
+
+**Mechanism:**
+1. **Initiation:** Formation of reactive species
+2. **Propagation:** Chain growth
+3. **Termination:** Chain ends stop growing
+
+#### Polyethylene
+**Monomer:** Ethene (CH₂=CH₂)
+
+**Structure:**
+```
+[-CH₂-CH₂-]n
+```
+
+**Types:**
+- **HDPE (High Density):** Linear structure
+- **LDPE (Low Density):** Branched structure
+
+**Uses:**
+- **Plastic bags**
+- **Bottles**
+- **Pipes**
+
+#### Polypropylene
+**Monomer:** Propene (CH₂=CHCH₃)
+
+**Structure:**
+```
+[-CH₂-CH(CH₃)-

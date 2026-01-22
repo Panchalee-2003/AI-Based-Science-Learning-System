@@ -1,0 +1,66 @@
+{
+  "Grade_10_Chemical basis of life": {
+    "grade": "Grade 10",
+    "lesson": "Chemical basis of life",
+    "topic": "Organic compounds",
+    "total_attempts": 25,
+    "correct_attempts": 20,
+    "accuracy_percentage": 80.0,
+    "average_time_seconds": 120.5,
+    "common_misconceptions": [
+      {
+        "type": "Water_organic_confusion",
+        "frequency": 8,
+        "percentage": 32.0
+      },
+      {
+        "type": "Carbon_compound_misunderstanding",
+        "frequency": 5,
+        "percentage": 20.0
+      }
+    ],
+    "difficulty_level": 0.6,
+    "last_updated": "2025-12-30T10:33:00Z"
+  },
+  "Grade_10_Motion in a straight": {
+    "grade": "Grade 10",
+    "lesson": "Motion in a straight",
+    "topic": "Speed and velocity",
+    "total_attempts": 30,
+    "correct_attempts": 24,
+    "accuracy_percentage": 80.0,
+    "average_time_seconds": 95.2,
+    "common_misconceptions": [
+      {
+        "type": "Speed_velocity_confusion",
+        "frequency": 12,
+        "percentage": 40.0
+      }
+    ],
+    "difficulty_level": 0.4,
+    "last_updated": "2025-12-30T10:33:00Z"
+  },
+  "Grade_10_Newton's laws of motion": {
+    "grade": "Grade 10",
+    "lesson": "Newton's laws of motion",
+    "topic": "Force and acceleration",
+    "total_attempts": 18,
+    "correct_attempts": 10,
+    "accuracy_percentage": 55.6,
+    "average_time_seconds": 145.8,
+    "common_misconceptions": [
+      {
+        "type": "Mass_weight_confusion",
+        "frequency": 6,
+        "percentage": 33.3
+      },
+      {
+        "type": "Inertia_misunderstanding",
+        "frequency": 4,
+        "percentage": 22.2
+      }
+    ],
+    "difficulty_level": 0.8,
+    "last_updated": "2025-12-30T10:33:00Z"
+  }
+}

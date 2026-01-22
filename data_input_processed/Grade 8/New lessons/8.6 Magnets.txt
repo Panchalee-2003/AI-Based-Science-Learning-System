@@ -1,0 +1,494 @@
+Grade: 8
+Subject: Science
+Lesson: Magnets
+Source: Sri Lanka Government Textbook
+
+# 8.6 Magnets
+
+## Introduction
+
+You have learned about magnets in Grade 6. Let us do Activity 6.1 to identify materials that show magnetic properties.
+
+## Activity 6.1: Testing Materials for Magnetic Properties
+
+**Objective:** To identify magnetic materials
+
+**Materials Needed:**
+- Permanent magnet
+- Piece of thread
+- Stand
+- Various types of coins
+- Iron nail
+- Brass nail
+- Pebble
+- Plastic ruler
+- Other objects to test
+
+**Method:**
+1. Hang the magnet on the stand using the piece of thread
+2. Bring each substance, one at a time, close to the magnet when it remains still
+3. Enter observations in Table 6.1
+
+**Observation Table:**
+
+| Material | Attracts/Does not attract to the magnet |
+|----------|----------------------------------------|
+| Plastic ruler | Does not attract |
+| Iron nail | Attracts |
+| Brass nail | Does not attract |
+| Pebble | Does not attract |
+| Various coins | Varies by type |
+
+**Conclusion:** Only certain materials attract towards magnets.
+
+## Magnetic Materials
+
+**Definition:** Materials which attract towards magnets are known as magnetic materials.
+
+**Types of Magnetic Materials:**
+- **Metals:** Iron, nickel, chromium
+- **Alloys:** Steel, ferrite
+
+**Important Note:** Alloy ferrite is used to make more powerful magnets.
+
+### Types of Magnets by Material
+- **Steel Magnets:** Made from steel
+- **Ferrite Magnets:** Made from ferrite (more powerful)
+
+## Identifying Magnetic Poles
+
+### Marked vs Unmarked Magnets
+- Most magnets have north and south poles marked
+- Some magnets may not have marked poles
+
+### Activity 6.3: Identifying Magnetic Poles
+
+**Objective:** To find methods of identifying poles of an unmarked magnet
+
+**Materials Needed:**
+- Magnet with unmarked poles
+- Magnet with marked poles
+- Compass
+- Piece of thread and stand
+- Piece of cork or styrofoam
+- Basin of water
+- Two watch glasses
+
+**Methods to Identify Poles:**
+
+1. **Using a Compass:**
+   - The end that points to geographical north is the north pole
+   - The end that points to geographical south is the south pole
+
+2. **Using Hanging Method:**
+   - Hang magnet by thread
+   - The magnet will turn to align with Earth's magnetic field
+   - The end pointing north is the north pole
+
+3. **Using Floating Method:**
+   - Float magnet on water using cork/styrofoam
+   - The magnet will align with Earth's magnetic field
+
+4. **Using Known Magnet:**
+   - Bring marked magnet near unmarked magnet
+   - Like poles repel, unlike poles attract
+   - Observe attraction and repulsion patterns
+
+5. **Using Watch Glasses:**
+   - Place magnet on watch glass and move on another
+   - The magnet will rotate to align with magnetic field
+
+## Magnetic Field of a Magnet
+
+### Activity 6.4: Finding Magnetic Field Distribution
+
+**Objective:** To find the area where magnetic power is distributed around a magnet
+
+### Activity 6.5: Studying Magnetic Field Around Bar Magnet
+
+**Materials Needed:**
+- Bar magnet
+- Iron filings
+- Test tube (size to insert magnet)
+- Tall beaker
+- Glycerine or coconut oil
+
+**Method:**
+1. Fill beaker with glycerine or coconut oil mixed with iron filings
+2. Insert bar magnet into test tube
+3. Dip test tube slowly in the beaker
+4. Observe the pattern of iron filings around the magnet
+
+**Observation:** Iron filings are arranged in a pattern within a certain area around the magnet.
+
+### Magnetic Field Definitions
+
+**Magnetic Field:** Area that the magnetic power is spread around a magnet
+
+**Magnetic Field Lines:** Imaginary lines used to denote the magnetic power around a magnet
+
+### Activity 6.6: Demonstrating Magnetic Fields Between Poles
+
+**Materials Needed:**
+- Two short bar magnets
+- Styrofoam board (A4 size)
+- 4 pieces of cardboard (A4 size)
+- Binder gum
+- Iron filings
+
+**Method:**
+1. Carve grooves in styrofoam board
+2. Insert two short bar magnets with like poles facing each other
+3. Place cardboard on styrofoam board
+4. Spread thin layer of iron filings on cardboard
+5. Tap gently to see pattern
+6. Apply binder gum to another cardboard and press on pattern
+7. Change poles to unlike configuration and repeat
+
+**Observations:**
+- Pattern of magnetic field between like poles
+- Pattern of magnetic field between unlike poles
+
+**Conclusion:** Iron filings arrange around magnet along patterns of magnetic field lines.
+
+## Compass
+
+### Historical Background
+- Compass was invented by Chinese about thousand years ago
+- Various types of compasses are in use today
+- Compass is made from a magnetic needle (small magnet) that can float on liquid or turn around pivoted point
+
+### Activity 6.7: Making a Simple Compass
+
+**Materials Needed:**
+- Large needle
+- Cork bung
+- Small knife
+- Bar magnet
+- Plastic basin full of water
+- Red paint
+
+**Method:**
+1. Magnetize the needle by contact method using bar magnet
+2. Cut thin slice of cork bung and fix needle on it
+3. Float the cork with needle on basin of water
+4. Test whether floating needle always turns in same direction
+5. Color the end that turns to geographical north with red paint
+
+**Result:** You have constructed a simple compass.
+
+### Activity 6.8: Identifying Magnetic Field Direction Using Compass
+
+**Materials Needed:**
+- Bar magnet
+- Compass
+- Sheet of white paper
+
+**Method:**
+1. Place bar magnet on white paper
+2. Draw outline of magnet on paper
+3. Label north and south poles
+4. Place compass at various locations and mark needle positions
+5. Connect positions to build magnetic field pattern
+
+**Observation:** Magnetic field lines of permanent magnet direct from North pole to South pole.
+
+**Conclusion:** Direction of magnetic field is from North pole to South pole.
+
+## Geomagnetism
+
+### Earth's Magnetic Field
+
+**Activity 6.9: Finding Direction of Earth's Magnetic Field**
+
+**Materials Needed:**
+- Two compasses
+- Bar magnet
+- Piece of thread
+- Stand
+
+**Method:**
+1. Hang bar magnet horizontally on stand
+2. Keep hung magnet and two compasses about 2 meters apart
+3. Bring another bar magnet closer to compasses and hung magnet
+4. Record observations
+5. Remove bar magnet and observe compass directions
+6. Repeat activity changing locations
+
+**Observations:**
+- Compasses and hung magnet turn when another magnet is brought closer
+- When free from other magnets, north poles always turn to one direction
+- South poles turn to opposite direction
+- Poles turn to same directions regardless of position changes
+
+**Explanation:** This occurs due to existence of large magnetic field around Earth through north and south poles.
+
+### What is Geomagnetism?
+
+**Definition:** This magnetic field existing near Earth is known as geomagnetism.
+
+### Origin of Earth's Magnetic Field
+
+**Cause:** Liquified metal currents circulate around Earth's axis due to high temperature at Earth's core.
+
+**Result:** The magnetic field of Earth is the result of electric currents generated.
+
+### Magnetic North vs True North
+
+**True North:** Geographic north pole
+**Magnetic North:** Direction that north pole of magnet/compass points to
+
+**Important Note:** There is a little difference between real north and magnetic north of Earth. The magnetic north lies a few degrees northwest from the real north.
+
+## Types of Magnets
+
+Two types of magnets can be identified based on their uses:
+
+1. **Permanent Magnets**
+2. **Temporary Magnets**
+
+### Activity 6.10: Understanding Permanent and Temporary Magnets
+
+**Materials Needed:**
+- Iron nail or iron rod (2 inch length)
+- 2 meters insulated copper wire (32 SWG)
+- Two dry cells
+- Cellotape
+- Bar magnet
+- Few file clips or pins
+- Switch
+
+**Method:**
+1. Wind copper wire around iron nail/rod to make coil
+2. Scrape both ends of coil and connect to dry cells
+3. Bring coil close to file clips while supplying electricity
+4. Disconnect electrical supply and bring coil close to clips again
+5. Bring bar magnet close to clips
+
+**Observations:**
+- When electricity is supplied, coil attracts clips (becomes magnet)
+- When electricity is disconnected, coil loses magnetic power
+- Bar magnet always attracts clips
+
+**Definitions:**
+- **Electromagnet:** Set-up that becomes magnet only when electricity is supplied
+- **Temporary Magnets:** Magnetic power remains only when electricity is supplied
+- **Permanent Magnets:** Magnetic power remains for a long time
+
+## Making Permanent Magnets
+
+### Materials Used
+**Magnetic Materials:**
+- Steel
+- Ferrite
+- Soft iron
+
+**Special Properties:**
+- **Soft Iron:** Magnetic power not retained for long time, used for electromagnets
+- **Steel/Ferrite:** Used for permanent magnets (magnetic power retained)
+- **Ferrite:** Used to make more powerful permanent magnets
+
+### Methods of Making Permanent Magnets
+
+Construction of permanent magnets can be done in two ways:
+1. **Electrical method**
+2. **Contact method**
+
+### Activity 6.11: Making Magnet Using Electrical Method
+
+**Materials Needed:**
+- Iron nail or iron hacksaw blade (2 inches)
+- 2 meters insulated copper wire (32 SWG)
+- Two dry cells
+- Cellotape
+- Piece of cardboard
+- Few file clips
+
+**Method:**
+1. Make 5 cm long tube using cardboard (pencil size)
+2. Wind copper wire around tube to make coil
+3. Check if iron nail has magnetic power by bringing close to clips
+4. Insert iron nail into cardboard tube
+5. Scrape coil ends and connect to dry cell
+6. Supply current several times to circuit
+7. Remove iron nail and test magnetic power
+
+**Important:** Electric current should be supplied several times for long time until permanent magnetism is observed.
+
+### Activity 6.12: Making Magnet Using Contact Method
+
+**Materials Needed:**
+- Steel needle or steel hacksaw blade (2 inches)
+- Few file clips
+- Bar magnet
+
+**Method:**
+1. Check if needle/blade has magnetic power
+2. Place needle horizontally on table
+3. Place one end of bar magnet on needle
+4. Drag magnet along needle in same direction several times
+5. Test needle/blade for magnetic power
+
+**Important:** Rubbing should be continued for long time until permanent magnetism is observed.
+
+## Losing Magnetic Power
+
+### Do Permanent Magnets Retain Power Forever?
+
+**Answer:** No. Magnetic power of permanent magnets is lost due to various reasons.
+
+### Reasons for Loss of Magnetic Power:
+1. **Ageing**
+2. **High temperatures**
+3. **Strong magnetic fields**
+4. **Vibrations**
+
+### Activity 6.13: Testing How Magnetic Power is Lost
+
+**Materials Needed:**
+- Three identical iron nails (magnetized by permanent magnet)
+- Few pins
+- Bunsen burner
+- Hammer
+- Crucible tongs
+- Strong permanent magnet
+
+**Method:**
+1. Bring pins close to each magnetized nail and note maximum pins attracted
+2. Subject each nail to different treatments:
+   - (a) Vibrate by hammering
+   - (b) Heat to high temperature
+   - (c) Move to and fro close to strong magnet
+3. Bring pins close to each nail again and count pins attracted
+4. Fill Table 6.2
+
+**Observation Table:**
+
+| Action done | Number of pins attracted before action | Number of pins attracted after action |
+|-------------|----------------------------------------|--------------------------------------|
+| Hammering | [Initial count] | [Reduced count] |
+| Heating | [Initial count] | [Reduced count] |
+| Subjecting to strong magnetic fields | [Initial count] | [Reduced count] |
+
+**Conclusion:** Magnetic power fades off due to vibrations, temperature, and strong magnetic fields. It also fades due to ageing.
+
+## Storage of Permanent Magnets
+
+**Purpose:** To protect magnetic power for long time
+
+**Method:** Store magnets so that magnetic field is not scattered.
+
+**Storage Technique:**
+- Use soft iron plates
+- Store between wooden straps
+- Keep magnets arranged in orderly manner
+
+**Benefits:**
+- Magnetic field is contained
+- Prevents demagnetization
+- Maintains magnetic power longer
+
+## Uses of Permanent Magnets
+
+**Daily Life Applications:**
+- Loud speakers and speakers
+- Small electric motors
+- Some door locks
+- Bags (magnetic closures)
+- Some toys
+- Compasses
+- Pencil boxes
+- Stickers on refrigerators
+- Phone covers
+
+**Common Uses:** Magnets are found in many equipment we use in day-to-day life.
+
+## Exercise
+
+### Part A: Fill in the Blanks
+
+Select appropriate words from brackets and fill in the blanks:
+
+(Soft iron, magnetic materials, magnetic poles, magnetic field lines, ferrite, magnetic field)
+
+1. Materials that show magnetic properties are called __________.
+2. The best material to make permanent magnets is __________.
+3. To make temporary magnets, __________ is commonly used.
+4. The area in which magnetic forces exist is called __________.
+5. Influence of a magnetic field can be observed using __________.
+6. The area on a magnet, where the magnetic forces are concentrated is known as the __________.
+
+### Part B: Testing Method
+
+Given below is a rough sketch of a pencil box that closes with the help of a magnet. Suggest a method to test whether the magnet is fixed on the box or on the lid.
+
+### Part C: Reasons for Magnetic Force Loss
+
+A student found that magnets in school laboratory have worn out magnetic force. Give three reasons for that.
+
+## Summary
+
+### Key Concepts
+
+1. **Magnetic Materials:** Iron, nickel, chromium, steel, ferrite
+2. **Magnetic Poles:** North and south poles where magnetic force is concentrated
+3. **Magnetic Field:** Area around magnet where magnetic forces exist
+4. **Magnetic Field Lines:** Imaginary lines showing magnetic field direction
+5. **Compass:** Device using Earth's magnetic field for navigation
+6. **Geomagnetism:** Earth's magnetic field
+7. **Permanent Magnets:** Retain magnetic power for long time
+8. **Temporary Magnets (Electromagnets):** Magnetic power only when electricity supplied
+
+### Types of Magnets
+
+**Permanent Magnets:**
+- Made from steel or ferrite
+- Retain magnetic power
+- Used in speakers, motors, locks, etc.
+
+**Temporary Magnets:**
+- Made from soft iron
+- Lose magnetic power when electricity stopped
+- Used in electromagnets
+
+### Methods of Making Magnets
+
+**Electrical Method:**
+- Use electric current to magnetize
+- Supply current multiple times
+- Creates permanent magnetization
+
+**Contact Method:**
+- Rub magnet along material multiple times
+- Simple method for steel objects
+- Creates permanent magnetization
+
+### Causes of Demagnetization
+
+- **Ageing:** Natural loss over time
+- **Heat:** High temperatures destroy magnetic alignment
+- **Vibrations:** Mechanical disturbance disrupts magnetic domains
+- **Strong Fields:** Opposing magnetic fields can reverse magnetization
+
+### Storage and Maintenance
+
+- Store between soft iron pieces
+- Avoid vibrations and heat
+- Keep away from strong magnetic fields
+- Store in orderly manner to contain magnetic field
+
+## Key Terms
+
+- **Magnet:** Object that produces magnetic field
+- **Permanent magnet:** Magnet that retains magnetic power for long time
+- **Magnetic field:** Area around magnet where magnetic forces exist
+- **Geomagnetism:** Earth's magnetic field
+- **Compass:** Navigation device using Earth's magnetic field
+- **Electromagnet:** Temporary magnet powered by electricity
+- **Magnetic pole:** End point of magnet where magnetic force is concentrated
+- **Magnetic materials:** Materials that show magnetic properties
+- **Steel:** Metal used for permanent magnets
+- **Ferrite:** Material used for powerful permanent magnets
+- **Soft iron:** Material used for temporary magnets
+- **North pole:** End of magnet pointing to geographic north
+- **South pole:** End of magnet pointing to geographic south

@@ -1,0 +1,328 @@
+Grade: 10
+Subject: Science
+Lesson: Changes in Matter
+Source: Sri Lanka Government Textbook
+
+## 16.1 Introduction to Changes in Matter
+
+Matter undergoes various changes in our daily life. These changes can be classified into two main types:
+
+1. **Physical Changes**
+2. **Chemical Changes**
+
+### Examples of Changes:
+- Ice melting (physical)
+- Rusting of iron (chemical)
+- Burning firewood (chemical)
+- Dissolving salt in water (physical)
+
+## 16.2 Physical Changes
+
+### Definition:
+Changes that affect the physical state or form of matter without changing its chemical composition.
+
+### Characteristics:
+- **Reversible:** Can be undone
+- **No new substances formed**
+- **Only physical properties change**
+- **Energy changes are usually small**
+
+### Examples:
+
+#### 1. Change of State:
+- **Melting:** Solid → Liquid (ice → water)
+- **Freezing:** Liquid → Solid (water → ice)
+- **Evaporation:** Liquid → Gas (water → steam)
+- **Condensation:** Gas → Liquid (steam → water)
+- **Sublimation:** Solid → Gas (dry ice → CO₂ gas)
+
+#### 2. Mechanical Changes:
+- **Cutting:** Large pieces → small pieces
+- **Crushing:** Shape changes without chemical change
+- **Dissolving:** Solid disappears in liquid but can be recovered
+
+#### 3. Shape Changes:
+- **Bending:** Metal wire changes shape
+- **Stretching:** Rubber band extends
+- **Molding:** Clay takes new shape
+
+### Evidence of Physical Change:
+- Change in state (solid/liquid/gas)
+- Change in shape or size
+- Change in physical properties (color, density, hardness)
+- Change in physical state (solution/suspension)
+
+## 16.3 Chemical Changes
+
+### Definition:
+Changes that result in the formation of new substances with different chemical properties.
+
+### Characteristics:
+- **Irreversible:** Cannot be easily undone
+- **New substances formed**
+- **Chemical properties change**
+- **Energy changes are significant**
+
+### Evidence of Chemical Change:
+
+#### 1. **Gas Evolution:**
+- **Examples:** Baking soda + vinegar → CO₂ gas
+- **Observation:** Bubbles, fizzing
+
+#### 2. **Color Change:**
+- **Examples:** Copper turning green (patina)
+- **Observation:** New color appears
+
+#### 3. **Heat/Light Release:**
+- **Examples:** Burning wood, explosion
+- **Observation:** Flame, heat, light
+
+#### 4. **Precipitate Formation:**
+- **Examples:** Mixing silver nitrate + sodium chloride
+- **Observation:** Solid forms in solution
+
+#### 5. **Change in Properties:**
+- **Examples:** Iron rusting loses metallic properties
+- **Observation:** Becomes brittle, changes color
+
+## 16.4 Types of Chemical Reactions
+
+### 1. Combination Reactions (Synthesis)
+**General form:** A + B → AB
+**Examples:**
+- 2H₂ + O₂ → 2H₂O (hydrogen + oxygen → water)
+- C + O₂ → CO₂ (carbon + oxygen → carbon dioxide)
+- 4Fe + 3O₂ → 2Fe₂O₃ (iron + oxygen → iron oxide)
+
+### 2. Decomposition Reactions
+**General form:** AB → A + B
+**Examples:**
+- 2H₂O → 2H₂ + O₂ (water → hydrogen + oxygen)
+- CaCO₃ → CaO + CO₂ (limestone → quicklime + carbon dioxide)
+- 2KClO₃ → 2KCl + 3O₂ (potassium chlorate → potassium chloride + oxygen)
+
+### 3. Single Displacement Reactions
+**General form:** A + BC → AC + B
+**Examples:**
+- Zn + CuSO₄ → ZnSO₄ + Cu (zinc + copper sulfate → zinc sulfate + copper)
+- Mg + 2HCl → MgCl₂ + H₂ (magnesium + hydrochloric acid → magnesium chloride + hydrogen)
+
+### 4. Double Displacement Reactions (Metathesis)
+**General form:** AB + CD → AD + CB
+**Examples:**
+- AgNO₃ + NaCl → AgCl + NaNO₃ (silver nitrate + sodium chloride → silver chloride + sodium nitrate)
+- BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl (barium chloride + sodium sulfate → barium sulfate + sodium chloride)
+
+## 16.5 Chemical Equations
+
+### Writing Chemical Equations:
+**Reactants → Products**
+**Example:** 2H₂ + O₂ → 2H₂O
+
+### Balancing Chemical Equations:
+**Law of Conservation of Mass:** Atoms are neither created nor destroyed in chemical reactions.
+
+**Steps to Balance:**
+1. Write unbalanced equation
+2. Count atoms of each element
+3. Add coefficients to balance
+4. Check that all elements are balanced
+
+### Examples:
+
+#### Example 1: Hydrogen + Oxygen → Water
+**Unbalanced:** H₂ + O₂ → H₂O
+**Balanced:** 2H₂ + O₂ → 2H₂O
+
+#### Example 2: Magnesium + Hydrochloric acid → Magnesium chloride + Hydrogen
+**Unbalanced:** Mg + HCl → MgCl₂ + H₂
+**Balanced:** Mg + 2HCl → MgCl₂ + H₂
+
+## 16.6 Reactivity of Metals
+
+### Reaction with Oxygen:
+**Order of Reactivity (most to least reactive):**
+K > Na > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+
+**Examples:**
+- **Highly reactive:** 4K + O₂ → 2K₂O
+- **Moderately reactive:** 2Mg + O₂ → 2MgO
+- **Less reactive:** 4Fe + 3O₂ → 2Fe₂O₃
+- **No reaction:** Ag, Au (don't react with oxygen)
+
+### Reaction with Water:
+**Very reactive metals (K, Na, Ca):** React violently with cold water
+**Moderately reactive metals (Mg, Al, Zn):** React with hot water or steam
+**Less reactive metals (Fe, Pb):** React only with steam
+**Least reactive metals (Cu, Ag, Au):** Don't react with water
+
+**Examples:**
+- 2Na + 2H₂O → 2NaOH + H₂
+- Mg + 2H₂O → Mg(OH)₂ + H₂ (with steam)
+- 3Fe + 4H₂O → Fe₃O₄ + 4H₂ (with steam)
+
+### Reaction with Dilute Acids:
+**General reaction:** Metal + Acid → Salt + Hydrogen
+**Examples:**
+- Zn + 2HCl → ZnCl₂ + H₂
+- Mg + H₂SO₄ → MgSO₄ + H₂
+- Fe + 2HCl → FeCl₂ + H₂
+
+**Note:** Copper, silver, gold don't react with dilute acids.
+
+## 16.7 Extraction of Metals
+
+### Classification Based on Reactivity:
+
+#### 1. Highly Reactive Metals (K, Na, Ca, Mg, Al)
+- **Extraction Method:** Electrolysis of molten compounds
+- **Examples:** 
+  - Sodium: 2NaCl → 2Na + Cl₂ (electrolysis)
+  - Aluminum: 2Al₂O₃ → 4Al + 3O₂ (electrolysis)
+
+#### 2. Moderately Reactive Metals (Zn, Fe, Pb, Sn)
+- **Extraction Method:** Reduction using carbon or carbon monoxide
+- **Example - Iron extraction:**
+  - Iron ore (Fe₂O₃) + CO → Fe + CO₂
+  - This occurs in blast furnaces
+
+#### 3. Less Reactive Metals (Cu, Hg, Ag, Au)
+- **Extraction Method:** Physical methods or simple heating
+- **Examples:**
+  - Gold: Found as native metal, separated by panning
+  - Mercury: Roasting of cinnabar (HgS)
+
+## 16.8 Important Chemical Compounds
+
+### 1. Oxides:
+**Acidic Oxides:** Form acids with water
+- CO₂ + H₂O → H₂CO₃ (carbonic acid)
+- SO₂ + H₂O → H₂SO₃ (sulfurous acid)
+
+**Basic Oxides:** Form bases with water
+- Na₂O + H₂O → 2NaOH (sodium hydroxide)
+- CaO + H₂O → Ca(OH)₂ (calcium hydroxide)
+
+**Amphoteric Oxides:** React with both acids and bases
+- Al₂O₃, ZnO
+
+### 2. Acids:
+**Properties:**
+- Sour taste
+- Turn blue litmus red
+- React with metals to produce hydrogen
+- pH < 7
+
+**Examples:**
+- HCl (hydrochloric acid)
+- H₂SO₄ (sulfuric acid)
+- HNO₃ (nitric acid)
+
+### 3. Bases:
+**Properties:**
+- Bitter taste
+- Turn red litmus blue
+- Feel slippery
+- pH > 7
+
+**Examples:**
+- NaOH (sodium hydroxide)
+- Ca(OH)₂ (calcium hydroxide)
+- NH₃ (ammonia)
+
+### 4. Salts:
+**Formation:**
+- Acid + Base → Salt + Water
+- Metal + Acid → Salt + Hydrogen
+- Acid + Oxide → Salt + Water
+
+**Examples:**
+- NaCl (sodium chloride)
+- CaCO₃ (calcium carbonate)
+- CuSO₄ (copper sulfate)
+
+## 16.9 Industrial Applications
+
+### 1. Manufacturing Processes:
+- **Steel production:** Iron extraction and purification
+- **Aluminum production:** Electrolysis of bauxite
+- **Chemical fertilizers:** Haber process for ammonia
+
+### 2. Daily Life Products:
+- **Cement:** Limestone + clay heated together
+- **Glass:** Sand + soda ash + limestone
+- **Soap:** Fat + alkali
+
+### 3. Environmental Impact:
+- **Pollution:** Industrial emissions
+- **Green chemistry:** Environmentally friendly processes
+- **Recycling:** Metal recovery and reuse
+
+## 16.10 Problem Solving
+
+### Identifying Changes:
+1. **Physical Change:**
+   - Can be reversed
+   - No new substance formed
+   - Same chemical composition
+
+2. **Chemical Change:**
+   - Cannot be easily reversed
+   - New substance formed
+   - Different chemical properties
+
+### Balancing Equations:
+1. Write unbalanced equation
+2. Count atoms on both sides
+3. Add coefficients to balance
+4. Check each element
+
+### Reactivity Series Applications:
+1. **Predicting reactions:** More reactive displaces less reactive
+2. **Extraction methods:** Based on reactivity
+3. **Safety considerations:** Handle reactive metals carefully
+
+## Exercise
+
+**1.** Classify the following as physical or chemical changes:
+   a) Melting of ice
+   b) Burning of paper
+   c) Dissolving sugar in water
+   d) Rusting of iron
+
+**2.** Balance the following equations:
+   a) H₂ + O₂ → H₂O
+   b) Fe + O₂ → Fe₂O₃
+   c) Al + HCl → AlCl₃ + H₂
+
+**3.** What type of reaction is:
+   a) 2KClO₃ → 2KCl + 3O₂
+   b) Zn + CuSO₄ → ZnSO₄ + Cu
+
+**4.** Arrange the following metals in order of reactivity: Fe, Cu, Mg, Na
+
+**5.** Why is aluminum extracted by electrolysis while iron is extracted by reduction?
+
+## Summary
+
+• Changes in matter are classified as physical or chemical
+• Physical changes are reversible and don't form new substances
+• Chemical changes are irreversible and form new substances
+• Chemical reactions include combination, decomposition, single and double displacement
+• Chemical equations must be balanced according to law of conservation of mass
+• Reactivity series helps predict metal reactions and extraction methods
+• Industrial processes apply chemical principles for manufacturing
+• Understanding chemical changes is essential for daily life and technology
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Physical change | භෞතික වෙනස්වීම | bhauthika venasisvema |
+| Chemical change | රසායනික වෙනස්වීම | rasayaniki venasisvema |
+| Decomposition | වියළීම | viyaleema |
+| Synthesis | සංස්ලේෂණය | samseesheshana |
+| Combustion | දවසනය | davasana |
+| Oxidation | ඔක්සිකරණය | oksikaranaya |
+| Reduction | අඩුකරණය | adukaranaya |
+| Reactivity | ප්‍රතික්‍රියාශීලිත්වය | prathikriyaasilithvaya |

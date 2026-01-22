@@ -1,0 +1,108 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+                     Lesson 9.10: Electrolysis
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+1. Electrolysis is the process of:
+   A) Producing electricity  B) Decomposing compounds using electricity  C) Conducting electricity  D) Storing electricity
+
+2. The electrode connected to the positive terminal is called:
+   A) Cathode  B) Anode  C) Electrolyte  D) Ion
+
+3. During electrolysis of water, hydrogen is produced at the:
+   A) Anode  B) Cathode  C) Both electrodes  D) Neither electrode
+
+4. Electroplating is used to:
+   A) Produce electricity  B) Coat metal with another metal  C) Decompose water  D) Make batteries
+
+5. The liquid that conducts electricity during electrolysis is called:
+   A) Conductor  B) Electrolyte  C) Insulator  D) Electrode
+
+ANSWERS: 1.B  2.B  3.B  4.B  5.B
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+1. Define electrolysis.
+2. What is an electrolyte? Give two examples.
+3. What happens at the cathode during electrolysis?
+4. What is electroplating?
+5. Why must electrodes be inert in some electrolysis reactions?
+
+ANSWERS:
+1. Electrolysis is the process of decomposing a compound in molten or aqueous form into its constituent elements by passing an electric current through it.
+
+2. An electrolyte is a substance that conducts electricity when molten or dissolved in water due to the presence of free ions. Examples: Sodium chloride solution, copper sulfate solution, dilute sulfuric acid.
+
+3. At the cathode (negative electrode), positively charged ions (cations) are attracted and gain electrons (reduction). Metal ions become metal atoms, or hydrogen ions become hydrogen gas.
+
+4. Electroplating is the process of coating a metal object with a thin layer of another metal using electrolysis. It is used for protection against corrosion and for decoration.
+
+5. Inert electrodes (like platinum or graphite) do not react with the electrolyte or products. They allow the actual electrolysis products to be observed without interference.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+1. Describe the electrolysis of water and explain the products formed at each electrode.
+2. Explain the industrial applications of electrolysis.
+3. Describe the process of electroplating with copper.
+4. Explain the movement of ions during electrolysis.
+5. Compare electrolysis of molten and aqueous sodium chloride.
+
+ANSWERS:
+1. Electrolysis of water: Water with dilute acid (for conductivity) is electrolyzed. At cathode: 2H+ + 2e- → H2 (hydrogen gas). At anode: 4OH- → 2H2O + O2 + 4e- (oxygen gas). Volume of H2 is twice O2. This proves water formula H2O.
+
+2. Industrial applications: Extraction of reactive metals (aluminum, sodium), Purification of metals (copper), Electroplating (chrome, silver, gold plating), Production of chemicals (chlorine, sodium hydroxide), Manufacturing of components.
+
+3. Copper electroplating: Object to be plated = cathode, Copper plate = anode, Electrolyte = copper sulfate solution. Cu2+ ions from solution deposit on object. Anode dissolves to replace Cu2+ ions. Thin copper layer forms on object.
+
+4. Ion movement: Positive ions (cations) move toward cathode (negative electrode). Negative ions (anions) move toward anode (positive electrode). At electrodes, ions gain or lose electrons and become atoms or molecules.
+
+5. Molten NaCl: Only Na+ and Cl- ions present. Sodium metal at cathode, chlorine gas at anode. Aqueous NaCl: H+ and OH- from water also present. Hydrogen at cathode (H+ discharged instead of Na+), Chlorine at anode.
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+1. A student electrolyzes water and collects 20 mL of hydrogen. How much oxygen should be collected?
+2. Why is cryolite added during extraction of aluminum?
+3. A factory wants to chrome-plate car bumpers. Design the electrolysis setup.
+4. Explain why copper cathode increases in mass during copper purification.
+5. Why does the blue color of copper sulfate solution fade during electrolysis with copper electrodes?
+
+ANSWERS:
+1. Hydrogen : Oxygen = 2:1 (from H2O formula). If H2 = 20 mL, then O2 = 10 mL.
+
+2. Cryolite lowers the melting point of aluminum oxide from ~2000°C to ~950°C, reducing energy costs. It also increases conductivity of the electrolyte.
+
+3. Setup: Bumper = cathode (to be plated), Chromium plate = anode, Electrolyte = chromic acid solution, DC power source. Chromium ions deposit on bumper forming protective layer.
+
+4. During purification, Cu2+ ions from impure anode deposit on pure copper cathode: Cu2+ + 2e- → Cu. Copper atoms add to cathode, increasing its mass.
+
+5. Blue color is from Cu2+ ions. At cathode, Cu2+ ions are reduced to copper metal and deposited. Cu2+ concentration decreases, so blue color fades. (With copper anode, color is maintained as anode dissolves.)
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+1. Design an experiment to demonstrate electrolysis of water.
+2. How would you electroplate a key with copper?
+3. Describe an experiment to show that hydrogen and oxygen are produced in 2:1 ratio.
+4. How can you test the gases produced during electrolysis of water?
+5. List safety precautions when performing electrolysis experiments.
+
+ANSWERS:
+1. Setup: Two graphite electrodes in dilute sulfuric acid. Connect to DC power source. Collect gases in inverted test tubes over electrodes. Observe bubbles at both electrodes.
+
+2. Setup: Clean key thoroughly. Key = cathode. Copper strip = anode. Electrolyte = copper sulfate solution. Apply 3-6V DC. Wait 10-15 minutes. Remove and rinse key - now copper plated.
+
+3. Use Hoffman voltameter with graduated tubes. Electrolyze dilute H2SO4. Measure gas volumes. Hydrogen tube will have twice the volume of oxygen tube, proving 2:1 ratio.
+
+4. Hydrogen test: Collect gas, bring lighted splint - "pop" sound. Oxygen test: Collect gas, bring glowing splint - relights. These are standard tests for these gases.
+
+5. Safety: Use low voltage DC (6-12V), Wear safety goggles, Handle acids carefully, Ensure good ventilation (gases produced), Don't touch electrodes when current is on, Keep away from flames (hydrogen is flammable).
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

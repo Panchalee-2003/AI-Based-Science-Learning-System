@@ -1,0 +1,82 @@
+1. Which alloy is commonly used to produce more powerful permanent magnets?
+    ◦ A) Brass
+    ◦ B) Ferrite
+    ◦ C) Copper
+    ◦ D) Zinc
+    ◦ Answer: B
+2. The imaginary lines used to denote the distribution of magnetic power around a magnet are called:
+    ◦ A) Electric lines
+    ◦ B) Magnetic field lines
+    ◦ C) Gravity lines
+    ◦ D) Poles
+    ◦ Answer: B
+3. In which direction do the magnetic field lines of a permanent magnet always direct?
+    ◦ A) South pole to North pole
+    ◦ B) North pole to South pole
+    ◦ C) East to West
+    ◦ D) Center to the edges
+    ◦ Answer: B
+4. A magnet that only exhibits magnetic power when electricity is supplied is known as a/an:
+    ◦ A) Permanent magnet
+    ◦ B) Electromagnet
+    ◦ C) Steel magnet
+    ◦ D) Natural stone
+    ◦ Answer: B
+5. The slight difference between the real North and the magnetic North is that the magnetic North lies a few degrees:
+    ◦ A) South east
+    ◦ B) North west
+    ◦ C) South west
+    ◦ D) North east
+    ◦ Answer: B
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define "magnetic materials" and provide three examples of metals that fit this category.
+    ◦ Answer: Materials that are attracted toward magnets are called magnetic materials; examples include iron, nickel, and chromium.
+2. What are the two primary scientific methods used to construct permanent magnets?
+    ◦ Answer: The electrical method and the contact method.
+3. Identify the regions on a magnet where magnetic power is most concentrated.
+    ◦ Answer: The magnetic poles (North and South).
+4. Why is soft iron preferred over steel for making electromagnets?
+    ◦ Answer: Because magnetic power is not retained in soft iron for a long time, making it ideal for temporary magnets like electromagnets.
+5. What is "geomagnetism"?
+    ◦ Answer: It is the existence of a large magnetic field around the Earth through the north and south poles.
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Describe three different practical methods to identify the poles of a magnet when they are not marked.
+    ◦ Answer: (1) Suspension method: Hang the magnet horizontally by a thread; it will turn to align with the North-South direction. (2) Floating method: Place the magnet on a piece of cork or styrofoam in a basin of water and observe the direction it turns. (3) Compass method: Bring a compass near the magnet; the needle will turn toward the magnetic field, allowing identification of the poles.
+2. Explain the factors that can lead to the loss of magnetic power in permanent magnets.
+    ◦ Answer: Magnetic power is not forever and can fade due to ageing. It can also be lost if the magnet is subjected to high temperatures (heating), strong vibrations (such as hammering), or being placed within strong magnetic fields that disrupt its own.
+3. Discuss the Earth’s magnetic field, including its origin and its relationship to the geographical North.
+    ◦ Answer: The Earth's magnetic field, or geomagnetism, is believed to result from liquified metal currents circulating at the Earth's core. While a compass points to the "magnetic North," this is slightly different from the "true North," typically lying a few degrees North West of the geographical pole.
+4. Compare and contrast permanent magnets and temporary magnets (electromagnets).
+    ◦ Answer: Permanent magnets, made of steel or ferrite, retain their magnetic power for a long duration. Temporary magnets, or electromagnets, are made by winding wire around a soft iron core; they only exhibit magnetic properties while electricity is flowing through the coil and lose them once the supply is disconnected.
+5. Outline the guidelines for the proper storage of permanent magnets.
+    ◦ Answer: To protect magnetic power, magnets should be stored in an orderly manner to ensure their magnetic field is not scattered. This often involves placing bar magnets in pairs with unlike poles together, separated by a strap of wood, and using soft iron plates (keepers) across the ends.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. Scenario: A student has two identical iron rods. He uses a bar magnet to rub one rod in a single direction repeatedly. Identify the method used and predict if the rod will become a magnet.
+    ◦ Answer: This is the contact method. The iron rod will become a permanent magnet if the rubbing is continued for a long time.
+2. Problem: An industrial crane uses a large magnet to move scrap metal. When the operator wants to drop the metal, he flips a switch. What type of magnet is this, and why is it used instead of a permanent magnet?
+    ◦ Answer: This is an electromagnet (temporary magnet). It is used because the magnetic power can be controlled; it exists only when electricity is supplied, allowing the crane to "pick up" and "release" metal at will.
+3. Case Study: A researcher notices that a compass needle in a specific laboratory room always points toward a large machine rather than the North. What does this indicate about the machine?
+    ◦ Answer: This indicates that the machine is generating a strong magnetic field or contains a large magnet. Magnets and compasses turn when they are under the influence of a magnetic field stronger than the Earth's at that location.
+4. Scenario: You are given a pencil box that "clicks" shut. How can you determine if the lid contains a magnet or just a piece of magnetic material like iron?
+    ◦ Answer: Use a known magnet. If the known magnet's North pole repels the lid, the lid contains a magnet. If the lid is attracted to both poles of the known magnet without repulsion, it is likely just a magnetic material like iron.
+5. Problem: A permanent magnet has been accidentally dropped into a hot furnace. What will likely happen to its magnetic properties, and why?
+    ◦ Answer: It will likely lose its magnetic power. Subjecting a magnet to high temperatures is one of the primary ways to demagnetize it.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied
+1. Procedure: Describe how to demonstrate the 3D pattern of a magnetic field using a beaker and oil.
+    ◦ Answer: Fill a beaker with glycerine or coconut oil mixed with iron filings. Insert a bar magnet into a test tube and dip it into the beaker. The iron filings will arrange themselves in a specific pattern, showing how the magnetic field spreads around the magnet.
+2. Applied Science: How can you use a styrofoam board and iron filings to "print" a permanent record of a magnetic field?
+    ◦ Answer: Place magnets in grooves on a styrofoam board, cover with cardboard, and spread iron filings. Tap gently to form the field pattern. Then, press a second piece of cardboard coated in binder gum onto the filings to capture the pattern.
+3. Construction: Outline the steps to make a simple compass using household items.
+    ◦ Answer: Magnetize a large needle using a bar magnet. Fix the needle to a slice of cork and float it in a plastic basin of water. The needle will turn to the geographical North, which can then be marked with red paint.
+4. Experiment: How can you prove that magnetic power is concentrated at the poles rather than the center of a magnet?
+    ◦ Answer: Spread iron filings on a sheet of paper and place a magnet on them. You will observe that the iron filings are thickly attracted to the ends (poles) and sparsely attracted to the center.
+5. Methodology: Describe the "electrical method" for creating a magnet in a laboratory.
+    ◦ Answer: Make a cardboard tube and wind a coil of insulated copper wire around it. Insert a magnetic material (like a steel nail) into the tube. Connect the coil to dry cells and supply current several times until permanent magnetism is observed in the nail.

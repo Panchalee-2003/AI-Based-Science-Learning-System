@@ -1,0 +1,18 @@
+Grade 9 - Plant growth substances - Short Notes
+
+DEFINITION:
+Plant growth substances, also known as plant hormones or phytohormones, are chemical compounds that regulate various aspects of plant growth and development. These substances are crucial in science because they explain how plants coordinate their growth responses to environmental changes, enabling us to manipulate crop production and understand fundamental biological processes in plants.
+
+KEY COMPONENTS:
+Major plant hormones include auxins (promote cell elongation and root formation), gibberellins (stimulate stem elongation and seed germination), cytokinins (promote cell division and delay aging), abscisic acid (helps plants cope with stress and controls seed dormancy), and ethylene (regulates fruit ripening and leaf fall). Each hormone has specific functions and works in precise concentrations to control plant development.
+
+REAL-WORLD APPLICATIONS:
+Understanding plant hormones revolutionizes agriculture and horticulture. Farmers use synthetic auxins as weed killers, gibberellins to produce seedless grapes, and ethylene to control fruit ripening during transport and storage. These hormones help optimize crop yields, extend growing seasons, and improve post-harvest preservation. Plant scientists also use hormones to create new plant varieties through tissue culture techniques.
+
+EXAMPLES:
+1. Fruit ripening: Ethylene gas triggers the ripening of bananas, tomatoes, and avocados, allowing farmers to pick fruits green and ripen them later for market distribution.
+2. Root formation: Gardeners use auxin-based rooting powders to help cuttings develop roots quickly when propagating plants.
+3. Seed germination: Gibberellins are used to break seed dormancy in crops like barley, ensuring uniform germination for better yields.
+
+SIGNIFICANCE:
+Plant growth substances are fundamental to modern agriculture, enabling food security through increased crop productivity and quality. They help develop drought-resistant varieties, improve post-harvest handling, and support sustainable farming practices. Understanding these hormones also advances biotechnology, leading to genetically modified crops and precision agriculture techniques that maximize food production while minimizing environmental impact.

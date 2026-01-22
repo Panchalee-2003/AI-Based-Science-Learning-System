@@ -1,0 +1,532 @@
+Grade: 11
+Subject: Science
+Lesson: Heat
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Heat is a form of energy that plays a fundamental role in our daily lives. From the warmth we feel from the sun to the cooling effect of ice cream, heat affects everything around us. Understanding heat and temperature is essential for comprehending various physical and chemical processes. This lesson explores temperature measurement, heat transfer, thermal expansion, and the relationship between heat and matter.
+
+## 9.1 Temperature
+
+### Definition of Temperature
+
+**Temperature** is a fundamental property of any material object that describes how hot or cold it is. It is a measure of the mean kinetic energy of the particles that constitute the object.
+
+**Examples:**
+- An ice cube has a very low temperature
+- The temperature of warm water is higher than the temperature of cold water
+- Our body has a temperature that we can sense by touch
+
+**Human perception:** We can determine if an object's temperature is higher or lower than our body temperature by touching the object, but this method is not accurate for precise measurements.
+
+### 9.1.1 Measuring Temperature
+
+#### The Need for Thermometers
+While touching various objects gives us a rough idea about their temperature, this method is:
+- Not accurate
+- Cannot be expressed as numerical values
+- Not suitable for scientific measurements
+
+**Solution:** Scientists developed thermometers for accurate temperature measurement.
+
+#### Types of Thermometers
+
+##### Glass-Mercury Thermometer
+**Construction:**
+- Narrow glass tube connected to a bulb containing mercury
+- Mercury expands when heated and rises through the narrow tube
+- Temperature is read from a scale marked on the tube
+
+**Advantages of Mercury:**
+- Uniform expansion over broad temperature range (-39°C to 357°C)
+- Good thermal conductor
+- Liquid over wide temperature range
+- Clearly visible due to metallic appearance
+
+**Disadvantage:** Mercury is toxic, so use is declining.
+
+##### Glass-Alcohol Thermometer
+**Construction:**
+- Same as mercury thermometer but uses ethyl alcohol (ethanol)
+- Ethanol is colored to make the column visible
+
+**Advantages:**
+- Suitable for low temperatures (melting point: -115°C)
+- High expansion coefficient
+- Uniform expansion with temperature
+- Non-toxic
+
+##### Digital Thermometer
+**Construction:**
+- Uses electrical properties (like resistance) that change with temperature
+- Temperature displayed digitally
+
+**Advantages:**
+- Direct reading
+- High accuracy
+- Safe (no toxic materials)
+
+### 9.1.2 Temperature Scales
+
+There are three widely used temperature scales: Celsius, Fahrenheit, and Kelvin.
+
+#### Celsius Scale (°C)
+**Fixed Points:**
+- **Lower fixed point:** Melting point of ice = 0°C
+- **Upper fixed point:** Boiling point of water = 100°C
+- The range between these points is divided into 100 equal divisions
+
+**Advantages:**
+- Easy to obtain fixed points
+- Fixed values regardless of pressure variations
+
+#### Fahrenheit Scale (°F)
+**Fixed Points:**
+- **Lower fixed point:** Melting point of ice = 32°F
+- **Upper fixed point:** Boiling point of water = 212°F
+- The range between these points is divided into 180 equal divisions
+
+#### Kelvin Scale (K)
+**Features:**
+- Developed by Lord Kelvin
+- **Absolute zero:** The minimum temperature any object can reach
+- **Value:** -273.15°C
+- At absolute zero, particles have zero kinetic energy
+- **Scale characteristics:**
+  - 0 K = absolute zero
+  - 1 K = 1°C temperature difference
+  - Melting point of ice = 273.15 K (≈273 K)
+  - Boiling point of water = 373.15 K (≈373 K)
+
+### 9.1.3 Relationship Between Temperature Scales
+
+#### Celsius-Kelvin Relationship
+**Conversion formulas:**
+- **Celsius to Kelvin:** T(K) = T(°C) + 273
+- **Kelvin to Celsius:** T(°C) = T(K) - 273
+
+**Example calculations:**
+- 50°C = 50 + 273 = 323 K
+- 373 K = 373 - 273 = 100°C
+
+## 9.2 Heat
+
+### Definition of Heat
+
+**Heat** is the energy that transfers from one object to another as a result of the temperature difference between them.
+
+**Key principle:** Heat always flows from a body at higher temperature to a body at lower temperature.
+
+**Units:** Heat is measured in Joules (J). The calorie is also commonly used.
+
+### 9.2.1 Heat Transfer
+
+#### Thermal Equilibrium
+When two objects at different temperatures are brought into contact:
+- Heat flows from hotter to cooler object
+- Temperatures change until they become equal
+- At this point, no further heat flows
+- This state is called **thermal equilibrium**
+
+**Analogy:** Just as water flows from higher level to lower level, heat flows from higher temperature to lower temperature.
+
+#### Direction of Heat Flow
+Heat transfer occurs spontaneously from:
+- Higher temperature → Lower temperature
+- Never the reverse without external energy input
+
+### 9.2.2 Heat Capacity
+
+#### Definition
+**Heat capacity (C)** is the amount of heat required to increase the temperature of an object by one unit.
+
+**Units:** J K⁻¹ or J °C⁻¹
+
+#### Factors Affecting Heat Capacity
+- **Mass of the object:** Greater mass = greater heat capacity
+- **Material composition:** Different materials have different heat capacities
+- **Physical state:** Same material in different states has different heat capacities
+
+### 9.2.3 Specific Heat Capacity
+
+#### Definition
+**Specific heat capacity (c)** is the amount of heat required to increase the temperature of unit mass (1 kg) of a substance by one degree.
+
+**Units:** J kg⁻¹ K⁻¹ or J kg⁻¹ °C⁻¹
+
+**Relationship:** Heat capacity = mass × specific heat capacity
+```
+C = mc
+```
+
+#### Calculating Heat Quantity
+
+**Formula:**
+```
+Q = mcθ
+```
+
+Where:
+- Q = quantity of heat (J)
+- m = mass (kg)
+- c = specific heat capacity (J kg⁻¹ K⁻¹)
+- θ = temperature change (K or °C)
+
+**Worked Examples:**
+
+**Example 1:** Heat required to increase temperature of 2 kg water by 10 K
+- Specific heat capacity of water = 4200 J kg⁻¹ K⁻¹
+- Q = 2 × 4200 × 10 = 84,000 J
+
+**Example 2:** Heat required for 500 g aluminum block (30°C to 50°C)
+- Mass = 0.5 kg
+- Specific heat capacity of aluminum = 900 J kg⁻¹ °C⁻¹
+- θ = 50 - 30 = 20°C
+- Q = 0.5 × 900 × 20 = 9,000 J
+
+**Example 3:** Final temperature when 20,000 J is added to 2 kg copper at 30°C
+- Q = mcθ
+- 20,000 = 2 × 400 × θ
+- θ = 25°C
+- Final temperature = 30 + 25 = 55°C
+
+### 9.2.4 Heat Capacity in Different Situations
+
+#### Heating Multiple Components
+When heating a system with multiple components (e.g., water in a copper vessel):
+```
+Total heat = heat absorbed by vessel + heat absorbed by water
+```
+
+**Example:** Heating 1 kg water in 0.6 kg copper vessel from 25°C to 100°C
+- Heat for copper: 0.6 × 400 × 75 = 18,000 J
+- Heat for water: 1 × 4200 × 75 = 315,000 J
+- Total heat = 18,000 + 315,000 = 333,000 J
+
+## 9.3 Change of State of Matter
+
+### States of Matter
+Matter exists in three main states:
+- **Solid:** Fixed shape and volume
+- **Liquid:** Fixed volume, takes shape of container
+- **Gas:** Takes both shape and volume of container
+
+### Phase Transitions
+**Change of state** is the conversion of matter from one state to another through heat absorption or release.
+
+**Types of phase transitions:**
+- **Melting:** Solid → Liquid
+- **Freezing:** Liquid → Solid
+- **Vaporization:** Liquid → Gas
+- **Condensation:** Gas → Liquid
+- **Sublimation:** Solid → Gas
+- **Deposition:** Gas → Solid
+
+### 9.3.1 Temperature Points
+
+#### Melting Point
+**Definition:** Temperature at which a solid changes to liquid when heated.
+
+**Features:**
+- Same as freezing point for pure substances
+- Depends on pressure
+- Examples: Ice melts at 0°C, lead melts at 327°C
+
+#### Freezing Point
+**Definition:** Temperature at which a liquid changes to solid when cooled.
+
+#### Boiling Point
+**Definition:** Temperature at which a liquid turns to vapor by forming bubbles throughout the liquid.
+
+**Table 9.1 - Boiling Points (at 1 atmosphere)**
+
+| Substance | Boiling Point (°C) |
+|-----------|-------------------|
+| Water | 100 |
+| Ethanol | 78 |
+| Mercury | 357 |
+| Zinc | 907 |
+| Copper | 2310 |
+| Iron | 2750 |
+| Oxygen | -183 |
+
+### 9.3.2 Latent Heat
+
+#### Definition
+**Latent heat** is the heat absorbed or released during a change of state without any change in temperature.
+
+**Physical explanation:**
+- Heat energy is used to break intermolecular bonds
+- No temperature change occurs during bond breaking
+- After complete state change, temperature increases again
+
+#### Types of Latent Heat
+
+##### Latent Heat of Fusion
+**Definition:** Heat required to convert 1 kg of solid at melting point to liquid at same temperature.
+
+**Example:** Ice at 0°C to water at 0°C
+- Specific latent heat of fusion of ice = 3.36 × 10⁵ J kg⁻¹
+
+##### Latent Heat of Vaporization
+**Definition:** Heat required to convert 1 kg of liquid at boiling point to gas at same temperature.
+
+**Example:** Water at 100°C to steam at 100°C
+- Specific latent heat of vaporization of water = 2.26 × 10⁶ J kg⁻¹
+
+#### Applications of Latent Heat
+- **Cooling systems:** Use evaporation (water cooling)
+- **Cooking:** Steam cooking uses high latent heat
+- **Weather:** Latent heat in cloud formation and precipitation
+- **Human body:** Sweating uses evaporation for cooling
+
+### 9.3.3 Evaporation vs. Boiling
+
+#### Evaporation
+**Definition:** Conversion of liquid to gas at temperatures below boiling point.
+
+**Characteristics:**
+- Occurs only at liquid surface
+- Gradual process
+- Depends on surface area, temperature, and air movement
+- Examples: Drying clothes, perspiration
+
+#### Boiling
+**Definition:** Rapid vaporization throughout the liquid at boiling point.
+
+**Characteristics:**
+- Occurs throughout the liquid
+- Forms bubbles
+- Requires specific temperature
+- Example: Boiling water
+
+**Similarity:** Both processes absorb latent heat
+
+## 9.4 Thermal Expansion
+
+### Definition
+**Thermal expansion** is the increase in dimensions of a substance when heated.
+
+**Thermal contraction** is the decrease in dimensions when cooled.
+
+### 9.4.1 Expansion of Solids
+
+#### Demonstration Experiment
+**Procedure:**
+1. Metal ball that just fits through a ring
+2. Heat the ball - it no longer fits through ring
+3. Cool the ball - it fits again
+
+**Conclusion:** Solids expand when heated and contract when cooled.
+
+#### Applications of Solid Expansion
+
+##### 1. Railway Tracks
+- Small gaps left between rails
+- Allows expansion in hot weather
+- Prevents rails from bending or breaking
+
+##### 2. Telephone Wires
+- Loosely fitted between posts
+- Allow contraction in cold weather
+- Prevent wires from breaking
+
+##### 3. Iron Rims for Wooden Wheels
+- Iron rim slightly smaller than wheel
+- Heated to expand and fit over wheel
+- Cools and contracts to fit securely
+
+##### 4. Metal Bottle Lids
+- Heat to expand lid slightly
+- Makes removal easier
+- Metal expands more than glass
+
+##### 5. Bimetallic Strips
+**Construction:** Two different metals with different expansion rates bonded together
+
+**Operation:**
+- One end fixed, other end free
+- When heated, strips bend due to different expansion
+- Used in thermostats and temperature control devices
+
+**Applications:**
+- Electric irons
+- Rice cookers
+- Circuit breakers
+
+### 9.4.2 Expansion of Liquids
+
+#### Demonstration Experiment
+**Procedure:**
+1. Test tube filled with colored water
+2. Rubber stopper with glass tube
+3. Mark initial water level
+4. Place in warm water
+5. Observe water level changes
+
+**Observations:**
+1. Test tube expands first → water level drops slightly
+2. Liquid expands more than glass → water level rises
+
+**Application:** Liquid expansion is used in thermometers (mercury and alcohol)
+
+### 9.4.3 Expansion of Gases
+
+#### Demonstration Experiment
+**Procedure:**
+1. Plastic bottle in ice water
+2. Attach balloon to opening
+3. Place bottle in hot water
+4. Observe balloon inflation
+
+**Observations:**
+- Air contracts in cold → balloon deflates
+- Air expands in heat → balloon inflates
+
+**Conclusion:** Gases expand significantly when heated and contract when cooled.
+
+## 9.5 Heat Transfer
+
+### Definition
+**Heat transfer** is the movement of heat from a region of higher temperature to a region of lower temperature.
+
+**Mechanism:** Transfer of kinetic energy from fast-moving particles to slow-moving particles.
+
+### Methods of Heat Transfer
+
+There are three methods of heat transfer:
+1. Conduction
+2. Convection
+3. Radiation
+
+### 9.5.1 Conduction
+
+#### Definition
+**Conduction** is the transfer of heat through a material by the collision and vibration of particles.
+
+#### Mechanism in Solids
+1. **Atoms vibrate:** Heat energy increases vibration amplitude
+2. **Collisions transfer energy:** Vibrating atoms collide with neighbors
+3. **Energy spreads:** Process continues throughout the material
+4. **Electron contribution:** In metals, free electrons carry additional energy
+
+#### Good Conductors vs. Insulators
+
+**Good Conductors:**
+- Silver, copper, iron, mercury, aluminum
+- Have free electrons that carry heat energy
+- Examples: Metal cooking utensils, electrical wires
+
+**Insulators:**
+- Wood, plastic, asbestos, clay, wool
+- No free electrons
+- Poor heat conduction
+- Examples: Wooden handles, thermal clothing
+
+#### Applications of Conduction
+- **Cooking:** Heat transfers from flame to food through pots
+- **Thermal insulation:** Using materials to prevent heat loss
+- **Heat sinks:** Dissipating heat from electronic components
+
+### 9.5.2 Convection
+
+#### Definition
+**Convection** is the transfer of heat through fluids (liquids and gases) by the movement of heated particles.
+
+#### Mechanism
+1. **Heating:** Fluid particles gain heat and expand
+2. **Density change:** Heated fluid becomes less dense
+3. **Rising:** Less dense fluid rises upward
+4. **Cooling:** Cooler fluid sinks to take its place
+5. **Circulation:** Creates convection currents
+
+#### Natural Convection
+- Occurs naturally due to temperature differences
+- Example: Hot air rising from a fire
+
+#### Forced Convection
+- Assisted by external means (fans, pumps)
+- Example: Air conditioning systems, car radiators
+
+#### Applications of Convection
+
+##### 1. Immersion Heater
+- **Partial immersion:** Water near top heats first (no downward convection)
+- **Full immersion:** Water heats from bottom to top (proper convection currents)
+
+##### 2. Sea Breeze and Land Breeze
+
+**Sea Breeze (Daytime):**
+- Land heats faster than sea (lower specific heat capacity)
+- Warm air rises over land
+- Cool air flows from sea to land
+- Creates onshore breeze
+
+**Land Breeze (Nighttime):**
+- Land cools faster than sea
+- Warm air rises over sea
+- Cool air flows from land to sea
+- Creates offshore breeze
+
+### 9.5.3 Thermal Radiation
+
+#### Definition
+**Thermal radiation** is the transfer of heat in the form of electromagnetic waves without requiring a material medium.
+
+#### Characteristics
+- Does not require a medium (can travel through vacuum)
+- Travels at speed of light
+- All heated objects emit thermal radiation
+- Examples: Heat from sun, warmth from fire
+
+#### Absorption and Reflection
+
+**Absorption:**
+- **High absorption:** Dark, rough surfaces
+- **Low absorption:** Light, smooth surfaces
+
+**Reflection:**
+- **High reflection:** Shining, polished surfaces
+- **Low reflection:** Black surfaces
+
+#### Applications of Radiation
+
+##### 1. Clothing
+- **Light colors:** Reflect radiation, keep cool in hot weather
+- **Dark colors:** Absorb radiation, keep warm in cold weather
+
+##### 2. Cooking Utensils
+- **Black utensils:** Absorb heat efficiently from cookers
+- **Light-colored utensils:** Reflect heat, slower cooking
+
+##### 3. Thermos Flasks
+- **Silvered surfaces:** Highly reflective inner walls
+- **Prevent heat loss:** By reflecting thermal radiation
+- **Vacuum insulation:** Prevents conduction and convection
+
+## Summary
+
+### Key Concepts
+
+- **Temperature:** Measure of mean kinetic energy of particles
+- **Heat:** Energy transferred due to temperature difference
+- **Heat capacity:** Heat required to raise temperature by 1 unit
+- **Specific heat capacity:** Heat required to raise 1 kg by 1°C
+- **Latent heat:** Heat absorbed/released during state change
+- **Thermal expansion:** Increase in dimensions with temperature
+- **Heat transfer:** Conduction, convection, and radiation
+
+### Important Formulas
+
+- **Temperature conversion:** T(K) = T(°C) + 273
+- **Heat quantity:** Q = mcθ
+- **Heat capacity:** C = mc
+- **Total heat (multiple components):** Q_total = Σ(mcθ)
+
+### Applications
+
+- **Temperature measurement:** Thermometers for various applications
+- **Heat transfer:** Cooking, heating, cooling systems
+- **Thermal expansion:** Engineering applications, safety measures
+- **Energy efficiency:** Insulation, thermal

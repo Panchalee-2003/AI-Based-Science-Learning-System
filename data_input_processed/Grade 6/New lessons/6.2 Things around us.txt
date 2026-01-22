@@ -1,0 +1,378 @@
+Grade: 6
+Subject: Science
+Lesson: Things Around Us
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Look around you. You will see many things such as trees and animals, etc. Also, you will hear many sounds. Not only that, you will feel the heat of the sun and the soft breeze.
+
+==================================================
+INVESTIGATING PROPERTIES OF THINGS AROUND US
+==================================================
+
+## Understanding Mass and Space
+
+Copy the following table into your writing book and fill in the table with your findings:
+
+| With a mass | Without a mass |
+|-------------|----------------|
+| ✓ | ✗ |
+
+| Occupies space | Doesn't occupy space |
+|----------------|---------------------|
+| ✓ | ✗ |
+
+### Table 2.1: Investigating Things Around Us
+
+| Things around us | Mass | Occupies space |
+|------------------|------|----------------|
+| 1. Pen | ✓ | ✓ |
+| 2. Water | ✓ | ✓ |
+| 3. Sunlight | ✗ | ✗ |
+| 4. Air | ? | ? |
+| 5. | | |
+| 6. | | |
+| 7. | | |
+| 8. | | |
+| 9. | | |
+| 10. | | |
+
+### Question: Does air have mass? Does it occupy space?
+
+Let's find out.
+
+## Activity 2.1: Does air occupy space?
+
+**You will need:**
+- A basin
+- A dry handkerchief
+- A dry glass
+
+**Method:**
+1. Place the handkerchief tightly at the bottom of the glass
+2. Keep the glass upside down vertically in the water basin as shown in Figure 2.1
+3. Take out the glass vertically from the water basin
+4. Check whether the handkerchief is wet
+
+**What is your conclusion?**
+
+You will observe that the handkerchief is not wet. This is because there was air in the glass. So, water cannot enter the glass. The conclusion is that **air occupies space**.
+
+## Activity 2.2: Does air have mass?
+
+**You will need:**
+- Two balloons filled with air
+- A meter ruler
+- Several pieces of thread
+
+**Method:**
+1. Set up the balloons as shown in Figure 2.2
+2. Balance the ruler until it lies horizontally
+3. Make a hole in one balloon and let the air out
+4. Observe what happens to the ruler
+
+**What are your conclusions?**
+
+When the air in one balloon comes out, you will observe that the meter ruler loses its balance. This happens because the air in the balloon goes out. Hence, you can conclude that **air has a mass**.
+
+==================================================
+MATTER AND ENERGY
+==================================================
+
+## Classification of Things Around Us
+
+The things around us can be categorized as:
+
+### Things with mass and occupy space
+**Examples:** Pen, water, air, table, milk
+
+### Things without mass and do not occupy space
+**Examples:** Light, heat, sound
+
+### Key Definitions
+
+- **Matter:** Things with mass and occupy space
+- **Energy:** Things without mass and do not occupy space
+
+The things around us can be divided into two main categories as **matter** and **energy**.
+
+[Note: Figure 2.3 shows some examples of matter]
+
+==================================================
+STATES OF MATTER
+==================================================
+
+In our day-to-day life, we use matter such as:
+- Firewood (solid state)
+- Kerosene (liquid state)
+- Liquid Petroleum Gas - L.P. Gas (gaseous state)
+
+Think about the things you use in your day-to-day activities and try to categorize them as solid, liquid, and gas.
+
+### The Three States of Matter
+
+The states of matter are:
+1. **Solid**
+2. **Liquid**
+3. **Gas**
+
+==================================================
+CHARACTERISTICS OF SOLIDS
+==================================================
+
+Observe some solids. What can you say about their shapes and volumes?
+
+### Properties of Solids
+- The shape of solids does not change easily
+- They have a **definite shape**
+- There is a **definite volume** for solids
+
+[Note: Figure 2.4 shows some examples of solids including stone]
+
+### Key Characteristics of Solids
+A solid has:
+- A definite shape
+- A definite volume
+
+==================================================
+CHARACTERISTICS OF LIQUIDS
+==================================================
+
+Let's do the following activity to find out the characteristics of liquids.
+
+## Activity 2.3: Finding characteristics of liquids
+
+**You will need:**
+- A measuring cylinder
+- Colored water
+- Transparent containers of different shapes
+
+**Method:**
+1. Measure 25 ml of water using the measuring cylinder
+2. What is the shape of the water in the measuring cylinder?
+3. Measure 25 ml of water and put it into containers of different shapes (Figure 2.5)
+
+### How to measure a liquid using the measuring cylinder
+
+The measuring cylinder is used to measure liquids in the laboratory.
+
+**The correct method of measuring a volume is:** When you put a liquid into the measuring cylinder, you will see a curved surface at the top as shown in the figure. Get the reading of the lowest curved point.
+
+[Note: Figure 2.6 shows the proper way to read a measuring cylinder]
+
+### Key Observation
+In this activity, though you put the same volume of water into different containers, water takes the shape of the container.
+
+### Properties of Liquids
+Hence, a liquid has:
+- A definite volume
+- No definite shape
+
+**Examples of liquids:** Water, petrol, liquid milk, coconut oil
+
+[Note: Figure 2.7 shows some examples of liquids: Water (liquid), Milk (liquid), Coconut oil (liquid)]
+
+==================================================
+CHARACTERISTICS OF GASES
+==================================================
+
+Do you think that the empty bottle in Figure 2.8 contains any matter? Let's do the following activity to find the answer.
+
+## Activity: Gas behavior
+
+**Observation:** When the bottle is in the position as in Figure 2.9(a), water doesn't enter the bottle. But when the bottle is in the position as shown in Figure 2.9(b), bubbles come out and water enters the bottle.
+
+**Explanation:** First, water didn't go into the bottle because there was something (air) in the bottle. At the next position, water entered the bottle because the air blocked in the bottle came out. So, it is clear that air occupies space.
+
+## Activity: Gas spreads throughout container
+
+**Observation:** You will see that the smoke in the first air jar goes to the second air jar as well. The conclusion is that gases do not have a definite volume and they spread throughout the container.
+
+### Properties of Gases
+A gas has:
+- No definite volume
+- No definite shape
+
+**Examples of gases:** Air around us, oxygen, carbon dioxide, water vapor
+
+[Note: Figure 2.11 shows some examples of gases: A balloon containing gas, An oxygen tank containing oxygen]
+
+==================================================
+COMPARING THE THREE STATES OF MATTER
+==================================================
+
+### Table 2.2: Comparing solids, liquids, and gases
+
+| Form of matter | Shape | Volume |
+|----------------|-------|--------|
+| **Solids** | Has a definite shape | Has a definite volume |
+| **Liquids** | Has the shape of the container | Has a definite volume |
+| **Gases** | No definite shape | No definite volume |
+
+==================================================
+PROPERTIES OF SOLID MATTER
+==================================================
+
+There are different properties in different solid materials. Therefore, the properties of solid matter should be considered when they are used.
+
+Let's do the following activity to find out the properties of solids.
+
+## Activity 2.6: Finding properties of solids
+
+**You will need:**
+- Iron sheets, copper sheets, aluminium sheets
+- Iron nails, chalk, rubber band
+- Cotton wool, clay, flour
+- Wood pieces, elastic, sand, powder, coal
+- Plastic pieces, paper, cardboard, polythene
+- Sand papers, iron wire, copper wire
+- A hammer
+
+**Method:**
+
+**I) Touch Test:**
+Touch the materials with your hand. When you touch them, you will feel that some materials are smooth and some materials are rough. Write the smooth materials and rough materials separately.
+
+**II) Breaking Test:**
+Beat the materials with the hammer. Write the materials that break into pieces and the materials that do not break into pieces separately.
+
+**III) Stretching Test:**
+Take the rubber band, elastic, wires, and papers. Pull each material to either side with your hands. Write the materials that stretch.
+
+You would have identified that solids have their own properties. The following table shows some physical properties of solids with examples.
+
+==================================================
+PHYSICAL PROPERTIES OF SOLIDS
+==================================================
+
+### Table 2.3: Physical properties of solids
+
+| Physical properties of solids | Meaning | Examples |
+|-------------------------------|---------|----------|
+| **01. Hardness** | The property of resistance to scratch, abrasion, and cutting is known as hardness. Hardness differs depending on material. | Diamond, iron (materials with high hardness) |
+| **02. Malleability** | The ability of a metal to be drawn into thin sheet without breaking by hammering or rolling is known as malleability. | Copper, Iron (metals) |
+| **03. Ductility** | The ability of a metal to be drawn into thin wires without breaking is called ductility. | Copper, Aluminum, Gold (metals) |
+| **04. Elastic nature** | The property of increasing the length of a material by a force of stretch. | Rubber, Elastic |
+| **05. Brittleness** | Tendency of a material to break under a small force. | Glass, Coal |
+| **06. Texture** | Feel of surface; rough or smooth | Baby talc, Cotton, Sand paper |
+
+==================================================
+APPLICATIONS OF SOLIDS
+==================================================
+
+[Note: Figure 2.12 shows different types of solids used to build houses]
+
+Can you imagine the amount and types of solids used to build the house in Figure 2.12?
+
+The properties of materials used differ depending on:
+- Shape of each part
+- Strength required
+- Area that should be covered
+- Location and climate
+- Necessity of the person
+- Available space and income
+
+Think about the materials used to build doors, roofs, windows, floor, walls, and grills of the house. Think about their physical properties.
+
+### Real-world Applications
+
+**Jewelry Making:**
+Gold, silver, and copper are used to make jewelry because of their properties of malleability and ductility. Due to these properties, these materials can be made into different shapes.
+
+**Elastic Products:**
+Teats and gloves are made of rubber because of their property of elastic nature.
+
+## Application Identification Exercise
+
+Copy Table 2.4 into your exercise book and fill it with the applications you identified:
+
+### Table 2.4: Applications of solids
+
+| Application | Material | Property |
+|-------------|----------|----------|
+| 1. Tyres of a vehicle | Rubber | Elastic nature |
+| 2. Cutting glass | Diamond | Hardness |
+| 3. | | |
+| 4. | | |
+| 5. | | |
+| 6. | | |
+| 7. | | |
+| 8. | | |
+| 9. | | |
+| 10. | | |
+
+==================================================
+SUMMARY
+==================================================
+
+• Our environment consists of different things
+• The components of the environment can be categorized as matter and energy
+• Things with mass and occupy space are known as matter
+• Things without mass and do not occupy space are known as energy
+• Matter can be classified as solids, liquids, and gases
+• A solid has a definite shape and a definite volume
+• A liquid has a definite volume but no definite shape
+• A gas has no definite shape or a definite volume
+• The properties of solids are important in our day-to-day needs
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Fill in the blanks with suitable words
+
+1. Things with mass and occupy space are known as _______________.
+
+2. Light is an example for _______________.
+
+3. The three states of matter are _______, _______, _______.
+
+4. A solid has a definite _______ and a definite _______.
+
+5. A _______ has a definite volume but no definite shape.
+
+6. A _______ occupies the whole volume of the container.
+
+### 02. Underline the correct answer
+
+1. A material with the property of brittleness is (glass, rubber, copper).
+
+2. A material with higher hardness is (clay, diamond, rubber).
+
+3. A material with soft texture is (gravel, clay, coal).
+
+4. A material suitable to make wires is (rubber, copper, graphite).
+
+5. A material with elastic nature is (plastic, cotton clothes, sevap rubber).
+
+### 03. Vehicle Parts Analysis
+
+Write down the materials used to make the parts of a vehicle. Then, write the physical property of each material.
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Matter** | Things with mass and occupy space |
+| **Solid** | State of matter with definite shape and volume |
+| **Gas** | State of matter with no definite shape or volume |
+| **Volume** | Amount of space occupied by matter |
+| **Hardness** | Resistance to scratch, abrasion, and cutting |
+| **Ductility** | Ability to be drawn into thin wires |
+| **Brittleness** | Tendency to break under small force |
+| **Energy** | Things without mass that do not occupy space |
+| **Liquid** | State of matter with definite volume but no definite shape |
+| **Shape** | Form or outline of an object |
+| **Mass** | Amount of matter in an object |
+| **Malleability** | Ability to be drawn into thin sheets |
+| **Elasticity** | Property of returning to original shape after deformation |
+| **Texture** | Feel or appearance of a surface |
+
+==================================================
+END OF LESSON
+==================================================

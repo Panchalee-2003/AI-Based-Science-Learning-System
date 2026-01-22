@@ -1,0 +1,480 @@
+Grade: 7
+Subject: Science
+Lesson: Animal Diversity
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+The animal world consists of millions of different animals with a wide diversity. You and your friends may have grouped animals based on different criteria. Mode of locomotion, body shape, body color, size of the body and mode of nutrition are some of the criteria you can use to group animals.
+
+Therefore, you will learn that there is a vast diversification in animals. Humans are also one member of this diversified animal world.
+
+## Understanding Animal Classification
+
+**Why do we need to classify animals?**
+As there are many different species of animals living in the animal world, they are grouped in order to make it easy for:
+- **Naming** - Giving scientific names to organisms
+- **Identification** - Recognizing different species
+- **Study** - Understanding their characteristics and relationships
+- **Research** - Conducting scientific studies
+
+==================================================
+VERTEBRATES AND INVERTEBRATES
+==================================================
+
+## Observing Animal Skeletons
+
+**Key Question:** How can we distinguish between different groups of animals?
+
+**Investigation:** Consider the mode of locomotion. Bat, butterfly and crow can be grouped into one group as 'flying' animals, but these animals display a huge diversity with regard to other features. Therefore, a scientific way of classification is essential to group animals.
+
+[Note: Figure 6.1 shows several species of animals including turtle, snail, worm, human, crow, crab, elephant, frog, bat, python, and butterfly]
+
+## The Human Skeleton
+
+**Observation:** Observe a human skeleton in your school laboratory.
+
+**Key Structure:** The central line of bones is known as the **backbone**.
+
+[Note: Figure 6.2 shows skeleton of human]
+
+**Question for Investigation:** Observe the skeletons given in Figure 6.3 and identify the backbone of the animals.
+
+[Note: Figure 6.3 shows skeletons of vertebrates]
+
+## Classification Based on Backbone Presence
+
+Animals can be divided into two groups:
+1. **Animals with a backbone**
+2. **Animals without a backbone**
+
+### Definition of Terms
+- **Vertebrates:** Animals with a backbone
+- **Invertebrates:** Animals without a backbone
+
+[Note: Figure 6.4 shows several species of invertebrates including leech, butterfly, beetle, prawn, snail, and spider]
+
+## Assignment 6.2: Marine Organism Classification
+
+**Task:** The picture given below shows some species of organisms living in sea shore. Group them into vertebrates and invertebrates.
+
+[Note: Figure 6.5 shows organisms observed in the sea shore]
+
+### Table 6.1: Marine Organism Classification
+
+| Vertebrates | Invertebrates |
+|-------------|---------------|
+| Sea gull | Hermit crab |
+| Fish species | Star fish |
+| Turtle | Bivalves |
+| | Snail |
+| | Prawn |
+| | Worm |
+| | Sea anemone |
+
+### Marine Organisms List
+1. **Sea gull** (Vertebrate - Bird)
+2. **Turtle** (Vertebrate - Reptile)
+3. **A species of fish** (Vertebrate - Fish)
+4. **Prawn** (Invertebrate - Crustacean)
+5. **Hermit crab** (Invertebrate - Crustacean)
+6. **Bivalve** (Invertebrate - Mollusk)
+7. **Star fish** (Invertebrate - Echinoderm)
+8. **Sea anemone** (Invertebrate - Cnidarian)
+9. **Snail** (Invertebrate - Mollusk)
+10. **Worm** (Invertebrate - Annelid)
+
+## Types of Vertebrates
+
+Vertebrates are further classified into five major groups:
+
+### 1. Fish
+- **Characteristics:** Gills for breathing, fins for swimming, cold-blooded
+- **Examples:** Salmon, tuna, goldfish, shark
+- **Habitat:** Aquatic (freshwater and marine)
+
+### 2. Amphibians
+- **Characteristics:** Moist skin, can live both in water and on land, metamorphosis
+- **Examples:** Frog, toad, salamander
+- **Habitat:** Both aquatic and terrestrial
+
+### 3. Reptiles
+- **Characteristics:** Scales, cold-blooded, lay eggs on land
+- **Examples:** Snake, lizard, turtle, crocodile
+- **Habitat:** Terrestrial and aquatic
+
+### 4. Birds
+- **Characteristics:** Feathers, wings, warm-blooded, lay eggs
+- **Examples:** Eagle, crow, parrot, penguin
+- **Habitat:** Terrestrial, aerial, some aquatic
+
+### 5. Mammals
+- **Characteristics:** Hair/fur, produce milk for young, warm-blooded
+- **Examples:** Human, elephant, whale, bat
+- **Habitat:** Terrestrial, aerial, aquatic
+
+## Activity 6.1: Vertebrate Classification
+
+**Task:** Classify the vertebrates mentioned in the marine organism list into their respective groups.
+
+### Classification Results
+
+| Marine Organism | Vertebrate Group | Key Characteristics |
+|-----------------|------------------|---------------------|
+| Sea gull | Bird | Feathers, wings, lay eggs |
+| Fish species | Fish | Gills, fins, cold-blooded |
+| Turtle | Reptile | Scales, lay eggs on land |
+
+## Invertebrate Diversity
+
+Invertebrates make up about 95% of all animal species. They include:
+
+### Major Invertebrate Groups
+
+1. **Arthropods** (Insects, spiders, crustaceans)
+   - Segmented bodies, jointed legs, exoskeleton
+   - Examples: Butterfly, beetle, prawn, crab, spider
+
+2. **Mollusks** (Snails, clams, octopuses)
+   - Soft bodies, often with shells
+   - Examples: Snail, bivalve
+
+3. **Annelids** (Segmented worms)
+   - Segmented bodies
+   - Examples: Earthworm, leech
+
+4. **Cnidarians** (Jellyfish, corals, anemones)
+   - Stinging cells, radial symmetry
+   - Examples: Sea anemone, jellyfish
+
+5. **Echinoderms** (Starfish, sea urchins)
+   - Spiny skin, water vascular system
+   - Examples: Star fish
+
+==================================================
+ADAPTATION TO ENVIRONMENTS
+==================================================
+
+## What is Adaptation?
+
+**Definition:** The ability of organisms to adapt to their environment is called **adaptation**.
+
+**Purpose:** These adaptations are useful for them to fulfill their needs:
+- **Food** - Finding and obtaining nutrients
+- **Shelter** - Protection from weather and predators
+- **Protection** - Avoiding being eaten or harmed
+
+**Result:** Thereby the organisms ensure their existence in the environment.
+
+## Diverse Environments
+
+Organisms live in various environments:
+- **Water** - Oceans, rivers, lakes
+- **Land** - Forests, deserts, grasslands
+- **Atmosphere** - Flying through air
+- **On other organisms** - External parasites
+- **Inside other organisms** - Internal parasites
+
+**Extreme Environments:**
+- **Snow** - Arctic conditions
+- **Deep sea** - High pressure, dark
+- **Deserts** - Hot, dry conditions
+- **Hot water springs** - High temperature
+
+**Key Insight:** They have conquered such difficult environmental conditions due to their ability to adapt to these environments.
+
+==================================================
+CAMOUFLAGE: COLOR AS PROTECTION
+==================================================
+
+## How Color Helps Animal Survival
+
+**Observation:** Most of the time, the color of the animal blends with their living environment; thereby an animal cannot easily be identified by the predators and they will be protected.
+
+## The Ekle Sticks Activity
+
+**Activity Description:**
+1. **Green vs. Other Colors:** It is obvious that you might have collected the green colored ekle sticks last. Due to the similar color of the grass and the green colored wrapped ekle sticks, it makes difficult to separate them when picking.
+
+2. **Gravel Floor Test:** Then, disperse all these ekle sticks on a gravel floor. When you make the students to pick them once again, which color of ekle sticks would be picked by them last?
+
+**Answer:** Green colored sticks would be hardest to find on gravel because they blend with the background.
+
+## Examples of Camouflage
+
+[Note: Figure 6.7 shows camouflage among different animals including leaf insect, butterfly, moth, caterpillar, grass hopper, and green pit viper]
+
+### Camouflage Activity Table
+
+| Name of the Animal | Environment | Color of the Environment | Color of the Body |
+|-------------------|-------------|--------------------------|-------------------|
+| Grass hopper | Grass | Green | Green |
+| Leaf insect | Leaves of guava | Green | Green |
+| Butterfly | Flowers | Various (matching flower colors) | Various |
+| Caterpillar | Plant leaves | Green | Green |
+| Green pit viper | Stem twigs of plants | Green | Green |
+| Moth | Plants | Brown/gray | Brown/gray |
+
+**Key Observation:** The color of these animals is properly blended with their environment. Therefore, the predators cannot identify them at once.
+
+## Definition of Camouflage
+
+**Camouflage:** The difficulty to identify animals separately from their surroundings due to blending of body color to particular environments is called **camouflage**.
+
+## Benefits of Camouflage
+
+Animals get the following benefits due to camouflage:
+
+### 1. Protection from Predators
+- As the skin color of animals blend with the environment they live in, predators find it difficult to catch them on sight at once
+- Most of the animals do not become victims to predators due to their adaptations to the environment
+
+### 2. Hunting Advantage
+- Skin color of the animals helped them not only to protect themselves from predators but also to find prey for them
+
+[Note: Figure 6.8 shows leopard seeking for prey]
+
+**Example:** The leopard with spotted skin helps to be invisible to catch preys.
+
+### 3. Color Change Adaptations
+- Some kinds of lizards change their color according to the environment they live
+
+[Note: Figure 6.9 shows species of lizard showing camouflage]
+
+## Types of Camouflage
+
+### 1. Background Matching
+- Animal's color matches the background environment
+- Examples: Grasshopper on grass, leaf insect on leaves
+
+### 2. Disruptive Coloration
+- Patterns that break up the animal's outline
+- Examples: Zebra stripes, tiger stripes
+
+### 3. Mimicry
+- Resembling other dangerous or unpalatable species
+- Examples: Viceroy butterfly mimicking monarch
+
+### 4. Active Camouflage
+- Changing color to match environment
+- Examples: Chameleon, octopus
+
+==================================================
+BODY SHAPE AND LOCOMOTION
+==================================================
+
+## Activity 6.3: How Body Shape Helps Locomotion
+
+**Objective:** Demonstrate how the body shape helps locomotion
+
+**You will need:**
+- Some pods of ladies fingers (okra)
+- Two pieces of thread about 50 cm
+- Two small lumps of clay pins
+
+**Method:**
+1. Cut the ladies fingers according to the illustrated picture
+2. Both the ends of the A-A form of ladies fingers get a circular shape whereas the B-C form gets pointed shape (Tapering ends)
+3. When the two lumps of clay lower down two forms of ladies fingers float along the tray
+4. You will be able to see that streamlined shaped (B-C) form reaches the end of the tray faster than the other form (A-A) of ladies fingers
+
+## Streamlined Body Shape
+
+**Observation:** You will observe several kinds of birds and fish possess streamlined shape.
+
+[Note: Figure 6.10 shows streamlined body shape of fish and bird]
+
+**Question:** Name few streamlined shape animals.
+
+**Examples:**
+- **Fish:** Shark, tuna, salmon, mackerel
+- **Birds:** Eagle, crow, swallow, penguin
+- **Other animals:** Dolphin, whale, otter
+
+## Advantages of Streamlined Shape
+
+### Reduced Resistance
+- Streamlined shape reduces water and air resistance
+- Allows faster movement through fluid environments
+- Saves energy during locomotion
+
+### Enhanced Speed
+- Enables rapid movement through water or air
+- Improves hunting efficiency
+- Facilitates escape from predators
+
+### Efficient Movement
+- Reduces drag forces
+- Allows sustained high speeds
+- Improves maneuverability
+
+==================================================
+DICHOTOMOUS KEYS FOR CLASSIFICATION
+==================================================
+
+## Understanding Dichotomous Keys
+
+**Recall:** You might have realized how several plant leaves were classified using the dichotomous key.
+
+**Definition:** Dichotomous key is used to classify living organisms based on the presence and the absence of characteristics.
+
+**Advantages:**
+- More appropriate if the characteristics chosen for this purpose is easily observable
+- Provides systematic approach to identification
+- Uses binary choices (either/or)
+
+## How to Use Dichotomous Keys
+
+### Steps:
+1. **Consider one feature at a time**
+2. **Choose between presence or absence**
+3. **Follow the path until end**
+4. **Finally, one item will remain at the end**
+
+### Key Principles:
+- Start with most obvious characteristics
+- Use consistent terminology
+- Make choices based on observable features
+- Follow the sequence systematically
+
+## Examples of Categorization Using Dichotomous Key
+
+### Animal Classification Example:
+
+**Key Question:** Does the animal have a tail?
+
+**Option A: Presence of tail**
+- **Frog** - Has a tail (only in tadpole stage)
+- **Lizard** - Has a tail
+- **Bird** - Has a tail
+- **Fish** - Has a tail
+
+**Option B: Absence of tail**
+- **Snake** - No tail
+- **Earthworm** - No tail
+- **Snail** - No tail
+- **Butterfly** - No tail
+
+### Advanced Dichotomous Key for Animals:
+
+**1a. Has backbone** → Go to 2
+**1b. No backbone** → Go to 3
+
+**2a. Has scales, lays eggs on land** → Reptile
+**2b. Has feathers, lays eggs, can fly** → Bird
+**2c. Has gills, lives in water** → Fish
+**2d. Has moist skin, can live on land and water** → Amphibian
+**2e. Has hair/fur, produces milk** → Mammal
+
+**3a. Has jointed legs** → Arthropod
+**3b. Has soft body, often with shell** → Mollusk
+**3c. Has segmented body** → Annelid
+
+## Assignment 6.5: Bird Classification
+
+**Task:**
+1. **Observe** the birds in your school premises/in your garden
+2. **Identify** various features of those observed birds
+3. **Prepare** a dichotomous key based on your observations
+
+### Bird Features to Consider:
+- **Size** (small, medium, large)
+- **Color** (bright, dull, specific colors)
+- **Beak shape** (pointed, curved, flat, thick)
+- **Wing shape** (pointed, rounded, broad)
+- **Leg length** (short, long, medium)
+- **Feeding behavior** (seed eater, insect eater, nectar feeder)
+
+==================================================
+ADAPTATIONS IN DIFFERENT ANIMALS
+==================================================
+
+## Fish Adaptations
+
+### Physical Adaptations:
+- **Presence of fins** - For swimming and steering
+- **Streamlined shape** - Reduces water resistance
+- **Gills** - Extract oxygen from water
+- **Lateral line** - Detects water movements
+
+### Behavioral Adaptations:
+- **Schooling behavior** - Protection from predators
+- **Migration** - Seasonal movement for breeding/feeding
+- **Camouflage** - Blending with aquatic environment
+
+## Green Pit Viper Adaptations
+
+### Physical Adaptations:
+- **Venomous fangs** - For hunting and defense
+- **Heat-sensing pits** - Detect warm-blooded prey
+- **Camouflage coloration** - Blends with vegetation
+- **Muscular body** - Powerful striking ability
+
+### Behavioral Adaptations:
+- **Ambush hunting** - Remain still to catch prey
+- **Nocturnal activity** - Hunt at night when prey is active
+
+## Bird Adaptations
+
+### Flight Adaptations:
+- **Wings** - Enable flight
+- **Lightweight bones** - Reduce body weight
+- **Feathers** - Provide lift and insulation
+- **Streamlined body** - Reduce air resistance
+
+### Feeding Adaptations:
+- **Various beak shapes** - Adapted to different food types
+- **Crop and gizzard** - Digest different foods
+- **Sharp vision** - Locate prey from distance
+
+## Millipede Adaptations
+
+### Physical Adaptations:
+- **Many legs** - Efficient movement on ground
+- **Hard exoskeleton** - Protection from predators
+- **Segmented body** - Flexibility and movement
+- **Chemical defense** - Release toxic chemicals
+
+### Behavioral Adaptations:
+- **Nocturnal activity** - Avoid daytime predators
+- **Burrowing behavior** - Hide in soil and leaf litter
+- **Coiling** - Protect vulnerable body parts
+
+## Mantis Adaptations
+
+### Physical Adaptations:
+- **Raptorial front legs** - Grab and hold prey
+- **Excellent vision** - Detect movement
+- **Camouflage coloration** - Blend with plants
+- **Swiveling head** - Look in all directions
+
+### Behavioral Adaptations:
+- **Ambush predation** - Wait motionless for prey
+- **Patient hunting** - Remain still for long periods
+- **Cannibalism** - Sometimes eat smaller mantises
+
+## Caterpillar Adaptations
+
+### Physical Adaptations:
+- **Prolegs** - Help in movement and grip
+- **Camo coloration** - Blend with leaves
+- **Spinnerets** - Produce silk for cocoon
+- **Variable color patterns** - Different species adaptation
+
+### Behavioral Adaptations:
+- **Feeding patterns** - Eat specific plants
+- **Defensive behavior** - Raise front end when threatened
+- **Molting** - Shed skin to grow
+
+==================================================
+SUMMARY
+==================================================
+
+• Animals can be grouped into two main categories: animals with a backbone (vertebrates) and animals without a backbone (invertebrates)
+• Animals with a backbone are named as vertebrates and animals without a backbone are named as invertebrates
+• Vertebrates include fish, amphibians, reptiles, birds, and mammals
+• Similarities and differences can be seen among vertebrates
+• Various changes occur in organisms to suit and survive in their habitat is called adaptation
+• Organisms are well-adapt

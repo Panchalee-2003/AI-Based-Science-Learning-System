@@ -1,0 +1,161 @@
+Lesson 8.7: Measurements Associated with Electricity Quiz
+
+1. What is electric current?
+A) The voltage in a circuit
+B) The flow of electrical charges through a conductor
+C) The resistance of a wire
+D) The power consumed by an appliance
+Correct Answer: B
+Explanation: Electric current is the flow of electrical charges through a conductor.
+
+2. What is the unit of electric current?
+A) Volt
+B) Ohm
+C) Ampere
+D) Watt
+Correct Answer: C
+Explanation: The unit of electric current is Ampere (A).
+
+3. How should an ammeter be connected in a circuit?
+A) In parallel
+B) In series
+C) Either way
+D) Only at the positive terminal
+Correct Answer: B
+Explanation: To measure current, an ammeter must be connected in series with the circuit.
+
+4. What is potential difference or voltage?
+A) The flow of current
+B) The difference of electric potential energy between two points
+C) The resistance of a conductor
+D) The power consumed
+Correct Answer: B
+Explanation: Voltage or potential difference is the difference of electric potential energy between two points.
+
+5. What is the unit of voltage?
+A) Ampere
+B) Ohm
+C) Volt
+D) Watt
+Correct Answer: C
+Explanation: The unit of voltage is Volt (V).
+
+6. How should a voltmeter be connected in a circuit?
+A) In series
+B) In parallel
+C) Either way
+D) Only across the battery
+Correct Answer: B
+Explanation: To measure potential difference, a voltmeter should be connected in parallel to the component.
+
+7. What is the voltage of a normal dry cell?
+A) 1.5 V
+B) 9 V
+C) 12 V
+D) 3 V
+Correct Answer: A
+Explanation: A normal dry cell has a voltage of 1.5 V.
+
+8. What is the voltage of a car battery containing six cells?
+A) 6 V
+B) 9 V
+C) 12 V
+D) 18 V
+Correct Answer: C
+Explanation: A car battery with six cells has a voltage of 12 V.
+
+9. What is electrical resistance?
+A) The flow of current
+B) The potential difference
+C) The obstruction to the flow of electric current
+D) The power consumed
+Correct Answer: C
+Explanation: Resistance is the property that opposes or obstructs the flow of electric current through a conductor.
+
+10. What is the unit of resistance?
+A) Ampere
+B) Volt
+C) Ohm
+D) Watt
+Correct Answer: C
+Explanation: The unit of resistance is Ohm (Ω).
+
+11. Which material has the highest resistance among copper, iron, and nichrome?
+A) Copper
+B) Iron
+C) Nichrome
+D) All have same resistance
+Correct Answer: C
+Explanation: Nichrome wire has very high resistance compared to copper and iron wires.
+
+12. Which material has the lowest resistance?
+A) Copper
+B) Iron
+C) Nichrome
+D) All have same resistance
+Correct Answer: A
+Explanation: Copper has the lowest resistance among the three materials mentioned.
+
+13. What happens to current when resistance increases?
+A) Current increases
+B) Current decreases
+C) Current stays the same
+D) Current becomes zero
+Correct Answer: B
+Explanation: When resistance increases, current decreases for the same voltage (Ohm's law).
+
+14. What instrument is used to measure very small currents?
+A) Ammeter
+B) Voltmeter
+C) Milliammeter
+D) Ohmmeter
+Correct Answer: C
+Explanation: A milliammeter is suitable for measuring small currents that are less than 1 ampere.
+
+15. What happens when you change the terminals of a battery in a circuit?
+A) Nothing happens
+B) Current direction changes
+C) Voltage increases
+D) Resistance changes
+Correct Answer: B
+Explanation: Changing battery terminals reverses the direction of current flow through the circuit.
+
+16. What is the symbol used to denote resistance?
+A) I
+B) V
+C) R
+D) P
+Correct Answer: C
+Explanation: The symbol R is used to denote resistance.
+
+17. What are components that possess resistance called?
+A) Conductors
+B) Insulators
+C) Resistors
+D) Capacitors
+Correct Answer: C
+Explanation: Electrical components that have the property of resistance are called resistors.
+
+18. Which terminal is usually red on measuring instruments?
+A) Negative terminal
+B) Positive terminal
+C) Both terminals
+D) Neither terminal
+Correct Answer: B
+Explanation: Usually the positive terminal is marked in red color on ammeters, voltmeters, and other measuring instruments.
+
+19. Why do different materials have different resistances?
+A) Because they have different colors
+B) Because they have different weights
+C) Because the obstacle for flowing current is different for each material
+D) Because they have different temperatures
+Correct Answer: C
+Explanation: Different materials have different atomic structures that create different levels of obstruction to current flow.
+
+20. What happens when you connect resistors in a circuit?
+A) Current increases
+B) Voltage increases
+C) Current decreases
+D) Nothing happens
+Correct Answer: C
+Explanation: Adding resistors increases the total resistance, which decreases the current flowing through the circuit.

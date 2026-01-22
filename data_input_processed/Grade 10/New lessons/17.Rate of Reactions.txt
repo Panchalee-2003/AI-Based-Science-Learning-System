@@ -1,0 +1,295 @@
+Grade: 10
+Subject: Science
+Lesson: Rate of Reactions
+Source: Sri Lanka Government Textbook
+
+## 17.1 Introduction to Rate of Reactions
+
+Chemical reactions occur at different speeds. Some reactions are very fast while others are very slow.
+
+### Examples of Fast Reactions:
+- Explosion of gunpowder
+- Burning of petrol
+- Reaction of zinc with dilute acid
+- Neutralization between acid and base
+
+### Examples of Slow Reactions:
+- Rusting of iron
+- Ripening of fruits
+- Decomposition of food
+- Weathering of rocks
+
+### Definition of Rate of Reaction:
+**The rate of reaction is the amount of change (reactants used up or products formed) per unit time.**
+
+```
+Rate = Amount of change / Time
+```
+
+### Mathematical Expression:
+```
+Rate = Δ[Reactant]/Δt  (for disappearance of reactant)
+or
+Rate = Δ[Product]/Δt   (for formation of product)
+```
+
+Where:
+- Δ[Reactant] = change in concentration of reactant
+- Δt = change in time
+
+## 17.2 Factors Affecting Rate of Reaction
+
+### 1. Surface Area of Reactants
+
+**Effect:** Greater surface area = faster reaction rate
+
+**Explanation:** For solid reactants, reaction occurs only at the surface. Larger surface area allows more particles to collide simultaneously.
+
+**Examples:**
+- Powdered calcium carbonate reacts faster than large pieces
+- Sugar dissolves faster when crushed
+- Wood burns faster when split into small pieces
+
+**Experimental Evidence:**
+Using calcium carbonate and hydrochloric acid:
+- Powder reacts faster than chips
+- More gas bubbles produced from powder
+- Reaction completes faster with powder
+
+### 2. Concentration of Reactants
+
+**Effect:** Higher concentration = faster reaction rate
+
+**Explanation:** Higher concentration means more particles per unit volume, leading to more frequent collisions.
+
+**Examples:**
+- Strong acid reacts faster than dilute acid
+- Higher concentration of hydrogen peroxide decomposes faster
+- More oxygen concentration speeds up combustion
+
+**Mathematical Relationship:**
+For reaction A + B → Products
+- Rate ∝ [A] (when B is in excess)
+- Rate ∝ [A][B] (general case)
+
+### 3. Temperature
+
+**Effect:** Higher temperature = faster reaction rate
+
+**Explanation:** Higher temperature increases kinetic energy of particles, leading to:
+- More frequent collisions
+- More collisions with sufficient energy to overcome activation energy
+
+**Temperature Rule:**
+For every 10°C rise in temperature, reaction rate approximately doubles.
+
+**Examples:**
+- Food spoils faster in summer than winter
+- Chemical reactions in refrigerators are slowed down
+- Hot water dissolves sugar faster than cold water
+
+### 4. Presence of Catalysts
+
+**Definition:** Catalysts are substances that increase the rate of reaction without being consumed.
+
+**Effect:** Catalysts can significantly increase reaction rate
+
+**Types of Catalysts:**
+1. **Positive Catalysts:** Increase reaction rate
+2. **Negative Catalysts (Inhibitors):** Decrease reaction rate
+
+**Characteristics of Catalysts:**
+- Not consumed in reaction
+- Specific to particular reactions
+- Small amount can catalyze large amounts of reactants
+- May undergo physical changes but not chemical changes
+
+**Examples of Catalysts:**
+- Manganese dioxide in hydrogen peroxide decomposition
+- Iron in Haber process (ammonia synthesis)
+- Platinum in catalytic converters
+
+## 17.3 Collision Theory
+
+### Basic Concepts:
+1. **Reactant particles must collide**
+2. **Collisions must have sufficient energy (activation energy)**
+3. **Collisions must have proper orientation**
+
+### Energy Factor:
+- Only collisions with energy ≥ activation energy are successful
+- Higher temperature increases number of particles with sufficient energy
+
+### Orientation Factor:
+- Reactant particles must be properly aligned for reaction
+- Proper orientation increases probability of successful collision
+
+### Effect of Factors on Collision Theory:
+1. **Surface Area:** Increases collision frequency
+2. **Concentration:** Increases collision frequency
+3. **Temperature:** Increases collision frequency and energy
+4. **Catalysts:** Lower activation energy requirement
+
+## 17.4 Experimental Determination of Reaction Rates
+
+### Methods to Measure Rate:
+
+#### 1. Gas Evolution
+- Measure volume of gas produced per unit time
+- Example: Zn + 2HCl → ZnCl₂ + H₂
+- Use gas collection apparatus
+
+#### 2. Precipitate Formation
+- Measure time for precipitate to appear
+- Example: AgNO₃ + NaCl → AgCl + NaNO₃
+- Use turbidity measurements
+
+#### 3. Color Change
+- Measure intensity of color change
+- Example: Decomposition of H₂O₂ with catalyst
+- Use colorimeter or visual observation
+
+#### 4. Temperature Change
+- Measure heat released or absorbed
+- Example: Neutralization reactions
+- Use thermometer or calorimeter
+
+## 17.5 Industrial Applications
+
+### 1. Manufacturing Processes:
+
+#### Haber Process (Ammonia Synthesis):
+- **Reaction:** N₂ + 3H₂ ⇌ 2NH₃
+- **Catalyst:** Iron
+- **Conditions:** High pressure (200 atm), moderate temperature (450°C)
+- **Rate enhancement:** Catalyst increases rate significantly
+
+#### Contact Process (Sulfuric Acid):
+- **Reaction:** 2SO₂ + O₂ ⇌ 2SO₃
+- **Catalyst:** Vanadium pentoxide (V₂O₅)
+- **Temperature control:** Optimized for rate and equilibrium
+
+#### Catalytic Converter:
+- **Purpose:** Convert harmful gases to less harmful ones
+- **Reaction:** 2CO + 2NO → 2CO₂ + N₂
+- **Catalyst:** Platinum, Palladium, Rhodium
+
+### 2. Food Industry:
+- **Refrigeration:** Slows down decomposition reactions
+- **Preservatives:** Inhibit bacterial growth
+- **Cooking:** Heat increases reaction rates
+- **Food additives:** Control reaction rates
+
+### 3. Pharmaceutical Industry:
+- **Drug synthesis:** Catalysts and optimal conditions
+- **Drug stability:** Controlled storage conditions
+- **Drug delivery:** Controlled release mechanisms
+
+## 17.6 Biological Applications
+
+### Enzyme Catalysis:
+- **Enzymes:** Biological catalysts
+- **Specificity:** Each enzyme acts on specific substrate
+- **Optimum conditions:** Specific pH and temperature
+- **Examples:**
+  - Amylase: Breaks down starch
+  - Pepsin: Digests proteins
+  - Catalase: Breaks down hydrogen peroxide
+
+### Factors Affecting Enzyme Activity:
+1. **Temperature:** Optimum around 37°C for human enzymes
+2. **pH:** Different enzymes have different optimum pH
+3. **Substrate concentration:** Rate increases until saturation
+4. **Enzyme concentration:** Higher concentration increases rate
+
+## 17.7 Environmental Applications
+
+### 1. Air Pollution Control:
+- **Catalytic converters:** Reduce harmful emissions
+- **Scrubbing systems:** Remove pollutants from industrial gases
+- **Photochemical reactions:** Understanding smog formation
+
+### 2. Water Treatment:
+- **Oxidation processes:** Remove organic contaminants
+- **Precipitation:** Remove heavy metals
+- **Disinfection:** Kill harmful microorganisms
+
+### 3. Soil Chemistry:
+- **Weathering:** Slow decomposition of rocks
+- **Nutrient cycling:** Decomposition of organic matter
+- **Pollution remediation:** Using catalysts to break down pollutants
+
+## 17.8 Safety Considerations
+
+### Controlling Reaction Rates:
+1. **Temperature control:** Prevent runaway reactions
+2. **Concentration control:** Avoid explosive mixtures
+3. **Catalyst choice:** Select appropriate catalysts
+4. **Surface area control:** Handle powders carefully
+
+### Examples:
+- **Explosives:** Controlled rapid decomposition
+- **Storage:** Temperature and humidity control
+- **Transportation:** Special containers for reactive chemicals
+- **Laboratory safety:** Proper handling of reagents
+
+## 17.9 Problem Solving
+
+### Calculating Rate:
+**Example:** If 0.5 moles of reactant A disappear in 10 seconds, what is the rate?
+
+**Solution:**
+- Rate = 0.5 moles ÷ 10 seconds = 0.05 mol/s
+
+### Factors Affecting Rate:
+**Question:** How would doubling the concentration affect the rate?
+
+**Answer:** Rate would approximately double (if reaction is first order)
+
+### Catalyst Effect:
+**Question:** How do catalysts affect activation energy?
+
+**Answer:** Catalysts lower the activation energy required for reaction
+
+## Exercise
+
+**1.** Define the rate of a chemical reaction.
+
+**2.** List four factors that affect the rate of a chemical reaction.
+
+**3.** Explain why powdered zinc reacts faster with acid than a zinc rod.
+
+**4.** What is the effect of increasing temperature on reaction rate?
+
+**5.** What are catalysts? Give two examples.
+
+**6.** How does collision theory explain the effect of concentration on reaction rate?
+
+**7.** Name three methods to measure reaction rates.
+
+**8.** Why are enzymes important in biological systems?
+
+## Summary
+
+• Rate of reaction measures speed of chemical change
+• Factors affecting rate: surface area, concentration, temperature, catalysts
+• Collision theory explains reaction kinetics
+• Higher surface area increases collision frequency
+• Higher concentration increases particle collisions
+• Higher temperature increases collision frequency and energy
+• Catalysts lower activation energy without being consumed
+• Industrial and biological processes utilize rate control
+• Understanding reaction rates is essential for safety and efficiency
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Rate of reaction | ප්‍රතික්‍රියා අනුපාතය | prathikriya anupatha |
+| Activation energy | සක්‍රීය කිරීමේ ශක්තිය | sakriya kirimesh shakthiya |
+| Catalyst | උත්තේජකය | uththaijaka |
+| Collision theory | බැඳීම් න්‍යාය | bandimas nyaya |
+| Surface area | පෘෂ්ඨීය ක්ෂේත්‍රය | prushishiya kshethraya |
+| Concentration | සාන්ද්‍රණය | sandarana |
+| Enzyme | එන්සායමය | ensayama |
+| Inhibition | නවත්වීම | navathvema |

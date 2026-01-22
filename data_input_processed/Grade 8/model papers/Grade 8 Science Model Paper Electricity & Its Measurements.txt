@@ -1,0 +1,37 @@
+Grade 8 Science Model Paper: Electricity & Its Measurements
+Section A: Multiple Choice Questions (MCQs)
+1. A system where two or more cells are connected one after the other is known as a: A) Circuit B) Battery C) Resistor D) Galvanometer Answer: B.
+2. Which component is specifically used to change the electric current to a definite value that is required? A) Fixed Resistor B) Switch C) Rheostat D) Tap Key Answer: C.
+3. What happens to the resistance of a Light Dependent Resistor (LDR) when the intensity of light falling on it increases? A) It increases B) It stays the same C) It decreases D) It fluctuates randomly Answer: C.
+4. To measure the potential difference across a bulb, the voltmeter must be connected in: A) Series B) Parallel C) A circle D) Any way possible Answer: B.
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define "Electric Current" and "Electric Circuit." Answer: An electric current is a flow of electrical charges through a conductor. An electric circuit is the path along which an electric current flows.
+2. What are the three factors that the strength of an electromagnet depends on? Answer: The strength depends on the type of core in the coil, the amount of electric current flowing through the coil, and the number of turns in the coil.
+3. What is the unit of measuring electrical resistance, and what symbol is used to denote it? Answer: The unit of measuring resistance is the Ohm, and the symbol used is (Ω).
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Describe the four main effects of electric current and provide one practical application for each. Answer:
+• Heating Effect: When current flows through a wire, electrical energy is transformed into heat. Application: Used in immersion heaters or electric irons.
+• Light Effect: Electrical energy is emitted as light energy, such as in a Light Emitting Diode (LED). Application: Used as indicators in equipment or for decorative lighting.
+• Magnetic Effect: A current-carrying conductor generates a magnetic field. Application: Used in electric bells, fans, and to separate iron from metal waste.
+• Chemical Effect: When an electric current flows through certain liquids, a chemical reaction occurs. Application: Used in electroplating to plate gold or silver on jewelry or to prevent rusting.
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. Scenario: A student has three 1.5V dry cells and a 2.5V filament bulb. He needs the bulb to light up at its maximum brightness for as long a duration as possible.
+• A) How should he connect the cells to ensure the longest duration?
+• B) Explain the scientific reasoning behind this connection.
+Answer A: The cells should be connected in a parallel cell system. Answer B: When cells are connected in parallel, the total current flowing through the bulb is equal to the current supplied by just one cell, but each individual cell in the system supplies less current. This allows the collection of cells to light the bulb for a much longer time than a single cell or a series connection would.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied Science
+1. Describe the procedure to perform electroplating on an iron spoon with copper. Answer:
+1. Obtain a beaker with a concentrated copper sulphate solution.
+2. Clean a copper plate and the iron spoon to be plated.
+3. Connect the copper plate to the positive terminal and the iron spoon to the negative terminal of a battery (two dry cells in series).
+4. Dip both the plate and the spoon into the solution at the same time.
+5. Wait for approximately 10 minutes.
+6. Observation: The part of the spoon dipped in the solution will turn a copper color because a thin layer of copper has been deposited on it.

@@ -1,0 +1,224 @@
+Lesson 11. 13 Electromagnetism and electromagnetism induction Quiz
+
+1. What is 17 - armature
+ 
+
+the function of the armature in advanced scientific terms?
+A) Advanced concept related to easy to move them using this method
+B) to give rise to a rotation by generating a couple when a current is passing through it
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Advanced concept related to power into
+Correct Answer: B
+Explanation: This is directly stated in the advanced lesson: 17 - Armature
+ 
+
+The function of the armature is to give rise to a rotation by generating a couple when a current is passing through it
+
+2. What is •	th in advanced scientific terms?
+A) force is directly proportional to three factors; current flowing through the conductor, length of the conductor and the strength of the magnetic field
+B) Advanced concept related to easy to move them using this method
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Advanced concept related to power into
+Correct Answer: A
+Explanation: This is directly stated in the advanced lesson: •	This force is directly proportional to three factors; current flowing through the conductor, length of the conductor and the strength of the magnetic field
+
+3. What advanced scientific principle is discussed: Since the coil moves in both directions, the direction of the electrom...?
+A) Advanced concept related to power into
+B) Advanced concept related to attracted towards this strong electromagnet
+C) Since the coil moves in both directions, the direction of the electromotive force alternates
+D) Advanced concept related to easy to move them using this method
+Correct Answer: C
+Explanation: This is directly stated in the advanced lesson: Since the coil moves in both directions, the direction of the electromotive force alternates
+
+4. What is (ii)	write down a special character in advanced scientific terms?
+A) Advanced concept related to easy to move them using this method
+B) tic	a
+of the current entering from the	n
+terminal x
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Advanced concept related to power into
+Correct Answer: B
+Explanation: This is directly stated in the advanced lesson: (ii)	Write down a special characteristic	A
+of the current entering from the	N
+terminal X
+
+5. What is since iron and steel pieces are attracted towards th in advanced scientific terms?
+A) This is not supported by current research
+B) Advanced concept related to attracted towards this strong electromagnet
+C) strong electromagnet, it is easy to move them using this method
+D) Advanced concept related to power into
+Correct Answer: C
+Explanation: This is directly stated in the advanced lesson: Since iron and steel pieces are attracted towards this strong electromagnet, it is easy to move them using this method
+
+6. What key advanced principle is discussed: 18- Magnetic Poles
+ 
+In the motor you constructed, the insulation was ...?
+A) Advanced concept related to power into
+B) Advanced concept related to attracted towards this strong electromagnet
+C) Advanced concept related to easy to move them using this method
+D) 18- Magnetic Poles
+ 
+In the motor you constructed, the insulation was removed only on one side of the wire near the ends
+Correct Answer: D
+Explanation: This is explained in the sophisticated content: 18- Magnetic Poles
+ 
+In the motor you constructed, the insulation was removed only on one side of the wire near the ends
+
+7. What key advanced principle is discussed: Since the induced electromotive force becomes maximum in the horizonta...?
+A) Advanced concept related to easy to move them using this method
+B) Since the induced electromotive force becomes maximum in the horizontal positions of the coil when the field lines are intersected perpendicularly (in positions (b) and
+(d) when plane ABCD of the coil is parallel to the magnetic field), the current flow becomes maximum at those positions
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Advanced concept related to power into
+Correct Answer: B
+Explanation: This is explained in the sophisticated content: Since the induced electromotive force becomes maximum in the horizontal positions of the coil when the field lines are intersected perpendicularly (in positions (b) and
+(d) when plane ABCD of the coil is parallel to the magnetic field), the current flow becomes maximum at those positions
+
+8. What key advanced principle is discussed: •	Fleming’s left hand rule
+Fleming’s left hand rule can be used to fin...?
+A) •	Fleming’s left hand rule
+Fleming’s left hand rule can be used to find the direction of the force acting on a conductor placed in a magnetic field when a current flows through the conductor
+B) Advanced concept related to power into
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Advanced concept related to easy to move them using this method
+Correct Answer: A
+Explanation: This is explained in the sophisticated content: •	Fleming’s left hand rule
+Fleming’s left hand rule can be used to find the direction of the force acting on a conductor placed in a magnetic field when a current flows through the conductor
+
+9. What key advanced principle is discussed: •	The generation of an electromotive force in a closed circuit due to ...?
+A) Advanced concept related to power into
+B) •	The generation of an electromotive force in a closed circuit due to a variable
+magnetic field is known as electromagnetic induction
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Advanced concept related to easy to move them using this method
+Correct Answer: B
+Explanation: This is explained in the sophisticated content: •	The generation of an electromotive force in a closed circuit due to a variable
+magnetic field is known as electromagnetic induction
+
+10. What key advanced principle is discussed: Since the arms AB and CD of the coil intersect the magnetic field acro...?
+A) Advanced concept related to easy to move them using this method
+B) Advanced concept related to power into
+C) Since the arms AB and CD of the coil intersect the magnetic field across the coil when the coil is rotating, an electromotive force is induced across these arms
+D) Advanced concept related to attracted towards this strong electromagnet
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: Since the arms AB and CD of the coil intersect the magnetic field across the coil when the coil is rotating, an electromotive force is induced across these arms
+
+11. What key advanced principle is discussed: Since the induced electromotive force becomes maximum in the horizonta...?
+A) Advanced concept related to easy to move them using this method
+B) Advanced concept related to attracted towards this strong electromagnet
+C) Advanced concept related to power into
+D) Since the induced electromotive force becomes maximum in the horizontal positions of the coil when the field lines are intersected perpendicularly (in positions (b) and
+(d) when plane ABCD of the coil is parallel to the magnetic field), the current flow becomes maximum at those positions
+Correct Answer: D
+Explanation: This is explained in the sophisticated content: Since the induced electromotive force becomes maximum in the horizontal positions of the coil when the field lines are intersected perpendicularly (in positions (b) and
+(d) when plane ABCD of the coil is parallel to the magnetic field), the current flow becomes maximum at those positions
+
+12. What key advanced principle is discussed: When there is a current flow through a conductor placed in a magnetic ...?
+A) Advanced concept related to power into
+B) Advanced concept related to easy to move them using this method
+C) When there is a current flow through a conductor placed in a magnetic field, a force is exerted on the conductor causing it to move
+D) Advanced concept related to attracted towards this strong electromagnet
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: When there is a current flow through a conductor placed in a magnetic field, a force is exerted on the conductor causing it to move
+
+13. What key advanced principle is discussed: Since the magnetic field linked to the coil wound around the soft iron...?
+A) Since the magnetic field linked to the coil wound around the soft iron changes now, an electromotive force is induced in the coil
+B) Advanced concept related to attracted towards this strong electromagnet
+C) Advanced concept related to easy to move them using this method
+D) Advanced concept related to power into
+Correct Answer: A
+Explanation: This is explained in the sophisticated content: Since the magnetic field linked to the coil wound around the soft iron changes now, an electromotive force is induced in the coil
+
+14. What key advanced principle is discussed: Since the coil vibrates in a magnetic field, the magnetic flux linked ...?
+A) Advanced concept related to attracted towards this strong electromagnet
+B) Advanced concept related to easy to move them using this method
+C) Since the coil vibrates in a magnetic field, the magnetic flux linked to the coil changes inducing an electromotive force in the coil
+D) Advanced concept related to power into
+Correct Answer: C
+Explanation: This is explained in the sophisticated content: Since the coil vibrates in a magnetic field, the magnetic flux linked to the coil changes inducing an electromotive force in the coil
+
+15. Analyze the complex relationship: Number of turns in the primary Number of turns in the secondary
+ 
+ Vo...?
+A) Number of turns in the primary Number of turns in the secondary
+ 
+ Voltage difference in the primary coil Voltage difference in the secondary coil
+ 
+
+ 
+According to this relationship, by varying the ratio between the number of turns NP in the primary and the number of turns NS in the secondary, an output voltage larger than or smaller than the input voltage can be obtained
+B) Advanced concept related to easy to move them using this method
+C) Advanced concept related to power into
+D) Advanced concept related to attracted towards this strong electromagnet
+Correct Answer: A
+Explanation: The lesson provides this detailed advanced explanation: Number of turns in the primary Number of turns in the secondary
+ 
+ Voltage difference in the primary coil Voltage difference in the secondary coil
+ 
+
+ 
+According to this relationship, by varying the ratio between the number of turns NP in the primary and the number of turns NS in the secondary, an output voltage larger than or smaller than the input voltage can be obtained
+
+16. Explain significance of this advanced concept: As a result of this change in the magnetic field through the second co...?
+A) Advanced concept related to easy to move them using this method
+B) As a result of this change in the magnetic field through the second coil, an electromotive force is induced in it which causes a current to flow through the galvanometer giving rise to a deflection in the galvanometer
+C) Advanced concept related to power into
+D) Advanced concept related to attracted towards this strong electromagnet
+Correct Answer: B
+Explanation: The lesson provides this detailed advanced explanation: As a result of this change in the magnetic field through the second coil, an electromotive force is induced in it which causes a current to flow through the galvanometer giving rise to a deflection in the galvanometer
+
+17. Explain significance of this advanced concept: Motion of the magnet	
+Motion of the coil	Whether there is a deflection...?
+A) Advanced concept related to easy to move them using this method
+B) Motion of the magnet	
+Motion of the coil	Whether there is a deflection in the galvanometer or not
+Towards the coil	Stationary	
+Stationary near the coil	Stationary	
+Away from the coil	Stationary	
+Stationary	Towards the magnet	
+Stationary	Away from the magnet	
+Away from the coil	Away from the magnet	
+Towards the coil	Away from the magnet (without changing gap)	
+Rapidly towards the coil	Stationary	
+Slowly towards the coil	Stationary	
+It can be seen from the above activity that there is a deflection in the galvanometer for every motion where there is a change in the relative distance between the coil and the magnet
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Advanced concept related to power into
+Correct Answer: B
+Explanation: The lesson provides this detailed advanced explanation: Motion of the magnet	
+Motion of the coil	Whether there is a deflection in the galvanometer or not
+Towards the coil	Stationary	
+Stationary near the coil	Stationary	
+Away from the coil	Stationary	
+Stationary	Towards the magnet	
+Stationary	Away from the magnet	
+Away from the coil	Away from the magnet	
+Towards the coil	Away from the magnet (without changing gap)	
+Rapidly towards the coil	Stationary	
+Slowly towards the coil	Stationary	
+It can be seen from the above activity that there is a deflection in the galvanometer for every motion where there is a change in the relative distance between the coil and the magnet
+
+18. Provide sophisticated explanation for: therefore a more suitable way for the current to flow would be to let the current to flow in one direction during half of a rotation cycle and to let the current to flow in the opposite direction in the next half cycle
+A) Advanced concept related to power into
+B) Advanced concept related to easy to move them using this method
+C) Advanced concept related to attracted towards this strong electromagnet
+D) Therefore a more suitable way for the current to flow would be to let the current to flow in one direction during half of a rotation cycle and to let the current to flow in the opposite direction in the next half cycle
+Correct Answer: D
+Explanation: The lesson provides this detailed advanced explanation: Therefore a more suitable way for the current to flow would be to let the current to flow in one direction during half of a rotation cycle and to let the current to flow in the opposite direction in the next half cycle
+
+19. Explain significance of this advanced concept: •	According to Fleming’s right hand rule, when the thumb, index finger...?
+A) Advanced concept related to power into
+B) Advanced concept related to easy to move them using this method
+C) •	According to Fleming’s right hand rule, when the thumb, index finger and the middle finger of the right hand are oriented perpendicular to one another so that the index finger is pointed in the direction of the magnetic field, the thumb is pointed in the direction of motion, then the middle finger points in the direction of current flow through the conductor
+D) Advanced concept related to attracted towards this strong electromagnet
+Correct Answer: C
+Explanation: The lesson provides this detailed advanced explanation: •	According to Fleming’s right hand rule, when the thumb, index finger and the middle finger of the right hand are oriented perpendicular to one another so that the index finger is pointed in the direction of the magnetic field, the thumb is pointed in the direction of motion, then the middle finger points in the direction of current flow through the conductor
+
+20. Explain significance of this advanced concept: The generation of an electromotive force between the terminals of a co...?
+A) Advanced concept related to easy to move them using this method
+B) Advanced concept related to attracted towards this strong electromagnet
+C) The generation of an electromotive force between the terminals of a conductor when the conductor is kept at rest in a changing magnetic field or when the conductor is moving in a constant magnetic field is known as electromagnetic induction
+D) Advanced concept related to power into
+Correct Answer: C
+Explanation: The lesson provides this detailed advanced explanation: The generation of an electromotive force between the terminals of a conductor when the conductor is kept at rest in a changing magnetic field or when the conductor is moving in a constant magnetic field is known as electromagnetic induction
+

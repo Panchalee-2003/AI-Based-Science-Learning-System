@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sri Lankan Science Learning App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+        <h1>🔬 Science Learning Assistant</h1>
+
+        <div class="context-selectors">
+            <select id="grade">
+                <option value="">Select Grade</option>
+                <option value="Grade 6">Grade 6</option>
+                <option value="Grade 7">Grade 7</option>
+                <option value="Grade 8">Grade 8</option>
+                <option value="Grade 9">Grade 9</option>
+                <option value="Grade 10">Grade 10</option>
+                <option value="Grade 11">Grade 11</option>
+            </select>
+
+            <select id="lesson" disabled>
+                <option value="">Select Lesson</option>
+            </select>
+        </div>
+    </header>
+
+    <!-- MODE BUTTONS -->
+    <section class="mode-buttons">
+        <button onclick="setMode('short-notes')">📚 Short Notes</button>
+        <button onclick="setMode('quiz')">📝 Quiz</button>
+        <button onclick="setMode('model')">📄 Model Papers</button>
+        <button onclick="setMode('chat')">💬 Learn (Chat)</button>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <!-- SHORT NOTES -->
+        <div id="short-notes-panel" class="panel hidden">
+            <h2>📚 Short Notes Generator</h2>
+            <div class="content-controls">
+                <button id="generate-short-notes" onclick="generateShortNotes()" class="action-button">
+                    Generate Short Notes
+                </button>
+                <div id="short-notes-loading" class="loading hidden">
+                    <p>🔄 Generating short notes...</p>
+                </div>
+            </div>
+            <div id="short-notes-content" class="content-display">
+                <p>Select grade and lesson from the top bar, then click "Generate Short Notes" to create study materials.</p>
+            </div>
+        </div>
+
+        <!-- QUIZ -->
+        <div id="quiz-panel" class="panel hidden">
+            <h2>📝 Quiz Generator</h2>
+            <div class="content-controls">
+                <button id="generate-quiz" onclick="generateQuiz()" class="action-button">
+                    Generate Quiz
+                </button>
+                <div id="quiz-loading" class="loading hidden">
+                    <p>🔄 Generating quiz questions...</p>
+                </div>
+            </div>
+            <div id="quiz-content" class="content-display">
+                <p>Select grade and lesson from the top bar, then click "Generate Quiz" to create practice questions.</p>
+            </div>
+        </div>
+
+        <!-- MODEL PAPERS -->
+        <div id="model-paper-panel" class="panel hidden">
+            <h2>📄 Model Papers Generator</h2>
+            <div class="content-controls">
+                <button id="generate-model-paper" onclick="generateModelPaper()" class="action-button">
+                    Generate Model Paper
+                </button>
+                <div id="model-paper-loading" class="loading hidden">
+                    <p>🔄 Generating model paper...</p>
+                </div>
+            </div>
+            <div id="model-paper-content" class="content-display">
+                <p>Select grade and lesson from the top bar, then click "Generate Model Paper" to create examination papers.</p>
+            </div>
+        </div>
+
+        <!-- CHAT -->
+        <div id="chat-panel" class="panel hidden">
+            <h2>💬 Science Tutor Chat</h2>
+            <div class="content-controls">
+                <button id="start-chat" onclick="startChat()" class="action-button">
+                    Start Learning Session
+                </button>
+            </div>
+            <div id="chat-container" class="chat-display"></div>
+            <div class="chat-input-container">
+                <textarea id="user-input" placeholder="Ask a science question or continue the conversation..."></textarea>
+                <button onclick="sendMessage()" class="send-button">Send</button>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

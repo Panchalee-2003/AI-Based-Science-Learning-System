@@ -1,0 +1,87 @@
+# Grade 7 Science - Short Notes
+## 7.18 Minerals and Rocks
+
+### **Main Concept Definition**
+
+Minerals and rocks are the solid materials that make up Earth's crust and form the foundation of our planet's surface. Minerals are naturally occurring, crystalline substances made of a single component, while rocks are mixtures of multiple minerals and materials. This is important in science because understanding minerals and rocks helps us explain how Earth formed, how landscapes change over time, and how we can sustainably use these valuable natural resources for construction, industry, and technology.
+
+### **Key Components and Principles**
+
+**Difference Between Minerals and Rocks:**
+- **Minerals**: Solid, naturally occurring substances with definite crystalline shapes
+  - Made of one component
+  - Have geometric crystal structures
+  - Examples: Quartz, feldspar, mica, graphite, dolomite, ilmenite
+- **Rocks**: Mixtures of several minerals and materials
+  - No definite geometric shapes
+  - Examples: Granite, basalt, limestone, marble, gneiss
+
+**Three Types of Rocks:**
+1. **Igneous Rocks**: Formed from cooled magma/lava
+   - Hard and durable
+   - Examples: Granite, basalt
+   - Formed when molten rock solidifies
+
+2. **Sedimentary Rocks**: Formed from compressed layers of sediment
+   - Less hard than igneous rocks
+   - Examples: Limestone, sandstone, mudstone, conglomerate
+   - Created from weathered rock pieces and organic matter
+
+3. **Metamorphic Rocks**: Formed when existing rocks change under heat and pressure
+   - Examples: Marble (from limestone), gneiss (from granite)
+   - Created by transformation of igneous and sedimentary rocks
+
+**Rock Weathering Processes:**
+1. **Physical/Mechanical Weathering**: Breaking rocks into smaller pieces
+   - Heat and cooling cycles
+   - Water flow and wind erosion
+   - Freezing and thawing of water in rock cracks
+
+2. **Chemical Weathering**: Rocks reacting with chemicals
+   - Acid rain dissolving limestone
+   - Carbon dioxide in water creating weak acid
+   - Chemical reactions changing rock composition
+
+3. **Biological Weathering**: Plant and animal activities
+   - Tree roots growing in rock cracks
+   - Lichens producing chemicals that dissolve rocks
+   - Animal activities and human impact
+
+### **Real-Life Applications and Natural Systems**
+
+In natural systems, the rock cycle continuously transforms Earth's surface over millions of years. Weathering breaks down rocks to form soil, which supports plant life. Tectonic activity lifts and moves rock formations, creating mountains and valleys. In our daily lives, rocks and minerals provide essential materials - buildings are made from granite and limestone, roads from gravel and asphalt, and everyday objects contain minerals like graphite in pencils and quartz in watches. Understanding these materials helps us use them efficiently and sustainably.
+
+**Natural Rock Formations:**
+- **Volcanic Activity**: Creates igneous rocks from magma
+- **Erosion and Deposition**: Forms sedimentary rocks over time
+- **Mountain Building**: Metamorphic rocks formed under extreme pressure
+
+### **Important Examples and Applications**
+
+**Sri Lankan Minerals and Uses:**
+- **Apatite** (Eppawala): Produces phosphate fertilizer
+- **Feldspar** (Koslanda, Thalagoda): Used in ceramics and glass manufacturing
+- **Graphite** (Bogala, Kahatagaha): Makes pencils, crucibles, and lubricants
+- **Ilmenite** (Pulmud): Produces paint and titanium
+- **Mica** (Wariyapola, Haldummulla): Used in electrical and electronic equipment
+- **Kaolin** (Boralasgamuwa): Used in ceramic industry
+- **Dolomite** (Kandy, Matale): Produces lime and fertilizer
+
+**Rock Cycle Process:**
+1. Magma cools → Igneous rocks
+2. Igneous rocks weather → Sedimentary rocks
+3. Sedimentary/igneous rocks go deep → Metamorphic rocks
+4. Metamorphic rocks melt → Magma (cycle repeats)
+
+**Sustainable Usage:**
+- Rocks and minerals are non-renewable resources
+- Should be used carefully and efficiently
+- Export processed products rather than raw materials
+- Plan for future generations' needs
+- Use environmentally friendly mining methods
+
+### **Summary of Significance**
+
+Minerals and rocks form the foundation of our planet and provide essential resources for civilization. The rock cycle explains how Earth's surface continuously changes through geological processes, creating the landscapes and materials we rely on. Understanding these materials helps us appreciate Earth's dynamic nature and make informed decisions about resource use.
+
+In everyday life, minerals and rocks provide construction materials, industrial components, and everyday objects that shape our modern world. For future scientific study, geology, mineralogy, and earth sciences build upon these fundamental concepts. As we face challenges like resource scarcity and environmental protection, understanding minerals and rocks becomes increasingly important for sustainable development and responsible resource management.

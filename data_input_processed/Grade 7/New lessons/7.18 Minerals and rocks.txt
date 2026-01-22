@@ -1,0 +1,469 @@
+Grade: 7
+Subject: Science
+Lesson: Minerals and Rocks
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+The study of minerals and rocks provides us with fundamental insights into the Earth's composition and the processes that shape our planet. Understanding these natural materials is essential for comprehending geological processes, soil formation, and resource management.
+
+**Key Scenario:** A group of grade 7 students collected some stones when they went on a field trip with their teacher. The teacher said that there are rocks as well as minerals among those stones. It was a problem for students to classify them as rocks and minerals.
+
+**Learning Objectives:**
+- Distinguish between minerals and rocks based on their characteristics
+- Understand the three main types of rocks and how they form
+- Learn about rock weathering processes and their importance
+- Explore the rock cycle and its significance
+- Study minerals found in Sri Lanka and their economic importance
+- Understand sustainable usage of geological resources
+
+## Initial Investigation
+
+The figures 18.1a and 18.1b show a piece of granite and a piece of quartz they collected:
+
+[Note: Figure 18.1a shows a piece of granite and Figure 18.1b shows a piece of quartz]
+
+**Key Question:** How can we distinguish between rocks and minerals?
+
+==================================================
+ACTIVITY INVESTIGATION
+==================================================
+
+## Activity 18.1: Inspecting Granite and Quartz
+
+**Objective:** Determine the differences between granite and quartz through hands-on investigation
+
+**Materials Needed:**
+- A piece of granite
+- A piece of quartz
+- A hammer
+- A hand lens
+
+**Method:**
+1. Wrap the piece of granite in a cloth
+2. Keep it on a big stone and hit it with the hammer until it is broken into small pieces
+3. Check the nature of the pieces with the hand lens
+4. Follow the same method with the piece of quartz as well
+5. Discuss whether there are any differences according to your observations
+
+**Key Finding:** Granite is a type of a rock. Quartz is a mineral.
+
+**Discussion Points:**
+- Compare the internal structure of both materials
+- Observe any crystalline formations
+- Note differences in hardness and composition
+
+==================================================
+FEATURES OF MINERALS AND ROCKS
+==================================================
+
+## Fundamental Differences
+
+### Minerals
+
+**Definition:** A mineral is a solid made up of one component.
+
+**Key Characteristics:**
+- **Pure Substance** - Made up of one component
+- **Natural Occurrence** - Exist naturally in the earth
+- **Crystalline Form** - Have definite geometrical shapes
+- **Inorganic** - Formed through geological processes
+
+**Examples Found in Sri Lanka:**
+- Graphite
+- Dolomite
+- Feldspar
+- Ilmenite
+- Mica
+- Quartz
+
+**Crystalline Structures:** Minerals exist naturally in the earth in a crystalline form with a definite geometrical shape.
+
+[Note: Figure 18.2 shows minerals with different crystalline forms]
+
+### Rocks
+
+**Definition:** Rock is a mixture of several components.
+
+**Key Characteristics:**
+- **Mixture** - Made up of several components
+- **Variable Composition** - Contains different minerals
+- **No Definite Shape** - Do not have definite geometrical shapes
+- **Complex Structure** - Often contain organic matter
+
+**Examples:**
+- Granite
+- Gneiss
+- Basalt
+- Sandstone
+
+## Mineral Properties Table
+
+### Table 18.1: Properties of Common Minerals
+
+| Name of the mineral | Colour | Special features |
+|---------------------|--------|------------------|
+| Quartz | Clear/White | Hard, crystalline |
+| Feldspar | Pink/White | Common in granite |
+| Mica | Dark/Bright | Sheets that peel off |
+| Graphite | Dark/Gray | Soft, slippery |
+| Ilmenite | Dark | Magnetic properties |
+| Dolomite | White/Pink | Reacts with acid |
+
+==================================================
+TYPES OF ROCKS
+==================================================
+
+**Key Concept:** You have learnt about the structure of the earth in Unit 08. The outermost surface of the earth which is called crust is made up of rocks.
+
+**Formation Process:** Rocks can be divided into three categories according to the way they had been naturally formed on the earth:
+
+1. **Igneous rocks**
+2. **Sedimentary rocks**
+3. **Metamorphic rocks**
+
+## 1. Igneous Rocks
+
+**Formation Process:** About 30 km below the earth's crust, the temperature is more than 5000°C. Because of this high temperature, the rocks get melted and exist in liquid form.
+
+**Key Terms:**
+- **Magma** - Liquid form of rocks found deep in the earth
+- **Lava** - Magma that flows out during volcanic eruption
+
+**Formation Process:**
+1. Magma exists in liquid form deep underground
+2. During volcanic eruption, magma flows out as lava
+3. Lava gets cool and solidifies to form igneous rocks
+
+**Properties:**
+- **Hardness** - Igneous rocks are hard
+- **Durability** - Very resistant to weathering
+- **Crystalline Structure** - Often show crystal formations
+
+**Examples:**
+- **Granite** - Common igneous rock, light colored
+- **Basalt** - Dark colored igneous rock
+
+[Note: Figure 18.3a shows flow of lava during a volcanic eruption]
+[Note: Figure 18.3b shows lava solidifying forming rocks]
+[Note: Figure 18.3c shows a mountain of Basalt]
+
+## 2. Sedimentary Rocks
+
+**Formation Process:** Sun light, rain, and wind affect rocks and they break into small pieces. This process is called rock weathering.
+
+**Steps in Formation:**
+1. **Weathering** - Rocks break into small pieces due to natural forces
+2. **Transportation** - Rain and wind carry these pieces to other places
+3. **Deposition** - Pieces settle on land, in rivers or sea as layers
+4. **Compaction** - Weight of upper layers compresses lower layers
+5. **Cementation** - Layers get tightened to form sedimentary rocks
+
+**Types of Sedimentary Rocks:**
+- **Mudstone** - Made from compressed mud
+- **Conglomerate** - Contains rounded pebbles
+- **Siltstone** - Made from fine silt particles
+- **Sandstone** - Made from compressed sand
+
+**Properties:**
+- **Less Hard** - Not as hard as igneous rocks
+- **Layered Structure** - Often show clear layering
+- **Fossil Preservation** - May contain fossil remains
+
+**Special Formation:** The skeletons of marine animals such as oysters deposit on bottom of the sea. These get subjected to pressure and limestone is made. Limestone is also a sedimentary rock.
+
+## 3. Metamorphic Rocks
+
+**Formation Process:** Because of many reasons such as earthquakes, igneous rocks and sedimentary rocks may deposit deep down the earth. These igneous and sedimentary rocks get subjected to extreme pressure and temperature and turn into metamorphic rocks.
+
+**Formation Conditions:**
+- **Deep Burial** - Rocks move deep underground
+- **High Pressure** - Extreme pressure from overlying layers
+- **High Temperature** - Increased temperature with depth
+- **Time** - Process takes millions of years
+
+**Examples of Metamorphism:**
+- **Limestone** → **Marble** - Sedimentary rock becomes metamorphic
+- **Granite** → **Gneiss** - Igneous rock becomes metamorphic
+
+**Properties:**
+- **Extreme Hardness** - Very hard due to pressure and heat
+- **Re-crystallization** - Minerals reorganize into new structures
+- **Band Structure** - Often show banded appearance
+
+==================================================
+TYPES OF MINERALS
+==================================================
+
+**Key Fact:** A lot of types of minerals can be found in Sri Lanka.
+
+**Examples of Sri Lankan Minerals:**
+1. **Feldspar** - Pink/white mineral, common in granite
+2. **Dolomite** - White/pink carbonate mineral
+3. **Quartz** - Clear/hard crystalline mineral
+4. **Ilmenite** - Dark mineral containing titanium
+5. **Mica** - Mineral that peels into thin sheets
+6. **Graphite** - Soft, dark mineral used in pencils
+
+[Note: The following figure shows some minerals commonly found in Sri Lanka]
+
+==================================================
+ROCK WEATHERING
+==================================================
+
+## Understanding Weathering
+
+**Key Insight:** When the earth is drilled at one point you will find that it is difficult to drill further because of a rock. It is the bedrock. Therefore, we can imagine that this rock has participated in creating soil.
+
+**Definition:** Due to many reasons the rocks on earth break into pieces and form soil. This process is known as rock weathering.
+
+**Importance:** The soil on the earth's crust is made of these physical, chemical and biological weathering of rocks.
+
+**Three Types of Weathering:**
+1. **Physical/mechanical weathering**
+2. **Chemical weathering**
+3. **Biological weathering**
+
+## 1. Physical/Mechanical Weathering
+
+**Definition:** Physical weathering is the process of breaking the rocks into small pieces due to physical factors like heat, wind and flowing water.
+
+**Mechanisms:**
+
+### Temperature Changes
+- **Daytime:** Rocks get heated because of the heat of the sunlight
+- **Nighttime:** Rocks get cooled
+- **Sudden Rain:** Cools down heated rocks rapidly
+- **Result:** Rocks break into pieces because of this heating and cooling process
+
+**Activity 18.2:** Observe marble heating and cooling effects
+
+**Observation:** You will see that the marble has been cracked.
+
+**Explanation:** Because of heating and cooling, minerals in rocks get expanded and contracted. These expansions and contractions do not happen to the same extent. Therefore, the pieces in the rock get loosened and removed.
+
+### Water Action
+- **Flowing Water:** When water flows through rocks they get weathered
+- **Stream Erosion:** Rough edges of stones in flowing water streams are softened and shaped
+- **Sediment Transport:** Water carries weathered particles away
+
+### Wind Erosion
+- **Sand Blasting:** When sand which flows with wind hits the rocks, they get weathered
+- **Abrasion:** Wind-borne particles act as natural sandpaper
+
+### Freeze-Thaw Action
+- **Water in Cracks:** There might be water inside the cavities of rocks
+- **Freezing:** In countries where atmospheric temperature is less than freezing point (0°C), water turns into ice
+- **Volume Expansion:** Ice formation increases volume
+- **Rock Breaking:** Increased volume causes rocks to break into pieces
+
+[Note: Figure 18.8 shows rocks breaking due to water turning into ice]
+
+## 2. Chemical Weathering
+
+**Definition:** The chemicals in the environment cause rock weathering.
+
+**Activity 18.3:** Chemical Weathering Investigation
+
+**Observation:** You will see that the piece of limestone in the container with vinegar dissolves emitting air bubbles.
+
+**Conclusion:** Limestone got weathered because of acids.
+
+**Definition:** Chemical weathering is the transformation of rocks into other forms by reacting with water, acids and oxygen.
+
+**Key Processes:**
+
+### Acid Formation
+- **Carbon Dioxide:** When carbon dioxide dissolves in water it becomes acidic
+- **Sulfur Dioxide:** Percentage of sulfur dioxide in atmosphere has been increased
+- **Acid Rain:** When sulfur dioxide dissolves in water it becomes very acidic
+- **Rock Reaction:** Rocks get weathered when they react with acidic rainwater
+
+### Chemical Reactions
+- **Oxidation:** Reaction with oxygen in air and water
+- **Hydrolysis:** Chemical reaction with water
+- **Dissolution:** Some minerals dissolve completely in water
+
+## 3. Biological Rock Weathering
+
+**Definition:** Rocks get weathered because of plant and animal activities.
+
+**Plant Activities:**
+- **Root Growth:** When a root of a tree enters inside an opening of a rock, it grows bigger and bigger and the rock can get cracked
+- **Root Pressure:** Growing roots exert pressure on rock surfaces
+
+[Note: Figure 18.9 shows rock weathering by a plant root]
+
+**Microbial Activity:**
+- **Lichens:** On big rocks you can see white and light green patches which are called lichens
+- **Composition:** Lichens are a combination of algae and fungus
+- **Chemical Action:** The chemicals and acids produced by lichens are also reasons for rock weathering
+
+**Animal Activities:**
+- **Human Activity:** Man uses different methods to break rocks. This is another reason for rock weathering
+- **Animal Trampling:** Due to thudding of hooves and horn fighting, rock weathering occurs
+
+**Investigation Result:** With time you can observe that the substances tested have small rock particles. Thus, you can conclude that the rock is weathered.
+
+==================================================
+ROCK CYCLE
+==================================================
+
+## Understanding the Rock Cycle
+
+**Definition:** Continuous process, in which the three types of rocks are created, changing from one form to another is known as the rock cycle.
+
+**Key Characteristics:**
+- **Continuous Process** - Never-ending geological cycle
+- **Interconnected** - All rock types can transform into each other
+- **Time Scale** - Takes millions of years to complete
+- **Natural Process** - Driven by Earth's internal and external forces
+
+## Steps of the Rock Cycle
+
+### Step 1: Igneous Rock Formation
+**Process:** Magma, released from volcanic eruptions gets cool and igneous rocks are formed.
+
+**Conditions:**
+- High temperature (5000°C+)
+- Cooling and solidification
+- Crystal formation
+
+### Step 2: Sedimentary Rock Formation
+**Process:** Igneous rocks weather and get deposited in many places of the earth to form sedimentary rocks.
+
+**Conditions:**
+- Weathering and erosion
+- Transportation by water/wind
+- Deposition in layers
+- Compaction and cementation
+
+### Step 3: Metamorphic Rock Formation
+**Process:** The sedimentary rocks go deep down the earth because of earthquakes and they become metamorphic rocks.
+
+**Conditions:**
+- Extreme pressure
+- High temperature
+- Time and geological forces
+
+### Step 4: Return to Magma
+**Process:** Metamorphic and igneous rocks are subjected to extreme temperature and turn into magma.
+
+**Conditions:**
+- Extreme heat (melting point)
+- Deep burial
+- Geological activity
+
+## Rock Cycle Summary
+
+```
+Magma
+    ↓ (Cooling)
+Igneous rocks
+    ↓ (Weathering and sedimentation)
+Sedimentary rocks
+    ↓ (Exposure to temperature and pressure)
+Metamorphic rocks
+    ↓ (Subjecting to extreme temperature)
+Magma
+```
+
+**Timeline:** It takes millions of years for a rock cycle to get completed.
+
+[Note: Figure 18.11 shows the rock cycle diagram]
+[Note: Figure 18.12 explains more about the rock cycle]
+
+==================================================
+SUSTAINABLE USAGE OF ROCKS AND MINERALS
+==================================================
+
+## Resource Management
+
+**Key Principle:** Rocks and minerals are very valuable resources of a country. Therefore, minerals and rocks should be sustainably utilized in a clever and environmental friendly manner, so that future generations may use them too.
+
+**Sustainable Usage Principles:**
+1. **Conservation** - Use resources wisely
+2. **Recycling** - Reuse materials when possible
+3. **Efficiency** - Minimize waste
+4. **Environmental Protection** - Protect natural habitats
+5. **Future Planning** - Consider long-term availability
+
+## Sri Lankan Minerals
+
+**Key Fact:** There are a lot of minerals that can be found naturally in Sri Lanka.
+
+### Table 18.2: Minerals Found in Sri Lanka
+
+| Mineral | Areas it can be found | Uses |
+|---------|----------------------|------|
+| **Apatite** | Eppawala | Produce Phosphate manure |
+| **Dolomite** | Kandy, Matale, Badulla, Habarana, Rathnapura | Produce lime, Produce manure |
+| **Feldspar** | Koslanda, Thalagoda | For ceramic industry, Produce glass |
+| **Ilmenite** | Pulmude | Produce paint, To get Titanium |
+| **Graphite** | Bogala, Kahatagaha, Kolonna | Produce pencils, crucibles and lubricants |
+| **Mica** | Wariyapola, Haldummulla, Madampe | For electric and electronic equipment |
+| **Kaolin** | Boralasgamuwa, Mitiyagoda | For ceramic industry |
+
+**Note:** Some minerals are named by Sri Lankan names.
+
+## Economic Importance
+
+**Foreign Exchange:** Exporting minerals brings a lot of foreign exchange to our country.
+
+**Value Addition:** If we are able to use these minerals as raw materials to produce different products and export those products, it may bring more foreign exchange to the country.
+
+**Economic Benefits:**
+- **Direct Export** - Selling raw minerals
+- **Manufacturing** - Converting minerals to products
+- **Job Creation** - Employment in mining and processing
+- **Infrastructure Development** - Roads, ports, processing facilities
+
+## Conservation Responsibility
+
+**Key Point:** Rocks and minerals are non-renewable resources. Therefore, it is our responsibility to use them very carefully and save for future generations.
+
+**Conservation Strategies:**
+1. **Efficient Extraction** - Use modern, efficient mining techniques
+2. **Waste Minimization** - Reduce waste during extraction and processing
+3. **Environmental Restoration** - Restore mined areas
+4. **Recycling Programs** - Recycle mineral-based products
+5. **Education** - Teach conservation principles
+
+==================================================
+SUMMARY
+==================================================
+
+### Key Concepts Learned:
+
+• **Minerals vs. Rocks**
+  - Minerals: Pure substances with crystalline structure
+  - Rocks: Mixtures of different minerals
+
+• **Three Types of Rocks**
+  - Igneous: Formed from cooling magma/lava
+  - Sedimentary: Formed from compressed sediments
+  - Metamorphic: Formed from transformed existing rocks
+
+• **Rock Weathering**
+  - Physical: Breaking by temperature, water, wind
+  - Chemical: Breaking by acids and chemicals
+  - Biological: Breaking by plants and animals
+
+• **Rock Cycle**
+  - Continuous transformation of rock types
+  - Takes millions of years to complete
+  - Driven by geological forces
+
+• **Sri Lankan Resources**
+  - Rich variety of minerals
+  - Important for economy and industry
+  - Need for sustainable usage
+
+### Real-World Applications:
+- Construction industry uses various rock types
+- Agriculture depends on weathered rock (soil)
+- Electronics use minerals like mica and graphite
+- Manufacturing uses minerals for various products
+- Environmental

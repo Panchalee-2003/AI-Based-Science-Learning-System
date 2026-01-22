@@ -1,0 +1,122 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+              Lesson 9.7: Plant Growth Substances
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+1. Which plant hormone is mainly responsible for cell elongation?
+   A) Gibberellin  B) Auxin  C) Cytokinin  D) Ethylene
+
+2. The bending of a plant towards light is called:
+   A) Geotropism  B) Phototropism  C) Hydrotropism  D) Thigmotropism
+
+3. Which hormone promotes fruit ripening?
+   A) Auxin  B) Gibberellin  C) Ethylene  D) Cytokinin
+
+4. Apical dominance is caused by:
+   A) Cytokinin  B) Gibberellin  C) Auxin  D) Abscisic acid
+
+5. Which hormone is used to produce seedless fruits?
+   A) Ethylene  B) Auxin  C) Cytokinin  D) Abscisic acid
+
+ANSWERS - SECTION A:
+1. B) Auxin  2. B) Phototropism  3. C) Ethylene  4. C) Auxin  5. B) Auxin
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+1. What are plant growth substances (hormones)?
+2. Define phototropism and give an example.
+3. What is the role of gibberellins in plants?
+4. What is apical dominance?
+5. How does ethylene affect fruit ripening?
+
+ANSWERS - SECTION B:
+1. Plant growth substances (hormones) are organic chemicals produced in small quantities in one part of the plant and transported to other parts where they control growth and development responses.
+
+2. Phototropism is the growth movement of a plant in response to light. Example: Stems grow toward light (positive phototropism), while roots grow away from light (negative phototropism).
+
+3. Gibberellins promote stem elongation, seed germination, flowering, and fruit development. They help break dormancy in seeds and buds.
+
+4. Apical dominance is the phenomenon where the main central stem grows more strongly than lateral branches due to auxin produced in the apical bud inhibiting the growth of side shoots.
+
+5. Ethylene is a gaseous hormone that promotes fruit ripening by stimulating the breakdown of cell walls, conversion of starch to sugars, and development of color and flavor.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+1. Describe the major plant hormones and their functions.
+2. Explain tropisms in plants with examples.
+3. Describe the practical applications of plant hormones in agriculture.
+4. Explain how auxin distribution causes phototropism in plants.
+5. Describe the role of plant hormones in seed germination and dormancy.
+
+ANSWERS - SECTION C:
+1. Major plant hormones:
+   A) Auxins: Promote cell elongation, apical dominance, root initiation, fruit development
+   B) Gibberellins: Stem elongation, seed germination, flowering, fruit growth
+   C) Cytokinins: Cell division, delay senescence, promote lateral bud growth
+   D) Ethylene: Fruit ripening, leaf abscission, promotes flowering in some plants
+   E) Abscisic acid: Inhibits growth, promotes dormancy, closes stomata during water stress
+
+2. Tropisms: Growth movements in response to stimuli
+   - Phototropism: Response to light (stems positive, roots negative)
+   - Geotropism/Gravitropism: Response to gravity (roots positive, stems negative)
+   - Hydrotropism: Response to water (roots grow toward water)
+   - Thigmotropism: Response to touch (tendrils curl around support)
+
+3. Agricultural applications:
+   - Auxins: Rooting powders, weedkillers, seedless fruit production
+   - Gibberellins: Increase grape size, break dormancy, promote germination
+   - Ethylene: Ripen fruits uniformly, synchronize flowering
+   - Cytokinins: Extend shelf life of cut flowers and vegetables
+
+4. Phototropism mechanism: When light falls on one side of a stem, auxin moves to the shaded side. Higher auxin concentration causes greater cell elongation on the shaded side, making the stem bend toward the light.
+
+5. Seed germination: Gibberellins trigger enzyme production to break down stored starch. Abscisic acid maintains dormancy until favorable conditions. The balance between these hormones determines when seeds germinate.
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+1. A farmer wants to produce seedless fruits. Which hormone should be applied and how?
+2. A gardener's tomatoes are ripening unevenly. What solution would you suggest?
+3. A plant is kept in a box with light coming from one side. Predict what will happen.
+4. How can a farmer delay fruit ripening during transport to distant markets?
+5. Why do plants near street lights often flower at unusual times?
+
+ANSWERS - SECTION D:
+1. Apply auxin spray to unpollinated flowers. This stimulates fruit development without fertilization, producing seedless fruits.
+
+2. Use ethylene treatment in a ripening chamber to ripen all tomatoes uniformly. Place unripe tomatoes with ripe ones (which release ethylene) or use commercial ethylene generators.
+
+3. The stem will bend toward the light (positive phototropism) due to auxin redistribution. Auxin accumulates on the shaded side, causing greater cell elongation there.
+
+4. Store fruits in low oxygen/high carbon dioxide environments which inhibit ethylene production. Keep fruits cool. Remove ethylene gas using absorbers.
+
+5. Street lights disrupt the photoperiod (day length) that plants use to determine flowering time. Short-day plants may not flower, while long-day plants may flower early.
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+1. Design an experiment to demonstrate phototropism in plants.
+2. Describe how to test the effect of auxin on root growth.
+3. Explain how rooting hormone powder is used in plant propagation.
+4. Design an experiment to show that ripe fruits release a gas that ripens other fruits.
+5. How would you demonstrate geotropism in plants?
+
+ANSWERS - SECTION E:
+1. Phototropism experiment: Plant seedlings in a box with one side hole. Place light source outside the hole. After a few days, observe stems bending toward light.
+
+2. Auxin on roots: Prepare different concentrations of auxin solution. Apply to germinating seeds. Measure root length after several days. Plot graph of auxin concentration vs root length.
+
+3. Rooting hormone: Cut stem at an angle below a node. Dip cut end in rooting powder (containing auxin). Plant in moist soil. Auxin promotes root formation at the cut surface.
+
+4. Ethylene experiment: Place ripe banana in sealed container with unripe fruit. Use another container with unripe fruit only as control. Compare ripening rate. Ripe fruit releases ethylene which ripens other fruits faster.
+
+5. Geotropism: Place germinating seeds in a clear container oriented horizontally. After a few days, observe roots growing downward and shoots growing upward regardless of seed orientation.
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

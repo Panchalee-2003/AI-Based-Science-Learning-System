@@ -1,0 +1,406 @@
+Grade: 6
+Subject: Science
+Lesson: Heat and Its Effects
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Go to a place where sunlight falls abundantly. Stay there for about 5 minutes. What do you feel? You will feel a warmth. During the daytime, the surrounding gets warm because of the sunlight.
+
+**Question:** Does everything in the environment get warm equally? Let's do the following activity to find out about that.
+
+==================================================
+HEAT AND TEMPERATURE
+==================================================
+
+## Activity 9.1: Measuring Temperature in Different Places
+
+**You will need:**
+- A thermometer
+
+**Method:**
+Go to some different places in your school garden with your teacher and measure the temperature. Note down the temperature shown in the thermometer:
+
+- A place where there is plenty of sunlight
+- Under the large tree
+- A sample of soil taken from a dry place
+- A sample of soil taken from a wet place
+- Water gathered in a certain place
+
+[Note: Figure 9.1 shows measuring the temperature of water]
+
+**Discussion:** Think about the reasons for the variation of the temperature recorded in the thermometer.
+
+**Key Observation:** The environment gets heated during the daytime due to sunlight and it gets cool during the night. This process is one of the major factors which affects the existence of life on earth.
+
+### Importance of Temperature
+
+In some countries, people die of extreme cold and in some other countries, people die of extreme heat. This tells us that there is a limit in the temperature that affects our existence.
+
+### Human Body Temperature
+
+**Normal human body temperature:** 37°C
+
+Though the temperature in the environment is changed, our body temperature doesn't change. When the environment gets cold, our body produces more heat. But some animals such as reptiles, frogs, lizards and insects can't do so. The body temperature of those types of animals is changed according to the temperature of the environment.
+
+### Animal Adaptations
+
+The body of some animals is covered with fur. In some animals, there is a thick fat layer too. These types of adaptations help those animals to maintain the body temperature.
+
+### Definition of Heat
+
+The type of energy that is used to increase the temperature of some objects is **heat**. Our main source of heat is the sun.
+
+Heat is not used only for the existence of living organisms. We have to use heat in many instances. Now let's learn about it.
+
+## Solar Energy Applications
+
+Solar power can be used to heat water. Have you seen solar panels fixed on top of roof of some houses?
+
+## Activity 9.3: Let's make a model of a solar water heater
+
+**You will need:**
+- A cardboard box without a lid (the length of a side must be at least 30 cm)
+- A flexible plastic tube (about 3 m)
+- A paper cutter/a pair of scissors
+- A sheet of transparent glass or plastic which is a little bigger than the lid of the box
+- Binder gum/cello tape
+- An aluminum foil
+- Black paint and a paint brush
+- A PVC pipe (about 25 cm long and the diameter about 4 cm)
+
+**Method:**
+1. Make two holes as shown in the figure on one side of the box (They must be equal in size to the plastic tube)
+2. Paste the aluminum foil inside the box
+
+[Note: Figure 9.6 shows the solar water heater model]
+
+## Other Sources of Heat
+
+Other than the sun, there are a number of other sources of energy. We can produce heat even by combusting fossil fuels. Wood, coal, kerosene oil, natural gases are commonly used as fuels.
+
+Look for some sources of heat that you can find at home. You will find that apart from combusting fuel, heat is generated in electrical appliances.
+
+### Examples of Heat Sources
+- **Chemical:** Burning wood, coal, gas, oil
+- **Electrical:** Electric heaters, irons, cookers
+- **Solar:** Sunlight, solar panels
+- **Friction:** Rubbing hands together, brake pads
+- **Mechanical:** Friction from moving parts
+
+==================================================
+9.2 EFFECTS OF HEAT
+==================================================
+
+During daytime, the environment becomes hot. At night, it becomes cold. When we take an ice cube out of the refrigerator, it turns into water. Before fixing a rim to a cart wheel, the rim is heated well. All these are phenomena which are related to heat.
+
+We can observe changes in an object, not only when we supply heat to it, but also when the heat is removed from the particular object. Now let us learn more about effects of heat.
+
+## 1. Increase of Temperature
+
+## Activity 9.5: Let's observe how temperature of water is changed
+
+**You will need:**
+- A beaker with water
+- A tripod
+- A spirit lamp
+- A thermometer
+
+**Method:**
+1. Prepare the setup as shown in Figure 9.8
+2. Light up the spirit lamp and observe the change of temperature mentioned in the thermometer
+3. Then, blow out the spirit lamp and observe how temperature changes
+
+**Observations:**
+- When heat is supplied, temperature of water increases
+- Although heat is provided while water is boiling, temperature doesn't change
+- When heat is supplied to an object, it becomes hot
+
+### Understanding Temperature and Heat
+
+**Definitions:**
+- The amount of heat of an object is known as **temperature**
+- Heat can be measured by using a thermometer
+
+**Practical Examples:**
+- You know that the temperature of food increases when it is cooked
+- In the same way, when the heat is released, the temperature reduces
+
+**Key Principle:** According to this, we can come to a conclusion that when heat is supplied, the temperature increases; when heat is released, the temperature decreases.
+
+## 2. Expansion
+
+### Understanding Thermal Expansion
+
+Have you observed that rails of a railway track have been fixed keeping a gap between them? What is the reason for this? You can find the answer to it by doing the following activity.
+
+## Activity 9.6: Let's learn about the expansion of solids
+
+**You will need:**
+- A marble
+- A small loop made using an iron wire (it should be smaller than the marble)
+- A wooden handle that can be fixed to the other end of the wire
+
+[Note: Figure 9.9 shows the setup for expansion experiment]
+
+**Method:**
+1. Fix the iron wire with the loop to the wooden handle as shown in the figure
+2. Heat the loop using a flame
+3. Now check whether the marble can be sent through the loop
+
+### Practical Applications of Expansion
+
+**Bottle Lid Removal:**
+How can we remove a metal lid from a bottle? Heat the lid for a few minutes. You will be able to remove the lid easily. It was easy because the lid is expanded.
+
+**Definitions:**
+- **Expansion:** If something becomes larger in size after heating, it is called expansion
+- **Contraction:** When the heat is taken off (cools), the things get contracted
+
+**Real-world Applications:**
+- Heating the rim of the wheel of a cart before fixing it
+- Keeping a gap between railway rails
+- Thermal expansion joints in bridges and buildings
+
+## Activity 9.7: Let's investigate the expansion of liquids
+
+**You will need:**
+- A glass bottle
+- A rubber cork that can be fixed to the bottle
+- A tube of a pen
+- A beaker with hot water
+- Small amount of ink
+
+**Method:**
+1. Take a rubber cork and make a hole in the middle
+2. Put the tube of pen through the hole
+3. Put ink into the bottle with water
+4. Fix the cork to the bottle
+5. Place the bottle in the hot water beaker
+
+[Note: Figure 9.10 shows the liquid expansion setup]
+
+### For Further Study
+
+This setup can be used to observe the expansion of different types of liquids. You can use bottles which are similar to the bottle to which a pen is fixed. Put equal amounts of coconut oil, kerosene oil, alcohol to bottles and keep them in hot water for the same time.
+
+**Observation:** You will observe that the level of ink increases in the tube of pen during activity 9.7. That means water has expanded as it has obtained heat.
+
+### Gas Expansion
+
+You will observe that the coin moves due to the expansion of gas.
+
+### Expansion Investigation Table
+
+Search for instances where expansion takes place. List out the instances in the given table:
+
+| Object | How did you identify that it is expanded? |
+|--------|------------------------------------------|
+| | |
+| | |
+| | |
+| | |
+
+## 3. Change of States of Matter
+
+Heat changes the nature of objects. Ice is changed into water because of the heat. What happens when water is boiled? Water is changed into water vapor. Here, water has turned to the gaseous state. These types of changes are known as **changes of state**.
+
+### State Change Diagram
+
+```
+Solid → Liquid → Gas
+```
+
+### Heat Release and State Changes
+
+Change of state can occur due to release of heat. When water vapor is cooled, it turns into water. When water becomes cold, it turns into ice.
+
+```
+Solid ← Liquid ← Gas
+```
+
+### State Change Examples Table
+
+Given below are some instances of changes of state. Write the change of state in front of it:
+
+| Instances | Change of state |
+|-----------|-----------------|
+| Water converting to water vapor | liquid → gas |
+| Lead turning to liquid | |
+| Iron turning to liquid | |
+| Frost | |
+| Producing ice cubes | |
+
+## Activity 9.9: Let's observe changes of state
+
+**You will need:**
+- A candle
+- A box of matches
+- A piece of white cardboard
+- A small metal tube
+
+**Method:**
+1. Candle is made up of solidified wax
+2. Liquid wax can be observed when the candle is lighted up
+3. Wax vapor is seen in the dark region which is in the middle of the flame
+4. Enter one end of the metal tube into middle of the flame and keep another flame near the other end of the tube (Get the help of teacher)
+5. Keep the piece of cardboard on the flame for a short period of time
+6. Then, check the piece of cardboard carefully
+
+[Note: Figure 9.15 shows the candle experiment setup]
+
+### Assignments for Further Understanding
+
+**Assignment 9.7:** Hold a plate to the steam that goes out from a spout of a kettle. Report your observations. (Get the help of an adult)
+
+**Assignment 9.8:** Take some wax, camphor balls, jak latex and tar. Keep them in a lid of a tin and heat. What melts quickly? (Get the help of an adult)
+
+## 4. Color Change
+
+In a smithy, when a piece of metal is heated, first it turns to red and then to orange. When it is heated further, it turns to yellow. A similar phenomenon occurs when electric energy is provided to a filament of a bulb.
+
+### Heating Metal Process
+1. **Red color** → Initial heating
+2. **Orange color** → Continued heating
+3. **Yellow color** → Further heating
+
+**Bulb Filament Observation:** Supply electric energy to a small torch bulb and observe the color of its filament. First it will turn to red, orange, yellow respectively and at last it will turn to white.
+
+**Explanation:** The reason for this color change is the transformation of electric energy to heat energy.
+
+### Color Change Applications
+- Metal working and forging
+- Heat treatment of metals
+- Temperature indicators
+- Thermal imaging
+
+==================================================
+9.3 THE EFFECTS OF HEAT TO THE ENVIRONMENT
+==================================================
+
+You may have seen the effect of sunlight during a drought. Think of the changes that occurred in your environment:
+
+- Tanks dry out
+- The water level of wells go down
+- The land gets dry severely
+- The whole environment gets covered with dust
+- Forest fires also may occur due to severe heat
+
+These forest fires spread very easily as the trees are dry.
+
+[Note: Figure 9.16 shows occurrence of a drought, Figure 9.17 shows occurrence of a forest fire]
+
+## Water Cycle and Heat
+
+You know that water is recycled on the earth. This process is called the **water cycle**. The heat of the sun affects the water cycle:
+
+1. **Evaporation:** Water on the earth evaporates due to sun's heat
+2. **Condensation:** The evaporated water in the atmosphere gets cool
+3. **Precipitation:** Falls back on the earth as rain
+
+## Ocean Currents
+
+It is identified that there are currents in oceans which are almost similar to large rivers. They also occur due to heat. Water in oceans near the equator is warmer than the water in oceans in Northern and Southern poles. Warm water flows towards the poles as well as cold water flows towards the equator.
+
+## Global Climate Change
+
+Scientists have revealed that the temperature of the earth is rising gradually. They have found many reasons for this. The main reasons are:
+
+- Too much combustion of fossil fuels
+- Deforestation
+
+Due to such human activities, many serious problems may occur in the future.
+
+### Consequences of Rising Temperature
+
+**Glacier Melting:** When the temperature rises, the glaciers of the poles start melting which results in the rise of the sea level.
+
+**Thermal Expansion:** You know that water gets expanded when it is heated. It is also one of the reasons for the rise of the sea level.
+
+**Island Threats:** Because of this, many of the small islands face the threat of being drowned in the sea.
+
+### Environmental Impact Summary
+
+| Effect | Cause | Consequence |
+|--------|--------|-------------|
+| Drought | Excessive heat | Water shortage, crop failure |
+| Forest fires | Dry conditions | Loss of biodiversity, air pollution |
+| Sea level rise | Thermal expansion + ice melting | Coastal flooding, island submersion |
+| Climate change | Greenhouse gas emissions | Extreme weather patterns |
+
+==================================================
+SUMMARY
+==================================================
+
+• Heat is needed for the existence of life and for various phenomena to take place in the environment
+• The main source of heat is the sun
+• We can obtain heat from combusting fossil fuels
+• We can use heat to generate electricity
+• Heat can be obtained from electricity
+• Heat is the reason for increase and decrease of the temperature of substances
+• The reason for expansions and contractions of substances is heat
+• Change of states of matter occurs due to heat
+• Heat affects the properties of substances
+• Heat affects the color change of substances
+• Heat must be used efficiently and with caution
+
+==================================================
+EXERCISES
+==================================================
+
+### 01. Underline the most appropriate word to fill in the blank
+
+i) The warmth of an object is called (heat, temperature)
+
+ii) When we heat up a container with boiling water its temperature (rises, does not change)
+
+iii) (Ice, steam) forms when heat is released from water.
+
+### 02. True or False
+
+a. The main source of heat is the sun ( )
+b. When objects are heated, they always expand ( )
+c. Water boils at 100°C at sea level ( )
+d. Heat and temperature are the same thing ( )
+e. Forest fires help maintain ecological balance ( )
+
+### 03. State Changes
+
+Complete the following state change diagrams:
+
+a. Ice → _____ → Water vapor
+b. _____ → Water → _____
+c. Solid wax → _____ → _____
+
+### 04. Environmental Effects
+
+Explain two ways in which heat affects our environment.
+
+### 05. Practical Applications
+
+Give two examples of how expansion of materials is used in daily life.
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Heat** | Energy that causes increase in temperature |
+| **Temperature** | Measure of how hot or cold an object is |
+| **Expansion** | Increase in size when heated |
+| **Contraction** | Decrease in size when cooled |
+| **State of matter** | Physical form: solid, liquid, or gas |
+| **Evaporation** | Liquid changing to gas |
+| **Condensation** | Gas changing to liquid |
+| **Melting** | Solid changing to liquid |
+| **Freezing** | Liquid changing to solid |
+| **Thermal expansion** | Expansion of materials due to heat |
+| **Solar energy** | Heat energy from the sun |
+| **Water cycle** | Continuous movement of water on Earth |
+
+==================================================
+END OF LESSON
+==================================================

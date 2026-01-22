@@ -1,0 +1,36 @@
+# 8 Science - Short Notes
+## Measurements associated with electrisity
+
+### **Key Concepts**
+
+#### **Main Topic Overview**
+- 1. Connect the electric motor	It rotates to one direction	.................................
+- •	When an ammeter is used in a circuit the terminals should be connected correctly.
+- •	To measure the current, ammeter or milliammeter is connected in series
+- •	Connect the milliammeter to the circuit.
+- •	Measure the current flowing through the bulb while it is illuminating.
+- •	Draw the circuit, to which the milliammeter is connected, using symbols.
+- •	Connect  the  ammeter
+- •	Connection of which instrument makes easier to take the readings? Is it ammeter or milliammeter?
+
+### **Important Definitions**
+- This difference of electric potential energy between the two terminals of the cell is called voltage or potential difference.
+- •	The flow of electrical charges through a conducor is known as an electric
+- •	Potential difference between the two terminals of an electric source is known as its voltage.
+- •	Obstruction of electric current flow through a conductor is known as its
+
+### **Key Facts & Processes**
+- You may have seen ponds and waterfalls designed in modern houses, which function with the help of water pump. Pond water has less potential energy. But when water is pumped up to the waterfall more potential energy is stored.
+- The process of electric circuit takes place in the same manner. Dry cell provides electric potential energy to electric chargers. At positive (+) terminal potential energy is higher than the negative (-) terminal.
+- 4.	To identify whether the parts of electrical appliances are functioning properly when repairing.
+- Type of wire	Nature of illumination of the bulb	Ammeter reading (Ampere)
+- flowing through the circuit changes depending on the type of conductor used.
+
+### **Quick Revision Points**
+✓ Review all main concepts listed above
+✓ Remember key definitions and their meanings
+✓ Focus on important processes and functions
+✓ Understand the relationships between different topics
+
+---
+*Study Tip: Create mind maps connecting related concepts for better retention*

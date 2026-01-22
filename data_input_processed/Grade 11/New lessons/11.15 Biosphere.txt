@@ -1,0 +1,491 @@
+Grade: 11
+Subject: Science
+Lesson: Biosphere
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+The biosphere represents the global sum of all ecosystems, encompassing all living organisms and their interactions with the physical environment. This thin layer of life on Earth extends from the deepest ocean trenches to the highest mountains, creating the only known planet capable of supporting life. Understanding the biosphere is crucial for comprehending environmental processes, biodiversity, and the delicate balance that sustains all life on Earth.
+
+### Definition and Scope
+
+**Biosphere:** The regions of Earth where life exists, including:
+- **Living organisms:** All plants, animals, fungi, and microorganisms
+- **Physical environment:** Air, water, soil, and rock
+- **Energy sources:** Sunlight and chemical energy
+- **Interactions:** Complex relationships between living and non-living components
+
+**Spatial extent:**
+- **Vertical range:** From 11 km below sea level to 15 km above sea level
+- **Main zone:** Most life exists within a few kilometers of Earth's surface
+- **Atmosphere:** Up to 80 km (with very sparse life in upper atmosphere)
+
+## 15.1 Components of the Biosphere
+
+### 15.1.1 Living Components (Biotic Components)
+
+#### Producers (Autotrophs)
+**Definition:** Organisms that produce their own food from inorganic substances
+
+**Types:**
+1. **Photosynthetic organisms:**
+   - **Plants:** Trees, shrubs, herbs, grasses
+   - **Algae:** Phytoplankton, seaweeds, pond algae
+   - **Cyanobacteria:** Blue-green algae
+
+2. **Chemosynthetic organisms:**
+   - **Bacteria:** Deep-sea vent bacteria
+   - **Archaea:** Extreme environment organisms
+
+**Energy source:**
+- **Photosynthesis:** Light energy → Chemical energy
+- **Chemosynthesis:** Chemical energy → Chemical energy
+
+**Importance:**
+- **Primary producers:** Foundation of food chains
+- **Oxygen production:** Essential for aerobic life
+- **Carbon fixation:** Converting CO₂ to organic compounds
+
+#### Consumers (Heterotrophs)
+**Definition:** Organisms that obtain energy by consuming other organisms
+
+**Types by feeding behavior:**
+
+**1. Herbivores (Primary consumers):**
+- **Examples:** Deer, rabbits, caterpillars, zooplankton
+- **Food source:** Plants and algae
+- **Position:** Second trophic level
+
+**2. Carnivores (Secondary and tertiary consumers):**
+- **Examples:** Lions, hawks, wolves, sharks
+- **Food source:** Other animals
+- **Position:** Higher trophic levels
+
+**3. Omnivores:**
+- **Examples:** Humans, bears, pigs, crows
+- **Food source:** Both plants and animals
+- **Flexible feeding strategy**
+
+**4. Detritivores:**
+- **Examples:** Earthworms, millipedes, fungi
+- **Food source:** Dead organic matter
+- **Role:** Decomposition and nutrient recycling
+
+#### Decomposers
+**Definition:** Organisms that break down dead organic matter
+
+**Types:**
+- **Bacteria:** Most abundant decomposers
+- **Fungi:** Mushrooms, molds, yeasts
+- **Some animals:** Detritivores and scavengers
+
+**Functions:**
+- **Nutrient recycling:** Return nutrients to soil
+- **Energy release:** Break down organic compounds
+- **Waste processing:** Clean up dead organisms and waste
+
+### 15.1.2 Physical Components (Abiotic Components)
+
+#### Atmosphere
+**Composition:**
+- **Nitrogen (78%):** Inert gas, provides bulk
+- **Oxygen (21%):** Essential for respiration
+- **Carbon dioxide (0.03%):** Required for photosynthesis
+- **Other gases:** Noble gases, water vapor, trace gases
+
+**Functions:**
+- **Oxygen supply:** For aerobic respiration
+- **Carbon dioxide source:** For photosynthesis
+- **Protection:** Ozone layer blocks harmful UV radiation
+- **Climate regulation:** Greenhouse gases maintain temperature
+
+#### Hydrosphere
+**Water distribution:**
+- **Oceans:** 97% of Earth's water
+- **Ice caps and glaciers:** 2%
+- **Freshwater:** Less than 1%
+
+**Functions:**
+- **Medium for life:** Many organisms live in water
+- **Transportation:** Dissolved nutrients and gases
+- **Climate regulation:** Heat capacity and circulation
+- **Weather patterns:** Evaporation and precipitation cycles
+
+#### Lithosphere
+**Soil composition:**
+- **Minerals:** Weathered rock fragments
+- **Organic matter:** Dead plant and animal material
+- **Water:** Soil moisture
+- **Air:** Soil atmosphere
+- **Living organisms:** Soil biota
+
+**Functions:**
+- **Anchorage:** Support for plant roots
+- **Nutrient source:** Essential minerals for growth
+- **Water storage:** Reserve moisture for plants
+- **Decomposition:** Site for nutrient cycling
+
+#### Energy Sources
+**Solar energy:**
+- **Photosynthesis:** Primary energy source
+- **Climate:** Drives weather and ocean currents
+- **Seasonal cycles:** Affects biological processes
+
+**Chemical energy:**
+- **Chemosynthesis:** Alternative energy source
+- **Geothermal:** Heat from Earth's interior
+- **Fossil fuels:** Ancient stored solar energy
+
+## 15.2 Ecosystem Structure
+
+### 15.2.1 Trophic Levels
+
+#### Definition and Structure
+**Trophic level:** Each step in a food chain or web
+
+**Hierarchy:**
+1. **First trophic level:** Producers (plants, algae)
+2. **Second trophic level:** Primary consumers (herbivores)
+3. **Third trophic level:** Secondary consumers (carnivores)
+4. **Fourth trophic level:** Tertiary consumers (top carnivores)
+5. **Fifth trophic level:** Quaternary consumers (rare)
+
+#### Energy Flow
+**10% Rule:**
+- Only about 10% of energy transfers to next level
+- 90% lost as heat, respiration, and metabolic processes
+- Limits the number of trophic levels (usually 4-5)
+
+**Pyramid of energy:**
+- **Producers:** Highest energy content
+- **Each level:** 10% of previous level
+- **Top consumers:** Lowest energy availability
+
+#### Biomass Pyramids
+**Definition:** Representation of total living matter at each trophic level
+
+**Types:**
+1. **Pyramid of numbers:** Count of organisms
+2. **Pyramid of biomass:** Total mass of organisms
+3. **Pyramid of energy:** Energy content
+
+**Patterns:**
+- **Generally upright:** Producers have most biomass
+- **May be inverted:** In aquatic ecosystems
+- **Declines upward:** Less biomass at higher levels
+
+### 15.2.2 Food Chains and Food Webs
+
+#### Food Chains
+**Definition:** Linear sequence showing feeding relationships
+
+**Types:**
+1. **Grazing food chains:**
+   - Start with living plants
+   - Example: Grass → Grasshopper → Frog → Snake → Hawk
+
+2. **Detritus food chains:**
+   - Start with dead organic matter
+   - Example: Dead leaves → Bacteria → Earthworms → Birds
+
+**Characteristics:**
+- **Simple:** Show basic feeding relationships
+- **Linear:** Each organism feeds on one type
+- **Limited:** Real ecosystems are more complex
+
+#### Food Webs
+**Definition:** Complex network of interconnected food chains
+
+**Features:**
+- **Complexity:** Multiple pathways for energy flow
+- **Stability:** Multiple connections provide resilience
+- **Flexibility:** Organisms can switch food sources
+- **Realistic:** Better representation of natural ecosystems
+
+**Importance:**
+- **Ecosystem stability:** Multiple pathways prevent collapse
+- **Species interactions:** Complex relationships
+- **Energy flow:** Efficient nutrient cycling
+
+## 15.3 Biomes
+
+### 15.3.1 Classification of Biomes
+
+#### Based on Climate and Vegetation
+
+**Major terrestrial biomes:**
+1. **Tropical rainforests**
+2. **Temperate forests**
+3. **Boreal forests (Taiga)**
+4. **Tundra**
+5. **Grasslands (Prairies, Savannas)**
+6. **Deserts**
+7. **Chaparral (Mediterranean)**
+
+**Major aquatic biomes:**
+1. **Marine ecosystems**
+2. **Freshwater ecosystems**
+
+### 15.3.2 Terrestrial Biomes
+
+#### Tropical Rainforest
+**Climate:**
+- **Temperature:** 25-30°C year-round
+- **Rainfall:** 200-400 cm annually
+- **Humidity:** Very high (80-90%)
+
+**Vegetation:**
+- **Canopy layers:** Emergent, canopy, understory, forest floor
+- **Biodiversity:** Highest on Earth
+- **Plants:** Broadleaf evergreen trees, epiphytes, lianas
+
+**Animals:**
+- **Insects:** Most diverse group
+- **Birds:** Colorful species, many endemics
+- **Primates:** Various species of monkeys and apes
+- **Reptiles:** Snakes, lizards, amphibians
+
+**Soil:**
+- **Nutrients:** Poor, nutrients stored in vegetation
+- **pH:** Acidic
+- **Structure:** Thin layer over bedrock
+
+#### Temperate Forest
+**Climate:**
+- **Temperature:** Distinct seasons
+- **Rainfall:** 75-150 cm annually
+- **Seasons:** Spring, summer, autumn, winter
+
+**Vegetation:**
+- **Trees:** Deciduous (oak, maple, beech) and evergreen
+- **Layers:** Canopy, understory, shrub, herb, forest floor
+- **Seasonal changes:** Leaf fall in autumn
+
+**Animals:**
+- **Mammals:** Deer, bears, squirrels, raccoons
+- **Birds:** Songbirds, woodpeckers, owls
+- **Reptiles:** Snakes, turtles
+
+**Soil:**
+- **Rich:** High organic matter
+- **Well-developed:** Multiple layers
+- **Nutrients:** Abundant
+
+#### Boreal Forest (Taiga)
+**Climate:**
+- **Temperature:** Long cold winters, short mild summers
+- **Rainfall:** 30-85 cm annually (mostly snow)
+- **Growing season:** 50-100 days
+
+**Vegetation:**
+- **Trees:** Coniferous (spruce, pine, fir)
+- **Understory:** Mosses, lichens, shrubs
+- **Adaptations:** Needle-shaped leaves, thick bark
+
+**Animals:**
+- **Mammals:** Moose, elk, lynx, snowshoe hare
+- **Birds:** Woodpeckers, owls, migratory species
+- **Insects:** Mosquitoes, beetles
+
+**Soil:**
+- **Permafrost:** In northern regions
+- **Acid:** Coniferous litter
+- **Poor drainage:** Wet conditions
+
+#### Tundra
+**Climate:**
+- **Temperature:** Very cold, short growing season
+- **Rainfall:** Less than 25 cm annually
+- **Permafrost:** Permanently frozen subsoil
+
+**Vegetation:**
+- **Low growth:** Cushion plants, mosses, lichens
+- **Adaptations:** Small leaves, shallow roots
+- **No trees:** Extreme conditions prevent tree growth
+
+**Animals:**
+- **Mammals:** Caribou, musk ox, arctic fox, lemmings
+- **Birds:** Migratory species, ptarmigan
+- **Insects:** Mosquitoes, flies (summer)
+
+#### Grasslands
+**Climate:**
+- **Temperature:** Variable seasons
+- **Rainfall:** 25-75 cm annually (between deserts and forests)
+- **Drought:** Periodic dry periods
+
+**Vegetation:**
+- **Grasses:** Dominant vegetation
+- **Few trees:** Found only near water sources
+- **Deep roots:** Adaptations to drought and fire
+
+**Animals:**
+- **Herbivores:** Bison, antelope, zebras, kangaroos
+- **Carnivores:** Lions, wolves, coyotes
+- **Burrowing animals:** Ground squirrels, prairie dogs
+
+#### Desert
+**Climate:**
+- **Temperature:** Extreme variations (hot days, cold nights)
+- **Rainfall:** Less than 25 cm annually
+- **Aridity:** Very dry conditions
+
+**Vegetation:**
+- **Xerophytes:** Water-conserving adaptations
+- **Cacti:** Specialized water storage
+- **Sparse:** Widely spaced plants
+
+**Animals:**
+- **Adaptations:** Nocturnal, water conservation
+- **Mammals:** Desert foxes, kangaroo rats, camels
+- **Reptiles:** Snakes, lizards, tortoises
+- **Insects:** Beetles, ants, scorpions
+
+### 15.3.3 Aquatic Biomes
+
+#### Marine Ecosystems
+
+**Ocean zones:**
+1. **Intertidal zone:** Between high and low tides
+2. **Neritic zone:** Continental shelf (shallow ocean)
+3. **Oceanic zone:** Deep ocean beyond continental shelf
+
+**Characteristics:**
+- **Salinity:** ~3.5% salt content
+- **Temperature:** Varies with depth and latitude
+- **Pressure:** Increases with depth
+- **Light:** Decreases with depth
+
+**Organisms:**
+- **Phytoplankton:** Primary producers
+- **Zooplankton:** Primary consumers
+- **Fish:** Various species at different depths
+- **Marine mammals:** Whales, dolphins, seals
+- **Invertebrates:** Crabs, jellyfish, coral
+
+#### Freshwater Ecosystems
+
+**Types:**
+1. **Lakes and ponds:** Standing water
+2. **Rivers and streams:** Flowing water
+3. **Wetlands:** Water-saturated areas
+
+**Characteristics:**
+- **Low salinity:** Less than 1% salt
+- **Temperature stratification:** Layers based on temperature
+- **Oxygen variation:** Higher at surface, lower at bottom
+
+**Organisms:**
+- **Producers:** Algae, aquatic plants
+- **Consumers:** Fish, amphibians, insects
+- **Decomposers:** Bacteria, fungi
+
+## 15.4 Energy Flow in Ecosystems
+
+### 15.4.1 Photosynthesis
+
+#### Equation and Process
+**General equation:**
+```
+6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂
+```
+
+**Process stages:**
+1. **Light-dependent reactions:**
+   - Occur in thylakoids
+   - Produce ATP and NADPH
+   - Release oxygen
+
+2. **Light-independent reactions (Calvin cycle):**
+   - Occur in stroma
+   - Fix carbon dioxide
+   - Produce glucose
+
+#### Factors Affecting Photosynthesis
+**Environmental factors:**
+- **Light intensity:** Higher intensity increases rate
+- **Temperature:** Optimal range for enzyme activity
+- **CO₂ concentration:** Higher concentration increases rate
+- **Water availability:** Essential for the process
+
+**Biological factors:**
+- **Chlorophyll content:** More chlorophyll = more photosynthesis
+- **Leaf structure:** Surface area affects light capture
+- **Plant age:** Young leaves more active
+
+### 15.4.2 Cellular Respiration
+
+#### Equation and Process
+**General equation:**
+```
+C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP energy
+```
+
+**Process stages:**
+1. **Glycolysis:** Glucose breakdown in cytoplasm
+2. **Krebs cycle:** Citric acid cycle in mitochondria
+3. **Electron transport chain:** ATP production
+
+#### Aerobic vs Anaerobic Respiration
+**Aerobic respiration:**
+- **Oxygen required:** Uses oxygen as final electron acceptor
+- **Products:** CO₂, H₂O, ATP
+- **Efficiency:** High ATP yield (36-38 molecules)
+
+**Anaerobic respiration:**
+- **No oxygen required:** Uses other electron acceptors
+- **Products:** Lactic acid, ethanol, CO₂
+- **Efficiency:** Low ATP yield (2 molecules)
+
+### 15.4.3 Energy Transfer Efficiency
+
+#### Ecological Efficiency
+**Primary productivity:**
+- **Gross primary production:** Total photosynthesis
+- **Net primary production:** After respiration losses
+- **Measured in:** grams/m²/year or kcal/m²/year
+
+**Factors affecting productivity:**
+- **Climate:** Temperature and rainfall
+- **Nutrient availability:** Nitrogen, phosphorus
+- **Soil quality:** pH, organic matter
+- **Solar radiation:** Intensity and duration
+
+#### Human Impact on Energy Flow
+**Agricultural systems:**
+- **Simplified food chains:** Few trophic levels
+- **High energy input:** Fertilizers, machinery
+- **Low efficiency:** Much energy lost as waste
+
+**Deforestation:**
+- **Reduced photosynthesis:** Less CO₂ fixation
+- **Soil erosion:** Loss of nutrients
+- **Habitat destruction:** Loss of biodiversity
+
+## 15.5 Biogeochemical Cycles
+
+### 15.5.1 Carbon Cycle
+
+#### Reservoirs
+**Major carbon reservoirs:**
+1. **Atmosphere:** CO₂ gas
+2. **Oceans:** Dissolved CO₂, carbonates
+3. **Living organisms:** Organic compounds
+4. **Fossil fuels:** Coal, oil, natural gas
+5. **Sediments:** Limestone, organic matter
+
+#### Processes
+**Photosynthesis:**
+- **Removes CO₂:** From atmosphere
+- **Stores carbon:** In plant tissues
+- **Transfers carbon:** Through food chains
+
+**Respiration:**
+- **Releases CO₂:** Back to atmosphere
+- **All organisms:** Perform respiration
+- **Decomposition:** Releases carbon from dead matter
+
+**Human activities:**
+- **Fossil fuel burning:** Releases stored carbon
+- **Deforestation:** Reduces CO₂ absorption
+- **Industrial processes:** CO₂

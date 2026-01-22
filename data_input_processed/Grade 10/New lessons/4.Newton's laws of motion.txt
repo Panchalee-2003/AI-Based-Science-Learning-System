@@ -1,0 +1,171 @@
+Grade: 10
+Subject: Science
+Lesson: Newton's laws of motion
+Source: Sri Lanka Government Textbook
+
+## 4.1 Introduction to Newton's Laws of Motion
+
+Sir Isaac Newton (1642-1727) was a great physicist who introduced the three laws of motion. These laws explain the relationship between forces acting on a body and its motion.
+
+Before studying Newton's laws, let us understand some basic concepts:
+
+**Force:** A push or pull acting on an object
+**Mass:** The amount of matter in an object
+**Acceleration:** Rate of change of velocity
+
+## 4.2 Newton's First Law of Motion (Law of Inertia)
+
+**Statement:** An object at rest remains at rest, and an object in motion continues in a straight line with constant velocity unless acted upon by a net external force.
+
+**Inertia:** The tendency of an object to resist changes in its state of motion.
+
+### Examples of First Law:
+1. A book lying on a table remains at rest until someone pushes it
+2. When a car suddenly stops, passengers lurch forward
+3. A ball rolling on the ground eventually stops due to friction
+4. Spacecraft continue in their orbits without engines
+
+### Mass and Inertia:
+- Greater mass means greater inertia
+- A heavy object is harder to start moving than a light object
+- A heavy object is harder to stop once moving
+
+## 4.3 Newton's Second Law of Motion
+
+**Statement:** The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass.
+
+**Mathematical Expression:**
+```
+F = ma
+```
+
+Where:
+- F = net force (Newtons, N)
+- m = mass (kilograms, kg)  
+- a = acceleration (meters per second squared, m/s²)
+
+### Key Points:
+- Force and acceleration are in the same direction
+- For the same force, greater mass means smaller acceleration
+- For the same mass, greater force means greater acceleration
+
+### Examples:
+1. Pushing a shopping cart: harder push (greater force) = faster acceleration
+2. A heavy truck needs more force to accelerate than a bicycle
+3. Rocket propulsion: force of expelled gases causes acceleration
+
+### Unit of Force:
+The Newton (N) is defined as the force that gives a mass of 1 kg an acceleration of 1 m/s².
+
+## 4.4 Newton's Third Law of Motion
+
+**Statement:** For every action, there is an equal and opposite reaction.
+
+### Key Points:
+- Forces always occur in pairs
+- The two forces are:
+  - Equal in magnitude
+  - Opposite in direction
+  - Acting on different objects
+  - Acting simultaneously
+
+### Examples:
+1. **Walking:** You push the ground backward (action), ground pushes you forward (reaction)
+2. **Swimming:** You push water backward (action), water pushes you forward (reaction)
+3. **Rocket:** Gas is expelled downward (action), rocket moves upward (reaction)
+4. **Gun firing:** Bullet moves forward (action), gun recoils backward (reaction)
+
+### Common Misconceptions:
+- The forces don't cancel because they act on different objects
+- Action and reaction forces are simultaneous
+
+## 4.5 Applications of Newton's Laws
+
+### Daily Life Applications:
+1. **Seatbelts:** Prevent passengers from continuing forward motion when car stops
+2. **Airbags:** Reduce force by increasing stopping time
+3. **Parachutes:** Increase air resistance to slow down falling
+4. **Skateboarding:** Push against ground to move forward
+
+### Technology Applications:
+1. **Rocket propulsion:** Based on third law
+2. **Jet engines:** Based on third law
+3. **Car brakes:** Friction forces slow down the car
+4. **Spacecraft navigation:** Use of thrusters
+
+## 4.6 Problem Solving with Newton's Laws
+
+### Steps to Solve Problems:
+1. Identify all forces acting on the object
+2. Draw a free-body diagram
+3. Choose a coordinate system
+4. Apply Newton's second law (F = ma)
+5. Solve for unknown quantities
+
+### Example Problem:
+A 50 kg student is pushed with a force of 200 N. What is the acceleration?
+
+**Given:**
+- m = 50 kg
+- F = 200 N
+
+**Find:** acceleration (a)
+
+**Solution:**
+F = ma
+200 N = 50 kg × a
+a = 200 N ÷ 50 kg
+a = 4 m/s²
+
+## 4.7 Forces in Nature
+
+### Types of Forces:
+1. **Contact forces:** Require physical contact
+   - Friction
+   - Normal force
+   - Tension
+   - Applied force
+
+2. **Non-contact forces:** Act without physical contact
+   - Gravitational force
+   - Electromagnetic force
+   - Nuclear force
+
+### Equilibrium:
+When net force = 0, object is in equilibrium
+- No acceleration
+- Velocity remains constant
+- Can be at rest or moving with constant velocity
+
+## Exercise
+
+**1.** State Newton's three laws of motion in your own words.
+
+**2.** Why do passengers in a bus lurch forward when the bus suddenly stops?
+
+**3.** A force of 10 N acts on a 2 kg object. Calculate the acceleration.
+
+**4.** Explain why a rocket can work in space where there is no air to push against.
+
+**5.** What happens to the acceleration of an object if the force is doubled while mass remains constant?
+
+**6.** Give two examples where you experience Newton's third law in daily life.
+
+## Summary
+
+• Newton's First Law explains inertia and the tendency of objects to maintain their state of motion
+• Newton's Second Law (F = ma) relates force, mass, and acceleration
+• Newton's Third Law states that forces always occur in action-reaction pairs
+• These laws apply to all objects from atoms to galaxies
+• Understanding these laws helps explain and predict motion in our daily lives
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Newton's laws | නිව්ටන්ගේ නියම | Newtonge niyama |
+| Inertia | අන්තස්ථිතිය | anthasthitiya |
+| Force | බලය | balaya |
+| Mass | ස්කන්ධය | skandhaya |
+| Acceleration | ත්වරණය | thvaranaya |
+| Action-reaction | ක්‍රියා-ප්‍රතික්‍රියා | kiriya-prathikriya

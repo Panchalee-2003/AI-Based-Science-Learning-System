@@ -1,0 +1,469 @@
+Grade: 7
+Subject: Science
+Lesson: Sources of Energy
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Energy is fundamental to our daily existence and the functioning of modern society. From the moment we wake up to the time we sleep, we rely on various sources of energy to power our activities, heat our homes, cook our food, and enable transportation and communication.
+
+**Key Question:** Do you know that to engage in every day-to-day activity you need energy? We get energy from the sources of energy.
+
+**Learning Objectives:**
+- Understand the difference between renewable and non-renewable energy sources
+- Explore various renewable energy sources and their applications
+- Learn about non-renewable energy sources and their characteristics
+- Study the advantages and disadvantages of different energy sources
+- Understand sustainable energy usage practices
+- Develop awareness of environmental impact of energy choices
+- Apply energy conservation principles in daily life
+
+## Daily Energy Applications
+
+**Real-World Connection:** The Table 19.1 shows some day-to-day activities and their sources of energy.
+
+### Table 19.1: Different Activities and Energy Sources
+
+| Activity | Energy Source |
+|----------|---------------|
+| Boiling water, cooking | Firewood, L.P. gas, electricity |
+| Transportation | Petrol, diesel |
+| Drying clothes and different things | Solar energy (Sun) |
+| Using the TV, radio, computer | Electricity |
+| Operating machines in factories | Electricity, diesel |
+
+**Key Insight:** Different activities require different types of energy sources, each with unique characteristics and applications.
+
+==================================================
+CLASSIFICATION OF ENERGY SOURCES
+==================================================
+
+**Fundamental Division:** Energy sources can be divided into two groups:
+
+1. **Renewable energy sources**
+2. **Non-renewable energy sources**
+
+**Visual Comparison:**
+[Note: Figure 19.1 shows renewable energy sources]
+[Note: Figure 19.2 shows non-renewable energy sources]
+
+## Activity 19.1: Understanding Renewable vs Non-Renewable Energy
+
+**Objective:** Demonstrate the concepts of renewable and non-renewable energy sources through hands-on simulation
+
+**Materials Needed:**
+- Two same sized glass fish tanks
+- Three same sized cups
+- Another cup half the size of the other cups
+- Four buckets
+
+**Method:**
+1. Name the two tanks as "A" and "B"
+2. Ask two of your friends to be near the tank "A" and another two near the tank "B"
+3. Fill ¾ of each tank with water
+4. Give two same sized cups to the friends near tank "A"
+5. Give the other two cups to the friends near tank "B"
+6. **Tank A Process:**
+   - Ask one friend near the tank "A" to take out a cup of water from the tank
+   - Ask the other to put a cup of water into the tank
+   - Notice the level of water in the tank
+7. **Tank B Process:**
+   - Ask the friend with the big cup who is near the tank "B" to take out a cup of water from the tank
+   - Ask the other friend with the smaller cup to put a cup of water into the tank
+   - Notice the level of water in the tank "B"
+
+**Key Finding:** 
+- **Tank "A"** represents renewable energy sources
+- **Tank "B"** represents non-renewable energy sources
+
+## Definitions
+
+### Renewable Energy Sources
+
+**Definition:** Renewable energy sources are energy sources that are reproduced during use or within a short period of time after use.
+
+**Examples:**
+- **Sun** - Solar energy
+- **Wind** - Wind power
+- **Geothermal energy** - Earth's internal heat
+- **Flowing water** - Hydroelectric power
+- **Bio-mass** - Organic materials
+
+### Non-Renewable Energy Sources
+
+**Definition:** Non-renewable sources are not reproduced after use. Otherwise it takes a long period of time to be reproduced.
+
+**Examples:**
+- **Fossil fuel** - Coal, oil, natural gas
+- **Natural gas** - Methane and other hydrocarbons
+- **Coal** - Ancient plant matter
+- **Nuclear power** - Uranium and other radioactive materials
+
+==================================================
+RENEWABLE ENERGY SOURCES
+==================================================
+
+## 1. Solar Power
+
+**Primary Source:** Solar power gives us light as well as heat. The reason for the wind in the atmosphere and waves in the sea is also solar power.
+
+**Common Applications:** In some houses, solar heaters can be seen on roofs. These heaters are used to boil water for purposes such as bathing.
+
+[Note: Figure 19.3 shows a solar heater on roof]
+
+### Activity 19.2: Constructing a Simple Solar Heater
+
+**Objective:** Build and understand how solar heaters work
+
+**Materials Needed:**
+- A water tank
+- A rubber pipe
+- Plastic pipes
+- A black coloured coverlet
+
+**Method:**
+1. Prepare the set up as shown in the figure. It is a model of a solar heater
+2. Record the temperature of the water in the tank
+
+**How Solar Heaters Work:**
+- There is a longer pipe of which the surface is black in the panel
+- It is fixed on a black coloured surface too
+- It should be fixed in a manner as to allow solar heat to fall on the panel
+- As the black coloured surface absorbs more solar heat, the water inside the pipe is heated by solar heat
+- The heated water flows to the water tank through the pipe above the water tank
+- Cool water is at the bottom of the tank
+- That water flows into the coiled pipe through the pipe at the bottom
+- When that water is also heated, it flows to the tank through the pipe above
+- As this is a continuous process, water can be heated by this process
+
+[Note: Figure 19.4 shows the solar heater model with hot water panel and cold water tank]
+
+### Activity 19.3: Effect of Solar Heater Size on Function
+
+**Objective:** Investigate how the size of solar cookers affects their efficiency
+
+**Materials Needed:**
+- Several torch reflectors of different sizes
+- Several matchsticks
+- Clay
+
+**Method:**
+1. Fix a matchstick in the hole of the torch reflector with the help of clay
+2. Turn the reflector towards sunlight
+3. Place it in a position in which the top of the match is set at the point where sunlight is collected
+4. Measure the time it takes to light the match
+5. Do this experiment by using torch reflectors of different sizes
+6. Measure the time at each occasion
+
+**Observation:** You will observe that the time taken to light the match is decreased when the size of the reflector increases. A similar process takes place in the solar heat cooker too.
+
+**Key Principle:** When the area of a solar heat cooker is increased, the amount of heat that can be obtained from it also increases.
+
+### Solar Energy Applications
+
+**Electricity Generation:** Solar energy is transformed to electricity by solar cells. Solar cells were first produced to provide electricity to artificial satellites. At present, they are used in calculators, experimental electric cars, street lamps and airplanes.
+
+**Modern Applications:**
+- **Street Lighting:** Solar-powered street lamps
+- **Transportation:** Solar-powered vehicles
+- **Residential Use:** Home electricity systems
+- **Commercial Use:** Large-scale solar farms
+
+[Note: Figure 19.6a shows a street lamp operating from solar batteries]
+[Note: Figure 19.6b shows a vehicle operating from solar batteries]
+
+### Solar Energy: Advantages and Disadvantages
+
+**Advantages:**
+- Renewable and profitable
+- Clean energy source
+- No ongoing fuel costs
+- Low maintenance
+
+**Disadvantages:**
+- Solar batteries are very expensive
+- Cloudy sky reduces the effectiveness of solar batteries
+- The electricity generated by solar power can be stored in batteries, however, only small amount of electricity can be stored in batteries
+- Batteries should be disposed in a proper method after discharging
+- Improper disposal will cause environmental pollution
+
+[Note: Figure 19.7 shows a bus stop which lights up in the night using solar power stored during the day time]
+
+## 2. Wind Power
+
+**Formation Process:** Solar power heats different places of the earth unevenly. When the air is more heated, it rises up generating a low pressure area in the atmosphere. The cool air from other places flows into the gap. This circulation of cool air is called the wind.
+
+**Historical Uses:** Ancient man has used wind for many purposes:
+- **Cleaning paddy** - Separating grain from chaff
+- **Grinding grain** - Using windmills
+- **Transportation** - Sail boats
+
+### Activity 19.5: Generating Electricity Using Wind Power
+
+**Objective:** Demonstrate how wind power can generate electricity
+
+**Materials Needed:**
+- A car cassette motor of 12 V
+- A LED bulb
+- A biscuit tin (diameter: 14 cm, height: 10 cm)
+- Three plastic water bottles of one litre each (without water)
+- Three mega bottle lids
+- Three bolt nails
+- A small pulley which can be fixed to the axis of the motor
+- Twine or any other thread
+
+**Method:**
+1. Fix the three mega bottle lids at a similar distance to the biscuit tin with the bolt nails
+2. Fix three wind blades made by cutting and removing a part of the bottle, to those three bottle lids
+3. Do not forget to fix the bottle lids towards corner of the biscuit tin and not in the middle
+4. Fix the small pulley to the axis of the motor
+5. Connect the car cassette motor of 12 V with the twine thread in a manner as to be able to rotate it
+6. Connect a LED to the motor and rotate the turbine with the help of a fan
+7. Record your observations
+8. Increase the speed of the wind flow and observe the lighting of the LED
+
+**Result:** It can be decided that electricity is produced there as the LED is lighting. It is visible that electricity can be generated with the help of wind power.
+
+### Wind Power: Advantages and Disadvantages
+
+**Advantages:**
+- Does not cause any air pollution
+- Can be obtained free of charge
+- Less environmental damage
+
+**Disadvantages:**
+- Wind sufficient to generate electricity can be found in limited areas
+- Sound pollution takes place due to electricity generators powered by wind
+- Intermittent power generation
+- Visual impact on landscapes
+
+## 3. Geothermal Energy
+
+**Definition:** Thermal energy generated and stored in the earth is known as geothermal energy.
+
+**Formation Process:** Below earth's crust there is a hot and molten rock called magma. Because of this high temperature in this layer, the water gets heated and turns into steam. This steam is pumped out to turn a turbine. This turbine operates a dynamo and generates electricity.
+
+**Generation Process:**
+1. Hot magma heats underground water
+2. Water turns into steam
+3. Steam is piped to surface
+4. Steam drives turbines
+5. Turbines generate electricity
+
+[Note: Figure 19.9 shows generating electricity using geothermal energy]
+
+### Sri Lankan Applications
+
+**Hot Springs:** The hot thermal springs (hot water springs) in different areas in Sri Lanka are examples for instances where geothermal energy is used.
+
+**Future Potential:** More experiments should be carried out about generating energy from these thermal springs.
+
+### Geothermal Energy: Advantages and Disadvantages
+
+**Advantages:**
+- Very profitable because energy in deep down the earth's crust is used
+- Reliable and consistent power
+- Low operating costs
+- Small land footprint
+
+**Disadvantages:**
+- Places of earth with very high temperature are very deep in the earth's crust
+- To use geothermal energy, the earth has to be drilled very deep
+- It needs a lot of energy and high cost
+- Many hazardous gases and many chemicals can seep up from underground
+- Finding a way to safely dispose of them is very difficult and dangerous
+- Environmental impact from drilling
+
+## 4. Energy of Flowing Water
+
+**Historical Use:** From ancient time, people used the energy of flowing water to rotate water turbines. Those wheels were used to grind grain.
+
+**Modern Application:** Electricity can be generated by using the energy of the flowing water. A location where electricity is generated using water is known as a hydropower station.
+
+[Note: Figure 19.10 shows an old water wheel]
+
+### Assignment 19.1: Water Wheel Construction
+
+**Objective:** Build a simple water wheel to demonstrate hydro energy
+
+**Materials:**
+- Cork
+- Bicycle spoke
+- Yoghurt spoons
+- Papers
+- Clips
+
+**Method:**
+1. Use a cork, a bicycle spoke, yoghurt spoons, papers, clips and prepare a water wheel
+2. Hold the wheel to a flow of water and make a thread to coil in the cork
+3. Prepare a method to lift a weight using the thread
+
+### Activity 19.6: Generating Electricity with Water Current
+
+**Objective:** Demonstrate hydroelectric power generation
+
+**Materials Needed:**
+- 12V car cassette motor
+- A LED
+- A biscuit tin (diameter: 14 cm, height: 10 cm)
+- Eight mega bottle lids
+- Eight bolt nails
+- A small pulley
+- Twine or thread
+
+**Method:**
+1. Fix the eight mega bottle lids at a similar distance to the biscuit tin with the bolt nails
+2. Do not forget to fix the bottle lids towards corner of the biscuit tin, not in the middle
+3. Fix the small pulley to the axis of the motor
+4. Connect the car cassette motor of 12V with the twine thread in a manner as to be able to rotate it
+
+**Result:** Electricity can be generated by using the energy of the flowing water.
+
+### Hydropower Station Operation
+
+**Process:**
+1. **Dam Construction:** A concrete dam is constructed by obstructing the flow of water to generate hydro electricity
+2. **Reservoir Creation:** An artificial reservoir is created by that
+3. **Water Flow:** The water thus collected in the reservoir is carried to the power station located in a lower level through tunnels and pipes
+4. **Turbine Operation:** That water current is used to rotate the turbines
+5. **Electricity Generation:** Dynamos (electricity generators) produce electricity by rotating turbines
+
+[Note: Figure 19.12 shows a model of a hydropower station]
+
+### Hydropower: Advantages and Disadvantages
+
+**Advantages:**
+- Environmental friendly source of energy
+- Profitable long-term investment
+- Clean energy with no fuel costs
+- Provides flood control and water storage
+
+**Disadvantages:**
+- High initial cost of constructing a hydropower station
+- Due to artificial reservoirs, animals lose their habitats
+- Reservoirs are filled with sediment which cause issues
+- In Sri Lanka, it is not possible to construct new hydropower stations
+- All the possible locations have been used so far
+- If the expected amount of rain is not obtained, it is not possible to operate hydropower stations
+
+## 5. Energy of Biomass
+
+**Definition:** Biomass energy is the energy which is contained inside the animals and plant materials. Firewood is also considered as biomass.
+
+**Heat Generation:** The amount of heat generated depends on the type of firewood.
+
+**Global Applications:**
+- **India:** Dried cow dung is used as a fuel to prepare food
+- **Government Support:** Indian government encourages people to use cow dung to make biogas and use it as a fuel
+- **Renewable Nature:** Fuels produced using plant materials are considered as renewable energy sources
+
+**Sustainability Principle:** As long as we continue to plant new trees to replace those cut down, we will always be able to get those fuels.
+
+## For Extra Knowledge
+
+### Alternative Fuels
+**Gasohol:** In some countries, Gasohol which is a mixture of petrol (gasoline) and alcohol is used as a fuel for vehicles.
+
+**Innovative Cooking:** 
+- Electric rice cooker is used in many homes to cook rice
+- NERD institute has introduced a cooker that needs pieces of coconut shells as fuel
+- It can be used instead of the electric rice cooker
+
+==================================================
+NON-RENEWABLE ENERGY SOURCES
+==================================================
+
+## 1. Mineral Oil
+
+**Definition:** Mineral oil is a fossil fuel. Fossils are made out of plant and animal matter, subjected to different reactions underground. The fuels extracted from these fossils are called fossil fuels.
+
+**Formation:** Mineral oil is trapped among the rocks in the earth's crust. Metal tubes should be drilled inside these rocks to take the mineral oil.
+
+**Common Uses:** Mineral oil is a very common fuel used in factories and in transportation.
+
+### Advantages and Disadvantages
+
+**Advantages:**
+- Easy to use (handle)
+- Can be converted to energy by modern machines easily
+- High energy density
+- Well-established infrastructure
+
+**Disadvantages:**
+- Limited supply
+- Emitting gas pollutants when combust
+- Environmental pollution
+- Price volatility
+- Geopolitical dependencies
+
+### Petroleum Products
+
+**Crude Oil Processing:** Crude oil is refined to produce various fuels:
+- **Diesel** - For heavy vehicles and generators
+- **Kerosene** - For heating and lighting
+- **Petrol** - For cars and light vehicles
+
+[Note: Figure 19.13 shows crude oil and fuels extracted from it]
+
+## 2. Coal
+
+**Definition:** Coal is also a fossil fuel similar to mineral oil. Coal mines are found among the inner rock layers of the earth.
+
+**Properties:**
+- **Heat Generation:** A lot of heat can be generated by combustion of coal
+- **Handling:** Can be handled easily
+- **Extraction:** Easy to excavate coal mines from earth and easy to combust
+- **Availability:** There are more coal (mines) than mineral oil (mines) in the world
+
+### Advantages and Disadvantages
+
+**Advantages:**
+- Abundant supply globally
+- High energy content
+- Easy to transport and store
+- Established technology
+
+**Disadvantages:**
+- The gases emitted after combustion of coal cause environmental pollution
+- High carbon emissions
+- Mining environmental impact
+- Health hazards from air pollution
+
+[Note: Figure 19.14 shows a lump of coal with marks of leaves]
+
+## 3. Natural Gases
+
+**Definition:** The methane gases trapped within the rocks of the earth's crust are known as natural gases. Natural gases are also a type of fossil fuel.
+
+**Extraction:** Metal tubes are drilled into the rocks and these gases are taken out.
+
+**Uses:** Natural gases are used to cook food and in cold countries they are used to heat the houses.
+
+**Natural Gas Applications:**
+- **Cooking:** Residential and commercial cooking fuel
+- **Heating:** Space heating in cold climates
+- **Industrial Use:** Manufacturing processes
+- **Power Generation:** Electricity production
+
+[Note: Figure 19.15 shows an instance of burning natural gases emitted from ground]
+
+### Natural Gas: Advantages and Disadvantages
+
+**Advantages:**
+- Cheap and easy to use
+- Pollution is less than coal and mineral oil
+- Clean burning fuel
+- High energy efficiency
+- Reliable supply
+
+**Disadvantages:**
+- Supply is limited
+- Infrastructure required for distribution
+- Safety concerns with gas leaks
+- Non-renewable resource
+
+## 4. Nuclear Power
+
+**Energy

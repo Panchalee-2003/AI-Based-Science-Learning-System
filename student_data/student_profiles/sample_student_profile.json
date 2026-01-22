@@ -1,0 +1,37 @@
+{
+  "student_id": "student_001",
+  "grade": "Grade 10",
+  "created_at": "2025-12-15T08:30:00Z",
+  "total_interactions": 45,
+  "accuracy_percentage": 78.5,
+  "average_time_seconds": 125.3,
+  "last_updated": "2025-12-30T10:32:00Z",
+  "learning_profile": {
+    "preferred_difficulty": "medium",
+    "strong_topics": [
+      "Chemical basis of life",
+      "Motion in a straight"
+    ],
+    "weak_topics": [
+      "Newton's laws of motion",
+      "Friction"
+    ],
+    "learning_pace": "moderate",
+    "misconception_prone": [
+      "Confusing speed and velocity",
+      "Misunderstanding inertia concepts"
+    ]
+  },
+  "recent_performance": {
+    "last_quiz_score": 82.0,
+    "improvement_trend": "increasing",
+    "time_spent_learning": "2.5 hours",
+    "concepts_mastered": 12,
+    "concepts_need_practice": 8
+  },
+  "adaptive_recommendations": [
+    "Focus on Newton's laws practice problems",
+    "Review friction calculations with real-world examples",
+    "Continue with current level chemistry topics"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "Grade_10_Chemical basis of life": {
+    "grade": "Grade 10",
+    "lesson": "Chemical basis of life",
+    "topic": "Organic compounds",
+    "misconceptions": [
+      {
+        "type": "Water_organic_confusion",
+        "frequency": 15,
+        "percentage": 37.5,
+        "description": "Students often think water (H2O) is an organic compound because it's essential for life",
+        "correction_strategy": "Emphasize that organic compounds must contain carbon atoms",
+        "common_answers": ["Water", "Sugar", "Salt"],
+        "teaching_approach": "Use contrast examples: water (inorganic) vs glucose (organic)"
+      },
+      {
+        "type": "Carbon_compound_misunderstanding",
+        "frequency": 10,
+        "percentage": 25.0,
+        "description": "Confusion about which compounds contain carbon and which are organic",
+        "correction_strategy": "Clarify that not all carbon-containing compounds are organic",
+        "common_answers": ["CO2 is organic", "All carbon compounds are organic"],
+        "teaching_approach": "Distinguish between organic and inorganic carbon compounds"
+      }
+    ]
+  },
+  "Grade_10_Motion in a straight": {
+    "grade": "Grade 10",
+    "lesson": "Motion in a straight",
+    "topic": "Speed and velocity",
+    "misconceptions": [
+      {
+        "type": "Speed_velocity_confusion",
+        "frequency": 20,
+        "percentage": 50.0,
+        "description": "Students treat speed and velocity as identical concepts",
+        "correction_strategy": "Emphasize that velocity includes direction, speed does not",
+        "common_answers": ["They are the same", "Both are distance/time"],
+        "teaching_approach": "Use vector diagrams and real-world examples with direction"
+      }
+    ]
+  },
+  "Grade_10_Newton's laws of motion": {
+    "grade": "Grade 10",
+    "lesson": "Newton's laws of motion",
+    "topic": "Force and mass",
+    "misconceptions": [
+      {
+        "type": "Mass_weight_confusion",
+        "frequency": 12,
+        "percentage": 33.3,
+        "description": "Students interchange mass and weight as the same concept",
+        "correction_strategy": "Explain mass is constant, weight depends on gravity",
+        "common_answers": ["Mass and weight are the same", "Mass changes with location"],
+        "teaching_approach": "Demonstrate with scales and explain gravitational force"
+      },
+      {
+        "type": "Inertia_misunderstanding",
+        "frequency": 8,
+        "percentage": 22.2,
+        "description": "Students think objects naturally come to rest without external forces",
+        "correction_strategy": "Use space examples and friction vs inertia distinction",
+        "common_answers": ["Objects stop moving naturally", "Friction causes inertia"],
+        "teaching_approach": "Demonstrate with low-friction surfaces and air hockey tables"
+      }
+    ]
+  }
+}

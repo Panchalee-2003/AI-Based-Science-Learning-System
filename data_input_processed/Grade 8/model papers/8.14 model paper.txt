@@ -1,0 +1,86 @@
+Lesson Name: 14. Phenomena and exploration associated with solar system
+
+--------------------------------------------------------------------------------
+Section A: Multiple Choice Questions (MCQs)
+1. Which planet in our solar system has the longest rotational time, taking 243 Earth days to turn once around its axis?
+    ◦ A) Mercury
+    ◦ B) Venus
+    ◦ C) Mars
+    ◦ D) Jupiter
+    ◦ Answer: B
+2. What is the primary reason for the occurrence of seasonal changes on Earth?
+    ◦ A) The distance between the Earth and the Sun
+    ◦ B) The revolution of the Earth with a 23.5° tilt to its orbital plane
+    ◦ C) The rotation of the Earth on its axis
+    ◦ D) The phases of the moon
+    ◦ Answer: B
+3. During which moon phase does a solar eclipse occur?
+    ◦ A) Full moon
+    ◦ B) New moon
+    ◦ C) First quarter
+    ◦ D) Waning gibbous
+    ◦ Answer: B
+4. Who was the first person to set foot on the moon during the Apollo 11 mission in 1969?
+    ◦ A) Yuri Gagarin
+    ◦ B) John Glenn
+    ◦ C) Neil Armstrong
+    ◦ D) Michael Collins
+    ◦ Answer: C
+5. Which unit is used by scientists to measure the vast distances between stars?
+    ◦ A) Kilometer
+    ◦ B) Million kilometer
+    ◦ C) Light year
+    ◦ D) Astronomical unit
+    ◦ Answer: C
+
+--------------------------------------------------------------------------------
+Section B: Short Answer Questions
+1. Define "rotational time" and "revolutional time" of a planet.
+    ◦ Answer: Rotational time is the time taken by a planet to turn once around its own axis (a day), while revolutional time is the time taken to revolve once around the sun (a year).
+2. What are the names of the two areas identified in the shadow of the moon or Earth during an eclipse?
+    ◦ Answer: The umbra (total shadow) and the penumbra (partial shadow).
+3. Name the first artificial satellite launched into space and the country responsible for it.
+    ◦ Answer: Sputnik-1, launched by the Soviet Union on October 4th, 1957.
+4. Which star does not appear to change its position in the night sky, and why?
+    ◦ Answer: The Polaris (North Star); it does not change position because it is located in line with the axis of the Earth.
+5. What is the "Zodiac" in astronomy?
+    ◦ Answer: The twelve signs (constellations) named in the outer space through which the sun apparently moves as the Earth revolves.
+
+--------------------------------------------------------------------------------
+Section C: Long Answers / Essays
+1. Explain the concepts of rotation and revolution using the dancer analogy provided in the sources.
+    ◦ Answer: Imagine a dancer on a stage. When the dancer spins around their own vertical body line, it is called rotation, similar to a planet turning on its axis to create a day. At the same time, if the dancer moves in a circular path around an imaginary point on the stage, it is called revolution, representing a planet's orbit around the sun to create a year.
+2. Describe how seasonal changes occur on Earth based on its position on June 21st and December 22nd.
+    ◦ Answer: On June 21st, the sun's rays fall perpendicular to the Northern Hemisphere because of the Earth's 23.5° tilt, resulting in summer there and winter in the Southern Hemisphere. On December 22nd, the rays fall perpendicular to the Southern Hemisphere, causing summer there and winter in the Northern Hemisphere.
+3. Compare and contrast Solar Eclipses and Lunar Eclipses.
+    ◦ Answer: A solar eclipse occurs on a new moon day when the moon passes between the Sun and Earth, casting a shadow on Earth. A lunar eclipse occurs on a full moon day when the Earth comes between the Sun and the Moon, casting its shadow on the Moon. Solar eclipses are dangerous to watch with the naked eye, whereas lunar eclipses are safe to observe.
+4. Discuss the historical significance of the Apollo 11 mission and the statement made by Neil Armstrong.
+    ◦ Answer: Apollo 11 was the first manned mission to land on the moon (July 21, 1969). Upon landing, Neil Armstrong stated, "This is a small footstep for a man but a giant leap for man-kind," signifying that while the physical act was small, the technological and scientific achievement for humanity was monumental. The astronauts also left a plate stating they came in peace for all mankind.
+5. Explain the idea of "Geo-stationary satellites" as proposed by Sir Arthur C. Clarke.
+    ◦ Answer: Clarke proposed that if a satellite orbits the Earth at the same speed as the Earth's rotation and at a specific height, it would appear stationary from the ground. He clarified that positioning three such satellites around the globe could provide worldwide communication coverage, effectively turning the world into a "global village".
+
+--------------------------------------------------------------------------------
+Section D: Problem Solving / Case Studies
+1. Case Study: A student in England (Northern Hemisphere) is experiencing winter. What season is a student in New Zealand (Southern Hemisphere) experiencing simultaneously? Explain why.
+    ◦ Answer: The student in New Zealand is experiencing summer. This is because the Earth's tilt causes the Sun's rays to fall with an inclination on one hemisphere while falling perpendicularly on the other.
+2. Problem Solving: Why don't the planets fall into the sun despite the immense gravitational force pulling them inward?
+    ◦ Answer: Planets do not fall into the sun because they maintain a constant speed of revolution. This motion creates a balance that prevents them from being destroyed by the sun's gravitational pull.
+3. Case Study: While observing the night sky between 7:00 PM and 8:00 PM, you see a "star-like" object moving steadily through the constellations. Based on the sources, what is this object?
+    ◦ Answer: It is an artificial satellite. If it had been a "falling star" that vanished quickly, it would have been a meteor.
+4. Problem Solving: A person wants to observe a total solar eclipse. Where must they be positioned within the moon's shadow to see it, and for how long will it last at maximum?
+    ◦ Answer: They must be in the umbra area of the moon's shadow. The maximum duration for a total solar eclipse at a single point on Earth is 7.5 minutes.
+5. Case Study: An ancient navigator is lost at night in a large plain in Sri Lanka. Which constellation and specific star should they look for to find the North, and why is it sometimes difficult to see?
+    ◦ Answer: They should look for the Ursa Minor constellation to find the Polaris (North Star). In Sri Lanka, Polaris is very close to the horizon, making it visible only from large plains, sea shores, or hilltops.
+
+--------------------------------------------------------------------------------
+Section E: Practical / Applied
+1. How can you construct a simple model of the solar system using Styrofoam balls? List three planets and their suggested model diameters.
+    ◦ Answer: Select Styrofoam balls and paint them: Mercury (1.0 cm, Orange), Earth (2.0 cm, Dark Blue), and Jupiter (10.0 cm, Orange). Fix them to a wooden strip in their order from the sun.
+2. Describe a safe method for students to observe a solar eclipse.
+    ◦ Answer: Students should never watch with naked eyes. They can use specialized eye covers/goggles or, more safely, project the image of the eclipse onto a screen using a mirror or a telescope.
+3. Outline how to make a simple "water rocket" and explain why it rises.
+    ◦ Answer: Use a plastic bottle partially filled with water and pump air into it. When the bottle unplugs, the water is pushed out, providing an upward force that makes the rocket rise.
+4. How would you use a "clinometer" to measure the altitude of a star or planet?
+    ◦ Answer: Fix the clinometer so it can turn on a horizontal plane. Sight the celestial object through the instrument and read the angle of inclination (altitude) shown on the scale.
+5. Describe how to demonstrate the orbital distance of planets to scale in a school playground.
+    ◦ Answer: Use a large yellow balloon as the Sun at the center. Draw circles with a measuring tape using scaled ratios (e.g., Earth at 1.50m, Jupiter at 7.78m) and place name boards for each planet at the correct circle.

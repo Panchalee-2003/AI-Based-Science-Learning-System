@@ -1,0 +1,167 @@
+Grade: 7
+Subject: Science
+Lesson: Sound
+Source: Sri Lanka Government Textbook
+
+Production of sound
+We hear various sounds frequently in our day-to-day life. Sounds of birds, sounds of radio and television are some of them. Let us do Activity 11.1 to find out more about the sounds we hear.
+ 
+Activity 11.1
+You will need :- A speaker, some pieces of polystyrene, connecting wire, dry cells Method:-
+	Connect the wires to the terminals of the speaker. Place the pieces of polystyrene on the speaker.
+	Connect one of the two free ends of wires
+to the dry cell.
+ 
+Speaker
+
+
+
+
+
+
+ 
+	Touch the other free end of the wires with the other terminal of the dry cell and remove at once. (Do not keep the wires connected to the dry cell)
+	Keep on touching and removing one end of the wires to the dry
+cell and record your observations.
+It is observed that pieces of polystyrene are thrown up, only when the
+speaker is connected to the dry cell.
+It means that pieces of polystyrene are thrown up, only when the speaker produces sound. This happens because of the to and fro movement of the speaker cone. This type of a speedy to and fro movement is known as vibration.
+It is clear that sound is generated due to the vibration of an object.
+Let us do Activity 11.2 to find out more about the generation of sound.
+ 
+ 
+
+It is observed that the polystyrene ball moves towards the vibrated tuning fork, when it is brought closer. The polystyrene ball moves only when there are vibrations in the tuning fork.
+Let us do Activity 11.3 to find out how our vocal sound is produced.
+A light trembling is felt to the fingers when speaking slowly. This trembling increases when the voice is increased. This type of trembling is felt because of the vibration of membranes in the throat which are known as vocal cords. That means, our vocal sound is produced because of the vibration of vocal cords in the throat.
+ 
+ 
+Instruments that produce sound
+
+Activity 11.4
+You will need :- A guitar, a drum, a flute,
+a tabla
+Method :-
+	Produce sound using the sources of
+sound that you are provided with.
+	Observe the part of sound source that
+vibrates when sound is produced.
+	Tabulate your findings.
+
+Compare your observations and findings with Table 11.1.
+Table 11.1  
+Sound source/ Instrument	Part that vibrates
+Guitar	Strings
+Drum	Membranes
+Flute	Air
+Tabla	Membranes
+Accordingly, it can be concluded that various musical instruments produce sound in various ways. Musical instruments can be categorized according to the part that vibrates to produce sound.
+ 
+Sound sources
+
+ 
+Vibration of strings
+ 
+Vibration of membranes
+ 
+Vibration of air
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Figure 11.5   Instruments that produce sound by vibrating strings
+ 
+Figure 11.6   Instruments that produce sound by vibrating membranes
+ 
+Figure 11.7	Instruments that produce sound by vibrating air
+ 
+Assignment 11.2
+	Listen carefully to some natural and artificial sounds heard in the environment and list them out. Tabulate them as given below, with the part that vibrates when producing sound. (method of producing sound)
+
+Sounds heard	Part that vibrates
+School bell	
+ 
+ 
+
+
+Activity 11.5
+You will need :- A bell jar, a vaccum pump, an electric bell, few dry cells, connecting wire, a switch
+Method :-
+●	Fix the electric bell in the bell jar as shown in the figure. Connect it to dry cells and to a switch to supply electricity.
+●	Connect a vacuum pump to the bell jar so that the jar can be evacuated.
+●	First, switch on the electric bell and record your observations.
+●	Then switch on the electric bell again while evacuating the air in the bell jar using the vacuum pump. Record your observations.
+ 
+ 
+Ringing of the electric bell can be heard, when the bell jar is filled with air. When the air in the bell jar is gradually evacuating, the ringing of the bell gradually fades. When the air in the bell jar is completely evacuated, ringing completely fades off.
+It is clear that ringing of the bell is heard only when there is air in the bell jar. Sound is not heard in a space where there is no air (in a vacuum). Thus, it is clear that a medium is essential for sound to propagate.
+We hear the voice of the teacher in the classroom, because sound travels through air towards our ears. But two astronauts in the space cannot hear each other because there is no air in the space for sound to travel through. Thus, it is clear that sound does not travel in an empty space and sound needs a medium to travel. Sound which is produced from a sound source, travels from where it is originated know as propagation of sound. We hear different sounds when sound propagate through air to our ears.
+Does sound travel only through air? Let us do Activity 11.6 to find out whether sound propagates through liquid and solid medium.
+Membrances
+ 
+Activity 11.6
+You will need :- Three plastic funnels, pieces of rubber tubes, membrances of balloons, a basin, Y tube, water
+Method :-
+●	Assemble the equipment as shown in the figure. Hold the funnels A and B on your ears and dip the funnel C in the basin of water.
+●	Make a sound near the funnel in water.
+ 
+of balloon
+A	B
+
+funnels	Y tube
+
+
+
+C
+ 
+●	Record your observations.	Figure 11.10
+ 
+Sound, made in water, can be heard well through funnels A and B. Thus, it is clear that sound travels through liquids like water.
+When shallow grounds are flooded, the sound of the vehicles travelling, the nearby roads can be heard louder than other days. The reason for that is sound travels through liquids faster than through air.
+Let us do Activity 11.7 to find out whether sound propagates through
+solid medium.
+You can hear your friend clearly. Thus, it is clear that sound propagates through the thread.
+Let us do Activity 11.8 to test whether sound travels through solid medium.
+
+ 
+ 
+The ‘tic’ sound of the clock can be heard through the table more clearly than through the air.
+It is clear by the above activities, that sound propagates faster through solid medium than gaseous medium.
+
+dolphins more intensely when we are in under water. But, the same sound emitted by them above water is heard very lightly. The reason for this is that sound travels faster through water than through air.
+ 
+The speed of propagation of sound through solid, liquid and gaseous media is different from each other. Sound propagates faster through solids than through liquids and gases. Speed of sound is least in gaseous medium.
+Table 11.2   Speed of sound according to medium
+Medium	Speed of sound (Meters per second)
+Air (gas)	330
+Water (liquid)	1500
+Steel (solid)	4500
+During lightning, thundering sound and the light emit at the same time. But we hear the sound after few seconds of seeing light. The reason for this is that the speed of sound is slower than that of light.
+
+ 
+ Exercises	
+1. Fill in the blanks using the words given below.
+ 
+
+

@@ -1,0 +1,94 @@
+# Grade 7 Science - Short Notes
+## 7.19 Sources of Energy
+
+### **Main Concept Definition**
+
+Energy sources are the materials or phenomena that provide the power needed for all daily activities, from cooking and transportation to operating electronic devices. This is important in science because understanding different energy sources helps us make informed decisions about power generation, environmental impact, and sustainable living. Energy powers our modern civilization, and choosing the right sources is crucial for meeting our needs while protecting the environment for future generations.
+
+### **Key Components and Principles**
+
+**Two Main Categories of Energy Sources:**
+1. **Renewable Energy Sources**: Can be replenished naturally in a short time
+   - Solar power (sunlight)
+   - Wind power
+   - Geothermal energy (heat from Earth)
+   - Hydroelectric power (flowing water)
+   - Biomass energy (plant and animal materials)
+
+2. **Non-renewable Energy Sources**: Cannot be replenished once used or take millions of years to form
+   - Fossil fuels (coal, oil, natural gas)
+   - Nuclear power (uranium)
+
+**Renewable Energy Types:**
+- **Solar Power**: Converts sunlight to heat and electricity
+  - Solar heaters for water heating
+  - Solar cells for electricity generation
+  - Applications: Street lights, calculators, electric vehicles
+
+- **Wind Power**: Uses wind to generate electricity
+  - Wind turbines convert wind motion to electrical energy
+  - Advantages: Clean, free, no air pollution
+  - Disadvantages: Limited locations, noise pollution
+
+- **Geothermal Energy**: Uses Earth's internal heat
+  - Steam from hot rocks turns turbines
+  - Applications: Hot springs in Sri Lanka
+  - Challenges: Deep drilling required, hazardous gases
+
+- **Hydroelectric Power**: Uses flowing water to generate electricity
+  - Dams create reservoirs to control water flow
+  - Water spins turbines to produce electricity
+  - Environmental impact: Habitat loss, sediment buildup
+
+- **Biomass Energy**: Energy from organic materials
+  - Firewood, dried cow dung, plant materials
+  - Biogas from organic waste
+  - Sustainable when new plants replace those used
+
+### **Real-Life Applications and Natural Systems**
+
+In natural systems, energy flows through ecosystems - the sun provides energy for plants through photosynthesis, plants provide energy for animals, and decomposers recycle organic matter. In our daily lives, we use energy for heating, cooking, transportation, and electronics. Understanding energy sources helps us appreciate our dependence on natural resources and the importance of developing sustainable alternatives. The sun's energy drives weather patterns and ocean currents, while Earth's internal heat creates hot springs and volcanic activity.
+
+**Energy Applications by Activity:**
+- **Cooking**: Firewood, LPG gas, electricity
+- **Transportation**: Petrol, diesel, electricity
+- **Heating**: Solar energy, electricity, fossil fuels
+- **Electronics**: Electricity from various sources
+
+### **Important Examples and Applications**
+
+**Fossil Fuel Types:**
+- **Mineral Oil**: Extracted from underground rock formations
+  - Products: Petrol, diesel, kerosene
+  - Advantages: Easy to handle, efficient energy conversion
+  - Disadvantages: Limited supply, air pollution
+
+- **Coal**: Formed from ancient plant matter
+  - High heat production, easy to excavate
+  - More abundant than oil worldwide
+  - Environmental pollution from combustion
+
+- **Natural Gas**: Methane trapped in rock formations
+  - Cleaner burning than coal and oil
+  - Used for cooking and heating
+  - Limited supply, still causes pollution
+
+**Nuclear Power:**
+- Uses radioactive elements like uranium
+- Very high energy output from small amounts
+- Applications: Electricity generation
+- Disadvantages: High costs, radioactive waste storage, accident risks
+
+**Sustainable Energy Practices:**
+- Use renewable energy sources whenever possible
+- Minimize electricity consumption
+- Choose efficient transportation (walking, cycling, public transport)
+- Use solar water heaters instead of electric heaters
+- Tune vehicle engines for fuel efficiency
+- Support hybrid and electric vehicles
+
+### **Summary of Significance**
+
+Energy sources power modern civilization and determine our environmental impact. Understanding the differences between renewable and non-renewable sources helps us make informed decisions about energy use and conservation. As fossil fuels become scarcer and environmental concerns grow, transitioning to renewable energy sources becomes increasingly important for sustainable development.
+
+In everyday life, energy source knowledge helps us make environmentally conscious choices, reduce energy costs, and contribute to environmental protection. For future scientific study, energy technology, environmental science, and engineering all build upon these fundamental concepts. As we face global challenges like climate change and energy security, understanding energy sources becomes crucial for developing sustainable solutions that meet our needs while preserving the planet for future generations.

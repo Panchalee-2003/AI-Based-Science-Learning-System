@@ -1,0 +1,377 @@
+Grade: 8
+Subject: Science
+Lesson: Life cycle of living organism
+Source: Sri Lanka Government Textbook
+
+# 8.12 Life Cycle of Living Organism
+
+## Introduction
+
+By observing the environment carefully, you will notice that all living beings are born from an egg/seed or as a small creature, and they pass through many different stages. A grown-up organism produces offspring of its own by the reproductive process. These stages are repeated in each generation and it ensures the survival of living organisms in the environment.
+
+**Definition:** The sequence of events in stages of development as a cyclic process, which a living organism passes from its birth to death is termed as a life cycle.
+
+### Activity 12.1: Studying Life Cycles
+
+Prepare life cycles of various organisms and compare them with the following examples:
+- Life cycle of frog
+- Life cycle of rat
+- Life cycle of cockroach
+- Life cycle of mosquito
+- Life cycle of paddy plant
+- Life cycle of jak plant
+
+**Understanding:** When you arrange stages of life cycles of plants and animals in order, you would understand that life cycles of organisms can be built up.
+
+## Life Cycles of Animals
+
+### Activity 12.2: Categorizing Animal Life Cycles
+
+**Two Categories:**
+
+1. **Animals with different morphological forms of stages**
+2. **Animals without different morphological forms of stages**
+
+**Observations:**
+- **No morphological differences:** Rat and human show similar appearance throughout stages (smaller size but similar to parents)
+- **Morphological differences:** Cockroach, butterfly, mosquito, and frog show changes in different stages
+
+### Development Patterns
+
+**Pattern 1: Direct Development**
+- Animals like rat born morphologically similar to parents but smaller in size
+- Human infants have similar appearance to adults despite different body size
+
+**Pattern 2: Indirect Development**
+- Some species have complicated life cycles
+- They go through different morphological forms before becoming adult
+- Going through different stages ensures survival
+- Adaptations of these stages for different environments secure their survival
+
+### Examples of Life Cycle Stages
+
+**Human Life Cycle Stages:**
+1. Infant
+2. Childhood
+3. Adolescence
+4. Adult
+
+**Butterfly Life Cycle:**
+- Egg hatches to larva
+- Larva becomes pupa
+- Pupa becomes beautiful butterfly with colorful wings
+- Each stage has different morphological features
+
+## Metamorphosis
+
+**Definition:** The process with different morphological changes in different stages of life cycle that some living organisms go through to become adults is referred to as metamorphosis.
+
+**Key Point:** Animals like rat and man who do not show morphological differences in life cycles do not have metamorphosis in their development.
+
+### Activity 12.3: Comparing Metamorphosis
+
+**Two Groups:**
+1. **Creatures with significant differences in stages of life cycle**
+2. **Creatures that do not have significant differences in stages of life cycle**
+
+**Examples:**
+- **Hatch similar to adult:** Cockroach, dragonfly, white ant (smaller but resemble adult)
+- **Hatch completely different:** Butterfly, mosquito, frog (completely different from adult)
+
+**Distribution:** Metamorphosis is commonly exhibited by insects and amphibians
+
+**Importance:** Metamorphosis is a reason for successful existence of insects
+
+### Types of Metamorphosis
+
+#### 1. Complete Metamorphosis
+
+**Definition:** Metamorphosis with significant morphological differences in the different stages
+
+**Characteristics:**
+- Feeding mechanism differs in each stage
+- Locomotion differs in each stage
+- **Example:** Larva feeds on plant leaves and moves using legs, butterfly feeds on nectar and flies
+
+**Examples:** Mosquito, butterfly
+
+#### 2. Incomplete Metamorphosis
+
+**Definition:** Metamorphosis that does not show any significant morphological and physiological changes in the stages of life cycle
+
+**Characteristics:**
+- Young hatched from egg is called nymph
+- Nymph is morphologically similar to adult with only slight changes
+- No pupal stage
+
+**Example:** Cockroach
+
+## Specific Life Cycles
+
+### Life Cycle of a Frog
+
+**Process:**
+1. **Egg laying:** Female frog lays eggs in water, covered with jelly-like layer
+2. **Hatching:** Tiny tadpole emerges from hatched egg
+3. **Tadpole stage:** Similar to fish, swims in water, breathes using gills, feeds on aquatic plants (herbivore)
+4. **Metamorphosis:** Many morphological changes occur within water for tadpole to become adult frog
+5. **Adult stage:** Completely different morphological features, has legs for locomotion and lungs for respiration, feeds on small insects (insectivore)
+
+### Life Cycle of a Butterfly (Complete Metamorphosis)
+
+**Stages:**
+1. **Egg:** Adult butterfly lays eggs
+2. **Larva:** Hatched larva is called caterpillar
+3. **Pupa:** Caterpillar becomes pupa after some time
+4. **Adult:** Pupa becomes butterfly
+
+**Detailed Features:**
+
+| Stage | Features |
+|-------|----------|
+| **Eggs** | Stick on lower surface of plant leaves |
+| **Larva (Caterpillar)** | Match surface they attach to, use legs for locomotion, feed on tender leaves, grow, have specified mouth parts, have hairs containing venom for protection |
+| **Pupa** | Inactive stage in pupal cocoon, does not feed, every part of butterfly body is formed, stick to surface |
+| **Adult** | Break cocoon to emerge, feed on nectar, have specialized organ called proboscis to suck nectar |
+
+### Life Cycle of a Cockroach (Incomplete Metamorphosis)
+
+**Stages:**
+1. **Egg:** Eggs are hatched
+2. **Nymph:** Smaller in size, physically similar to adult, no wings, not sexually matured
+3. **Adult:** Nymphs become adults by passing through number of nymphal stages (by shedding exoskeleton)
+
+**Process:** Nymphs become adults through multiple molting stages, gradually developing wings and sexual maturity
+
+## Life Cycles of Plants
+
+### Flowering Plants Life Cycle
+
+**Activity 12.4: Finding out about life cycles of flowering plants**
+
+**Stages:**
+1. **Seed**
+2. **Germination**
+3. **Seedling**
+4. **Mature plant**
+
+Flowering plants pass different stages from seed germination to growing to a mature plant.
+
+## Importance of Learning Life Cycles
+
+### Applications
+
+1. **For pest controlling**
+2. **For controlling disease vectors**
+3. **For conservation of biodiversity**
+
+## Pest Controlling
+
+### Definition
+
+**Pest:** An insect or other small animal that harms or destroys crops, garden plants, or trees that are useful
+
+**Importance:** Studying about life cycles and behavior of pests is important in controlling them
+
+### Case Study: Fruit Fly
+
+**Life Cycle and Damage:**
+- Adult female fly lays eggs by pricking fruits (mango, guava, etc.)
+- Larva feeds on flesh of fruit, gradually moving in by making tunnels
+- Fruits get rotten and become unsuitable for consumption
+- Value of fruit gets reduced
+
+**Control Strategy:**
+- **Target stage:** Larval stage is most likely and easiest way to control fruit fly
+- **Methods:**
+  - Regular inspection of harvest
+  - Destroy fruits if larvae are found
+  - Collect and destroy fallen fruits infected by larvae
+
+### Pest Control Table
+
+| Pest insect | Crop/crops affected | Mostly affected place | Stage of life cycle that destroy the crop |
+|-------------|--------------------|---------------------|-------------------------------------------|
+| Fruit fly | Mango, banana | Fruit | Larva |
+| Coconut red weevil | Coconut | Fruit, leaves, stem | Larva |
+| Paddy bug | Paddy plant | Leaves, stem | Adult and nymph |
+| Mealy bug | Mango, rose apple, guava, papaya, brinjal, chillies | Leaves, fruits | Adult |
+
+### Control Methods
+
+**Principle:** Controlling different phases of life cycle achieves effective pest control
+
+**Key Points:**
+- Method used to control larva stage cannot be used to control adult pest or other stages
+- Understanding of life cycles helps determine actual methods
+- Control methods should be used together for effectiveness
+
+**Types of Pests:**
+- Pest insects (e.g., fruit fly)
+- Pest plants that destroy crops (e.g., 'Bajiri', 'Kudametta', 'Thunessa' in rice)
+
+### Eco-Friendly Pest Control
+
+**Traditional Methods:**
+- Used by ancestors
+- Eco-friendly
+- Farmers tend to use these methods nowadays
+
+**Modern Focus:**
+- Special focus on eco-friendly pesticides
+- Knowledge about preparation and usage causes environmental protection
+- **Assignment 12.5:** Study about eco-friendly pesticides
+
+### Chemical Control
+
+**Problems with Chemical Pesticides:**
+- Damage environment by harming beneficial organisms
+- Throw whole ecosystem out of balance
+- Should be referred to only when pests are not controlled by biological control or simple mechanical methods
+
+**Health Risks:**
+- Excessive and unsafe usage may affect water bodies
+- Chemicals can accumulate in water
+- Consuming contaminated water may cause cancers, kidney diseases
+- **Assignment 12.6:** Study about bad effects of using chemical pesticides
+
+## Disease Vectors
+
+### Definition
+
+**Disease Vector:** An agent that carries and transmits pathogens (virus, protozoa) from an infectious organism to a healthy organism
+
+**Example:** Mosquito is a disease vector insect that acts as vector of diseases like dengue, malaria
+
+### Control Strategy
+
+**Life Cycle Knowledge:** To control disease vectors, it is important to know about their life cycle
+
+**Biological Control:**
+- To control mosquito larva, breed fish species that prey on mosquito larva in water bodies (ponds)
+- This is biological control
+- More eco-friendly than spraying chemicals
+
+## Life Cycles for Conservation of Biodiversity
+
+### Sensitive Stages
+
+**Problem:** Some stages within life cycles of animal species have become threatened within their habitat
+
+**Causes:**
+- Becoming victims of animals
+- Unfavorable environmental conditions
+- Scarcity of food
+
+**Definition:** Such stages can be considered as the sensitive stage of the particular creature
+
+**Critical Point:** A species may face total extinction if the sensitive stage is destroyed
+
+### Sensitive Stages of Various Animals
+
+| Animal Group | Sensitive Stage |
+|--------------|-----------------|
+| Some insects | Larvae |
+| Fishes | Eggs |
+| Turtles | Eggs and young turtles |
+| Frogs | Eggs and tadpoles |
+
+### Conservation Strategy
+
+**Approach:**
+- Important to understand sensitive stages of particular organisms
+- Pay special attention to sensitive stages
+- Easier to conserve organisms by protecting sensitive stages
+- Helps protect biodiversity
+
+## Summary
+
+### Key Concepts
+
+1. **Universal Life Cycles:** Every living organism has a life cycle with different stages
+
+2. **Morphological Variations:**
+   - Some organisms have significant differences in life cycle stages
+   - Some do not have significant differences in life cycle stages
+
+3. **Metamorphosis:** Sequence of morphological changes that some living organisms go through to become adult
+
+4. **Types of Metamorphosis:**
+   - **Complete metamorphosis:** With significant morphological changes
+   - **Incomplete metamorphosis:** Without significant morphological changes
+
+5. **Plant Life Cycles:** Flowering plants go through different stages from seed growth to adult plant
+
+6. **Pest Control:** Creatures that harm crops and harvest are called pests
+
+7. **Effective Control:** Successful pest control requires knowledge about harmful stage of particular pest
+
+8. **Biodiversity Conservation:** Important to protect sensitive stages of life cycles for conservation of biodiversity
+
+9. **Endangered Species:** In conservation of endangered species, important to consider sensitive stage of endangered organism
+
+## Exercise
+
+### Part A: Multiple Choice
+
+1. **The animal that goes through complete metamorphosis:**
+   - Human ✗
+   - Mosquito ✓
+   - Cockroach ✗
+   - Rat ✗
+   - **Answer:** Mosquito
+
+2. **Order of different stages of life cycle of mosquito:**
+   - Eggs, pupa, larva, adult ✗
+   - Eggs, nymph, larva, adult ✗
+   - Adult, larva, pupa, eggs ✗
+   - Eggs, larva, pupa, adult ✓
+   - **Answer:** Eggs, larva, pupa, adult
+
+3. **Organism that goes through incomplete metamorphosis:**
+   - Butterfly ✗
+   - Cockroach ✓
+   - Mosquito ✗
+   - Fruit fly ✗
+   - **Answer:** Cockroach
+
+4. **Stage that cannot be seen in life cycle of cockroach:**
+   - Eggs ✗
+   - Larva ✓
+   - Nymph ✗
+   - Adult ✗
+   - **Answer:** Larva
+
+5. **It is not important to know about life cycles of animals for:**
+   - Controlling pests ✗
+   - Conservation of biodiversity ✗
+   - Controlling non-infectious diseases ✓
+   - Controlling disease vectors ✗
+   - **Answer:** Controlling non-infectious diseases
+
+### Part B: True/False
+
+1. **Rat does not go through metamorphosis.** ✓
+2. **Stages of life cycle of cockroach are eggs, nymph and adult.** ✓
+3. **Frog spends some stages of its life cycle in water.** ✓
+4. **Best method to control pests is using chemical pesticides.** ✗
+5. **Going through many different stages in a life cycle ensures survival of organism.** ✓
+
+## Key Terms
+
+- **Life cycle:** Sequence of developmental stages from birth to death
+- **Metamorphosis:** Process of morphological changes during development
+- **Complete metamorphosis:** Metamorphosis with significant morphological changes
+- **Incomplete metamorphosis:** Metamorphosis without significant morphological changes
+- **Flowering plants:** Plants that produce flowers
+- **Pests:** Organisms that harm crops and harvests
+- **Sensitive stage:** Vulnerable stage in life cycle requiring protection
+- **Biological control:** Using natural enemies to control pests
+- **Chemical control:** Using chemicals to control pests
+- **Biodiversity:** Variety of living organisms in environment
+- **Disease vector:** Agent that transmits diseases
+- **Nymph:** Immature stage of insect that resembles adult
+- **Larva:** Active feeding stage of insect before pupation
+- **Pupa:** Resting stage between larva and adult
+- **Egg:** Initial stage of development
+- **Sensitive stage:** Stage vulnerable to environmental threats

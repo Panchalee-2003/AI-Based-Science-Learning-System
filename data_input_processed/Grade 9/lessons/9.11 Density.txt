@@ -1,0 +1,242 @@
+Grade: 9
+Subject: Science
+Lesson: Density
+Source: Sri Lanka Government Textbook
+Introduction to density
+In a glass of drinking water, contains a small volume of water and the mass of it is also small. In a well, there is a large volume of water and the mass of it is also large. But, when a reservoir is considered, the volume of water it contains is massive and the mass of it is also massive (figure 11.1).
+
+(a) Glass of water	(b) Well	(c) Reservoir
+Figure 11.1
+Though the volume of a substance and its mass differs, there is a common relationship
+between those two. Let us do the activity 11.1 to reveal this.
+Activity 11. 1
+You will need :- Measuring cylinders of varied capacities 100 ml, 250 ml and 500 ml, a 500 ml beaker, a triple
+beam balance, water
+ 
+Method :-
+•	Adjust the triple beam balance to its zero mark.
+•	Measure the mass of cleaned and dried 500 ml
+empty beaker using this balance.
+•	Measure 100 ml of water into the beaker using 100 ml measuring cylinder.
+•	Measure the mass of beaker with water.
+•	Measure the mass of 250 ml and 500 ml of water
+separately using the same beaker.
+•	Divide the mass of water by its volume and find
+the ratio in each instance above.
+ 
+
+
+Figure 11.2 (a) - A triple beam balance
+
+
+
+
+
+
+Figure 11.2 (b) - Measuring mass by a triple beam balance
+ 
+•	Fill table 11.1 using the readings and calculations you obtained.
+ 
+
+
+
+
+
+
+
+
+
+
+
+Volume of water (cm3)	Mass of beaker with water (g)	Mass of water (g)	Mass of
+  water  (g cm-3)
+Volume
+			
+			
+			
+
+According to the above activity, it is clear that the ratio of mass of water to its volume is constant, though the volume taken differs. This constant value is specific for water. And this value is known as the density.
+
+Density can be explained as the ratio between mass and volume.
+The density can be defined as follows.
+The mass per unit volume of a substance is known as the density of that substance.
+Density, mass and volume are symbolized by ρ, m and v respectively. The formula for density is ρ =  m 
+
+Units of density
+The measurements taken in activity 11.1 above, units of density can be deduced as
+follows.
+ 
+g
+= cm3
+= g cm-3
+ 
+But, according to the Standard International (SI) units, mass is measured in kg and
+volume in m3. Thus;
+ 
+Standard units (SI) of density =
+
+=
+ 
+SI unit of mass SI unit of volume kg
+m3
+ 
+=  kg m-3
+
+Now let us do the activity 11.2 to compare the densities of several substances.
+
+
+
+You will need :- A measuring cylinder of 250 ml, a beaker of 250 ml, enough water, coconut oil, kerosene, concentrated salt solution, a triple beam balance
+Method :-
+•	Clean and dry the beaker of 250 ml and measure the mass of it using the triple
+beam balance
+•	Measure 250 ml of water by using the measuring cylinder of 250 ml. Then put
+into the beaker. Measure the mass of beaker with water.
+•	Remove water and measure 250 ml of concentrated salt solution. Then, put
+into the beaker. Measure the mass of beaker with salt solution.
+•	Same way, measure 250 ml of coconut oil and kerosene separately into the
+same beaker and measure their masses.
+•	Note that the beaker and the measuring cylinder should be well cleaned and dried before measuring coconut oil and kerosene.
+•	Tabulate your readings and work out the calculation as shown in the following
+table 11.2.
+Mass of the empty beaker = ..................
+Table 11.2
+Liquid/	Volume of	Mass of the	Mass of	Volume (m)
+Scale (v) (g cm-3)
+Solution	the liquid/	beaker with	liquid - m	
+	Solution - V
+(cm3)	liquid/Solution
+(g)	(g)	
+				
+				
+				
+				
+•	What can be concluded according to the results obtained?
+ 
+According to this activity, it can be seen that the ratio of mass to its volume is different for different substances, though their volumes are equal.
+Density of various substances differ from each other. It is a specific property of the respective substance. Substances can be identified by the value of their density. This is common for solids as well as for liquids. Therefore, density is a vital physical quantity of a substance.
+Let us study how to solve the problems regarding density.
+Solved example 01:-  Mass of 2m3 of water is 2000 kg. Calculate the density of
+water.
+Density	=  Mass	
+Volume
+2000 kg
+=	2 m3
+=	1000 kg m-3
+
+Solved example 02:- The mass of a solution, which has the density of 800 kg m-3, is 200 kg. What is the volume of it?
+Density =  Mass	
+Volume
+Volume =  Mass	
+Density
+Volume = 200 kg
+800 kg m-3
+1 
+= 4 m3
+= 0.25 m3
+Hydrometers
+If you want to find the density of a liquid, you can measure the volume and mass of it and calculate the density, as you have done in activity 11.2. But it is a time-consuming difficult process. Therefore, to measure the density of a liquid easily, an equipment known as hydrometer is used.
+Figure 11.3 shows several types of hydrometers. Hydrometer is made of a thin glass tube, the lower part of which is blow to form a bulb. This bulb is filled with lead shots, so that a part of the tube is submerged and float vertically in the liquid.
+ 
+
+ 
+
+Figure 11.3 - Different types of hydrometers
+ 
+When a hydrometer is partially immersed and floating in a liquid, the length of the immersed part depends on the density of the liquid. It sinks less in high-density liquids and more in low-density liquids. The upper tubular part of the hydrometer is calibrated in such a way that density can directly read by the depth it immerse.
+ 
+
+ 
+It is shown that the same hydrometer is made
+to float in three different liquids in figure
+11.4. Figure 11.4 (b) shows how it floats in
+ 
+Liquid A (a)
+ 
+Water (b)
+Figure 11.4
+ 
+Liquid C (c)
+ 
+water. Immersed height of the hydrometer is less in liquid A, than in water (figure
+11.4 (b)). It indicates that density of liquid A is higher than that of water. Immersed length of the hydrometer is more in liquid C than in water (figure 11.4 (c)). So, the density of liquid C is lower than that of water.
+
+
+Let us do activity 11.3 by using a hydrometer to know the density of some common
+liquids.
+ 
+
+
+
+Liquid	Density
+	(kg m-3)
+Mercury	13600
+Glycerin	1262
+Milk	1030
+Sea water	1025
+Water	1000
+Olive oil	920
+Coconut oil	900
+Turpentine	870
+Petrol	800
+Liquor	791
+Kerosene	790
+
+
+A simple hydrometer can easily be made by you using a drinking straw. Engage in
+the activity 11.4.
+ 
+Use of hydrometers
+Cow's milk contains approximately 90% of water. Other than water, it contains lipids, protein etc. Because of the contribution of the density of other constituents, density of milk is slightly higher than that of water. Amount of water in milk can be determined by measuring the density of it, using a hydrometer. This measurement can be used to decide whether water is added to milk. Hydrometers which are specially made to measure the density of milk are known as lactometers.
+Hydrometers are also used to measure the percentage of alcohol in alcoholic drinks, like wine and beer. Those are known as alcoholmeters. These alcoholic drinks also contain high percentage of water. Therefore, the density of alcoholic drinks are slightly different from density of water.
+The density of the acid, changes according to the changes in lead-acid batteries used in vehicles. Therefore, the condition of batteries can be examined by measuring the density with a hydrometer.
+Soil hydrometer is used in determining composition of a soil sample. It can be concluded by dissolving a constant mass of soil, in a constant volume of water to calculate the density of soil solution.
+Sea water contain high amount of salt dissolved in it. There is a special hydrometer called seawater hydrometer, used to measure the density of sea water. Due to high concentration of salts, the density of sea water is higher than normal fresh water.
+Composition of Rubber is also measured by special hydrometer known as metrolac.
+
+
+ 
+Exercises
+(01)	Select the correct or most suitable answer.
+1.	International unit (SI) of density is,
+(1) g ml-1	(2) g cm-3	(3) kg m-3	(4) kg m-2
+2.	Four different liquids have equal masses of 8000 kg each. The volumes of them
+are given below.
+A.	Liquid - 12 m3	B. Liquid - 10 m3
+C. Liquid - 8 m3	D. Liquid - 6 m3
+The liquid that has the highest density is;
+(1) A	(2) B	(3) C	(4) D
+3.	Consider the following statements on the density of a liquid.
+a.	Density of a liquid depends on its mass.
+b.	Density of a liquid depends on its volume.
+c.	Density of a liquid depends on the kind of liquid. The true statement/s out of those is/are,
+(1) a and b only	(2) b and c only
+(3) c only	(4) All a, b and c
+4.	Four different liquids have equal volumes of 0.5 m3 each. The masses of these liquids are given below.
+Liquid P - 400 kg	Liquid Q - 500 kg
+Liquid R - 550 kg	Liquid S - 600 kg
+The liquid that has the lowest density is,
+(1) P	(2) Q	(3) R	(4) S
+5.	Figure given below shows four liquids, that have equal masses, kept in equal
+containers.
+
+
+
+
+
+
+Select the correct answer, which illustrate the ascending order of densities of four liquids.
+(1) K < L < M < N	(2) K < M < L < N
+(3) N < L < M < K	(4) N < M < L < K
+ 
+ 
+
+
+
+Density	-	>kaajh	-	Ahºzv
+Hydrometer	-	øjudkh	-	}µ©õÛ
+Lactometer	-	laISrudkh	-	£õÀ©õÛ
+Alcoholmeter	-	uoHidrudkh	-	©x\õµ}µ©õÛ
+Liquid	-	øjh	-	vµÁ®
+Solution	-	ødjKh	-	Pøµ\À
+

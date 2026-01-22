@@ -1,0 +1,524 @@
+Grade: 7
+Subject: Science
+Lesson: Nutrients in Food
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Food and nutrients are fundamental to our existence and well-being. Air, water, as well as food are the most essential requirements for the existence of life. Understanding nutrition helps us make informed choices about what we eat and how it affects our health.
+
+**Key Observation:** The food we consume contains various nutrients that our body needs to function properly, grow, and maintain good health.
+
+**Learning Objectives:**
+- Understand the five main nutrients required by the body
+- Learn about food sources rich in different nutrients
+- Explore the functions of each nutrient category
+- Study methods to identify nutrients in food
+- Understand the concept of a balanced diet
+- Learn about deficiency diseases and their causes
+- Appreciate the importance of fiber and water in our diet
+
+## Student Diet Analysis
+
+**Activity:** Analyze the diet taken by a student of grade seven during 3 days.
+
+### Table 17.1: Types of Food Taken for Main Diet
+
+| Date | Breakfast | Lunch | Dinner |
+|------|-----------|--------|---------|
+| Wednesday | A glass of milk, String hoppers, Dhal, Coconut sambol | Rice, Green gram seeds, Fried dry fish, A fruit | Rottie with "Lunumiris", Papaw |
+| Thursday | A glass of milk, Bread, "Kiri hodhi" | Rice, Dhal, Fried potato, "Pala malluma" | Noodles, Potato curry, Egg, Mango |
+| Friday | Rice, Fish, Coconut sambol, "Kiri hodhi" | Rice, Winged bean, Pumpkin, Egg | Rice, Fish, Vegetable salad, Luffa, Banana |
+
+**Key Observation:** There are different types of food mentioned in the above table. Those foods contain five main nutrients in different amounts.
+
+==================================================
+THE FIVE MAIN NUTRIENTS
+==================================================
+
+There are five main nutrients required by our body and should be present in the food we eat:
+
+1. **Carbohydrates**
+2. **Proteins**
+3. **Lipids**
+4. **Vitamins**
+5. **Minerals**
+
+**Additional Requirements:** In addition to the above mentioned nutrients, certain amounts of water and fiber should be present in the diet.
+
+Let us consider the types of nutrients and food which contain them.
+
+## 1. Carbohydrates
+
+**Definition:** The carbohydrates we take are in the form of sugar and starch. They give energy for our body.
+
+**Primary Function:** **Energy Source** - Carbohydrates are the body's main source of energy.
+
+**Key Question:** Identify the food rich in carbohydrates.
+
+### Carbohydrate-Rich Foods:
+
+**Primary Sources:**
+- **Bread** - Staple carbohydrate source
+- **Rice** - Main energy provider in many diets
+- **Breadfruit** - Traditional carbohydrate-rich fruit
+- **Noodles** - Wheat-based carbohydrate source
+- **Potato** - Versatile starchy vegetable
+- **Sugar** - Simple carbohydrate for quick energy
+
+**Other Foods Rich in Carbohydrates:**
+- Hoppers
+- String hoppers
+- Jak (jackfruit)
+- Types of yams
+- Types of grains
+
+[Note: Figure 17.1 shows several foods rich in carbohydrates]
+
+**Daily Requirement:** Carbohydrates should form the bulk of our daily caloric intake (45-65% of total calories).
+
+## 2. Proteins
+
+**Definition:** Animal food (meat, fish, milk, eggs) as well as plant foods contain proteins.
+
+**Primary Functions:** 
+- **Growth** - Essential for building and repairing tissues
+- **Repair** - Help heal wounds and replace worn-out cells
+- **Maintenance** - Keep body structures functioning properly
+
+**Key Point:** Proteins are used mainly for growth and repair of body tissues.
+
+### Protein-Rich Foods:
+
+**Animal Sources:**
+- **Dry fish** - High-quality protein from marine sources
+- **Meat** - Complete protein from animal sources
+- **Milk** - Excellent source of protein and calcium
+- **Eggs** - Complete protein with all essential amino acids
+- **Fish** - Lean protein with omega-3 fatty acids
+
+**Plant Sources:**
+- Winged beans
+- Gram (legumes)
+- Dhal (lentils)
+- Mushroom
+- Soya products
+
+[Note: Figure 17.2 shows several food items which are rich in proteins]
+
+### Protein Requirements by Age:
+
+### Table 17.2: Protein Requirements per Kilogram of Body Mass
+
+| Age (years) | Protein grams per one kilogram of body mass |
+|-------------|---------------------------------------------|
+| 2 | 1.2 |
+| 4 | 0.9 |
+| 8 | 0.7 |
+| 16 | 0.77 |
+| 18 | 0.45 |
+| 21 | 0.35 |
+
+**Key Insight:** Protein requirements decrease with age, but remain essential throughout life.
+
+## 3. Lipids
+
+**Definition:** Nutrients which supply high amount of energy for body is lipids. Lipids include fats and oils.
+
+**Primary Function:** **Energy Storage** - Supply high amount of energy for body activities.
+
+**Types of Lipids:**
+- **Oils** - Liquid at room temperature, mostly found in plants
+- **Fats** - Solid at room temperature, highly abundant in animals
+
+**Key Point:** The main function of lipids is supplying energy for body processes.
+
+### Lipid-Rich Foods:
+
+**Plant Sources:**
+- **Coconut** - Rich in saturated fats
+- **Gingerly (sesame)** - Contains healthy unsaturated fats
+
+**Animal Sources:**
+- **Butter** - Rich in saturated fats and fat-soluble vitamins
+
+**Other Sources:**
+- Nuts and seeds
+- Avocados
+- Olive oil
+- Fish oils
+
+[Note: Figure 17.3 shows different types of food rich in lipids]
+
+**Daily Requirement:** Lipids should provide 20-35% of daily caloric intake.
+
+## 4. Vitamins
+
+**Definition:** Vitamins are required in small amounts but they are essential nutrients for our body.
+
+**Primary Functions:**
+- **Protection** - This group of food protects us from diseases
+- **Health Maintenance** - Important in maintaining good health
+- **Metabolism** - Help various biochemical reactions in the body
+
+**Key Point:** Vitamins and minerals are required in small amounts but they are essential nutrients for our body. Therefore, they perform protective function and are important in maintaining good health.
+
+### Vitamin Sources:
+
+### Table 17.3: Vitamins and Their Sources
+
+| Vitamin | Sources |
+|---------|---------|
+| **A** | Cod liver oil, Liver, Milk, Butter, Carrot, Yellow coloured fruits |
+| **B** | Cereals, Liver, Red-rice, Green leaves, Meat, Fish, Milk, Eggs, Green vegetables |
+| **C** | Lime, Orange, 'Naran', 'Nelli', Guava, Papaw, Tomato, Vegetables |
+| **D** | Butter, Cod liver oil, Eggs, Milk, Fish |
+| **E** | Wheat, Green leaves, Dark green vegetables, Cereals |
+| **K** | Cabbage, Cauliflower, Spinach, Tomato |
+
+### Vitamin-Rich Foods:
+
+**Examples of Vitamin-Rich Foods:**
+- **Carrot** - Rich in Vitamin A (beta-carotene)
+- **Red-rice** - Contains B vitamins and fiber
+- **Papaw** - Excellent source of Vitamin C
+- **Cabbage** - Rich in Vitamin K and C
+- **Milk** - Contains Vitamins A, D, and B complex
+- **Fish** - Rich in Vitamin D and B12
+
+[Note: Figure 17.4 shows foods rich in vitamins]
+
+## 5. Minerals
+
+**Definition:** Minerals are inorganic nutrients required for various body functions including bone formation, blood clotting, and enzyme activity.
+
+**Primary Functions:**
+- **Structural** - Form bones and teeth
+- **Functional** - Enable muscle contractions and nerve transmission
+- **Metabolic** - Act as cofactors in enzyme reactions
+
+### Mineral Sources and Functions:
+
+### Table 17.4: Different Minerals and Their Sources
+
+| Mineral | Sources |
+|---------|---------|
+| **Calcium** | Milk, Green leaves, Small fish (sprat) |
+| **Phosphorus** | Milk, Eggs, Cheese, Meat, Garlic, Small fish, Cowpea, Carrot |
+| **Iron** | Gingerly, Liver, Meat, Dhal, Spinach, 'Sarana', 'Gotukola' |
+| **Sodium** | Salt used for cooking, Meat, Milk, Eggs |
+| **Iodine** | Iodized salt, Sea food |
+
+### Mineral-Rich Foods:
+
+**Examples:**
+- **Garlic** - Contains phosphorus and sulfur compounds
+- **Dhal** - Good source of iron and phosphorus
+- **Milk** - Excellent source of calcium and phosphorus
+- **Spinach** - Rich in iron and folate
+- **Sprats** - Small fish rich in calcium and phosphorus
+- **'Gotukola'** - Traditional green rich in various minerals
+
+[Note: Figure 17.5 shows foods rich in minerals]
+
+## Multi-Nutrient Foods
+
+**Important Note:** Most food items are rich in different nutrients.
+
+**Examples:**
+- **Dhal** contains carbohydrates, proteins, and minerals
+- **Egg** contains proteins, lipids, vitamins, and minerals
+
+**Key Insight:** This is why variety in diet is important - different foods provide different combinations of nutrients.
+
+[Note: Figure 17.6 shows the daily food requirements for an individual]
+
+==================================================
+DIETARY FIBER
+==================================================
+
+## Understanding Fiber
+
+**Definition:** The fibrous nature of the food is called fiber. Some fiber present in food can be observed by your naked eye. But some are microscopic.
+
+**Types of Fiber:**
+- **Visible Fiber** - Rough, stringy parts visible in food
+- **Invisible Fiber** - Microscopic fibers that can't be seen
+
+## Foods Rich in Fiber
+
+### 1. Unpolished Foods
+- Brown rice
+- Whole grain products
+- Unprocessed cereals
+
+### 2. Fruits
+- Ambaralla (Amla)
+- Mango
+- Guava
+- Banana
+- Papaw
+
+### 3. Vegetables
+- Carrot
+- 'Kohila' (water spinach)
+- Cabbage
+- Potato
+- Drumsticks
+- Bean
+- Radish
+- Luffa
+
+### 4. Cereals/Grains
+- 'Kurakkan' (finger millet)
+
+## Advantages of Fiber-Rich Foods
+
+### Health Benefits:
+
+1. **Fat Absorption Control**
+   - Reduce the absorption of fat in the diet to the body
+   - Helps maintain healthy cholesterol levels
+
+2. **Sugar Absorption Control**
+   - Decrease the absorption of sugar (glucose) in the diet to the body
+   - Helps regulate blood sugar levels
+
+3. **Digestive Health**
+   - Prevent constipation
+   - Reduce the risk of causing diseases like piles
+   - Promote regular bowel movements
+
+4. **Weight Management**
+   - Provides feeling of fullness
+   - Helps control appetite
+   - Supports healthy weight maintenance
+
+==================================================
+IMPORTANCE OF WATER
+==================================================
+
+## Water in Our Diet
+
+**Sources:** We get water with our meals to a certain extent. But, we should drink enough amount of water to maintain good health.
+
+**Daily Requirement:** Adults should drink 8-10 glasses of water daily, more in hot climates or during physical activity.
+
+## Functions of Water
+
+### Primary Functions:
+
+1. **Temperature Regulation**
+   - Mainly used to cool the body surface
+   - Helps maintain stable body temperature
+   - Essential for sweating and cooling
+
+2. **Cellular Medium**
+   - Supply medium for cellular reactions
+   - Participates in metabolic processes
+   - Enables transport of nutrients and waste
+
+3. **Waste Removal**
+   - Remove excretory products efficiently from the body
+   - Supports kidney function
+   - Helps eliminate toxins
+
+4. **Digestive Health**
+   - Prevent constipation
+   - Aids in digestion and nutrient absorption
+   - Maintains healthy gut function
+
+5. **Joint Lubrication**
+   - Lubricates joints
+   - Cushions tissues and organs
+   - Maintains skin elasticity
+
+==================================================
+FOOD TESTING METHODS
+==================================================
+
+## Activity 17.3: Identify Main Nutrients in Food
+
+### Test 1: Glucose (Simple Sugar) Test
+
+**Method:** Use Benedict's solution or similar reagent
+
+**Observation:** You can observe the colour change in the following way:
+
+**Color Progression:**
+- **Blue** → No sugar present
+- **Green** → Low sugar concentration
+- **Yellow** → Moderate sugar concentration
+- **Orange** → High sugar concentration
+- **Brick Red** → Very high sugar concentration
+
+**Result:** Glucose can be identified by getting brick red precipitate
+
+[Note: Figure 17.7 shows colour change in the presence of simple sugars]
+
+### Test 2: Starch Test
+
+**Activity 17.4:** 
+
+**Materials Needed:**
+- Mixture made by dissolving a small amount of boiled flour
+
+**Method:**
+1. Boil some flour in water and prepare a solution
+2. Add drops of iodine solution to the flour solution
+
+**Observation:** Iodine mixed flour solution
+
+**Result:** Starch can be identified by getting the colour of purple-blue
+
+[Note: Figure 17.8 shows the starch test procedure]
+
+### Test 3: Protein Test (Biuret Test)
+
+**Method:** Add Biuret reagent to the test solution
+
+**Observation:** The solution will turn to purple color which proves proteins occur in mixture.
+
+**Result:** Purple color indicates the presence of proteins
+
+[Note: Figure 17.9 shows Biuret test and its observations]
+
+### Test 4: Lipid Test
+
+**Method:** Apply food sample to filter paper and observe
+
+**Observation:** If lipids are present, a translucent oily patch can be observed on the paper.
+
+**Result:** Translucent oily patch indicates the presence of lipids
+
+==================================================
+BALANCED DIET
+==================================================
+
+## Understanding Balanced Diet
+
+**Definition:** The balanced diet contains the essential nutrients and fiber in correct proportions.
+
+**Key Principle:** A balanced diet provides all the nutrients your body needs in the right amounts to maintain health and prevent disease.
+
+## Analysis of Three Children's Food Patterns
+
+**Scenario:** The following descriptions are about food patterns of three children.
+
+### Child A
+**Diet Pattern:** Use more sugar, starch and fat, artificial flavours, colourings and preservatives are highly collected in the body.
+
+**Results:** Can be victims of non-infectious diseases like obesity, diabetes, hypertension (high blood pressure), cancer, paralysis and heart attacks in future.
+
+### Child B
+**Diet Pattern:** Do not consume high amount of sugar, starch and fat, artificial flavours, colourings and preservatives are not collected in the body.
+
+**Results:** Healthy. Protected from infectious and non-infectious diseases.
+
+### Child C
+**Diet Pattern:** Poor immunity due to lack of enough vitamins and minerals in the diet. Further, poor growth due to lack of adequate proteins from the diet.
+
+**Results:** Can be easily caused infectious as well as non-infectious diseases. Growth is not up to the age.
+
+**Conclusion:** Student "B" has the correct pattern of diet among above three children. Because he gets a balanced diet.
+
+## Examples of Balanced Diets
+
+**Key Point:** The diagrams given below illustrate three balanced diets prepared for a day.
+
+### Balanced Diet Example 1:
+**Breakfast:** String hoppers, Coconut sambol
+**Lunch:** Rice, Curry of sprats, Pala malluma, Tempered water spinach
+**Dinner:** Rice, Fish, Winged bean curry, Pumpkin, Banana
+
+### Balanced Diet Example 2:
+**Breakfast:** Tempered onion, Dhal
+**Lunch:** Rice, Soya curry, Guava, Beans
+**Dinner:** Rice, Potatoes, Tempered water spinach, Banana
+
+### Balanced Diet Example 3:
+**Breakfast:** String hoppers, Coconut sambol
+**Lunch:** Rice, Fish, Winged bean curry, Pumpkin
+**Dinner:** Rice, Dhal, Pala malluma, Banana
+
+[Note: Figure 17.10 shows examples for three balanced diets]
+
+## Unfavourable Conditions Due to Lack of Balanced Diet
+
+### Health Problems:
+
+1. **Growth Issues**
+   - The body does not show adequate growth (poor growth) or show over growth
+   - Delayed development in children
+   - Muscle wasting or excessive weight gain
+
+2. **Disease Susceptibility**
+   - Infectious diseases and non-infectious diseases are easily caused
+   - Weakened immune system
+   - Reduced resistance to infections
+
+3. **Energy and Vitality**
+   - Become weak and lethargic
+   - Low energy levels
+   - Poor concentration and performance
+
+4. **Deficiency Diseases**
+   - Suffering from deficiency diseases
+   - Specific symptoms based on missing nutrients
+
+## Deficiency Diseases
+
+### Vitamin-Related Deficiencies:
+
+**Rickets** due to lack of vitamin D
+- Affects bone development
+- Common in children
+- Causes soft, weak bones
+
+**Pellagra** due to lack of vitamin B
+- Affects skin, digestive system, and nervous system
+- Characterized by dermatitis, diarrhea, and dementia
+
+**Scurvy** (bleeding gums) due to lack of vitamin C
+- Affects connective tissue
+- Causes bleeding gums, poor wound healing
+- Can be fatal if untreated
+
+**Bitot's spot** due to lack of vitamin A
+- Affects eye health
+- Can lead to night blindness
+- May cause permanent vision damage
+
+### Mineral-Related Deficiencies:
+
+**Goitre** due to lack of Iodine
+- Affects thyroid function
+- Causes swelling of thyroid gland
+- Can affect metabolism and growth
+
+[Note: Figure 17.11 shows bad conditions due to lack of having balanced diet]
+
+==================================================
+PRACTICAL APPLICATIONS
+==================================================
+
+## Meal Planning Tips
+
+### Creating Balanced Meals:
+
+1. **Include All Food Groups**
+   - Cereals and grains for carbohydrates
+   - Protein sources (animal or plant)
+   - Fruits and vegetables for vitamins and minerals
+   - Some healthy fats
+
+2. **Portion Control**
+   - Use hand as a guide for portion sizes
+   - Half plate should be vegetables and fruits
+   - Quarter plate protein, quarter plate carbohydrates
+
+3. **Variety is Key**
+   - Eat different colored fruits and vegetables
+   - Try

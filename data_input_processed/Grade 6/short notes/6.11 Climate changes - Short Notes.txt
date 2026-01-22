@@ -1,0 +1,49 @@
+GRADE 6 SCIENCE - SHORT NOTES
+LESSON 6.11: CLIMATE CHANGES
+
+=== DEFINITION ===
+Weather is the atmospheric condition at a specific place during a short time period, while climate is the long-term weather pattern of an area (usually 30 years or more). This concept is important in science because understanding weather and climate helps us predict natural disasters and prepare for environmental changes.
+
+=== KEY COMPONENTS ===
+1. Weather Factors
+   - Temperature: Measured in degrees Celsius (°C)
+   - Rainfall: Measured in millimeters (mm)
+   - Humidity: Amount of water vapor in the air (measured in percentage)
+   - Wind: Speed and direction affects weather conditions
+
+2. Weather vs Climate
+   - Weather: Short-term atmospheric conditions (day-to-day)
+   - Climate: Long-term weather patterns (years/decades)
+   - Example: Weather changes daily, but Sri Lanka's climate is generally tropical
+
+3. Weather Measurement Instruments
+   - Thermometer: Measures temperature
+   - Rain Gauge: Measures rainfall amount
+   - Anemometer: Measures wind speed
+   - Wind Vane: Shows wind direction
+   - Hygrometer: Measures humidity
+
+4. Natural Disasters from Climate Changes
+   - Cyclones: High-speed rotating winds from pressure differences
+   - Floods: Heavy rainfall causing water overflow
+   - Droughts: Less than 75% of expected rainfall
+   - Landslides: Heavy rain causing soil/rock movement
+
+5. Sri Lankan Climate Zones
+   - Wet Zone: High rainfall (Colombo, Galle)
+   - Intermediate Zone: Moderate rainfall
+   - Dry Zone: Low rainfall (Jaffna, Anuradhapura)
+   - Arid Zone: Very low rainfall (Mannar, Puttalam)
+
+=== REAL-LIFE APPLICATIONS ===
+In natural systems, weather patterns drive seasonal changes, migration of animals, and plant growth cycles. Climate determines what crops can be grown in different regions and influences human settlement patterns.
+
+In daily life, weather forecasts help us plan activities - bringing umbrellas when rain is expected, staying indoors during cyclones, and preparing for droughts by storing water. Understanding climate helps farmers know when to plant crops and helps cities prepare for seasonal flooding.
+
+=== EXAMPLES ===
+1. Weather Data Example: Daily weather records show temperature changes throughout the day - morning might be 25°C, noon 32°C, and evening 28°C, demonstrating how weather varies within a single day.
+
+2. Natural Disaster Example: Cyclones originating in the Bay of Bengal can bring heavy rains, strong winds, and storm surges to Sri Lanka's coastal areas, requiring early warning systems to save lives.
+
+=== CONCLUSION ===
+Understanding weather and climate changes helps us prepare for natural disasters and adapt to environmental conditions. This knowledge is essential for meteorology, agriculture, and disaster management. By learning to measure weather factors and understand climate patterns, we can make better decisions about farming, construction, and emergency preparedness. This foundation helps us become more resilient to climate-related challenges and contributes to community safety and environmental awareness.

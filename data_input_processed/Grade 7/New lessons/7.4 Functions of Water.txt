@@ -1,0 +1,460 @@
+Grade: 7
+Subject: Science
+Lesson: Functions of Water
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Water is one of the most important substances on Earth. It plays crucial roles in our daily lives, in industry, and in maintaining life itself. Understanding the various functions of water helps us appreciate why water is so essential to our existence.
+
+==================================================
+WATER AS A SOLVENT
+==================================================
+
+## Understanding Water as a Solvent
+
+You already know that sea water has a salty taste. Do you know the reason for this taste? It is because many salts are dissolved in sea water. 
+
+**Question for Consideration:** All living beings need oxygen to breathe. How do fish get oxygen to breathe in water? They use oxygen that is dissolved in water.
+
+**Key Concept:** Water can act as a solvent. All the above phenomena are connected with this special function of water.
+
+## Activity 4.1: Investigating Water as a Solvent
+
+Let's do Activity 4.1 to find out how water is important as a solvent.
+
+### Testing Different Substances in Water
+
+**Method:** Add different substances to water and observe what happens.
+
+### Table: Solubility of Different Substances in Water
+
+| Substances | Observations |
+|------------|--------------|
+| White sugar | Sugar crystals disappear. Solution is colorless. |
+| Glucose | |
+| Kondis crystals | |
+| Surgical spirit | |
+| Coconut oil | |
+| Laundry blue | |
+| Paraffin wax | |
+| Kerosene | |
+| Common salt | |
+| Vinegar | |
+| Turmeric powder | |
+| Camphor Balls | |
+| Sodium bicarbonate | |
+
+**Key Observation:** Most of the above substances dissolve in water. But some dissolve a little and some do not dissolve in water.
+
+**Conclusion:** Through this activity we examined how some solids and liquids dissolve in water.
+
+## Do Gases Dissolve in Water?
+
+**Question:** Do gases dissolve in water? Let's do Assignment 4.1 to find it out.
+
+**Answer:** The gases such as oxygen and carbon dioxide are soluble in water. Fish use oxygen dissolved in water for respiration.
+
+**Definition:** Water is considered as a solvent because many things dissolve in water. Similarly, we can separate the things that are dissolved in water. Therefore, this solvent property of water helps us in day-to-day life as well as in industrial activities.
+
+## Assignment 4.2: Water in Daily Life
+
+**Task 1:** Imagine how "water as a solvent" is important in your day-to-day activities.
+
+**Task 2:** List the difficulties that you face when there is no water supply in your kitchen.
+
+**Task 3:** Record the methods of supplying nutrients for hydroponic cultivation.
+
+**Key Understanding:** It is clear that this special property of water; acting as a solvent, is important not only for us but also for the aquatic organisms to live and for the plants to grow.
+
+## Real-World Applications of Water as a Solvent
+
+Following are some instances where water is important as a solvent:
+
+### Daily Life Applications
+- **To make drinks** by dissolving sugar, colorings and flavors in water
+- **To dissolve salt and flavors** to make food tasty
+- **To remove dirt** on clothes and body
+- **Use colored water** for decorating purposes
+
+### Industrial Applications
+- **To dissolve concentrated acids** in water to prepare battery acid, artificial vinegar etc.
+- **To dissolve medicine** in water
+- **To produce vaccines and saline** in health field
+
+### Environmental Applications
+- **Aquatic animals** use oxygen that is dissolved in water to breathe
+- **Plants** absorb minerals dissolved in water through their roots
+
+## For Extra Knowledge
+
+**Battery Acid:** Diluted sulphuric acid is prepared by dissolving concentrated sulphuric acid in water. Battery acid contains diluted sulphuric acid.
+
+**Artificial Vinegar:** Artificial vinegar is prepared by dissolving acetic acid in water.
+
+**Saline Solution:** A type of saline solution prepared by diluting sodium chloride solution to a standard concentration.
+
+## Assignment 4.4: Colorful Solutions
+
+**Activity:**
+1. Prepare some colored solutions by dissolving different colors of dye in water
+2. Pour them into glass containers with different shapes
+3. Prepare a list of instances where such colorful solutions are used in our day-to-day life
+
+**Applications of Colorful Solutions:**
+- **Food industry** - Natural food coloring
+- **Cosmetics** - Hair dyes, nail polish
+- **Textiles** - Fabric dyeing
+- **Art and crafts** - Painting, watercolor
+- **Educational purposes** - Science experiments
+- **Medical field** - Diagnostic tests
+
+==================================================
+USES OF SEPARATING MATERIALS DISSOLVED IN WATER
+==================================================
+
+## Salt Production from Sea Water
+
+**Observation:** You will observe salt remains on the lid as a white powder.
+
+**Natural Process:** Different types of salts of minerals are dissolved in water when rivers, streams and waterways are flowing towards the sea. When this happens for a long period of time, sea water becomes salty. Thus, sodium chloride is the mineral salt that dissolves most in the sea water.
+
+**Production Method:** Salt is produced from sea water by evaporating water exposed to solar heat.
+
+### Salt Production Process
+1. **Collection:** Sea water is collected in large shallow ponds
+2. **Solar Evaporation:** Sunlight evaporates the water
+3. **Crystallization:** Salt crystals form as water evaporates
+4. **Harvesting:** Salt is collected and purified
+
+## Sugar Production from Sugar Cane
+
+**Source Material:** The juice in sugar cane contains sucrose dissolved in water.
+
+**Production Process:** Sugar is produced by removing the water in sugar cane.
+
+### Sugar Production Steps
+1. **Extraction:** Juice is extracted from sugar cane
+2. **Clarification:** Impurities are removed
+3. **Evaporation:** Water is evaporated to concentrate the juice
+4. **Crystallization:** Sugar crystals form
+5. **Separation:** Crystals are separated from molasses
+
+## Coconut Products: Sweet Toddy to Jaggery
+
+**Initial Product:** A sugary solution can be extracted from coconut flower which is known as **sweet toddy**.
+
+**Product Variations:**
+- **Treacle:** Produced by removing some amount of water from sweet toddy
+- **Jaggery:** Produced if water is totally removed from sweet toddy
+
+**Alternative Sources:** Jaggery and treacle can also be produced from palmyra and kitul trees.
+
+[Note: Figure 4.7 shows a coconut tree used to get sweet toddy]
+
+### Product Timeline
+```
+Sweet Toddy (Fresh) → Treacle (Partial dehydration) → Jaggery (Complete dehydration)
+```
+
+## Other Separation Applications
+
+### Industrial Separations
+- **Distillation** - Separating water from dissolved substances
+- **Filtration** - Removing undissolved particles
+- **Crystallization** - Obtaining pure salts from solutions
+- **Evaporation** - Concentrating solutions
+
+### Environmental Processes
+- **Natural springs** - Underground water filtration
+- **Rain water purification** - Natural distillation
+- **Soil filtration** - Ground water cleaning
+
+==================================================
+WATER AS A COOLANT
+==================================================
+
+## Understanding Water's Cooling Properties
+
+**Questions for Consideration:**
+- Why do buffaloes wallow in water on hot days?
+- Why do we feel cool when we wash our hands, legs and face with water at a time of sweating?
+- How do you explain the cooling ability of water?
+
+**Answer:** Water can bear a large amount of heat. It absorbs the heat and reduces the heat of objects. Because of this feature, water is considered as a **good coolant**.
+
+## Activity 4.3: Observing the Coolant Property of Water
+
+**Observation:** You can observe that the temperature of the thermometer in wet cotton wool has been reduced.
+
+**Explanation:** The evaporation of water from the cotton wool absorbs heat, causing the temperature to drop.
+
+### Factors Affecting Cooling
+- **Amount of water** available for evaporation
+- **Air movement** (wind speed)
+- **Humidity** of the surrounding air
+- **Temperature difference** between water and environment
+
+## Uses of Coolant Property of Water
+
+### Automotive Applications
+
+**Engine Cooling:** The energy generated by burning fuel helps a vehicle to run. During this process of burning fuel, the engine of the vehicle gets heated a lot and stops functioning. The heat of the engine is absorbed by water or by a coolant in the radiator and prevents the engine from failing due to overheat.
+
+**Cooling System Components:**
+- **Radiator** - Heat exchange device
+- **Coolant** - Water or antifreeze mixture
+- **Water pump** - Circulates coolant
+- **Thermostat** - Regulates temperature
+
+### Industrial Applications
+
+**Factory Cooling:** Water is used as a coolant in factories to avoid overheating of machines while operating.
+
+**Industrial Cooling Systems:**
+- **Power plants** - Cooling steam condensers
+- **Chemical plants** - Cooling reaction vessels
+- **Steel mills** - Cooling molten metal
+- **Data centers** - Cooling computer systems
+
+### Other Cooling Applications
+
+**Personal Cooling:**
+- **Swimming pools** - Body temperature regulation
+- **Sprinkler systems** - Fire suppression and cooling
+- **Evaporative coolers** - Building air conditioning
+- **Cold compresses** - Medical treatment
+
+**Environmental Cooling:**
+- **Rivers and lakes** - Natural temperature regulation
+- **Irrigation** - Cooling crops
+- **Wetlands** - Natural cooling systems
+
+### Heat Transfer Principles
+
+**Conduction:** Heat transfer through direct contact
+**Convection:** Heat transfer through fluid movement
+**Evaporation:** Heat loss through water vaporization
+
+==================================================
+WATER AS A MEDIUM FOR BIOLOGICAL ACTIVITIES
+==================================================
+
+## Water as a Living Environment
+
+**Fundamental Question:** Can a fish live out of water?
+
+**Answer:** It will die in a few minutes if it is taken out of water. Why is it?
+
+**Explanation:** Fish use oxygen dissolved in water for respiration. When water passes through their gills, oxygen enters into blood vessels. Fish cannot obtain oxygen if there is no water. Lots of fish die during a drought period because they cannot get oxygen without water.
+
+## Aquatic Habitats
+
+### Animals That Live in Water
+
+**Fish:**
+- **Freshwater:** Tilapia, Catfish
+- **Saltwater:** Tuna, Salmon, Cod
+
+**Amphibians:**
+- **Examples:** Toad, Frog, Salamander
+
+**Reptiles:**
+- **Examples:** Water snake, Turtle, Crocodile
+
+**Mammals:**
+- **Examples:** Dolphin, Whale, Seal
+
+### Winter Survival Strategy
+
+**Ice Formation:** During the winter season, even surface water gets frozen, but water remains in liquid state under the ice layers. So that fish can survive without any harm during the winter.
+
+**Fishing Practice:** Some people break these ice layers and do fishing during this season.
+
+**Thermal Properties of Water:**
+- **Density anomaly** - Ice is less dense than liquid water
+- **Insulation** - Ice layer protects underlying water
+- **Oxygen exchange** - Limited but sufficient for survival
+
+## Water in Human Biology
+
+### Medium for Chemical Reactions
+
+**Key Functions:**
+- **Digestion:** Food digestion and producing energy through reaction of glucose and oxygen and many other chemical reactions take place in a medium of water
+- **Transportation:** The nutrients absorbed to the body after digestion of food are transported to the cells by dissolving in blood. So this process too takes place in a medium of water
+- **Medication:** Vitamins, minerals, medicine are transported through our body by using a medium of water in blood
+- **Excretion:** Also the excretory materials such as urea produced in our cells are transported to the excretory organs with the help of blood
+
+### Human Body Water Content
+
+**Water Distribution:**
+- **Blood plasma** - 90% water
+- **Muscle tissue** - 75% water
+- **Brain tissue** - 75% water
+- **Bone tissue** - 25% water
+
+### Biochemical Processes in Water
+
+**Cellular Activities:**
+- **Metabolism** - Chemical reactions in cells
+- **Protein synthesis** - Building cellular structures
+- **Energy production** - Cellular respiration
+- **Waste removal** - Detoxification processes
+
+**Transport Systems:**
+- **Blood circulation** - Nutrient and oxygen delivery
+- **Lymphatic system** - Immune function
+- **Kidney filtration** - Waste removal
+- **Respiratory system** - Gas exchange
+
+## For Extra Knowledge
+
+**Protein Metabolism:** The excess protein taken to our body is decomposed to urea in the liver.
+
+**Urine Formation:** This urea is mainly excreted as urine which has a watery medium. Little amount of urea is also excreted as sweat.
+
+**Conclusion:** So it is obvious that water plays a major role in the existence of life.
+
+### Water in Plant Biology
+
+**Photosynthesis:** Light energy + Carbon dioxide + Water → Glucose + Oxygen
+
+**Transpiration:** Water evaporation through leaves helps cool the plant and transport nutrients
+
+**Cell structure:** Plant cells maintain turgor pressure using water
+
+### Ecosystem Functions
+
+**Food chains:** Water-based food webs
+**Habitat creation:** Wetlands, rivers, oceans
+**Climate regulation:** Water cycle affects weather patterns
+**Nutrient cycling:** Water transports minerals and nutrients
+
+==================================================
+SUMMARY
+==================================================
+
+• Water acts as a universal solvent, dissolving many substances
+• The solvent property of water is essential for life processes and industrial applications
+• Materials dissolved in water can be separated by evaporation and other methods
+• Water is an excellent coolant due to its high heat capacity
+• Water serves as a medium for all biological activities in living organisms
+• Aquatic organisms depend on water as their living environment
+• Water enables transportation of nutrients and waste products in the body
+• The special properties of water make it indispensable for life on Earth
+
+==================================================
+EXERCISE
+==================================================
+
+### 01. Multiple Choice Questions
+
+**I. What is the most soluble substance in water?**
+1. Laundry blue
+2. Table salt
+3. Sand
+4. Coconut oil
+
+**II. Which property of water is used to cool the engine of a vehicle?**
+1. As a solvent
+2. As a medium
+3. As a coolant
+4. As an insulator
+
+### 02. Fill in the Blanks
+
+**I.** Sea water has become salty due to dissolving _______ in it.
+
+**II.** _______ can be produced by evaporating sea water.
+
+**III.** _______ property of water makes it easy to absorb minerals by plants.
+
+**IV.** When we take an ice cube into our hand we feel cold. The reason for this is flowing of heat from _______ to _______
+
+**V.** _______ acts as the medium for biological processes that take place in the human body.
+
+### 03. Short Answer Questions
+
+a) Explain how water helps in the transportation of nutrients in the human body.
+
+b) Why do fish die when taken out of water?
+
+c) Describe the process of salt production from sea water.
+
+d) How does water act as a coolant in car engines?
+
+e) Give three examples of how water is used as a solvent in daily life.
+
+### 04. Application Questions
+
+a) A farmer wants to grow vegetables without soil. How can the solvent property of water help in this method?
+
+b) Explain why ice fishing is possible even when the surface of a lake is frozen.
+
+c) A factory needs to cool down its machines. How can water be used for this purpose?
+
+### 05. Critical Thinking
+
+a) What would happen to life on Earth if water lost its solvent properties?
+
+b) Compare the advantages and disadvantages of using water as a coolant in different applications.
+
+c) Design an experiment to test which substances dissolve best in water.
+
+==================================================
+KEY TERMS
+==================================================
+
+| English Term | Definition |
+|--------------|------------|
+| **Solvent** | A substance that can dissolve other substances |
+| **Solute** | A substance that is dissolved in a solvent |
+| **Solution** | A homogeneous mixture of solute and solvent |
+| **Solubility** | The ability of a substance to dissolve in a solvent |
+| **Coolant** | A substance used to remove heat from a system |
+| **Heat capacity** | The amount of heat required to raise the temperature of a substance |
+| **Evaporation** | The process of converting liquid to vapor |
+| **Crystallization** | The formation of solid crystals from a solution |
+| **Respiration** | The process of taking in oxygen and giving out carbon dioxide |
+| **Habitat** | The natural home or environment of an organism |
+| **Metabolism** | Chemical processes that occur within living organisms |
+| **Aquatic** | Relating to water; living in or near water |
+| **Habitat** | Natural environment where an organism lives |
+| **Thermal properties** | Characteristics related to heat and temperature |
+| **Density** | Mass per unit volume of a substance |
+| **Turgor pressure** | Pressure inside plant cells due to water content |
+
+==================================================
+REAL-WORLD CONNECTIONS
+==================================================
+
+### Environmental Applications
+- **Water treatment plants** - Removing impurities from water
+- **Desalination** - Removing salt from seawater
+- **Wastewater treatment** - Cleaning contaminated water
+- **Irrigation systems** - Providing water to crops
+
+### Industrial Applications
+- **Pharmaceutical manufacturing** - Dissolving medicines
+- **Food processing** - Making beverages and syrups
+- **Chemical industry** - Producing acids and bases
+- **Textile industry** - Dyeing fabrics
+
+### Medical Applications
+- **Intravenous fluids** - Saline solutions for patients
+- **Diagnostic tests** - Using water-based solutions
+- **Drug delivery** - Water-soluble medications
+- **Blood plasma** - 90% water content
+
+### Technology Applications
+- **Cooling systems** - Computer and electronics cooling
+- **Hydraulic systems** - Using water pressure
+- **Steam power** - Water as working fluid
+- **Cleaning systems** - Industrial and household cleaning
+
+==================================================
+END OF LESSON
+==================================================

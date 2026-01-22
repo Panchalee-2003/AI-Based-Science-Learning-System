@@ -1,0 +1,40 @@
+# 11 Science - Short Notes
+## Geometrical Optics
+
+### **Key Concepts**
+
+#### **Main Topic Overview**
+- 5.1	Reflection of light
+- •	No rays actually pass through this image. Because there are no light rays at the location of the image, this image cannot be projected on a screen.
+- •	All images formed by plane mirrors are virtual.
+- •	Distance from the object to the mirror (object distance) is equal to the distance from the image to the mirror (image distance).
+- •	Images formed by plane mirrors are identical to the objects, but they are lateral inverted. That means the right side of the object appears as its left side, and vice versa.
+- 5.2	Curved (Spherical) Mirrors
+- 2. Convex mirrors
+- •	The principal axis is perpendicular to the mirror surface at P.
+
+### **Important Definitions**
+- Objects that emit light such as a candle flame or a light bulb are known as luminous objects. We can see them because our eyes receive light from them. Objects that do not emit light are known as non - luminous objects. When light from the Sun or some artificial light source falls on such objects they reflect part of the light and when the reflected light reaches our eyes we see the objects.
+- Light passes through some objects. They are known as transparent objects (eg: glass, polythene). Objects through which light does not pass at all are known as opaque objects (eg: stones, bricks). Light passes through some materials with irregular changes of direction, making it impossible to see the objects on the other side clearly. Such materials are known as translucent materials (eg: tissue paper, oil paper).
+- A bundle of rays is known as a beam. A bundle of parallel rays form a parallel beam. A bundle of rays that meet at a certain point is known as a convergent beam. A bundle of rays that travel away from a given point is known as a divergent beam.
+- •	In figure 5.4, MN is a plane mirror. AB is a ray that is incident on point B of the reflecting surface of the mirror and it is known as the incident ray. This ray is reflected along BC.
+- •	BX is an imaginary line drawn perpendicular to the mirror at the point of incidence. It is known as the normal to the reflecting surface at the point of incidence.
+
+### **Key Facts & Processes**
+- We know that the type of mirrors called convex mirrors are used in vehicles so that the driver can see the road behind him from both sides of the vehicle.
+- Dentists use another type of curved mirrors called concave mirrors to view inside the mouth of patients. These mirrors show enlarged images of teeth.
+- There are two main types of curved mirrors.
+- For example, refractive index of water is the ratio of the sine of the incident angle to the sine of the refracted angle when a light ray travels from a vacuum to water. Because the velocity of light in air is only slightly different from that in a vacuum, and because it is practically difficult to make measurements of refractive index relative to a vacuum, often the refractive index of a medium relative to air is used as the refractive index of that medium. There are no units for the index of refraction.
+- axis is shown in figure 5.37 (a), This type of rays pass through the lens straight, without any refraction. A ray that enters a lens parallel to the principal axis, as shown in figure 5.37 (b), passes through the focal point after emerging from the lens. A light ray that passes through the focal point on one side of the lens, as shown in figure 5.37 (c) emerges parallel to the principal axis after refracting by the lens.
+- (1)	(i) Name two types of mirrors that always produce virtual images.
+- (iii)	Give an example for a situation where total internal reflection occurs.
+- (6)	A bag contains lenses with focal lengths 10 cm, 20 cm and 25 cm which are not marked with their focal length. Describe a simple activity to identify the three types lenses.
+
+### **Quick Revision Points**
+✓ Review all main concepts listed above
+✓ Remember key definitions and their meanings
+✓ Focus on important processes and functions
+✓ Understand the relationships between different topics
+
+---
+*Study Tip: Create mind maps connecting related concepts for better retention*

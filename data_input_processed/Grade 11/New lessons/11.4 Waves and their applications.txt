@@ -1,0 +1,420 @@
+Grade: 11
+Subject: Science
+Lesson: Waves and their applications
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Waves are fundamental phenomena in physics that involve the propagation of disturbances through a medium or space. You have seen ripples formed when you drop a pebble onto a still water surface. The disturbance caused by the pebble spreads over the water surface in the form of circles centered around the point where the pebble hit the water surface.
+
+Similarly, when you hold a rope horizontally and shake it up and down, ripples form in the rope. The disturbance caused by the hand travels along the rope.
+
+**What is a wave?**
+Such a disturbance propagating through a medium or space is known as a wave.
+
+**Key property of waves:**
+An important property of waves is that they carry energy from one point to another without transmitting the substance of the medium between the points concerned.
+
+**Example:** When a plastic ball is placed on water surface and the water is disturbed, the ball moves up and down perpendicular to the water surface. Energy is transmitted to the ball through the water waves, but the water particles themselves do not travel along with the wave.
+
+## 4.1 Mechanical Waves
+
+Waves that need a material medium for propagation are known as mechanical waves.
+
+**Examples:**
+- Waves formed on water surfaces
+- Sound waves that travel in air
+- Waves formed on a guitar string when the string is plucked
+
+For the propagation of mechanical waves, the participation of the particles in the medium is essential.
+
+### 4.1.1 Classification of Mechanical Waves
+
+Based on the direction of motion of the particles of the medium and the direction of propagation of the wave, mechanical waves can be divided into two categories:
+
+1. **Transverse waves**
+2. **Longitudinal waves**
+
+#### Transverse Waves
+
+In transverse waves, the wave propagates in a direction perpendicular to the direction the particles of the medium move.
+
+**Examples:**
+- Water waves: Water particles move up and down while waves travel horizontally
+- Waves in a string when shaken up and down
+
+**Characteristics:**
+- Particles move perpendicular to wave direction
+- Propagate along surfaces of solids and liquids or along strings, wires
+- Form crests and troughs
+
+**Wave terminology:**
+- **Crest:** Points where particles have maximum positive displacement
+- **Trough:** Points where particles have maximum negative displacement
+
+#### Longitudinal Waves
+
+In longitudinal waves, the particles of the medium oscillate parallel to the direction of wave propagation.
+
+**Examples:**
+- Sound waves in air
+- Waves formed in a slinky when pushed and pulled
+
+**Characteristics:**
+- Particles move parallel to wave direction
+- Propagate through solids, liquids, and gases
+- Form compressions and rarefactions
+
+**Wave terminology:**
+- **Compression:** Regions where particles are close together
+- **Rarefaction:** Regions where particles are spread apart
+
+**Table 4.1 - Comparison of Transverse and Longitudinal Waves**
+
+| Transverse Waves | Longitudinal Waves |
+|------------------|-------------------|
+| Particles move perpendicular to wave propagation | Particles move parallel to wave propagation |
+| Propagate along surfaces of solids and liquids or along strings, wires | Propagate through solids, liquids and gases |
+| Examples: Water waves | Examples: Sound waves |
+
+### 4.1.2 Physical Quantities Associated with Wave Motion
+
+#### Amplitude (A)
+The maximum displacement shown by the particles taking part in the wave motion is known as the amplitude of the wave.
+
+#### Wavelength (λ)
+The distance between one particle and the closest next particle having the same state of motion is known as the wavelength.
+
+- Distance between two consecutive crests
+- Distance between two consecutive troughs
+- Distance between any two particles in the same phase
+
+#### Period (T)
+The time taken by a particle for a complete oscillation is known as the period.
+
+- Also equal to the time taken by a wave to travel a distance equal to the wavelength
+
+#### Frequency (f)
+The number of oscillations carried out by a particle in a unit time is known as the frequency.
+
+- Frequency = 1/Period (f = 1/T)
+- Unit: Hertz (Hz) = one oscillation per second
+
+#### Speed (v)
+A wave travels a distance equal to the wavelength (λ) in a time interval equal to the period (T).
+
+**Wave equation:**
+```
+Speed = Wavelength/Period
+v = λ/T
+v = fλ
+```
+
+## 4.2 Electromagnetic Waves
+
+Electromagnetic waves are waves that do not require a material medium for propagation. They consist of electric and magnetic fields that oscillate in directions perpendicular to each other, while the wave propagates in a direction perpendicular to both fields.
+
+**Characteristics:**
+- Electromagnetic waves are not affected by external electric or magnetic fields
+- They do not require a material medium for propagation
+- They travel at a speed of 3 × 10⁸ m s⁻¹ in a vacuum
+- They belong to the class of transverse waves
+
+**Speed equation:**
+```
+c = fλ
+```
+Where c is the speed of light in vacuum.
+
+### 4.2.1 Electromagnetic Spectrum
+
+The characteristics of electromagnetic waves vary significantly in various frequency ranges. The various frequency ranges are known as the electromagnetic spectrum.
+
+**Table 4.2 - Electromagnetic Spectrum**
+
+| Type of Waves | Frequency Range (Hz) | Wavelength Range |
+|---------------|---------------------|------------------|
+| Gamma rays | > 3 × 10¹⁹ | < 10⁻¹² m |
+| X-rays | 3 × 10¹⁷ - 3 × 10¹⁹ | 10⁻¹² - 10⁻¹⁰ m |
+| Ultraviolet rays | 7.69 × 10¹⁴ - 3 × 10¹⁷ | 10⁻⁸ - 10⁻⁷ m |
+| Visible rays | 4.28 × 10¹⁴ - 7.69 × 10¹⁴ | 4 × 10⁻⁷ - 7 × 10⁻⁷ m |
+| Infrared rays | 3 × 10¹² - 4.28 × 10¹⁴ | 7 × 10⁻⁷ - 10⁻⁴ m |
+| Microwaves | 3 × 10⁹ - 3 × 10¹² | 10⁻⁴ - 10⁻¹ m |
+| Radio waves | < 3 × 10⁹ | > 10⁻¹ m |
+
+### 4.2.2 Applications of Electromagnetic Waves
+
+#### Visible Light
+- Range: 4.28 × 10¹⁴ Hz to 7.69 × 10¹⁴ Hz
+- Wavelength range: 690 nm to 400 nm
+- The narrow band to which our eyes are sensitive
+- Colors: Violet (highest frequency) → Indigo → Blue → Green → Yellow → Orange → Red (lowest frequency)
+
+#### Gamma Rays
+**Properties:**
+- Emitted by radioactive elements
+- Extremely high frequency and energy
+- Can penetrate thick steel sheets and concrete slabs
+- Can destroy living cells
+
+**Applications:**
+- Cancer treatment (destroying cancer cells)
+- Sterilizing utensils and surgical instruments
+
+#### X-rays
+**Properties:**
+- Generated by bombarding high-speed electrons on metal targets
+- Travel easily through soft tissues but not through bones
+- Excessive exposure can cause cancers
+
+**Applications:**
+- Medical imaging (photographs of internal organs)
+- Security scanning (airline baggage, cargo containers)
+
+#### Ultraviolet Radiation
+**Properties:**
+- Frequency above violet (invisible to human eye)
+- Produced by sunlight, electric discharge, mercury vapor lamps
+- Bees can detect ultraviolet rays
+
+**Applications:**
+- Vitamin D production in human body (moderate exposure)
+- Germ killing in hospitals
+- Security features (currency notes, washing powders)
+
+**Precautions:** Over-exposure can cause cataracts and skin cancer
+
+#### Infrared Radiation
+**Properties:**
+- Emitted by heated bodies
+- Often called "heat rays"
+- Emitted by human bodies
+
+**Applications:**
+- Heat photography for medical diagnosis
+- Television remote controls
+- Infrared cameras in mobile phones
+- Physiotherapy treatments
+
+#### Microwaves
+**Applications:**
+- RADAR systems
+- Mobile telephones
+- Microwave ovens
+
+**Precautions:**
+- Avoid standing too close to operating microwave ovens
+- Excessive mobile phone use may harm the brain
+
+#### Radio Waves
+**Properties:**
+- Longest wavelengths and shortest frequencies
+- Produced using radio frequency oscillators
+
+**Applications:**
+- Long-distance communications
+- Radio and television broadcasting
+- Information transmission by modifying amplitude or frequency
+
+## 4.3 Sound
+
+Sound is a form of acoustic energy that produces the sensation of hearing in our ears.
+
+**Sound generation:**
+All sounds are generated by vibrations of objects. When objects vibrate, they cause the surrounding air to vibrate, producing sound waves that reach our ears.
+
+**Examples:**
+- Vocal cords vibrate to produce speech
+- Bees move wings to produce buzzing sounds
+- Crickets rub wings together to chirp
+- Hyla tree frogs use inflatable vocal sacs to amplify sound
+
+### 4.3.1 Propagation of Sound Waves
+
+Sound waves are longitudinal waves that propagate through the compression and rarefaction of air molecules.
+
+**Process:**
+1. When a speaker membrane moves right → compresses air molecules
+2. When membrane moves left → creates rarefaction
+3. These compressions and rarefactions travel forward as sound waves
+4. Air molecules only vibrate around mean positions
+
+**Speed of sound:**
+- Dry air at room temperature: 330 m s⁻¹
+- Water: ~1400 m s⁻¹
+- Steel: ~5000 m s⁻¹
+
+**Medium requirement:**
+Unlike light, sound requires a material medium and cannot travel through a vacuum.
+
+**Evidence:** Electric bell experiment in bell jar - sound becomes fainter as air is removed and stops completely in vacuum.
+
+### 4.3.2 Speed of Sound
+
+**Temperature effect:**
+- Speed increases with temperature
+- At 0°C in dry air: ~330 m s⁻¹
+- At 30°C in dry air: ~350 m s⁻¹
+
+**Lightning and thunder example:**
+Light travels at 3 × 10⁸ m s⁻¹, while sound travels at ~330 m s⁻¹, explaining the delay between seeing lightning and hearing thunder.
+
+### 4.3.3 Characteristics of Sound
+
+Properties that help us distinguish different sounds are called sound characteristics.
+
+#### 1. Pitch
+**Definition:** The characteristic that depends on frequency
+- Higher frequency → Higher pitch
+- Lower frequency → Lower pitch
+- Example: Middle C (256 Hz) vs Higher C (512 Hz)
+
+**Graphical representation:** Higher frequency waves have shorter periods and more oscillations per unit time.
+
+#### 2. Loudness
+**Definition:** The characteristic that depends on amplitude
+- Larger amplitude → Louder sound
+- Smaller amplitude → Softer sound
+- Depends on the amount of energy carried by the sound wave
+
+**Graphical representation:** Larger amplitude waves carry more energy and appear larger on oscilloscope.
+
+#### 3. Quality of Sound
+**Definition:** The characteristic that depends on the wave form
+- Even with same pitch and loudness, different instruments can be distinguished
+- Due to different wave shapes produced by different instruments
+- Piano, violin, and tuning fork playing same note have different waveforms
+
+### 4.3.4 Hearing Range
+
+**Human hearing range:** 20 Hz to 20,000 Hz
+- High frequency limit decreases with age
+- Below 20 Hz: Infra-sound
+- Above 20,000 Hz: Ultrasound
+
+**Animal hearing ranges:**
+- Bats and dolphins: Can hear up to ~40,000 Hz
+- Dogs: Up to ~40,000 Hz
+- Elephants: Can hear below 20 Hz
+- Rabbits: Can hear ultrasound
+
+**Ultrasound applications:**
+
+#### 1. SONAR (Sound Navigation and Ranging)
+- Finding depth of the sea
+- Detecting fish schools and shipwrecks
+- Principle: Measure time for ultrasound pulse to return after reflection
+
+**Example calculation:**
+If ultrasound takes 4 seconds to return and speed in water is 1440 m s⁻¹:
+- Distance traveled = 1440 × 4 = 5760 m
+- Depth = 5760/2 = 2880 m
+
+#### 2. Medical Applications
+- Ultrasound scanning for internal organs
+- Examining fetus in pregnant mothers
+- Lithotripsy (breaking kidney stones/bladder stones)
+- Ultrasound spectacles for blind people
+
+#### 3. Industrial Applications
+- Detecting air gaps and fractures in airplane components
+- High-frequency ultrasound doesn't penetrate air gaps
+
+#### 4. Animal Applications
+- Bats use ultrasound for night navigation (echolocation)
+- Dolphins use ultrasound for hunting and communication
+- Both emit ultrasound waves and use reflected echoes to locate objects
+
+### 4.3.5 Musical Instruments
+
+Instruments that generate sound pleasing to the ear are called musical instruments. They generate periodic vibrations.
+
+**Types:**
+
+#### 1. String Instruments
+**Sound generation:** Vibrations of stretched strings
+**Examples:** Violin, Sitar, Guitar, Banjo, Cello
+
+**Factors affecting frequency:**
+1. Length of vibrating string
+2. Tension of string
+3. Mass per unit length of string
+
+#### 2. Percussion Instruments
+**Sound generation:** Vibrations of stretched membranes, metal rods, or metal plates
+**Examples:** Tabla, Rabana, Dawula, Udekki, Thammattama, Xylophone, Bells
+
+**Factors affecting frequency:**
+- Area of membrane or metal plate
+- Tension of membrane
+
+#### 3. Wind Instruments
+**Sound generation:** Vibrations of air columns
+**Examples:** Flute, Saxophone, Trumpet, Clarinet
+
+**Factors affecting frequency:**
+- Length of air column
+
+## Summary
+
+- Waves are disturbances that propagate through media or space
+- Mechanical waves need a material medium; electromagnetic waves do not
+- Transverse waves: particles move perpendicular to wave direction
+- Longitudinal waves: particles move parallel to wave direction
+- Wave properties: amplitude, wavelength, period, frequency, speed (v = fλ)
+- Electromagnetic spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays
+- Sound waves are longitudinal mechanical waves
+- Sound characteristics: pitch (frequency), loudness (amplitude), quality (waveform)
+- Human hearing range: 20 Hz to 20,000 Hz
+- Ultrasound has applications in medicine, navigation, and industry
+- Musical instruments: string, percussion, and wind types
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Wave | Disturbance traveling through a medium or space |
+| Mechanical waves | Waves requiring material medium for propagation |
+| Electromagnetic waves | Waves not requiring material medium for propagation |
+| Transverse waves | Particles move perpendicular to wave direction |
+| Longitudinal waves | Particles move parallel to wave direction |
+| Amplitude | Maximum displacement of particles in wave motion |
+| Wavelength | Distance between consecutive particles in same phase |
+| Period | Time for one complete oscillation |
+| Frequency | Number of oscillations per unit time |
+| Crest | Point of maximum positive displacement |
+| Trough | Point of maximum negative displacement |
+| Compression | Region where particles are close together |
+| Rarefaction | Region where particles are spread apart |
+| Pitch | Sound characteristic depending on frequency |
+| Loudness | Sound characteristic depending on amplitude |
+| Quality of sound | Sound characteristic depending on waveform |
+| Ultrasound | Sound waves with frequency above 20,000 Hz |
+| Infrasound | Sound waves with frequency below 20 Hz |
+| SONAR | Sound Navigation and Ranging system |
+
+## Exercises
+
+1. **Wave Motion Analysis:**
+   - What happens to the energy of water waves?
+   - How does a paper boat move when water is disturbed nearby?
+   - What type of mechanical waves are water waves?
+   - How do water waves differ from sound waves?
+
+2. **Wave Properties:**
+   - Given 50 vibrations in 5 seconds, calculate frequency
+   - Distance between consecutive compressions equals what?
+   - Identify wave characteristics: frequency → pitch, amplitude → loudness
+
+3. **Electromagnetic Waves:**
+   - Three characteristics of electromagnetic waves
+   - Angles between electric field, magnetic field, and propagation direction
+
+4. **Musical Instruments:**
+   - Name two string, percussion, and wind instruments
+   - Factors affecting frequency in different instrument types
+
+5. **Sound Wave Applications:**
+   - Explain SONAR depth measurement
+   - Medical applications of ultrasound
+   - Animal echolocation examples

@@ -1,0 +1,575 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+               Lesson 9.5: Pressure Exerted by Solid
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+Answer all questions. Select the most appropriate answer.
+
+1. What is the unit of measuring pressure?
+   A) Nm²
+   B) Nm
+   C) Nm⁻¹
+   D) Nm⁻² (Pascal)
+
+2. A perpendicular force of 60 N was applied on an area of 3 m². What is the pressure exerted on the surface?
+   A) 180 Pa
+   B) 0.05 Pa
+   C) 20 Pa
+   D) 63 Pa
+
+3. The pressure was 50 Pa when a perpendicular force was applied on a surface area of 2.5 m². The force applied was:
+   A) 1/25 N
+   B) 20 N
+   C) 125 N
+   D) 0.05 N
+
+4. Which of the following statements about pressure is FALSE?
+   A) Pressure increases when perpendicular force increases
+   B) Pressure decreases when surface area increases
+   C) Pressure increases when surface area increases
+   D) Pressure is measured in Pascals
+
+5. A sharp knife cuts better than a blunt knife because:
+   A) The sharp edge applies more force
+   B) The sharp edge has less surface area, creating more pressure
+   C) The sharp edge is heavier
+   D) The sharp edge moves faster
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION A:
+1. D) Nm⁻² (Pascal)
+2. C) 20 Pa
+3. C) 125 N
+4. C) Pressure increases when surface area increases
+5. B) The sharp edge has less surface area, creating more pressure
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+Answer all questions briefly (2-3 sentences each).
+
+1. Define pressure and write its formula.
+
+2. What are the two factors that affect pressure exerted by a solid?
+
+3. What is the SI unit of pressure? Name the scientist after whom this unit is named.
+
+4. Why is it more comfortable to carry a bag with a broad strap than a narrow strap?
+
+5. Why do heavy vehicles like trucks have many wheels?
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION B:
+
+1. Pressure is defined as the perpendicular force acting normally on a unit area. Formula: Pressure = Perpendicular Force / Surface Area (P = F/A)
+
+2. The two factors affecting pressure exerted by a solid are:
+   - Perpendicular force acting on the surface
+   - Surface area on which the force is acting
+
+3. The SI unit of pressure is Nm⁻² (Newton per square meter), also called Pascal (Pa). It is named after the French mathematician Blaise Pascal.
+
+4. A broad strap distributes the weight (force) of the bag over a larger area of the shoulder. This reduces the pressure (force per unit area) on the shoulder, making it more comfortable to carry.
+
+5. Heavy vehicles have many wheels to increase the total contact area with the road surface. This distributes the heavy weight over a larger area, reducing the pressure exerted on the road and minimizing road damage.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+Answer all questions in detail.
+
+1. Explain the concept of pressure and describe the two factors that affect it.
+
+2. Derive the unit of pressure and explain why it is also called Pascal.
+
+3. Describe an experiment to show that pressure depends on the force applied.
+
+4. Describe an experiment to show that pressure depends on the surface area.
+
+5. Explain with examples how pressure can be increased or decreased in practical situations.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION C:
+
+1. Concept of pressure and factors affecting it:
+
+   DEFINITION:
+   Pressure is defined as the perpendicular force acting normally on a unit area. When a force is applied on a surface, it is distributed throughout the contact area. The force exerted per unit area is called pressure.
+
+   Formula: Pressure = Perpendicular Force / Surface Area
+   P = F/A
+
+   FACTORS AFFECTING PRESSURE:
+
+   A) Perpendicular Force:
+   - Pressure is directly proportional to the perpendicular force.
+   - When force increases, pressure increases (keeping area constant).
+   - When force decreases, pressure decreases.
+   - Example: A heavy bag exerts more pressure on the shoulder than a light bag.
+
+   B) Surface Area:
+   - Pressure is inversely proportional to the surface area.
+   - When surface area increases, pressure decreases (keeping force constant).
+   - When surface area decreases, pressure increases.
+   - Example: A narrow strap creates more pressure than a broad strap.
+
+   EVERYDAY EXAMPLE:
+   Consider two school bags of equal weight:
+   - Bag with narrow strap: Small contact area → High pressure → Uncomfortable
+   - Bag with broad strap: Large contact area → Low pressure → Comfortable
+
+2. Derivation of the unit of pressure:
+
+   DERIVATION:
+   Pressure = Perpendicular Force / Surface Area
+
+   The standard unit of force is Newton (N).
+   The standard unit of surface area is square meter (m²).
+
+   Therefore:
+   Pressure = Force/Area = N/m² = Nm⁻²
+
+   Unit of pressure = Nm⁻² (Newton per square meter)
+
+   PASCAL:
+   The unit Nm⁻² is also called Pascal (Pa), named in honor of Blaise Pascal, a French mathematician and physicist who made significant contributions to the study of fluids and pressure.
+
+   Relationship: 1 Nm⁻² = 1 Pa
+
+   OTHER UNITS:
+   - For very large pressures: kiloPascal (kPa) = 1000 Pa
+   - For atmospheric pressure: 1 atm ≈ 101,325 Pa
+
+3. Experiment: Pressure depends on force
+
+   MATERIALS:
+   - L-shaped wooden frame with scale
+   - Piece of sponge (15 cm × 10 cm × 5 cm)
+   - Wooden block (15 cm × 10 cm × 5 cm)
+   - Weights of 2 kg and 5 kg
+   - Newton spring balance
+
+   PROCEDURE:
+   1. Set up the L-shaped frame with a centimeter scale.
+   2. Place the sponge on the horizontal plank.
+   3. Note the reading at the upper edge of the sponge.
+   4. Weigh the wooden block using the spring balance.
+   5. Place the wooden block on the sponge. Note the new reading.
+   6. Place the 2 kg weight on the wooden block. Note the reading.
+   7. Replace with the 5 kg weight. Note the reading.
+
+   OBSERVATIONS:
+   | Instance | Force (N) | Reduction in height (cm) |
+   |----------|-----------|--------------------------|
+   | Sponge only | 0 | 0 |
+   | + Wooden block | F₁ | Small |
+   | + 2 kg weight | F₂ | Medium |
+   | + 5 kg weight | F₃ | Large |
+
+   CONCLUSION:
+   - The contact area remained constant in all instances.
+   - As force increased, the compression of sponge increased.
+   - This shows that pressure increases with increase in force.
+
+4. Experiment: Pressure depends on surface area
+
+   MATERIALS:
+   - L-shaped wooden frame with scale
+   - Wooden block (15 cm × 10 cm × 5 cm)
+   - Three sponge pieces:
+     * Sponge B: 15 cm × 10 cm × 5 cm
+     * Sponge C: 15 cm × 5 cm × 5 cm
+     * Sponge D: 10 cm × 5 cm × 5 cm
+   - Newton spring balance
+
+   PROCEDURE:
+   1. Weigh the wooden block using the spring balance.
+   2. Place sponge B on the plank and note the initial height.
+   3. Place the wooden block with its 15 cm × 10 cm surface on sponge B.
+   4. Note the compression of the sponge.
+   5. Replace with sponge C and place the block with its 15 cm × 5 cm surface.
+   6. Note the compression.
+   7. Replace with sponge D and place the block with its 10 cm × 5 cm surface.
+   8. Note the compression.
+
+   OBSERVATIONS:
+   | Contact Area | Force | Compression |
+   |--------------|-------|-------------|
+   | 150 cm² (15×10) | Same | Small |
+   | 75 cm² (15×5) | Same | Medium |
+   | 50 cm² (10×5) | Same | Large |
+
+   CONCLUSION:
+   - The force (weight of wooden block) remained constant.
+   - As contact area decreased, compression increased.
+   - Higher compression indicates higher pressure.
+   - Therefore, pressure increases when surface area decreases.
+
+5. Practical applications of increasing and decreasing pressure:
+
+   A) INCREASING PRESSURE (by reducing area):
+
+   1. Knife Edge:
+      - Sharp knives have very thin edges.
+      - Small contact area creates high pressure.
+      - Easier to cut through materials.
+
+   2. Needle/Pin:
+      - Very sharp pointed tip.
+      - Tiny contact area creates enormous pressure.
+      - Easily penetrates fabric or skin.
+
+   3. Ice Skates:
+      - Bottom edge is sharp like a knife.
+      - High pressure melts ice slightly, creating a slippery surface.
+      - Allows smooth skating.
+
+   4. Nails and Screws:
+      - Sharp pointed tips.
+      - High pressure at the point helps penetrate wood.
+
+   5. Animal Teeth and Claws:
+      - Sharp teeth create high pressure for biting.
+      - Sharp claws create high pressure for gripping.
+
+   B) DECREASING PRESSURE (by increasing area):
+
+   1. Wide Bag Straps:
+      - Broad straps distribute weight over larger area.
+      - Reduces pressure on shoulders.
+      - More comfortable to carry.
+
+   2. Multiple Wheels on Heavy Vehicles:
+      - Trucks and lorries have many wheels.
+      - Increases contact area with road.
+      - Reduces pressure, preventing road damage.
+
+   3. Foundation of Buildings:
+      - Wide foundations distribute building weight.
+      - Reduces pressure on soil.
+      - Prevents sinking.
+
+   4. Snowshoes:
+      - Large flat surface area.
+      - Distributes body weight over snow.
+      - Prevents sinking into soft snow.
+
+   5. Tractor Tires:
+      - Wide tires with large surface area.
+      - Reduces pressure on soft agricultural soil.
+      - Prevents tractor from sinking.
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+
+1. Problem: A box has a weight of 400 N and rests on a surface with contact area of 2 m². Calculate the pressure exerted on the surface.
+
+2. Problem: A cuboid with dimensions 2 m × 1 m × 1 m has a weight of 400 N. Calculate:
+   a) Pressure when the 2 m × 1 m surface is in contact with the ground
+   b) Pressure when the 1 m × 1 m surface is in contact with the ground
+
+3. Case Study: A student is designing a carrying case for fragile equipment. The equipment weighs 50 N. What should be the minimum base area of the case if the pressure on any surface should not exceed 500 Pa?
+
+4. Problem: An object exerts a pressure of 250 Pa on a surface. If the contact area is 0.4 m², calculate the force exerted by the object.
+
+5. Case Study: A new building is being constructed on soft soil. The total weight of the building is 500,000 N. If the safe pressure on the soil is 10,000 Pa, what should be the minimum foundation area?
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION D:
+
+1. Calculation of pressure:
+   Given:
+   - Force (F) = 400 N
+   - Area (A) = 2 m²
+
+   Pressure = Force / Area
+   P = 400 N / 2 m²
+   P = 200 Nm⁻² = 200 Pa
+
+   Answer: The pressure exerted is 200 Pa.
+
+2. Pressure calculations for cuboid:
+   Given:
+   - Weight (F) = 400 N
+   - Dimensions: 2 m × 1 m × 1 m
+
+   a) When 2 m × 1 m surface is in contact:
+      Area = 2 m × 1 m = 2 m²
+      Pressure = 400 N / 2 m² = 200 Pa
+
+   b) When 1 m × 1 m surface is in contact:
+      Area = 1 m × 1 m = 1 m²
+      Pressure = 400 N / 1 m² = 400 Pa
+
+   Answer: 
+   a) Pressure = 200 Pa
+   b) Pressure = 400 Pa
+
+   Note: Pressure is greater when the smaller surface is in contact.
+
+3. Designing a carrying case:
+   Given:
+   - Force (weight) = 50 N
+   - Maximum pressure = 500 Pa
+
+   Required: Minimum base area
+
+   Pressure = Force / Area
+   Area = Force / Pressure
+   Area = 50 N / 500 Pa
+   Area = 0.1 m² = 1000 cm²
+
+   Answer: The minimum base area should be 0.1 m² (or 1000 cm²).
+
+   This could be a square base of approximately 31.6 cm × 31.6 cm or a rectangular base of dimensions like 40 cm × 25 cm.
+
+4. Calculating force from pressure:
+   Given:
+   - Pressure (P) = 250 Pa
+   - Area (A) = 0.4 m²
+
+   Required: Force
+
+   Pressure = Force / Area
+   Force = Pressure × Area
+   Force = 250 Pa × 0.4 m²
+   Force = 100 N
+
+   Answer: The force exerted by the object is 100 N.
+
+5. Foundation area for building:
+   Given:
+   - Total weight (Force) = 500,000 N
+   - Safe pressure = 10,000 Pa
+
+   Required: Minimum foundation area
+
+   Pressure = Force / Area
+   Area = Force / Pressure
+   Area = 500,000 N / 10,000 Pa
+   Area = 50 m²
+
+   Answer: The minimum foundation area should be 50 m².
+
+   Practical considerations:
+   - The actual foundation should be larger than the minimum for safety.
+   - Foundation shape could be 10 m × 5 m, 7.1 m × 7.1 m, etc.
+   - Engineers typically add a safety factor of 1.5 to 2 times the minimum.
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+
+1. Design an experiment to demonstrate that a sharp object exerts more pressure than a blunt object.
+
+2. Describe how you would measure the pressure exerted by a book on a table.
+
+3. Explain with examples how animals use the principles of pressure in their daily activities.
+
+4. Design an activity to show students the relationship between pressure, force, and area using everyday materials.
+
+5. Describe real-world engineering applications that use principles of pressure.
+
+--------------------------------------------------------------------------------
+ANSWERS - SECTION E:
+
+1. Experiment: Sharp vs blunt objects
+
+   MATERIALS:
+   - Cake of soap
+   - Thin wire (0.2 mm diameter)
+   - Thick wire (1.5 mm diameter)
+   - Sand bag (20 N weight)
+   - Wooden plank
+   - Two tables
+
+   PROCEDURE:
+   1. Place the plank between two tables.
+   2. Place the cake of soap on the plank.
+   3. Loop the thick wire around the soap.
+   4. Hang the 20 N sand bag from the wire.
+   5. Observe and time how long it takes to cut through the soap.
+   6. Repeat with a new soap using the thin wire.
+   7. Compare the results.
+
+   EXPECTED RESULTS:
+   - Thick wire: Takes longer to cut through (or may not cut at all)
+   - Thin wire: Cuts through quickly
+
+   EXPLANATION:
+   - Same force (20 N) applied in both cases.
+   - Thin wire has smaller contact area → Higher pressure → Cuts faster
+   - Thick wire has larger contact area → Lower pressure → Cuts slower
+
+   CONCLUSION: A sharp edge (smaller area) exerts more pressure than a blunt edge (larger area) for the same force.
+
+2. Measuring pressure of a book on a table:
+
+   MATERIALS:
+   - Book
+   - Newton spring balance
+   - Ruler
+   - Calculator
+
+   PROCEDURE:
+   Step 1: Measure the force
+   - Hang the book on the spring balance using a string.
+   - Record the weight of the book in Newtons.
+   - Example: Weight = 5 N
+
+   Step 2: Measure the contact area
+   - Place the book flat on the table.
+   - Measure the length and width of the book cover.
+   - Calculate area = length × width
+   - Convert to m² if measured in cm (divide by 10,000)
+   - Example: 30 cm × 20 cm = 600 cm² = 0.06 m²
+
+   Step 3: Calculate pressure
+   - Pressure = Force / Area
+   - P = 5 N / 0.06 m²
+   - P = 83.33 Pa
+
+   RESULT: The book exerts a pressure of approximately 83 Pa on the table.
+
+3. Animals and pressure principles:
+
+   A) INCREASING PRESSURE (for cutting/piercing):
+
+   1. Tiger/Lion Teeth:
+      - Sharp canine teeth with pointed tips.
+      - Small contact area creates high pressure.
+      - Easily penetrates prey's flesh.
+
+   2. Eagle Talons:
+      - Sharp, curved claws.
+      - Concentrate force on small area.
+      - Can grip and pierce prey effectively.
+
+   3. Woodpecker Beak:
+      - Sharp, chisel-like beak.
+      - High pressure at the tip.
+      - Can penetrate tree bark to find insects.
+
+   4. Mosquito Proboscis:
+      - Extremely fine needle-like mouth part.
+      - Creates enormous pressure.
+      - Easily pierces skin for blood feeding.
+
+   B) DECREASING PRESSURE (for support):
+
+   1. Camel Feet:
+      - Wide, padded feet.
+      - Large contact area spreads body weight.
+      - Prevents sinking in desert sand.
+
+   2. Elephant Feet:
+      - Large, round feet with thick pads.
+      - Distributes enormous body weight.
+      - Reduces pressure on ground.
+
+   3. Duck/Swan Webbed Feet:
+      - Webbing increases surface area.
+      - Helps in swimming by pushing more water.
+      - Also prevents sinking in mud.
+
+   4. Polar Bear Paws:
+      - Large paws spread weight on ice and snow.
+      - Prevents breaking through thin ice.
+
+4. Classroom activity: Pressure, force, and area
+
+   MATERIALS:
+   - Three pieces of sponge (same thickness, different areas)
+   - Several identical books
+   - Ruler
+   - Graph paper for recording
+
+   ACTIVITY DESIGN:
+
+   Part A - Effect of Force:
+   1. Use same sponge, add books one by one.
+   2. Measure compression of sponge.
+   3. Record: Number of books vs. compression
+   4. Observation: More books → More compression → More pressure
+
+   Part B - Effect of Area:
+   1. Use one book on different sized sponges.
+   2. Measure compression of each sponge.
+   3. Record: Sponge area vs. compression
+   4. Observation: Smaller area → More compression → More pressure
+
+   Part C - Demonstration with Balloons:
+   1. Inflate two balloons.
+   2. Press one balloon with finger tip (small area).
+   3. Press other balloon with palm (large area).
+   4. Use same force in both cases.
+   5. Observation: Finger tip deforms balloon more → Higher pressure
+
+   DISCUSSION QUESTIONS:
+   - Why do high heels damage floors more than flat shoes?
+   - Why are foundation walls wider at the bottom?
+   - Why do we lie down on a bed of nails without injury?
+
+5. Engineering applications of pressure:
+
+   A) CONSTRUCTION AND CIVIL ENGINEERING:
+
+   1. Building Foundations:
+      - Wide foundations reduce pressure on soil.
+      - Prevents buildings from sinking.
+      - Spread footings distribute loads evenly.
+
+   2. Dam Design:
+      - Wider at base than top.
+      - Handles increasing water pressure at depth.
+      - Thickness calculated based on pressure requirements.
+
+   B) TRANSPORTATION:
+
+   1. Railway Tracks:
+      - Rails sit on wooden/concrete sleepers.
+      - Sleepers rest on gravel bed.
+      - Progressively larger areas reduce ground pressure.
+
+   2. Aircraft Tires:
+      - Large, wide tires distribute aircraft weight.
+      - Prevents runway damage.
+      - Multiple wheels on landing gear increase area.
+
+   3. Hovercraft:
+      - Uses air cushion to spread weight.
+      - Very low pressure allows travel over water and land.
+
+   C) MECHANICAL ENGINEERING:
+
+   1. Hydraulic Systems:
+      - Uses pressure to transmit force.
+      - Pascal's principle: pressure transmitted equally.
+      - Applications: car brakes, hydraulic lifts, presses.
+
+   2. Cutting Tools:
+      - Sharp edges for cutting metal, wood, fabric.
+      - High pressure at cutting edge.
+      - Industrial guillotines, laser cutters.
+
+   D) MEDICAL APPLICATIONS:
+
+   1. Syringes:
+      - Very fine needles reduce pain.
+      - High pressure at tip penetrates skin easily.
+
+   2. Hospital Beds:
+      - Special mattresses distribute patient weight.
+      - Prevents pressure sores.
+
+   3. Blood Pressure Cuffs:
+      - Apply controlled pressure to measure blood pressure.
+      - Wide cuff distributes pressure evenly on arm.
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

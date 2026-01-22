@@ -1,0 +1,164 @@
+GRADE 8 SCIENCE MODEL PAPER
+Lesson: [LESSON NAME]
+Subject: Science
+Grade: 8
+Source: Sri Lanka Government Textbook
+
+================================================================================
+SECTION A: MULTIPLE CHOICE QUESTIONS (5 marks)
+================================================================================
+Instructions: Choose the most appropriate answer for each question.
+
+1. [QUESTION]
+A) [OPTION A]
+B) [OPTION B]
+C) [OPTION C]
+D) [OPTION D]
+Answer: [CORRECT LETTER]
+
+2. [QUESTION]
+A) [OPTION A]
+B) [OPTION B]
+C) [OPTION C]
+D) [OPTION D]
+Answer: [CORRECT LETTER]
+
+3. [QUESTION]
+A) [OPTION A]
+B) [OPTION B]
+C) [OPTION C]
+D) [OPTION D]
+Answer: [CORRECT LETTER]
+
+4. [QUESTION]
+A) [OPTION A]
+B) [OPTION B]
+C) [OPTION C]
+D) [OPTION D]
+Answer: [CORRECT LETTER]
+
+5. [QUESTION]
+A) [OPTION A]
+B) [OPTION B]
+C) [OPTION C]
+D) [OPTION D]
+Answer: [CORRECT LETTER]
+
+================================================================================
+SECTION B: SHORT ANSWER QUESTIONS (5 marks)
+================================================================================
+Instructions: Answer all questions in 2-3 sentences each.
+
+1. [SHORT QUESTION]
+Answer: [BRIEF ANSWER]
+
+2. [SHORT QUESTION]
+Answer: [BRIEF ANSWER]
+
+3. [SHORT QUESTION]
+Answer: [BRIEF ANSWER]
+
+4. [SHORT QUESTION]
+Answer: [BRIEF ANSWER]
+
+5. [SHORT QUESTION]
+Answer: [BRIEF ANSWER]
+
+================================================================================
+SECTION C: LONG ANSWER/ESSAY QUESTIONS (5 marks)
+================================================================================
+Instructions: Answer all questions with detailed explanations (5-8 sentences).
+
+1. [ESSAY QUESTION]
+Answer: [DETAILED EXPLANATION]
+
+2. [ESSAY QUESTION]
+Answer: [DETAILED EXPLANATION]
+
+3. [ESSAY QUESTION]
+Answer: [DETAILED EXPLANATION]
+
+4. [ESSAY QUESTION]
+Answer: [DETAILED EXPLANATION]
+
+5. [ESSAY QUESTION]
+Answer: [DETAILED EXPLANATION]
+
+================================================================================
+SECTION D: PROBLEM SOLVING/CASE STUDIES (5 marks)
+================================================================================
+Instructions: Solve the following problems using your scientific knowledge.
+
+1. [PROBLEM/CASE STUDY]
+Solution: [STEP-BY-STEP SOLUTION]
+
+2. [PROBLEM/CASE STUDY]
+Solution: [STEP-BY-STEP SOLUTION]
+
+3. [PROBLEM/CASE STUDY]
+Solution: [STEP-BY-STEP SOLUTION]
+
+4. [PROBLEM/CASE STUDY]
+Solution: [STEP-BY-STEP SOLUTION]
+
+5. [PROBLEM/CASE STUDY]
+Solution: [STEP-BY-STEP SOLUTION]
+
+================================================================================
+SECTION E: PRACTICAL/APPLIED QUESTIONS (5 marks)
+================================================================================
+Instructions: Answer all questions based on practical applications and experiments.
+
+1. [PRACTICAL QUESTION]
+Answer: [PRACTICAL SOLUTION]
+
+2. [PRACTICAL QUESTION]
+Answer: [PRACTICAL SOLUTION]
+
+3. [PRACTICAL QUESTION]
+Answer: [PRACTICAL SOLUTION]
+
+4. [PRACTICAL QUESTION]
+Answer: [PRACTICAL SOLUTION]
+
+5. [PRACTICAL QUESTION]
+Answer: [PRACTICAL SOLUTION]
+
+================================================================================
+ANSWER KEY
+================================================================================
+
+SECTION A - MULTIPLE CHOICE ANSWERS:
+1. [LETTER] - [EXPLANATION]
+2. [LETTER] - [EXPLANATION]
+3. [LETTER] - [EXPLANATION]
+4. [LETTER] - [EXPLANATION]
+5. [LETTER] - [EXPLANATION]
+
+SECTION B - SHORT ANSWER ANSWERS:
+1. [COMPLETE ANSWER]
+2. [COMPLETE ANSWER]
+3. [COMPLETE ANSWER]
+4. [COMPLETE ANSWER]
+5. [COMPLETE ANSWER]
+
+SECTION C - LONG ANSWER ANSWERS:
+1. [COMPLETE ANSWER]
+2. [COMPLETE ANSWER]
+3. [COMPLETE ANSWER]
+4. [COMPLETE ANSWER]
+5. [COMPLETE ANSWER]
+
+SECTION D - PROBLEM SOLVING ANSWERS:
+1. [COMPLETE SOLUTION]
+2. [COMPLETE SOLUTION]
+3. [COMPLETE SOLUTION]
+4. [COMPLETE SOLUTION]
+5. [COMPLETE SOLUTION]
+
+SECTION E - PRACTICAL ANSWERS:
+1. [COMPLETE ANSWER]
+2. [COMPLETE ANSWER]
+3. [COMPLETE ANSWER]
+4. [COMPLETE ANSWER]
+5. [COMPLETE ANSWER]

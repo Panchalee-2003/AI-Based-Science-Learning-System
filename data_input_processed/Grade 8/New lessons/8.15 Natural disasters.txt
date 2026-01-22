@@ -1,0 +1,590 @@
+Grade: 8
+Subject: Science
+Lesson: Natural disasters
+Source: Sri Lanka Government Textbook
+
+# 8.15 Natural Disasters
+
+## Introduction
+
+Natural disasters are naturally occurring destructive incidents, without the mediation of man, causing harm to human lives, property, environment, and economy.
+
+**Examples of Natural Disasters:**
+- Drought
+- Landslide
+- Flood
+- Lightning
+- Forest fire
+- Cyclone
+- Volcano
+- Earthquake
+- Tsunami
+- Tornado
+- Glacier erosion
+
+**Regional Variations:** The way natural disasters occur and their influence differ from region to region and from country to country.
+
+**Causes of Natural Disasters:**
+- Weather and climatic changes
+- Changes occurring at the interior of the earth
+- Changes occurring in the biosphere
+- Human activities (increase intensity of natural disasters)
+
+## Natural Disasters Affecting Sri Lanka
+
+### Focus Areas for Study:
+1. **Drought**
+2. **Landslide**
+3. **Flood**
+4. **Lightning and thundering**
+
+## Drought
+
+### Definition
+
+**Drought:** Long-term decrease of rainfall due to the change of the pattern of rainfall
+
+**Regional Variations:** Way of definition and nature of identification may change from country to country, region to region, and from time to time.
+
+**Causes:**
+- Decrease of amount of rainfall during a given time period
+- Change of rainfall pattern
+
+**Key Principle:** Reasons that affect the pattern of rainfall affect drought occurrence
+
+### Assignment 15.1: Studying Rainfall Pattern Changes
+
+**Activity:** Study changes in rainfall patterns to understand drought development
+
+### Reasons for Drought
+
+#### Natural Causes
+
+**Primary Natural Factors:**
+1. **Lack of timely monsoon winds**
+2. **Dry air currents**
+3. **EL-NINO phenomenon**
+
+#### Wind Patterns in Sri Lanka
+
+**Table 15.1: Methods that Bring Rainfall to Sri Lanka**
+
+| Method of Rainfall | Time Period | Region/Zone |
+|-------------------|-------------|-------------|
+| **South-West monsoon** | May - September | Wet zone |
+| **North-East monsoon** | November - February | Dry zone |
+| **Convectional/Intermonsoonal rain** | March - April, September - October | All regions |
+
+**Geographic Factor:** As Sri Lanka is an island, wind pattern basically affects the rainfall
+
+#### EL-NINO Phenomenon
+
+**Definition:** Phenomenon caused by increase of temperature of surface water in Pacific Ocean
+
+**Effects:**
+- Change in normal circulation pattern of global air currents
+- Change in oceanic water currents or streams
+- May cause droughts as well as rain in Sri Lanka
+
+#### Impact of Dry Air Currents
+
+**Effects:**
+- Increase rate of transpiration in plants
+- Increase absorption of ground water by plant roots
+- Fountains dry up due to reduction of ground water
+- This condition may cause drought
+
+#### Human Activities Causing Drought
+
+**Key Human Activities:**
+1. **Construction activities:**
+   - Seepage of rain water into soil decreases
+   - Decreases water retention capacity in soil
+   - Water sources dry out due to deforestation
+
+2. **Water usage:**
+   - Wastage of water by irregular and over use
+
+3. **Agricultural practices:**
+   - Decrease of water retention capacity in soil
+   - Accelerated soil erosion from irregular cultivation
+   - Water capacity of reservoirs decrease, resulting spillage
+
+4. **Deforestation:**
+   - Influences water cycle directly or indirectly
+   - Affects convectional rains and rainfall
+
+5. **Global warming:**
+   - Change pattern of rainfall
+   - Carbon dioxide released into atmosphere
+   - Greenhouse gases contribute to global warming
+
+### Drought Causes Diagram
+
+**Figure 15.4: Simple Representation of Drought Causes**
+
+**Natural Causes:**
+- Change of timely monsoon winds due to change of water currents
+- Dry winds
+- EL-NINO phenomenon
+
+**Human Activities:**
+- Irregular and unwanted construction
+- Irregular water usage
+- Irregular soil usage
+- Deforestation
+- Release of greenhouse gases to environment
+
+**Result:**
+- Change of rainfall pattern
+- Decrease of rainfall
+
+### Effects of Drought
+
+**Environmental Impact:** Drought basically affects the environment
+
+**Socio-Economic Issues:** Based on environmental issues, various socio-economic issues arise
+
+### Drought Disaster Management
+
+#### Three Main Steps for Disaster Management
+
+1. **Readiness to face the disaster**
+2. **Mitigation of the damages caused by the disaster**
+3. **Adaptation to live with the disaster**
+
+**Key Principle:** Droughts are unavoidable, but damage can be minimized through proper management
+
+#### Management Measures
+
+**1. Water Conservation:**
+- Avoiding wastage and pollution of water
+- Rules and regulations for water usage
+- Making people aware of economic and non-polluting water use
+
+**2. Agricultural Planning:**
+- Planning agricultural activities with water conservation view
+- Practicing economic water supply methods
+- Cultivating drought-resistant crops
+- Using mulching techniques
+
+**3. Water Collection Methods:**
+- Improving methods to collect rain water
+- Increasing capacity of reservoirs
+- Usage of domestic rain water collection methods
+
+**4. Environmental Measures:**
+- **Reforestation:** Growing forests in lieu of cleared forests
+
+**5. Alternative Energy:**
+- Usage of alternatives to hydropower for power generation
+- Examples: Wind power, solar power
+
+## Floods
+
+### Definition
+
+**Flood:** Inundation of a usually non-inundating area due to heavy rainfall in a short period of time
+
+### Types of Floods
+
+**1. Floods due to over-flowing:**
+- Occur due to overflowing of rivers and other waterways
+
+**2. Instantaneous floods:**
+- Occur due to blockage of water drainage systems in urban areas
+
+### Reasons for Floods
+
+**Natural Causes:**
+- High rainfall
+- Blockage of water drainage systems
+- Removal of forest cover
+- Reduction of capacity of reservoirs
+
+**Human Activities:**
+- Irregular land use
+- Irregular land filling
+- Irregular construction work
+
+### Influences Due to Floods
+
+**Direct Effects:**
+- Loss of lives
+- Failure of power supply, transportation, and public services
+- Damage to houses, property, and roads
+
+**Secondary Effects:**
+- Spread of communicable diseases after floods
+- Contamination of water sources
+
+### Management of Flood Disaster
+
+#### Pre-Disaster Preparation
+
+**1. Construction Guidelines:**
+- Refrain from putting houses in flood areas
+- If necessary to build in such places, build on pillars
+
+**2. Safety During Flood:**
+- Leave partially inundated houses (dangerous to stay in them)
+- Disconnect electricity supply of houses
+- Refrain from touching electrical items while in water
+
+**3. Emergency Preparedness:**
+- Identify place and method to keep goods securely during flood
+- Identify elevated place to reach for security
+- Prepare disaster kit containing:
+  - Drinking water
+  - Dry foodstuffs
+  - Other essential items for evacuation
+- Prepare battery-powered radio
+
+#### During Flood Safety
+
+**Movement Safety:**
+- Refrain from walking through fast-flowing water
+- **Warning:** One can be pushed down by running water of depth 15 cm (6 inches)
+- Refrain from driving motor vehicles across flooded area
+- Leave vehicle and reach higher land if vehicle is drowned
+
+## Landslides/Earth Slips
+
+### Definition
+
+**Landslide:** Slipping down of soil layers in slopy regions in highlands
+
+**Geographic Prevalence:** Common disaster in central hills of Sri Lanka
+
+### Landslide-Prone Areas in Sri Lanka
+
+**Districts at Risk:**
+- Badulla
+- Nuwara Eliya
+- Mathale
+- Kandy
+- Kegalle
+- Monaragala
+- Kurunegala
+- Rathnapura
+- Kaluthara
+- Galle
+- Mathara
+- Hambanthota
+
+### Mechanism of Landslides
+
+**Process:**
+1. Soil becomes heavy when soaked in rainwater
+2. Bond between soil particles and bedrock gets weak
+3. Bedrock cannot hold upper soil layer further
+4. Soil particles start to flow down suddenly
+5. Nearby soil particles join with the flow
+
+**Energy Transformation:**
+- Gravitational potential energy increases due to higher elevation and water absorption
+- High potential energy converts to kinetic energy while soil layers slip down
+- Kinetic energy causes soil and rocks to collect everything in route
+- Route of landslide may be as long as 1 km
+
+### Pre-Signs of Landslide
+
+**Warning Signs with Continuous Heavy Rainfall:**
+
+**Rainfall Criteria:**
+- Receiving more than 100 mm of rainfall within 24 hours
+
+**Physical Signs:**
+- Appearing new cracks on surface of slope
+- Appearing cracks on buildings
+- Depressions on earth
+- Dying or slanting of trees on slopes
+- Sudden leaking of muddy water on slopes
+- Sudden surface run-off of water or disappearing of springs
+
+**Environmental Indicators:**
+- Animals showing abnormal behaviors
+- Appearing new water springs
+- Water entering cracks of earth and oozing out from other places with mud
+
+### Management of Landslides
+
+#### Structural Measures
+
+**1. Slide Initiation Area Removal:**
+- **Definition:** Large rock or thick layer of soil under which is water or mud area
+- **Challenge:** Difficult to reach and remove
+- **Method:** Remove using cranes by relevant authorities
+- **Importance:** First place to collapse with heavy noise during landslide
+
+**2. Risk Area Management:**
+- **Three Main Risk Areas:**
+  - Initiation area
+  - Flow path
+  - Depositional area
+- **Action:** Assign relevant authorities power to take preventive measures
+
+**3. Evacuation:**
+- Evacuate people from landslide areas earlier
+- Let areas be stabilized
+
+#### Drainage and Water Management
+
+**1. Water Control:**
+- Bring down water using pipelines when collected in higher levels of hill
+- Dig contour ditches to drain rain water down slope without letting it soak into soil
+
+**2. Slope Modification:**
+- If slope of hill must be cut, cut in cascade manner
+- Prepare water drainage systems
+- Grow cover crops (e.g., lavender)
+
+#### Construction Guidelines
+
+**1. Land Selection:**
+- Consider stability of land when selecting to build house
+- Not suitable to build houses in slopy areas by cutting slope
+- Prior landslide areas not suitable for houses
+
+**2. Professional Consultation:**
+- If construction in landslide-threatened district, consult National Building Research Organisation (NBRO)
+- Get directions from regional offices of soil organization
+- **Website:** www.nbro.gov.lk
+
+## Lightning and Thundering
+
+### Formation Process
+
+**Cloud Composition:** Tiny water droplets and ice crystals in cumulonimbus clouds
+
+**Charging Mechanism:**
+1. Air currents cause water droplets and ice crystals to rub against each other
+2. They become electrically charged
+3. **Charge Distribution:**
+   - Positive charges collect in top layers of cloud
+   - Negative charges collect in bottom layer of cloud
+   - Positive charges generated on earth right below cloud
+4. **Discharge:** When charge amount reaches certain level, electrical discharge occurs
+
+**Result:** Lightning and thundering
+
+### Types of Lightning
+
+**Three Types Based on Electrical Discharge:**
+
+**1. Earth-lightning:**
+- Electrical discharge that transfers from cloud to earth
+
+**2. Cloud-lightning:**
+- Electrical discharge that transfers through cloud or between two clouds
+
+**3. Air-lightning:**
+- Electrical discharge that transfers from cloud into air
+
+### Activity 15.2: Studying Electrical Charge Discharging
+
+**Observation:** Plastic strips shift apart at lower ends because they are electrically charged
+
+**Additional Observation:** Sound can be observed when dragging strips apart
+
+### Lightning Hazards
+
+**High-Risk Targets:**
+- Tall buildings
+- Tall trees
+
+**Reason:** Tall places provide shortest path for lightning discharge from clouds
+
+### Management of Lightning Hazards
+
+#### Protective Equipment
+
+**1. Lightning Conductors:**
+- Destruction of buildings by lightning can be avoided by fitting lightning conductors
+- Should be fitted to required standards
+
+**2. Wire Safety:**
+- Avoid keeping house connected to close-by trees with metallic wires
+- Examples: Metallic cloth lines and wires to trees slanted toward houses
+
+**3. Infrastructure Protection:**
+- Conducting wires in environment (electricity supply, television antenna, protective wires, wire fences) help conduct lightning current
+- Take protective measures when fixing them
+
+#### Pre-Lightning Weather Preparation
+
+**When Lightning Weather Condition is Forecast:**
+
+**Electrical Safety:**
+- Keep electrical appliances disconnected from circuits
+- Keep disconnected television antenna plug out of house, near ground
+
+**Equipment Safety:**
+- Refrain from using and touching metal equipment
+- Refrain from using telephones
+
+#### During Lightning Weather
+
+**Safe Actions:**
+- Go into building or vehicle to minimize exposure to environment
+- If time interval between sight and sound of lightning thunder is less than 15 seconds, go to place of security
+
+**Places to Avoid:**
+- Open places
+- If no time to reach secure place, keep legs close and crouch to ground
+- Tall trees and elevated places
+- Open vehicles like cycles and tractors
+- Swimming, canoeing, and walking on wet places
+
+### First Aid for Lightning Victims
+
+**Important Facts:**
+- All lightning hazards are not fatal
+- First aids should be given to person subjected to lightning threat
+
+**Treatment:**
+- If limbs are numbed or stiff, massage to recover
+- If breathing is stopped, give artificial breathing
+- Both massage and artificial breathing according to nature of harm
+- Continue giving first aids until breathing starts
+
+**Safety:** It is not dangerous to touch person subjected to lightning hazard
+
+## Summary of Disasters and Causes
+
+**Table 15.2: Disasters and Reasons for Their Occurrence**
+
+| Disaster | Reasons for Occurrence |
+|----------|----------------------|
+| **Drought** | Accelerated evaporation and transpiration, deforestation and burning of forests, human activities, pollution, global warming due to climatic changes |
+| **Landslides** | Heavy rain, nature of rocks that mountains are made of, irregular human activities |
+| **Floods** | Heavy rain, influence of tides and stormy waves, irregular human activities |
+| **Lightning and Thundering** | Shifting/discharging of electrical charges to earth from clouds |
+
+## Key Principle
+
+Damages caused by natural disasters can be minimized by acting in accordance with instructions published over media by relevant authorities.
+
+## Exercise
+
+### Part A: Multiple Choice
+
+1. **Which is not a human activity affecting rainfall pattern change?**
+   - Destruction of forests ✗
+   - Reduction of forest cover ✗
+   - Irregular soil management ✗
+   - EL-NINO phenomenon ✓
+   - **Answer:** EL-NINO phenomenon
+
+2. **Causes of health problems due to drought:**
+   - Scarcity of water ✓
+   - Reduction of food supply ✓
+   - Pollution of water sources ✓
+   - All above ✓
+   - **Answer:** All above
+
+### Part B: Short Answer Questions
+
+#### Drought Questions
+
+1. **Mention three factors contributing directly to drought**
+   - Lack of timely monsoon winds
+   - Dry air currents
+   - EL-NINO phenomenon
+
+2. **"Drought affects adversely for energy generation in Sri Lanka" - Agree?**
+   - **Yes, agree**
+   - **Reasons:** 
+     - Reduced water levels in reservoirs affect hydropower generation
+     - Dry conditions reduce water flow for hydroelectric plants
+     - Alternative energy sources needed during drought periods
+
+3. **Suggest three measures for future drought conditions:**
+   - Develop drought-resistant crop varieties
+   - Improve rain water collection systems
+   - Use alternative energy sources (solar, wind power)
+
+#### Flood Questions
+
+1. **Two natural disasters affecting Sri Lanka other than mentioned:**
+   - Cyclone
+   - Earthquake
+
+2. **Main reason for floods:**
+   - Heavy rainfall
+
+3. **Two other reasons for floods:**
+   - Blockage of drainage systems
+   - Deforestation
+
+4. **Four essential items for flood disaster kit:**
+   - Drinking water
+   - Dry foodstuffs
+   - Battery-powered radio
+   - First aid supplies
+
+5. **Two communicable diseases spread after floods:**
+   - Cholera
+   - Dengue fever
+
+#### Landslide Questions
+
+6. **What is landslide?**
+   - Slipping down of soil layers in slopy regions in highlands
+
+7. **Two human activities affecting landslides:**
+   - Irregular construction work
+   - Deforestation
+
+8. **Three pre-signs before landslide:**
+   - New cracks on slope surface
+   - Dying or slanting of trees
+   - Receiving more than 100mm rainfall in 24 hours
+
+#### Lightning Questions
+
+9. **What is lightning?**
+   - Electrical discharge occurring when charges reach certain level between cloud and earth
+
+10. **How are clouds charged for lightning?**
+    - Water droplets and ice crystals rub against each other due to air currents, becoming electrically charged
+
+11. **Three types of lightning discharge:**
+    - Earth-lightning
+    - Cloud-lightning
+    - Air-lightning
+
+12. **Type of lightning harmful to lives and property:**
+    - Earth-lightning
+
+13. **Month with maximum lightning hazards in Sri Lanka:**
+    - May
+
+14. **Three things to avoid during lightning:**
+    - Using metal equipment
+    - Using telephones
+    - Being near tall trees
+
+15. **Three protective measures during lightning weather:**
+    - Keep electrical appliances disconnected
+    - Go into building or vehicle
+    - Refrain from using metal equipment
+
+## Key Terms
+
+- **Droughts:** Long-term decrease in rainfall
+- **Floods:** Inundation due to heavy rainfall
+- **Landslides:** Slipping of soil layers in slopy regions
+- **Lightning and Thundering:** Electrical discharge phenomena
+- **Mitigation:** Measures to reduce disaster impact
+- **Readiness:** Preparation to face disasters
+- **Adaptation:** Living with disaster conditions
+- **EL-NINO:** Pacific Ocean temperature phenomenon
+- **Cumulonimbus clouds:** Clouds containing water droplets and ice crystals
+- **First aid:** Immediate help for disaster victims
+- **Natural disasters:** Destructive incidents occurring naturally
+- **Greenhouse gases:** Gases causing global warming
+- **Rainfall pattern:** Distribution of rainfall over time
+- **Water retention capacity:** Soil's ability to hold water
+- **Slide initiation area:** Where landslide begins
+- **Risk areas:** Initiation area, flow path, depositional area

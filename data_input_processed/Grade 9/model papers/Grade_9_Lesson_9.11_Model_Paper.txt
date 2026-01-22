@@ -1,0 +1,108 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+                       Lesson 9.11: Density
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+1. The formula for density is:
+   A) Mass × Volume  B) Mass / Volume  C) Volume / Mass  D) Mass + Volume
+
+2. The SI unit of density is:
+   A) kg/m²  B) kg/m³  C) m³/kg  D) kg·m³
+
+3. An object floats in water if its density is:
+   A) Greater than water  B) Less than water  C) Equal to water  D) Zero
+
+4. The density of water is:
+   A) 100 kg/m³  B) 1000 kg/m³  C) 10 kg/m³  D) 1 kg/m³
+
+5. Which instrument is used to measure liquid density directly?
+   A) Thermometer  B) Barometer  C) Hydrometer  D) Manometer
+
+ANSWERS: 1.B  2.B  3.B  4.B  5.C
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+1. Define density and write its formula.
+2. Why does ice float on water?
+3. A block has mass 500 g and volume 250 cm³. Calculate its density.
+4. What is a hydrometer used for?
+5. Why do ships made of steel float on water?
+
+ANSWERS:
+1. Density is mass per unit volume. Formula: Density = Mass/Volume (ρ = m/V). Unit: kg/m³ or g/cm³.
+
+2. Ice floats because it has lower density (917 kg/m³) than liquid water (1000 kg/m³). When water freezes, it expands, reducing its density.
+
+3. Density = Mass/Volume = 500g/250cm³ = 2 g/cm³ (or 2000 kg/m³).
+
+4. A hydrometer directly measures the density of liquids. It floats at different levels depending on liquid density - higher for denser liquids.
+
+5. Ships have large air-filled spaces inside, making their average density less than water. The ship's total volume includes air, reducing overall density below 1000 kg/m³.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+1. Explain how density determines whether an object sinks or floats.
+2. Describe methods to measure density of regular and irregular solids.
+3. Explain the applications of density in daily life.
+4. Describe how a hydrometer works.
+5. Explain why different liquids have different densities.
+
+ANSWERS:
+1. Floating/Sinking: If object density > liquid density, it sinks. If object density < liquid density, it floats. If equal, it remains suspended. Example: Wood (500 kg/m³) floats on water (1000 kg/m³), iron (7800 kg/m³) sinks.
+
+2. Regular solid: Measure mass using balance. Calculate volume using formula (l×b×h for cuboid). Density = mass/volume. Irregular solid: Measure mass. Use water displacement method for volume. Density = mass/volume.
+
+3. Applications: Checking battery acid concentration, Testing milk purity, Designing ships and submarines, Separating oil from water, Hot air balloons (less dense air rises), Layered drinks in bars.
+
+4. Hydrometer: Glass tube with weighted bottom. Floats vertically in liquid. Sinks deeper in less dense liquids. Scale on stem shows density reading at liquid surface. Calibrated for specific density range.
+
+5. Different molecular masses and arrangements. Heavier molecules = higher density. Molecular packing also matters. Temperature affects density (expansion). Examples: Mercury (13600 kg/m³), Water (1000 kg/m³), Oil (900 kg/m³).
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+1. Calculate the mass of a gold bar if volume is 100 cm³ (density of gold = 19.3 g/cm³).
+2. A stone weighs 150 g and displaces 50 mL water. Find its density. Will it sink or float?
+3. Why does a steel needle sink but a steel ship floats?
+4. A balloon filled with helium rises. Explain using density concepts.
+5. Calculate the volume of an object with mass 2 kg and density 8000 kg/m³.
+
+ANSWERS:
+1. Mass = Density × Volume = 19.3 g/cm³ × 100 cm³ = 1930 g = 1.93 kg.
+
+2. Density = Mass/Volume = 150g/50cm³ = 3 g/cm³. Since 3 g/cm³ > 1 g/cm³ (water), the stone will sink.
+
+3. Steel needle: Solid steel, density ~7800 kg/m³, sinks. Ship: Steel shell containing air, average density < 1000 kg/m³ due to air space, floats.
+
+4. Helium density (0.18 kg/m³) < Air density (1.2 kg/m³). Buoyant force on balloon > weight of balloon. Net upward force causes balloon to rise.
+
+5. Volume = Mass/Density = 2 kg / 8000 kg/m³ = 0.00025 m³ = 250 cm³.
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+1. Describe how to find the density of an irregular stone.
+2. Design an experiment to compare densities of different liquids.
+3. How would you check if milk has been mixed with water?
+4. Describe how to make a simple hydrometer.
+5. How can density be used to identify unknown metals?
+
+ANSWERS:
+1. Steps: (a) Measure mass on balance. (b) Fill measuring cylinder with water, note volume V1. (c) Gently lower stone, note new volume V2. (d) Volume of stone = V2-V1. (e) Density = mass/(V2-V1).
+
+2. Take graduated cylinder. Add same volume of different liquids. Measure mass using balance. Calculate density for each. Or: Pour liquids carefully into same container - they layer by density.
+
+3. Use lactometer (special hydrometer). Pure milk has specific density (~1.030 g/cm³). Water-mixed milk has lower density (closer to 1.0). Read density directly from lactometer scale.
+
+4. Materials: Test tube, sand/clay, waterproof marker. Add sand to make tube float upright. Mark water level. Calibrate using liquids of known density. Float in unknown liquid, read mark.
+
+5. Measure mass precisely. Find volume (water displacement for irregular shape). Calculate density. Compare with table of metal densities. Match density to identify metal (gold: 19.3, silver: 10.5, iron: 7.9 g/cm³).
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

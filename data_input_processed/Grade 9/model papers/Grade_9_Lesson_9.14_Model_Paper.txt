@@ -1,0 +1,108 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+           Lesson 9.14: Reflection and Refraction of Waves
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+1. When light bounces off a surface, it is called:
+   A) Refraction  B) Reflection  C) Diffraction  D) Absorption
+
+2. The bending of light when it passes from one medium to another is:
+   A) Reflection  B) Refraction  C) Diffraction  D) Dispersion
+
+3. The angle of incidence equals the angle of reflection. This is the law of:
+   A) Refraction  B) Reflection  C) Diffraction  D) Dispersion
+
+4. Light slows down and bends toward the normal when entering:
+   A) A less dense medium  B) A more dense medium  C) Vacuum  D) Air from glass
+
+5. Total internal reflection occurs when light travels from:
+   A) Air to water  B) Glass to air at large angle  C) Air to glass  D) Vacuum to air
+
+ANSWERS: 1.B  2.B  3.B  4.B  5.B
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+1. State the law of reflection.
+2. What is refraction of light?
+3. What is the critical angle?
+4. What happens to light speed when it enters glass from air?
+5. Name two applications of total internal reflection.
+
+ANSWERS:
+1. Law of reflection: The angle of incidence equals the angle of reflection, and the incident ray, reflected ray, and normal all lie in the same plane.
+
+2. Refraction is the bending of light when it passes from one transparent medium to another of different optical density due to change in speed.
+
+3. Critical angle is the angle of incidence at which the angle of refraction is 90°. Beyond this angle, total internal reflection occurs (light reflects back into the denser medium).
+
+4. Light slows down when entering glass from air because glass is optically denser. The light bends toward the normal.
+
+5. Applications: Optical fibers (telecommunications, medical endoscopes), Prisms in binoculars, Diamond sparkle, Reflectors in roads, Periscopes.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+1. Explain the laws of reflection with a diagram.
+2. Explain refraction and Snell's law.
+3. Describe total internal reflection and its conditions.
+4. Explain how optical fibers work.
+5. Compare reflection and refraction of waves.
+
+ANSWERS:
+1. Laws of reflection: (a) Angle of incidence (i) = Angle of reflection (r). (b) Incident ray, reflected ray, and normal lie in same plane. Diagram shows mirror, incident ray, reflected ray, normal, angles i and r.
+
+2. Refraction: Light bends when crossing media boundary. Snell's law: n₁ sin θ₁ = n₂ sin θ₂. Light bends toward normal when entering denser medium, away when entering less dense medium. Refractive index determines bending amount.
+
+3. Total internal reflection (TIR): Light reflects completely at boundary. Conditions: (a) Light traveling from denser to less dense medium. (b) Angle of incidence > critical angle. No light passes through - all reflects back.
+
+4. Optical fibers: Thin glass/plastic strands. Light enters at one end. Repeated TIR keeps light inside fiber even around bends. Used for communication (data as light pulses) and medical imaging (endoscopes).
+
+5. Comparison: Reflection - light bounces back, angles equal, same medium. Refraction - light bends, crosses media boundary, angles related by Snell's law, speed changes. Both follow wave behavior, both predictable.
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+1. A ray hits a mirror at 30° to the normal. What is the angle of reflection?
+2. Why does a swimming pool appear shallower than it actually is?
+3. Explain why a straw in a glass of water appears bent.
+4. Calculate the critical angle for glass with refractive index 1.5.
+5. Why do diamonds sparkle more than glass?
+
+ANSWERS:
+1. Angle of reflection = Angle of incidence = 30° (Law of reflection).
+
+2. Light from pool bottom refracts (bends) when leaving water to air. Eyes trace rays back as straight lines, making bottom appear higher (shallower) than actual position.
+
+3. Light from straw refracts at water-air boundary. Different parts of straw image shift differently, making straw appear bent/broken at water surface.
+
+4. At critical angle, sin c = 1/n = 1/1.5 = 0.667. Critical angle c = sin⁻¹(0.667) = 41.8°.
+
+5. Diamond has higher refractive index (2.4) than glass (1.5). Higher index means smaller critical angle. More TIR occurs, light bounces inside more before exiting, creating more sparkle.
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+1. Design an experiment to verify the law of reflection.
+2. Describe an experiment to observe refraction of light.
+3. How would you demonstrate total internal reflection?
+4. Explain how to measure the refractive index of glass.
+5. List applications of reflection and refraction in daily life.
+
+ANSWERS:
+1. Experiment: Place plane mirror on paper, mark position. Shine ray at mirror at various angles. Mark incident and reflected rays. Draw normal. Measure angles. Verify i = r for all angles.
+
+2. Refraction experiment: Place glass block on paper. Shine ray into block at angle. Mark entry and exit points. Draw normal at entry. Measure angles of incidence and refraction. Calculate refractive index.
+
+3. TIR demonstration: Fill semicircular glass block. Shine laser from curved side toward flat side at increasing angles. Observe: At small angles, some light exits. Beyond critical angle, all light reflects back.
+
+4. Measure refractive index: Use glass block and ray box. Trace incident and refracted rays. Measure angles. Apply n = sin(i)/sin(r). Repeat for different angles, average results.
+
+5. Daily applications: Reflection - Mirrors, periscopes, vehicle reflectors, solar cookers. Refraction - Lenses (glasses, cameras), fiber optics, rainbows, magnifying glasses, microscopes, telescopes.
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

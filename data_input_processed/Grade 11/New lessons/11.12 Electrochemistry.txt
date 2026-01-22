@@ -1,0 +1,543 @@
+Grade: 11
+Subject: Science
+Lesson: Electrochemistry
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Electrochemical cells convert chemical energy stored in chemical compounds into electrical energy. We frequently use equipment powered by both domestic electricity and electrochemical cells or batteries in our daily lives.
+
+### Examples of Equipment Powered by Electrochemical Cells
+
+- **Small devices:** Toy cars, electric torches, calculators, computers, mobile phones
+- **Large devices:** Car batteries (collections of several electrochemical cells)
+- **Various battery types:** Different sizes and capacities for different applications
+
+## 12.1 Electrochemical Cells
+
+### Basic Principle
+
+**Electrochemical cell:** A setup used to generate electricity through chemical reactions
+
+**Working mechanism:**
+- Chemical energy converted to electrical energy
+- Chemical reactions produce electrons
+- Electron flow creates electric current
+
+### Simple Electrochemical Cell Experiment
+
+**Setup:** Zinc strip and copper strip in dilute sulphuric acid solution
+
+**Observations:**
+- Gas bubbles liberated near zinc strip
+- Zinc strip dissolves gradually
+- Electric current flows through external circuit
+
+### Chemical Reactions at Electrodes
+
+#### Zinc Electrode (Anode)
+**Reaction:**
+```
+Zn(s) → Zn²⁺(aq) + 2e⁻
+```
+
+**Process:**
+- Zinc atoms lose electrons (oxidation)
+- Electrons accumulate on zinc strip
+- Zinc ions enter solution
+- Zinc strip dissolves
+
+#### Copper Electrode (Cathode)
+**Reaction:**
+```
+2H⁺(aq) + 2e⁻ → H₂(g)
+```
+
+**Process:**
+- Hydrogen ions gain electrons (reduction)
+- Hydrogen gas bubbles evolve
+- Current flows through external circuit
+
+### Overall Cell Reaction
+
+**Ionic equation:**
+```
+Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g)
+```
+
+**Complete equation:**
+```
+Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)
+```
+
+### Electrode Identification
+
+#### Anode (Negative Terminal)
+**Characteristics:**
+- **More reactive metal:** Higher position in activity series
+- **Oxidation occurs:** Loss of electrons
+- **Negative charge:** Electrons accumulate
+- **Dissolves:** Metal atoms enter solution
+
+**Examples:**
+- **Zinc-iron cell:** Zinc acts as anode
+- **Iron-copper cell:** Iron acts as anode
+
+#### Cathode (Positive Terminal)
+**Characteristics:**
+- **Less reactive metal:** Lower position in activity series
+- **Reduction occurs:** Gain of electrons
+- **Positive charge:** Electrons flow to it
+- **No dissolution:** Acts as electron acceptor
+
+### Current Flow
+
+#### Electron Flow
+- **Direction:** From anode to cathode through external wire
+- **Nature:** Actual flow of electrons
+
+#### Conventional Current
+- **Direction:** From positive terminal (cathode) to negative terminal (anode)
+- **Physics convention:** Opposite to electron flow
+
+### Activity Series Applications
+
+**Cell construction rules:**
+- Higher metal in activity series → anode (oxidation)
+- Lower metal in activity series → cathode (reduction)
+
+**Examples:**
+
+**Iron-Copper Cell:**
+- **Iron electrode:** Anode (higher reactivity)
+- **Copper electrode:** Cathode (lower reactivity)
+- **Reaction at iron:** Fe(s) → Fe²⁺(aq) + 2e⁻
+- **Reaction at copper:** 2H⁺(aq) + 2e⁻ → H₂(g)
+
+**Zinc-Iron Cell:**
+- **Zinc electrode:** Anode (higher reactivity)
+- **Iron electrode:** Cathode (lower reactivity)
+- **Reaction at zinc:** Zn(s) → Zn²⁺(aq) + 2e⁻
+- **Reaction at iron:** 2H⁺(aq) + 2e⁻ → H₂(g)
+
+## 12.2 Electrolysis
+
+### Definition and Principle
+
+**Electrolysis:** Chemical changes brought about by passing electricity through a solution/liquid that conducts electricity
+
+**Purpose:** Non-spontaneous reactions made to occur by supplying electrical energy
+
+**Applications:**
+- **Goldsmithing:** Coating jewelry with gold
+- **Industrial processes:** Metal extraction, purification, electroplating
+- **Chemical production:** Chlorine, hydrogen, sodium hydroxide
+
+### Electrolytes and Non-electrolytes
+
+#### Electrolytes (Conduct Electricity)
+
+**Types:**
+1. **Aqueous solutions of ionic compounds:**
+   - Sodium chloride solution
+   - Copper sulphate solution
+
+2. **Molten ionic compounds:**
+   - Fused sodium chloride
+   - Molten lead bromide
+
+3. **Solutions of acids:**
+   - Hydrochloric acid solution
+   - Sulphuric acid solution
+   - Nitric acid solution
+
+4. **Solutions of bases:**
+   - Sodium hydroxide solution
+   - Potassium hydroxide solution
+
+**Reason for conductivity:** Presence of mobile ions
+
+#### Non-electrolytes (Do Not Conduct Electricity)
+
+**Examples:**
+- **Pure water:** No ions present
+- **Organic liquids:** Petrol, kerosene, paraffin, hexane
+- **Covalent compounds:** Sugar solution, alcohol
+
+**Reason for non-conductivity:** No mobile ions present
+
+### Electrolytic Cell Setup
+
+**Components:**
+1. **External power supply:** Battery or DC source
+2. **Electrolyte:** Solution containing mobile ions
+3. **Two electrodes:** Carbon or metal plates
+4. **Connecting wires:** Complete the circuit
+
+**Conventions in electrolysis:**
+
+1. **Electrode identification:**
+   - **Positive electrode:** Connected to battery positive terminal
+   - **Negative electrode:** Connected to battery negative terminal
+
+2. **Ion movement:**
+   - **Cations (positive ions):** Move toward negative electrode
+   - **Anions (negative ions):** Move toward positive electrode
+
+3. **Reduction priority:**
+   - **Activity series rule:** Lower metals have higher reduction tendency
+   - **Examples:** H⁺ > Cu²⁺ > Na⁺
+
+4. **Oxidation priority:**
+   - **Anode oxidation:** Anions lose electrons
+   - **Exception:** Metal anodes (except Pt) oxidize instead
+
+### Electrolysis Examples
+
+#### 12.2.1 Electrolysis of Fused Sodium Chloride
+
+**Setup:**
+- **Electrolyte:** Molten NaCl
+- **Electrodes:** Carbon electrodes
+- **Products:** Sodium metal and chlorine gas
+
+**Reactions:**
+
+**At cathode (reduction):**
+```
+Na⁺(l) + e⁻ → Na(l)
+```
+- Sodium ions gain electrons
+- Sodium metal deposited
+
+**At anode (oxidation):**
+```
+2Cl⁻(l) → Cl₂(g) + 2e⁻
+```
+- Chloride ions lose electrons
+- Chlorine gas liberated
+
+**Overall reaction:**
+```
+2Na⁺(l) + 2Cl⁻(l) → 2Na(l) + Cl₂(g)
+```
+
+**Industrial application:** Downs cell for sodium production
+
+#### 12.2.2 Electrolysis of Aqueous Sodium Chloride
+
+**Setup:**
+- **Electrolyte:** NaCl solution
+- **Electrodes:** Carbon electrodes
+- **Products:** Hydrogen, chlorine, sodium hydroxide
+
+**Ion composition:**
+- **Main ions:** Na⁺, Cl⁻
+- **Water ions:** H⁺, OH⁻ (from water dissociation)
+
+**Reactions:**
+
+**At cathode (reduction):**
+```
+2H⁺(aq) + 2e⁻ → H₂(g)
+```
+- H⁺ ions preferred over Na⁺ (activity series)
+- Hydrogen gas evolved
+
+**At anode (oxidation):**
+```
+2Cl⁻(aq) → Cl₂(g) + 2e⁻
+```
+- Cl⁻ ions preferred over OH⁻
+- Chlorine gas evolved
+
+**Overall reaction:**
+```
+2H⁺(aq) + 2Cl⁻(aq) → H₂(g) + Cl₂(g)
+```
+
+**Solution after electrolysis:** Contains Na⁺ and OH⁻ ions (NaOH solution)
+
+#### 12.2.3 Electrolysis of Aqueous Copper Sulphate
+
+**Setup:**
+- **Electrolyte:** CuSO₄ solution
+- **Electrodes:** Carbon electrodes
+- **Products:** Copper metal, oxygen gas
+
+**Ion composition:**
+- **Main ions:** Cu²⁺, SO₄²⁻
+- **Water ions:** H⁺, OH⁻
+
+**Observations:**
+- Copper deposited on cathode
+- Oxygen gas evolved at anode
+- Blue color of solution decreases
+
+**Reactions:**
+
+**At cathode (reduction):**
+```
+Cu²⁺(aq) + 2e⁻ → Cu(s)
+```
+- Cu²⁺ ions preferred over H⁺
+- Copper metal deposited
+
+**At anode (oxidation):**
+```
+4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻
+```
+- OH⁻ ions oxidized
+- Oxygen gas evolved
+
+#### 12.2.4 Electrolysis of Acidulated Water
+
+**Setup:**
+- **Electrolyte:** Water with dilute H₂SO₄
+- **Electrodes:** Carbon rods
+- **Collection:** Gas collection in test tubes
+
+**Observations:**
+- Hydrogen collected at cathode (larger volume)
+- Oxygen collected at anode (smaller volume)
+- Volume ratio: H₂:O₂ = 2:1
+
+**Reactions:**
+
+**At cathode (reduction):**
+```
+2H⁺(aq) + 2e⁻ → H₂(g)
+```
+
+**At anode (oxidation):**
+```
+4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻
+```
+
+**Overall reaction:**
+```
+2H₂O(l) → 2H₂(g) + O₂(g)
+```
+
+### Industrial Applications of Electrolysis
+
+#### 1. Metal Extraction
+
+**Sodium metal production:**
+- **Process:** Electrolysis of fused NaCl
+- **Cell:** Downs cell
+- **Products:** Sodium metal, chlorine gas
+- **Applications:** Sodium vapor lamps, nuclear reactor coolants
+
+**Aluminium production:**
+- **Process:** Electrolysis of bauxite (Al₂O₃)
+- **Cell:** Hall-Héroult cell
+- **Products:** Aluminium metal
+
+#### 2. Metal Refining
+
+**Copper purification:**
+- **Impure copper:** Anode
+- **Pure copper:** Cathode
+- **Electrolyte:** CuSO₄ solution
+- **Result:** Pure copper deposited at cathode
+
+#### 3. Electroplating
+
+**Process:** Coating objects with thin metal layer
+
+**Requirements:**
+- **Object to be plated:** Cathode
+- **Coating metal:** Anode
+- **Electrolyte:** Solution of coating metal salt
+- **Quality control:** Low electrolyte concentration for better plating
+
+**Examples:**
+- **Gold plating:** Silver jewelry with gold coating
+- **Chromium plating:** Steel with chrome coating
+- **Nickel plating:** Steel with nickel coating
+- **Copper plating:** Iron spoon with copper coating
+
+**Copper plating example:**
+- **Object:** Iron spoon (cathode)
+- **Anode:** Copper rod
+- **Electrolyte:** CuSO₄ solution
+- **Reaction at cathode:** Cu²⁺ + 2e⁻ → Cu(s)
+- **Reaction at anode:** Cu(s) → Cu²⁺ + 2e⁻
+
+## 12.3 Corrosion of Metals
+
+### Definition and Types
+
+**Corrosion:** Chemical changes in metal surfaces when exposed to atmosphere and moisture
+
+**Specific types:**
+- **Rusting:** Iron and steel corrosion
+- **Tarnishing:** Silver corrosion
+- **Oxidation:** General metal oxidation
+
+### Economic Impact
+
+**Significance:**
+- **Most used metal:** Iron (largest production)
+- **Major applications:** Vehicles, ships, bridges, machinery
+- **Problem:** Continuous material loss
+- **Solution:** Corrosion prevention methods
+
+### 12.3.1 Rusting of Iron
+
+#### Essential Factors for Rusting
+
+**Experiment 1: Air Requirement**
+- **Setup:** Iron nails in boiled and unboiled water
+- **Observation:** Only unboiled water nail rusts
+- **Conclusion:** Air (oxygen) essential for rusting
+
+**Experiment 2: Water Requirement**
+- **Setup:** Iron nails with and without water vapor
+- **Observation:** Only nails with water vapor rust
+- **Conclusion:** Water essential for rusting
+
+**Combined requirement:** Both oxygen and water necessary for rusting
+
+#### Chemical Process of Rusting
+
+**Anodic reaction (oxidation):**
+```
+Fe(s) → Fe²⁺(aq) + 2e⁻
+```
+
+**Cathodic reaction (reduction):**
+```
+O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)
+```
+
+**Combined reaction:**
+```
+Fe(s) + O₂(g) + 2H₂O(l) → Fe(OH)₂(s)
+```
+
+**Further oxidation:**
+```
+4Fe(OH)₂(s) + O₂(g) + 2H₂O(l) → 4Fe(OH)₃(s)
+```
+
+**Final product:**
+```
+2Fe(OH)₃ → Fe₂O₃·xH₂O (rust)
+```
+
+#### Factors Affecting Rusting
+
+**Accelerating factors:**
+1. **Acids:** Vinegar, lime juice, HCl
+2. **Salts:** NaCl (coastal areas)
+3. **Moisture:** High humidity
+4. **Temperature:** Higher temperatures
+
+**Retarding factors:**
+1. **Bases:** NaOH solution
+2. **Protective coatings:** Paint, oil, grease
+3. **Inert atmosphere:** Lack of oxygen
+
+### 12.3.2 Control of Rusting
+
+#### Preventive Methods
+
+**1. Protective Coatings:**
+- **Paint:** Prevents air and water contact
+- **Oil/Grease:** Creates barrier layer
+- **Plastic coating:** Complete isolation
+
+**2. Metal Coatings:**
+- **Tin plating:** Cans, containers
+- **Zinc coating (galvanizing):** Buckets, wires, roofing
+- **Chromium plating:** Decorative, protective
+
+**3. Alloying:**
+- **Stainless steel:** Iron with chromium and nickel
+- **Weathering steel:** Iron with copper and chromium
+
+#### Cathodic Protection
+
+**Principle:** Making iron the cathode of electrochemical cell
+
+**Methods:**
+1. **Sacrificial anodes:**
+   - **More reactive metals:** Magnesium, zinc
+   - **Connection:** In contact with iron
+   - **Protection:** Sacrificial metal corrodes instead
+
+2. **Applications:**
+   - **Galvanizing:** Zinc coating on iron
+   - **Ship protection:** Magnesium blocks on hulls
+   - **Pipeline protection:** Zinc anodes underground
+
+**Mechanism:**
+- **More reactive metal:** Acts as anode
+- **Iron:** Acts as cathode
+- **Protection:** Sacrificial metal oxidizes
+
+#### Galvanic Series
+
+**Activity series order (simplified):**
+```
+Mg > Al > Zn > Fe > Pb > Sn > Cu > Ag > Au
+```
+
+**Corrosion behavior:**
+- **Left side metals:** Corrode when in contact with right side metals
+- **Right side metals:** Protected when in contact with left side metals
+- **Same metal:** No additional corrosion
+
+## Summary
+
+### Electrochemical Cells
+
+| Aspect | Anode (Negative) | Cathode (Positive) |
+|--------|------------------|-------------------|
+| **Position** | Higher in activity series | Lower in activity series |
+| **Reaction** | Oxidation (loss of e⁻) | Reduction (gain of e⁻) |
+| **Charge** | Negative | Positive |
+| **Observation** | Dissolves | Gas evolution/deposition |
+
+### Electrolysis Products
+
+| Electrolyte | Cathode Product | Anode Product | Industrial Use |
+|-------------|----------------|---------------|----------------|
+| Fused NaCl | Sodium metal | Chlorine gas | Sodium production |
+| NaCl solution | Hydrogen gas | Chlorine gas | NaOH production |
+| CuSO₄ solution | Copper metal | Oxygen gas | Copper refining |
+| Acidulated water | Hydrogen gas | Oxygen gas | Gas production |
+
+### Rusting Prevention
+
+| Method | Mechanism | Examples |
+|--------|-----------|----------|
+| **Coating** | Physical barrier | Paint, oil, plastic |
+| **Galvanizing** | Cathodic protection | Zinc on iron |
+| **Alloying** | Chemical resistance | Stainless steel |
+| **Cathodic protection** | Electrochemical | Sacrificial anodes |
+
+### Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Electrochemical cell | Device converting chemical energy to electrical energy |
+| Electrolysis | Chemical changes caused by passing electricity |
+| Electrolyte | Solution/liquid that conducts electricity |
+| Anode | Electrode where oxidation occurs (negative terminal) |
+| Cathode | Electrode where reduction occurs (positive terminal) |
+| Oxidation | Loss of electrons |
+| Reduction | Gain of electrons |
+| Corrosion | Chemical changes in metals exposed to atmosphere |
+| Rusting | Specific corrosion of iron and steel |
+| Cathodic protection | Making iron cathode to prevent corrosion |
+| Electroplating | Coating objects with metal using electrolysis |
+
+## Exercises
+
+### Multiple Choice Questions
+
+1. **In a zinc-iron electrochemical cell:**
+   -

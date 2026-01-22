@@ -1,0 +1,450 @@
+Grade: 7
+Subject: Science
+Lesson: Light
+Source: Sri Lanka Government Textbook
+
+==================================================
+INTRODUCTION
+==================================================
+
+Light is one of the most fundamental phenomena in our universe, enabling us to see the world around us. In our day-to-day life, we frequently observe various optical phenomena including shadows, reflections, and images formed by mirrors.
+
+[Note: Figure 9.1 shows some instances where umbrae or shadows are formed]
+
+**Key Observation:** Pay your attention to Figure 9.1. It shows some instances where umbrae or shadows are formed.
+
+## Understanding Shadows in Daily Life
+
+**Question:** In our day-to-day life, umbrae or shadows can be seen frequently. How do umbrae or shadows form?
+
+**Investigation:** Let us do Activity 9.1 to investigate this.
+
+**Basic Principle:** Here the shadow or the umbra of the ball can be clearly observed on the screen. An umbra of the ball is formed on the screen, because the light emitted from the candle does not pass through the opaque ball.
+
+==================================================
+FORMATION OF SHADOWS (UMBRA)
+==================================================
+
+## Activity 9.1: Basic Shadow Formation
+
+**Objective:** Investigate how shadows are formed
+
+**Materials Needed:**
+- Candle (light source)
+- Ball (opaque object)
+- Screen (white surface)
+
+**Process:** Light from the candle travels in straight lines and when it encounters an opaque object (ball), it cannot pass through, creating a shadow on the screen.
+
+**Key Insight:** Shadows are formed because light travels in straight lines and cannot pass through opaque objects.
+
+## Activity 9.2: Studying Umbra with Different Materials
+
+**Objective:** Study umbra formation with transparent, translucent, and opaque materials
+
+**You will need:**
+- An electric torch
+- A white screen
+- A small ball
+- A translucent glass sheet
+- A cardboard sheet
+- A transparent glass sheet
+
+**Method:**
+1. Place the lighted electric torch, the transparent glass sheet and the ball as shown in Figure 9.3 and obtain the umbra of the ball on a screen or on a wall
+2. Observe the nature of the umbra
+
+[Note: Figure 9.3 shows experimental setup with transparent glass sheet]
+
+3. Then replace the transparent glass sheet with the translucent glass sheet and observe the umbra formed
+4. Finally replace the translucent glass sheet with the cardboard sheet and see whether an umbra of the ball can be obtained
+
+### Results Comparison
+
+| Material Type | Umbra Formation | Explanation |
+|---------------|-----------------|-------------|
+| **Transparent glass sheet** | Sharp umbra formed | Light passes through clearly |
+| **Translucent glass sheet** | Blurred umbra formed | Light scatters, creating fuzzy shadow |
+| **Cardboard sheet** | No umbra formed | Light does not travel through cardboard sheet |
+
+**Important Finding:** Different materials affect shadow clarity based on their transparency properties.
+
+## Shadow Characteristics in Nature
+
+**Variation Factors:** The length and the direction of shadows differ due to the angle and the direction of sunlight falling on objects.
+
+**Historical Application:** In ancient times, the length of umbrae or shadows were used as arbitrary units to measure time.
+
+**Example:** Sun dials used shadow length to indicate time of day.
+
+[Note: Figure shows sun dial application]
+
+==================================================
+ARTISTIC APPLICATIONS OF SHADOWS
+==================================================
+
+## Creative Shadow Art
+
+Various artistic creations can be done with umbrae or shadows. Some such creations done with hand and fingers are shown below.
+
+[Note: Figure 9.6 shows some creations done with umbrae]
+
+**Modern Applications:** In concerts, creations done using shadows are popular in the field of art today. Some such instances are shown in Figure 9.7.
+
+[Note: Figure 9.7 shows artistic creations of shadows]
+
+**Educational Value:** Shadow art teaches students about light behavior and creative expression.
+
+==================================================
+PENUMBRA AND ADVANCED SHADOW CONCEPTS
+==================================================
+
+## Activity 9.3: Studying Penumbra Formation
+
+**Objective:** Understand the difference between umbra and penumbra
+
+**Key Observations:**
+When the ball and the electric torch are closer, the umbra on the screen is not sharp and clear. There is a **penumbra** also around the umbra.
+
+**Distance Effect:** When the distance between the ball and the electric torch is increasing, the penumbra gradually disappears. When the electric torch is kept at a considerable distance from the ball, only the umbra can be observed.
+
+**Practical Rule:** So the light source should be far from the object to obtain a clear and sharp umbra.
+
+[Note: Figure 9.9 shows penumbra and umbra formation]
+
+### Shadow Formation Summary
+
+| Distance from Light Source | Shadow Quality | Penumbra Presence |
+|----------------------------|----------------|-------------------|
+| **Close distance** | Blurred, unclear | Large penumbra zone |
+| **Far distance** | Sharp, clear | No penumbra zone |
+
+## Color Demonstration of Penumbra
+
+**Visual Aid:** [Note: Figure 9.11 shows penumbra with different colors]
+
+**Explanation:** The upper part of the penumbra is seen in one color (blue) and the lower part in the other color (red).
+
+**Learning Purpose:** This helps distinguish between the fully dark umbra and partially lit penumbra regions.
+
+==================================================
+ASTRONOMICAL APPLICATIONS: ECLIPSES
+==================================================
+
+## Solar and Lunar Eclipses
+
+Solar and lunar eclipses occur due to umbrae or shadows.
+
+### Lunar Eclipse Formation
+**Setup:** When the earth is between the sun and the moon, and all the three are in a straight line, the umbra of the earth falls on the moon, causing a **lunar eclipse**.
+
+**Observation:** During lunar eclipse, the moon appears reddish or copper-colored due to Earth's atmosphere bending sunlight around Earth.
+
+### Solar Eclipse Formation  
+**Setup:** When the moon is between the sun and the earth, and all three are in a straight line, the umbra of the moon falls on the earth. So the sun cannot be seen from the earth. This incident is known as a **solar eclipse**.
+
+**Safety Note:** Solar eclipses should never be observed directly without proper eye protection.
+
+## Eclipse Table Summary
+
+| Eclipse Type | Celestial Alignment | Visible Effect | Safety Requirement |
+|--------------|-------------------|----------------|-------------------|
+| **Lunar Eclipse** | Earth-Sun-Moon | Moon turns red | Safe to observe |
+| **Solar Eclipse** | Sun-Moon-Earth | Sun appears blocked | Requires eye protection |
+
+==================================================
+REFLECTION OF LIGHT
+==================================================
+
+## Understanding Reflection
+
+**Observation:** Look at your face through a mirror. You can see your image inside the mirror. How is it formed? Can you recall instances where sunlight is directed onto a wall in the house from outside using a mirror?
+
+**Explanation:** Here, the light that falls on the mirror is turned back to the house.
+
+### Definition of Reflection
+**Scientific Definition:** The phenomenon of returning the light rays in the same medium after falling on a surface is called **reflection of light**.
+
+**Surface Properties:** Light reflects well from smooth polished shining surfaces.
+
+[Note: Figure 9.13 shows reflection of light]
+
+**Key Insight:** Polished shining surfaces act as mirrors. Forming images by mirrors is a result of the reflection of light.
+
+[Note: Figure 9.14 shows reflection seen in a plane mirror]
+
+## Plane Mirrors
+
+**Definition:** A polished shining plane surface is known as a **plane mirror**.
+
+**Representation:** A plane mirror is drawn in a diagram in the following manner.
+
+[Note: Figure 9.15 shows plane mirror representation and Figure 9.16 shows how light is reflected by a plane mirror]
+
+**Example:** The image of a candle, placed in front of a plane mirror is shown in Figure 9.17.
+
+==================================================
+IMAGE FORMATION BY PLANE MIRRORS
+==================================================
+
+## Activity 9.5: Investigating Image Formation
+
+**Objective:** Find out about images formed by plane mirrors
+
+**Properties Investigation:** Study the characteristics of images formed by plane mirrors.
+
+### Table 9.1: Image Properties Study
+
+| Properties of the image | Observation |
+|-------------------------|-------------|
+| Can be obtained on to a screen | No |
+| Erect / Inverted | Erect |
+| Size of the image | Equal to object |
+
+## Types of Images
+
+**Real Images:** If the image can be obtained on to a screen, the image is termed as "**real**".
+
+**Virtual Images:** If it cannot be taken on to a screen, then the image is known as "**virtual**".
+
+[Note: Figure 9.19 shows object and image formation]
+
+## Activity 9.6: Glass Sheet Image Study
+
+**Objective:** Find out about images formed by a sheet of glass
+
+**You will need:**
+- A sheet of glass
+- Two candles which are same in size and shape
+- A ruler
+- A screen
+
+**Method:**
+1. Place the ruler perpendicular to the sheet of glass and place a lighted candle at the far end of the ruler as shown in Figure 9.20
+2. Observe the image of the candle formed through the sheet of glass (It is more suitable to carry out this activity in a dark place)
+3. Place the other candle, where you see the image as shown in the figure
+4. Compare the size of image with the candle
+5. Measure the distances between the first candle and the sheet of glass (object distance) and between the second candle and the sheet of glass (image distance)
+6. Record your observations in the following table
+
+### Table 9.2: Glass Sheet Image Analysis
+
+| Properties of the image | Observation |
+|-------------------------|-------------|
+| Size of the image | Equal to object |
+| Distance between the first candle and the sheet of glass | Same as image distance |
+| Distance between the second candle and the sheet of glass | Equal to object distance |
+
+[Note: Figure 9.20 shows experimental setup for glass sheet image study]
+
+## Properties of Plane Mirror Images
+
+### Key Characteristics
+Features of an image formed by a plane mirror are given below:
+
+1. **Cannot be obtained on to a screen** (virtual)
+2. **Erect** (upright)
+3. **Size of the image is equal to the size of the object**
+4. **Image is formed behind the mirror** (Distance from the mirror to the object is equal to the distance from mirror to the image)
+5. **Left and right sides of the image are interchanged** (lateral inversion)
+
+[Note: Figure 9.21 shows object and image distance relationship]
+
+## Lateral Inversion
+
+**Definition:** This phenomenon of inverting right and left sides of an object, when observed through a plane mirror is known as **lateral inversion**.
+
+**Demonstration:** [Note: Figure 9.22 shows lateral inversion with letters]
+
+**Observation:** It is observed that the right and left sides of the letters B, D and P are inverted. The right and left side of the letter O is also inverted, but it is not observable because the letter O is symmetrical.
+
+[Note: Figure 9.23 shows lateral inversion of an image]
+
+**Practical Examples:**
+- **Writing** appears reversed when seen in a mirror
+- **Ambulance** is written in reverse on the vehicle so it reads correctly in rear-view mirrors
+- **Your reflection** appears to wave with their left hand when you wave with your right hand
+
+==================================================
+MULTIPLE IMAGES AND APPLICATIONS
+==================================================
+
+## Multiple Image Formation
+
+**Commercial Application:** To show the number of items as increased in jewellery shops, plane mirrors are kept behind the items and parallel on either sides. Light is reflected by those mirrors and a large number of images can be observed.
+
+[Note: Figure 9.24 shows jewellery shops where multiple images are formed]
+
+**Scientific Principle:** When two or more plane mirrors are kept at an angle or parallel to each other and an object is kept in between, more than one image is formed. Such a formation is known as **multiple images**.
+
+## Activity 9.8: Multiple Image Investigation
+
+**Objective:** Find out more about multiple image formation
+
+**You will need:**
+- A candle
+- Two plane mirrors
+- A protractor
+
+**Method:**
+1. Keep two plane mirrors at an angle of 90° and place a lighted candle between them
+2. Count the number of images formed
+3. Change the angle between the plane mirrors as 60°, 45° and 30°
+4. Count the number of images formed in each instance
+5. Tabulate your observations as indicated below
+
+### Table 9.3: Multiple Images vs. Mirror Angle
+
+| Angle between mirrors (degrees) | Number of images formed |
+|---------------------------------|-------------------------|
+| 90° | 3 |
+| 60° | 5 |
+| 45° | 7 |
+| 30° | 11 |
+
+**Comparison Results:** [Note: Figure 9.25 shows experimental setup and Figure 9.26 shows how multiple images are formed]
+
+**Key Finding:** The number of images formed increases when the angle between the two plane mirrors decreases.
+
+**Mathematical Relationship:** 
+- Number of images = (360° ÷ angle) - 1
+- Example: For 90° angle: (360° ÷ 90°) - 1 = 4 - 1 = 3 images
+
+## Practical Applications of Plane Mirrors
+
+### Daily Life Uses
+1. **As mirrors in dressing rooms**
+2. **To illuminate various objects in cinematography**
+3. **To direct light onto the slide of microscopes**
+4. **To construct kaleidoscopes**
+5. **To construct periscopes**
+
+### Kaleidoscope Construction
+
+**Purpose:** Kaleidoscope is an instrument in which the formation of multiple images is used.
+
+## Activity 9.9: Making a Kaleidoscope
+
+**Objective:** Construct a kaleidoscope to observe multiple image patterns
+
+**You will need:**
+- Three strips of plane mirrors with equal dimensions (6 cm x 2 cm)
+- Black paper
+- Gum tape
+- Small colored items like beads, petals
+
+**Method:**
+1. Keep the strips of plane mirrors triangularly as shown in Figure 9.27
+2. Cover one end with the piece of tissue paper
+3. Cover the mirrors with black paper and stick securely with gum tape
+4. Put small colored items like beads, petals into this and observe through the open end
+5. Turn round the instrument to see how the colored patterns change
+
+[Note: Figure 9.27 shows kaleidoscope construction details]
+
+**Visual Outcome:** You will be able to observe various patterns. These patterns are formed by the reflection of light from several mirrors.
+
+**Commercial Applications:** Vivid patterns formed in a kaleidoscope are used to create designs for textile, floor tiles and wall tiles.
+
+[Note: Figure 9.28 shows vivid patterns formed in a kaleidoscope]
+
+### Periscope Construction
+
+**Purpose:** Periscope is another instrument made using the phenomenon of reflection of light through plane mirrors.
+
+## Activity 9.10: Making a Periscope
+
+**Objective:** Construct a periscope to demonstrate light reflection
+
+**Function:** An observer positioned in a low level, can use a periscope to observe incidents that occurs in a higher level. This is commonly used in submarines and bunkers.
+
+**Applications:**
+- **Military** - Submarines, tanks, bunkers
+- **Scientific** - Underwater research
+- **Educational** - Demonstrating reflection principles
+
+==================================================
+CURVED MIRRORS
+==================================================
+
+## Introduction to Curved Mirrors
+
+**Observation:** Have you ever seen the image of your face on a metal spoon? The image is seen differently on inner surface and on outer surface of the spoon. This happens because the surfaces of spoon act as **curved mirrors**.
+
+[Note: Figure 9.30 shows some objects with curved surface]
+
+### Types of Curved Mirrors
+
+Mainly there are two types of curved mirrors, named as **convex mirrors** and **concave mirrors**.
+
+**Structure Differences:**
+- **Concave mirrors:** Reflecting surface is curved inwards
+- **Convex mirrors:** Reflecting surface is curved outwards
+
+[Note: Figure 9.31 shows concave and convex surfaces]
+
+## Light Rays and Beams
+
+**Representation:** A ray of light is denoted by a straight line and the direction is indicated by an arrow head drawn on the straight line.
+
+**Definition:** A beam of light is made up of a bundle of light rays.
+
+### Types of Light Beams
+
+1. **Ray of light** - Single line with arrow
+2. **Parallel beam of light** - Multiple parallel rays
+3. **Diverged beam of light** - Rays spreading outward
+4. **Converged beam of light** - Rays coming together
+
+[Note: Figure 9.32 shows light rays and light beams]
+
+## Concave Mirrors
+
+### Activity 9.11: Concave Mirror Light Behavior
+
+**Objective:** Study what happens when a narrow, parallel beam of light falls on a concave mirror
+
+**Observation:** You can observe that the light beam "collects" to a spot in front of the concave mirror.
+
+**Process:** This "collection" of a parallel light beam to a single spot in front of the mirror is known as **convergence of light**.
+
+**Conclusion:** Therefore, concave mirrors can be used to converge light.
+
+[Note: Figure 9.33 shows parallel beam of light converging at a spot in front of concave mirror]
+
+### Focal Point Concept
+
+**Definition:** The point where parallel light rays converge after reflection from a concave mirror is called the **focal point**.
+
+**Applications:** Solar cookers, telescopes, automobile headlights
+
+## Convex Mirrors
+
+### Activity 9.12: Convex Mirror Light Behavior
+
+**Objective:** Study what happens when a narrow, parallel beam of light falls on a convex mirror
+
+**Observation:** It can be observed that light which falls on a convex mirror, "spreads out" after reflection. This spreading out of light after reflection is known as **divergence of light**. Therefore, convex mirrors are considered as divergent mirrors.
+
+[Note: Figure 9.34 shows light diverging from a convex mirror]
+
+### Focal Point Concept for Convex Mirrors
+
+**Definition:** The point where parallel light rays appear to diverge from after reflection from a convex mirror is called the **virtual focal point**.
+
+**Applications:** Vehicle side mirrors, security mirrors, magnifying mirrors
+
+## Images Formed by Concave Mirrors
+
+### Activity 9.13: Concave Mirror Image Study
+
+**Objective:** Observe the nature of images formed by concave mirrors
+
+**You will need:**
+- A concave mirror
+- A mirror holder
+- A candle
+- A screen
+- A metre ruler
+
+**Method:**

@@ -1,0 +1,666 @@
+Grade: 10
+Subject: Science
+Lesson: Changes in Matter
+Source: Sri Lanka Government Textbook 
+ 
+Objects made of iron rust when exposed to the air. Moth balls become smaller in size when kept exposed to the air. Ice melts and turns into liquid water. We have seen changes in matter like these. To study them further let us do the activity 16.1 given below.
+
+See whether the observations you obtained through the above activities conform to the following.
+i).	Moth ball melted and vaporized. A white powder deposited on the inner side of the spoon.
+ii).	Magnesium ribbon burned with a white bright flame leaving a white powder.
+iii).	Sodium hydroxide dissolved. The container became hot. The thermometer reading rose.
+iv).	Magnesium ribbon dissolved liberating gas bubbles. The beaker was heated.
+ 
+In case (i) above solid naphthalene melted and then turned into a vapour. On the cold surface of the spoon the vapour solidified forming a thin solid layer of naphthalene. When solid naphthalene melted, liquid naphthalene vaporized and naphthalene vapour solidified again, and only the physical state (arrangement of particles) of the given substance changed without giving new substances. Such changes are called physical changes.
+In the instances from (ii) to (iv), the given substances changed forming new substances. Such changes are known as chemical changes or chemical reactions.
+Observations such as burning with a flame, evolution of heat, effervescence, change in colour and precipitation can be given as evidences for the occurrence of a chemical reaction.
+To investigate physical and chemical changes further, let us study Table 16.1
+Table 16.1
+
+Physical changes and relevant
+observations	Chemical changes and relevant
+observations
+The arrangement of particles which form the substance changes. No new substances are produced.	The existing substances change. New substances are produced.
+Examples:
+1.	Crushing stone (lumps	powder)
+2.	Melting of wax (solid	liquid)
+3.	Vaporization of water (liquid	gas)
+4.	Condensation	of	water	vapour	into droplets (gas			liquid)	Examples:
+1.	Burning firewood (formation of
+ash, liberation of gases)
+2.	Heating limestone (formation of quicklime, evolution of gas)
+3.	Heating potassium permanganate (liberation of oxygen)
+4.	Rusting of iron (formation of rust)
+16.1	Chemical Changes
+One of the following can happen during a chemical reaction.
+•	Formation of new substances by the combination of two or more substances.
+•	Turning one substances into two or more substances.
+•	Reorganization of initial substances to form new substances.
+The substances taking part in a chemical change are called the reactants. The new substances produced by a chemical changes are known as the products.
+During a chemical reaction, reactants turn into products.
+Reactants  	products
+ 
+To study the variety of chemical changes let us engage in activity 16.2.
+
+Complete the Table 16.2 using the above chemical changes.
+Table 16.2
+Reaction	Nature of the reactants	Observation	Nature of the products
+i.	Burning magnesium in air	shiny, silvery white metal	Burns with a bright white flame	A white powder
+ii.			
+iii.			
+iv.			
+According to the nature of the chemical change, they can be classified into four
+types. They are as follows.
+•	Chemical combination reactions
+•	Chemical decomposition reactions
+•	Single displacement reactions
+•	Double displacement (Double decomposition) reactions
+
+•	Chemical Combination Reactions
+Consider the first reaction of Activity 16.2. In it, magnesium reacts with oxygen in
+the air forming magnesium oxide.
+magnesium + oxygen   magnesium oxide 2Mg	+ O2	  2MgO
+Here, two elements have combined to form a new compound.
+ 
+The formation of a new compound by the combination of elements with elements or elements with compounds or compounds with compounds is known as a chemical combination reaction.
+A few other examples for chemical combinations are given below. carbon + oxygen   carbon dioxide
+C + O2	  CO2
+carbon dioxide + carbon   carbon monoxide
+CO2	+ C	  2 CO
+calcium oxide + water	  calcium hydroxide
+CaO	+ H2O	  Ca(OH)2
+hydrogen + chlorine   hydrogen chloride H2 + Cl2	  2HCl
+The common reaction for chemical combinations is as follows.
+
+. Chemical Decomposition Reactions
+Reflect on the second reaction in Activity 16.2. In that reaction potassium permanganate decomposes under the influence of heat to form other compounds and elements.
+potassium permanganate   potassium  +  manganese  + oxygen
+manganate	dioxide
+2KMnO4	  K2MnO4	+	MnO2	+ O2
+The decomposition of a compound giving other simpler compounds or elements is known as a chemical decomposition reaction.
+Some examples for chemical decomposition reactions are given below. calcium carbonate   calcium oxide + carbon dioxide
+CaCO3	 	CaO	+	CO2
+
+hydrogen peroxide	water + oxygen 2H2O2	 2 H2O + O2
+ 
+
+silver oxide	silver + oxygen
+2Ag2O	4Ag  + O2
+
+The common reaction for chemical decompositions is as follows.
+
+
+. Single Displacement Reactions
+Focus your attention on the third reaction of Activity 16.2. In that reaction zinc metal reacts with copper sulphate freeing copper metal and forming zinc sulphate.
+zinc + copper sulphate   zinc sulphate + copper
+zn +	CuSO4	  ZnSO4	+  Cu
+
+The reactions in which an element displaces another element in a compound occupying its place and forming another compound are referred to as single displacement reactions.
+Given below are some examples for single displacement reactions. magnesium + copper sulphate   magnesium sulphate + copper
+Mg	+	CuSO4	 	MgSO4	+ Cu
+
+magnesium + hydrogen chloride   magnesium chloride + hydrogen
+2Mg +	2HCl	 	MgCl2	+	H2
+
+potassium bromide + chlorine   potassium chloride + bromine 2KBr	+ Cl2	 	2KCl	+ Br2
+The common reaction for the single displacement reactions is as follows.
+
+t	Double Displacement Reactions
+Consider the reaction (iv) of the Activity 16.2. In that reaction barium chloride and
+sodium sulphate react giving barium sulphate and sodium chloride.
+ 
+barium chloride  + sodium sulphate   barium sulphate + sodium chloride
+BaCl2	+ Na2SO4	  BaSO4	+	2NaCl
+
+A reaction in which an element or a radical contained in a compound is exchanged with an element or a radical in another compound is called a double displacement reaction.
+A few other examples for double displacement reactions are given below.
+
+ 
+ferrous sulphate +
+ 
+sodium hydroxide
+ 
+ferrous hydroxide
+ 
+sodium
++  sulphate
+ 
+FeSO4  + 2NaOH	 	Fe(OH)2	+	Na2SO4
+ 
+calcium chloride
+ 
+sodium
++  carbonate
+ 
+calcium carbonate
+ 
+sodium
++ chloride
+ 
+CaCl2	+  Na2CO3	 	CaCO3	+	2NaCl
+The common reaction representing double displacement reactions is as follows.
+
+16.2	Chemical Equations
+A chemical equation is the symbolic representation of a chemical reaction using chemical formulae. When writing chemical equations in the standard form, reactants are written on the left hand side and the products on the right hand side. An arrow indicates the direction of a reaction. For a reaction, there may be several reactants as well as several products.
+
+In such instances placing (+) mark between them is the accepted way. Moreover, the reacting substances as well as the substances produced are indicated by their chemical symbols and formulae. To write a chemical equation correctly, one should know chemical symbols and formulae well.
+Now let us try to write the reaction between magnesium and oxygen in the form of an equation.
+magnesium + oxygen   magnesium oxide
+Mg	+ O2	  MgO
+ 
+According to the law of conservation of mass you have learnt, atoms are neither created nor destroyed during a reaction, so the number of atoms of the respective elements in the reactants should be equal to their number of atoms in the products. Equating the number of atoms of reactants with those of the products is known as balancing the equation.
+Mg + O2   MgO
+Follow the following steps to balance the above equation.
+There are two oxygen atoms in the reactants. Products contain one oxygen atom. To balance oxygen, magnesium oxide cannot be written as MgO2 because the formula of magnesium oxide produced by the above reaction is MgO. Therefore, 2 is written in front of MgO.
+Mg + O2    2MgO
+When writing ‘2 MgO’, two magnesium atoms are present in the products. But there is only one magnesium atom on the reactant side. So, ‘2’ should come in front of Mg. This gives the following equation.
+2Mg + O2   2MgO
+This is the balanced chemical equation of the reaction between magnesium and oxygen.
+Study carefully how the balanced chemical equation is written for the following reaction also.
+Reaction: Aluminium metal reacts with dilute hydrochloric acid forming aluminium chloride and hydrogen.
+Write the formulae of the reactants and products correctly on either side of the arrow.
+Al + HCl	  AlCl3 + H2
+Three chlorine atoms and two hydrogen atoms are present in the products. Since the least common multiple of 2 and 3 is 6, write 6 as the coefficient of hydrochloric acid.
+Al + 6HCl   AlCl3 + H2
+Now there are 6 hydrogen atoms in the products, so write 3 as the coefficient of H2. As there are six chlorine atoms in the reactants insert 2 as the coefficient of AlCl3.
+Al + 6HCl   2AlCl3 + 3H2
+ 
+There are two aluminium atoms in the reactants. Hence write 2 as the coefficient
+of aluminium.
+2Al + 6HCl   2AlCl3 + 3H2
+This is the balanced chemical equation of the relevant reaction.
+
+The method of balancing chemical equations as described above is known as the
+inspection method.
+Balance the following equations.
+•	Na + O2   Na2O
+•	Al + O2   Al2O3
+•	N2 + H2   NH3
+•	H2 + O2   H2O
+•	KClO3    KCl + O2
+
+ 
+When words are used to write a given chemical reaction, we face lot of difficulties.
+Understand this through the following examples.
+
+Given below is the reaction between haematite (Fe2O3 ) and carbon monoxide.
+Fe2O3 + 3CO   2Fe + 3CO2
+
+Writing in words does not show the ratio of atoms of elements constituting compounds. But when written as chemical formulae, the ratio of elements in the compound can be definitely known. Then the equation can be balanced. Once the balanced equation is found, the ratio of masses of the respective elements or compounds that should be mixed to obtain the maxiumum amount of the produts when performing the reaction practically can be calculated. So, writing equations using chemical symbols and formulae not only makes the task easier but also helps calculations.
+By the above equation written using the symbols and formulae, following information can be obtained.
+»  Knowing the relative atomic masses of the elements (Fe =56; O=16; C=12),
+the relative molar masses can be obtained as Fe2 O3 = 160 g mol-1,
+CO = 28 g mol-1and CO2 = 44 g mol-1. Thus,
+(a)	three moles of carbon monoxide (CO) is required to react with one mole of
+haematite (Fe2O3).
+Hence, 28 x 3g (84 g) of carbon monoxide are required to react with
+160 g of haematite.
+(b)	Two moles of iron are formed in the above reaction.
+Thus, 56 x 2 g (112 g) of iron are formed in the above reaction.
+(c)	Three moles of carbon dioxide are formed in the above reaction.
+
+So, 44 x 3 g (132 g) of carbon dioxide are formed in the above reaction.
+
+16.3	Reactivity of Metals
+We have seen that the objects such as nails, barbed wire and cutting tools made of iron rust fast. But jewellery made of gold do not tarnish even after a long period of time. Have you inquired into the causes for this difference? You can have an answer for this by studing how metals react with air, water and dilute acids.
+ 
+. Reactions of Metals with Air
+Let us carry out Activity 16.3 to investigate how metals react with air.
+
+It is seen that the lustrous nature of the surface of sodium metal diminishes . We cannot see any noteworthy change in the magnesium ribbon. The reason for the disappearance of the shiny nature of the piece of sodium is that it reacts fast with the components in air. Magnesium does not react fast with the components in air.
+When burnt in air, metals like sodium and magnesium react with oxygen to form their oxides.
+4Na + O2   2 Na2O
+2Mg + O2   2MgO
+When heated in air, the surface of metals like zinc (Zn), iron (Fe) and copper (Cu) becomes dull. Prolonged heating turns them into the oxides.
+2Zn + O2   2ZnO
+Metals like silver (Ag), platinum (Pt) and gold (Au) are not converted to their
+oxides. how strongly they are heated.
+Based on these facts, it can be concluded that metals differ in their readiness of reacting with oxygon.
+
+. Reactions of Metals with Water
+Some metals react with cold water, hot water and water vapor at different speeds. Hence, it is clear that the reactively of metal towards water differ from one another. To confirm this, let us do activities 16.4 and 16.5.
+ 
+
+ 
+The piece of sodium darts on the surface of water swiftly with a hissing sound. The piece of sodium which is small catches fire if it stays motionless. The red litmus paper in the trough turns blue. Sodium reacts violently with water liberating hydrogen gas. Turning red litmus blue shows the formation of an alkaline (basic) solution.
+What happens here is that sodium reacts with cold water giving sodium hydroxide, a basic solution and hydrogen.
+2Na + 2H2O   2NaOH + H2
+
+Magnesium does not give any observable reaction with cold water. But when reacting with hot water, liberation of gas bubbles can be seen.
+Magnesium reacts with hot water giving magnesium hydroxide and hydrogen gas.
+Mg + 2H2O   Mg(OH)2 + H2
+Magnesium reacts fast with steam. The products of the reaction are magnesium oxide and hydrogen gas.
+Mg + H2O   MgO + H2
+Aluminum and zinc do not react with cold water or hot water. On heating in steam, they form the corresponding oxide and hydrogen gas.
+Zn + H2O   ZnO + H2
+Iron does not react with cold water or hot water. When heated in steam it gives the metal oxide and hydrogen gas.
+3Fe + 4H2O   Fe3O4 + 4H2
+ 
+
+
+
+
+
+
+
+
+
+Metals like silver, platinum and gold do not react with cold water, hot water and even with steam. Foregoing facts show that the reactivity of metals with water varies with the metal.
+
+. Reactions of Metals with Dilute Acids
+Hydrochloric acid (HCl), nitric acid (HNO3) and sulphuric acid (H2SO4) are the frequently used acids in the laboratory.
+Let us engage in Activity 16.6 to study the reactions of metals with dilute hydrochloric acid.
+
+Gas bubbles evolve fast from the test tubes containing magnesium, aluminum and zinc. Gas bubbles liberate slowly from the test tube containing iron. No gas bubbles are set free from the test tube containing copper.
+Mg + 2HCl   MgCl2 + H2
+2Al + 6HCl   2AlCl3 + 3H2
+Zn + 2HCl    ZnCl2 + H2
+Fe + 2HCl    FeCl2 + H2
+ 
+
+ 
+This shows that the rate of reactions of metals with dilute acids differ according to the type of the metal. It is seen that copper metal does not react with dilute hydrochloric acid. Many metals react with dilute sulphuric acid also liberating hydrogen gas.
+Mg + H2SO4   MgSO4 + H2
+
+However, reactions of metals with concentrated sulphuric acid and nitric acid may give other gaseous products. Metals like potassium (K), sodium (Na) and calcium (Ca) react violently with dilute acids. It may cause even an ignition with explosion. Therefore those reactions must not be tried in the laboratory.
+From the above it is seen that the reactivity of metals with acids varies with the metal.
+. Reactions of Metals with Solutions of Other Metals Salts
+Let us conduct activity 16.7 in order to explore how metals react with the solutions of salts of metals. Copper sulphate (CuSO4) is a salt of the metal copper (Cu). An aqueous solution of copper sulphate can be prepared by dissoling this salt in water. Let us use the reaction of the metal zinc (Zn) with the copper sulphate solution in this regard.
+
+Copper sulphate solution is blue in colour. It can be observed that the intensity of
+the blue colour of the solution dimimishes with the formation of a brown powder. Here, the following single displacement reaction occurs.
+CuSO4 + Zn   ZnSO4 + Cu
+No reaction occurs when copper metal is added to the zinc sulphate solution.
+ZnSO4 + Cu    No change is observed
+ 
+Only a metal which is more reactive can displace another metal from an aqueous solution of it. Accordingly, zinc is more reactive than copper, so it can displace copper from a copper sulphate solution. But, copper cannot displace zinc from a zinc sulphate solution. Thus, of zinc and copper, it can be inferred that zinc is the more reactive metal.
+16.4	Activity Series
+The relativity shown by metals with oxygen, water and, dilute acids is different from one another. The activity series is built up on the basis of those observations as well as other data. The series obtained by the arrangement of metals in the descending order of their reactivity is referred to as the activity series. The activity series is very important in the studies in chemistry.
+
+•	Uses of the Activity Series
+•	Activity series is useful to identify the precautions to be taken when storing metals. The metals with high reactivity such as sodium (Na), potassium (K) and calcium (Ca) should be stored in liquids such as kerosene and liquid paraffin. Because of their high reactivity with air, they react with the components in air if they are kept exposed to air.
+ 
+•	Activity series is useful to find methods that prevent corrosion of metals. Keeping iron in contact with metals like zinc and magnesium that are more reactive than iron to prevent rusting of iron is an example.
+•	Activity series helps select metals to make electrochemical cells.
+•	Activity series can be used to decide on the methods suitable for extracting metals. Metals extraction involves the separation of the metal from a natural ore which contains that metal. How the metals occur differs according to their reactivity.
+•	Reactive metals such as sodium (Na) and potassium (K) cannot be seen as native metals in the natural environment. They are found as very stable ionic compounds in the environment. In order to extract them, electrolysis, a robust method of extracting metals has to be used. These metals are extracted by the electrolysis of their fused (molten) chloride (to be discussed in Grade 11).
+•	The metals of moderate reactivity such as iron (Fe), tin (Sn), zinc (zn) and lead
+(Pb) are extracted by reducing their compounds by other elements or compounds.
+•	The metals of low reactivity such as Silver (Ag), gold (Au) and platinum (Pt) occur in nature as the native metals mixed with other compounds. They are extracted by the physical methods used to separate the mixtures.
+Hence, strong extraction methods such as electrolysis are used to extract metals at the top of the activity series. More simpler physical methods are used to extract metals at the bottom of the activity series.
+
+•	Extraction of Iron
+Now, let us pay attention to the extraction of iron, a metal which is very important for the life of the human.
+ 
+Iron is a metal placed somewhere in the middle of activity series. Iron is extracted from the iron ore mined from the soil. The main component containing iron in the iron ore is haematite (Fe2O3).
+The structure used to extract iron is called the blast furnace. This is illustrated in Fig. 16.1.
+It is a special furnace about 60 m high. The raw materials are fed into the furnace from the top while hot air is blown in from the bottom. Heating caused by hot air brings about several reactions inside the furnace giving liquid iron. The temperature range within the blast furnace is 1000 0C – 1900 0C.
+The raw materials used namely iron ore (Fe2O3), limestone (CaCO3) and coke (C) mixed in the correct proportion and powdered finely are charged from the top of the furnace.
+
+Fig. 16.1 - Blast furnace
+During extraction of iron, following reactions occur in the blast furnace.
+•	Coke burns in air forming carbon dioxide. C + O2   CO2
+•	Carbon dioxide gas reacts with coke giving carbon monoxide gas (CO).
+CO2 + C    2 CO
+•	Carbon monoxide reduces the iron ore (Fe2O3). This produces liquid iron. Fe2O3 + 3CO  	2Fe + 3CO2
+•	Calcium carbonate decomposes giving calcium oxide and carbon dioxide. CaCO3  	CaO + CO2
+ 
+•	Silicon dioxide or silica (SiO2) and aluminum oxide or alumina (Al2O3) present as impurities in the iron ore react with calcium oxide formed by the decomposition of limestone giving the slag, a mixture of calcium silicate (CaSiO3) and calcium aluminate (Ca Al2O4).
+SiO2 + CaO  	CaSiO3	slag
+Al2O3 + CaO  	CaAl2O4
+The slag floats on molten iron. Molten iron and liquid slag are separately flown out.
+
+
+•	Extraction of Gold
+Gold (Au) is a metal that has longer historical relations with the human race than even iron does. There are evidences for the utilization of gold to make coins, various statues and documents. Now, let us see how this metal is extracted.
+Gold, which is placed at the bottom of the activity services, does not react with any active component of the atmosphere under normal conditions. Therefore it occurs
+as the native metal in nature. But it is mixed with other impurities.
+A certain amount of impurities can be removed by sifting the ore containing gold. The density of gold is very high. Therefore, when the ore is powdered felinely and mixed into a drain of water, gold settles down first on the bottom. The metal separated by such physical methods is purified further by various methods.
+ 
+16.5	Gases - Their Preparation, Properties and Uses
+•	Hydrogen (H2)
+In the atmosphere hydrogen occurs in a very small percentage. It is the lightest gas.
+
+Physical and chemical properties of hydrogen gas
+•	The density of hydrogen is less than that of normal air.
+•	Its relative molecular mass is 2.
+•	It is a combustible gas.
+•	Hydrogen is slightly soluble in water.
+•	It is colourless.
+•	The gas is odourless.
+
+In the laboratory hydrogen gas can be prepared by reacting a metal such as zinc or magnesium with an acid such as dilute hydrochloric acid or dilute sulphuric acid.
+Zn + 2 HCl    ZnCl2 + H2
+
+Fig. 16.2 presents a set of apparatus that can be used to collect hydrogen gas prepared by a reaction such as the above.
+
+
+
+
+ 
+
+
+
+
+cork conical flask
+
+
+
+dilute hydrochloric acid
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+zinc granules
+ 
+Thistle funnel
+delivery tube ruber tube
+ 
+
+
+
+
+hydrogen gas gas jar
+
+
+
+trough beehive stand
+ 
+Fig. 16.2 Preparation of hydrogen gas in the laboratory
+ 
+This method of collecting a gas is known as the downward displacement of water because when the gas enters the gas jar, the water in it is pushed down.
+The gas coming from the delivery tub can also be collected by keeping a gas jar as shown in the Fig. 16.3.
+
+
+hydrogen gas
+
+
+hydrogen gas
+
+
+
+
+
+
+atomspheric air
+
+Fig. 16.3 - Collecting hydrogen gas by downward displacement of air
+
+Since the density of hydrogen gas is less than that of the normal air, it moves up the jar. Then the atmospheric air in the jar gets pushed down and removed. This method of collecting a gas is called ‘downward displacement of air’.
+
+What is your observation? The gas burns with a squeaky ‘pop’. By this, hydrogen
+gas can be identified easily.
+ 
+Uses of hydrogen gas
+•	Used as a fuel in rocketry
+•	Production of margarine from vegetable oils
+•	Production of ammonia gas by reacting with nitrogen (Ammonia is used to
+produce fertilizers such as urea.)
+•	Reduction of organic compounds
+
+•	Oxygen (O2)
+As regards the composition of normal air, about 20% of it is oxygen gas.
+
+Physical and chemical properties of oxygen
+•	The density is higher than that of normal air.
+•	The relative molecular mass is 32.
+•	A supporter of combustion.
+•	Slightly soluble in water.
+•	A colourless and odourless gas.
+
+Some reactions by which oxygen can be prepared in the laboratory are as follow.
+1.	Heating potassium permanganate (KMnO4)
+2KMnO4  	K2MnO4 + MnO2 + O2
+2.	Heating potassium nitrate (KNO3)
+2KNO3	 	2KNO2 + O2
+3.	Decomposition of hydrogen peroxide (H2O2) 2H2O2	 	2H2O + O2
+4.	Heating potassium chlorate (KClO3)
+2KClO3  	2KCl + 3O2
+In the laboratory oxygen gas can be prepared by heating potassium permanganate using the apparatus in Fig. 16.4.
+ 
+
+
+dilivery tube
+
+ 
+
+
+
+
+
+crystals of potasium permanganate
+ 
+boiling tube
+ 
+
+oxygen gas gas jar
+
+trough
+water beehive stand
+ 
+
+Fig 16.4 - Preparation of oxygen gas in the laboratory
+Here, you see that the method of collecting oxygen gas is the downward displacement of water.
+
+It is observed that the splint relights with a flame. By this oxygen gas can be identified.
+
+Uses of oxygen gas
+•	It is essential for the respiration of all organisms.
+•	When something burns, it reacts with oxygen. Thus, oxygen is essential
+for combustion.
+•	It is used during underwater diving and space travel.
+•	It is used to generate the oxy-acetylene flame used for welding metals.
+•	Oxygen is used as a raw material in industries such as the production of
+sulphuric acid and nitric acid.
+ 
+•	Carbon dioxide gas (CO2)
+Carbon dioxide is a gas that contributed to the advent of life on Earth. This gas brought the temperature of the Earth’s atmosphere to an optimal level for living organisms and it also acts a raw material for photosynthesis, the process that meets the food requirement of all living beings. Carbon dioxide occurs in a percentage as small as 0.03% by volume in the atmosphere.
+
+Physical properties of carbon dioxide gas
+•	It is a gas with a density higher than that of normal air.
+•	Its relative molecular mass is 44.
+•	It neither burns, nor supports combustion.
+•	The gas is slightly soluble in water.
+•	The gas is colourless.
+•	Carbon dioxide is odourless.
+
+Carbon dioxide gas can be prepared by reacting calcium carbonate (CaCO3) with dilute hydrochloric acid.
+CaCO3 + 2HCl   CaCl2+ H2O + CO2
+A sample of carbon dioxide gas can be prepared using the set up of apparatus shown in Fig. 16.5.
+
+
+thistle funnel
+delivery tube
+
+ 
+rubber stopper conical flask
+ 
+carbon dioxide gas gas jar
+ 
+
+ 
+
+dilute hydrochloric acid
+ 
+trough Water
+beehive stand
+ 
+
+calcium carbonate
+
+Fig. 16.5 - preparation of carbon dioxide gas in the laboratory
+ 
+For your attention: Though a little amount of carbon dioxide dissolves in water when it is collected over water, it is not a barrier to collect samples of the gas.
+Here also the method used to collect the gas is the downward displacement of water. But, as the density of carbon dioxide is greater than that of normal air, it can also be collected as shown in Fig. 16.6.
+
+
+carbon dioxide gas
+gas jar
+
+
+
+
+
+
+Fig. 16.6 - Collecting carbon dioxide gas by upward displacement of air
+
+Sincethedensity of carbon dioxidegascoming fromthedelivery tubeishigh, it reaches to the bottom of the jar. When the gas fills the jar, air inside is displaced upwards. Therefore this method of collecting a gas is known as ‘upward displacement of air.
+
+You will see that lime water turns more milky in the test tube containing carbon dioxide. Calcium hydroxide in lime water reacts with carbon dioxide in the test tube as follows.
+ 
+Ca (OH)2 + CO2  	CaCO3 + H2O
+The lime water turns milky because the white calcium carbonate so formed is suspended in water.
+If more carbon dioxide is passed into the test tube containing the gas suspension, the gas reacts with calcium carbonate forming water soluble calcium hydrogen carbonate or calcium bicarbonate [(Ca(HCO3)2.]. Therefore the milkiness of the solution disappears.
+When carbon dioxide is cooled strongly under high pressure, the gas solidifies. When heated the solid carbon dioxide directly turns into the gas without liquefying, so it does not become a liquid like ice. Therefore solid carbon dioxide is known as dry ice. Since the temperature of dry ice (-770C) is very much lower than that of ice, it is used as a super coolant. Dry ice is largely used in food preservation. It is also used to create artificial rains.
+
+Uses of carbon dioxide
+•	Since carbon dioxide is a non-supporter of combustion it is used in extinguishing fires.
+•	Since carbonic acid (H2CO3) formed when carbon dioxide dissolves in
+water gives a taste, it is used in the production of soda water and fizzy drinks.
+•	Carbon monoxide gas, the reductant essential for extraction of iron is
+produced by reacting carbon dioxide with coke.
+ 
+Summary
+•	The changes taking place in matter can be classified as physical changes and
+chemical changes.
+•		The changes that involve only the change in physical state of a substance without changing its composition such as melting of a solid, vaporization of a liquid, condensation and solidification of a gas following cooling and freezing of a liquid are physical changes.
+•	The changes that bring about the formation of new substances from the existing
+substances are known as chemical changes.
+•	Chemical reactions are of four types-combination, decomposition, single
+displacement and double displacement.
+•	A chemical changes can be represented by a balanced chemical equation.
+•	Symbols of elements and formulae of compounds that take part in a chemical
+reaction are used to write the balanced chemical equations.
+•	A lot of information can be drawn from the correctly written chemical equations.
+•	The Activity Series has been built up by comparing the reactions of metals with
+air, water, dilute acids and salt solutions.
+•	Deciding on the methods of metal extraction, identification of methods that prevent corrosion of metals, selection of metals to construct electrochemical cells according to requirement are uses made from the activity series.
+•	A structure called blast furnace and the raw materials hematite (Fe2O3), limestone
+(CaCO3) and coke are used to extract iron.
+•	Gold occurs as the native (uncombined) metal in nature because its reactivity is very low. Various physical methods are used to separate gold mixed with impurities.
+•	Hydrogen, a component of very low abundance in the atmosphere is a useful
+gas to man.
+•	Oxygen, a gas present at an abundance of about 20% in the atmosphere is
+useful for many tasks including respiration and combustion.
+•	Carbon dioxide present at a percentage of about 0.03% by volume in the atmosphere has contributed to make the Earth suitable for living organizations. It also acts as a raw material for the production of food in plants by photosynthesis.
+ 
+
+ 
+Exercise
+1.	Opposite each of the following statements, place a tick (	) if it is true and a cross ( X ) if it is false.
+
+i.	Melting of wax is a chemical change.	(  )
+ii.	A chemical change occurs in a fire place burning firewood.	(  )
+iii.	Evaporation of Eau de cologne is a physical change.	(  )
+iv.	Rusting of iron is not a chemical change.	(  )
+v.	A chemical change occurs when a salt solution is made by dissolving crystals of salt in water.	( )
+
+2.	Identify each of the following reactions as combination, decomposition, single displacement and double displacement.
+i.	4Na + O2	2Na2O
+ii.	2Ag2CO3	4Ag + 2CO2 + O2
+iii.	Zn + H2SO4	ZnSO4 + H2
+iv.	NaCl + AgNO3	AgCl + NaNO3
+v.	2Na + 2H2O	2NaOH + H2
+3.	Write balanced chemical equations for the following reactions.
+i.	Sodium and hydrochloric acid react to produce sodium chloride and hydrogen.
+ii.	Lead nitrate and dilute sulphuric acid react forming lead sulphate and nitric acid.
+iii.	Calcium reacts with water giving calcium hydroxide and hydrogen gas.
+iv.	Aluminum and dilute hydrochloric acid react giving aluminum chloride and hydrogen.
+v.	Sodium carbonate reacts with dilute hydrochloric acid forming sodium chloride, water and carbon dioxide.
+
+ 
+111
+ 
+For free distribution
+ 
+
+4.	Answer the following questions that are based on the metals given below.
+Ca,	Mg,	Cu,	Zn,	Al,	Fe
+
+i.	What is the metal that reacts fastest with water?
+ii.	What is the metal that does not react with dilute hydrochloric acid?
+iii.	Which metal effervesces fastest with dilute hydrochloric acid?
+iv.	What is the metal that tarnishes fastest when exposed to air?
+v.	What are the metals that would not react if put into a copper sulphate solution?
+vi.	What are the metals that burn easily with a flame forming the oxide?
+
+5.	Explain the following scientifically.
+i.	Metals like sodium and potassium are stored in kerosene or liquid paraffin.
+ii.	Copper metal has been in use from ancient times.
+iii.	Special methods are not essential to prevent tarnishing of objects made of aluminum.
+iv.	Metals like sodium and potassium have the shortest history of usage.
+v.	When zinc is added to a copper sulphate solution copper is precipitated. But when copper is added to zinc sulphate solution zinc is not precipitated.
+
+6.	Describe the meaning of the following.
+
+Electrolysis	 Reduction Corrosion of metals	Tarnishing of metals Extraction of metals
+7.	Answer the following questions on extraction of iron.
+i.	Write separately the raw materials, main product and by products.
+ii.	What are the two methods by which carbon is obtained to produce carbon monoxide that reduces haematite?
+iii.	How the temperature in the blast furnace rises to 17000C though the
+gas admitted to it is heated to about 6500C?
+iv.	Iron is formed from hematite by the following reaction. Fe2O3 + 3CO	2Fe + 3CO2
+If the mass of haematite reduced is 100 kg, calculate,
+a.	the mass of iron produced;
+b.	the mass of carbon monoxide used up; and
+c.	the mass of carbon dioxide released to the atmosphere.
+ 
+
+ 
+ 
+
+
+
+
+
+
+ 
+ 
+Activity series
+ 
+-	ea*.eac fYª.K*e
+ 
+-	uõUPz6uõhº
+ 
+
+ 
+Condensation
+ 
+-	ekªwCke
+ 
+-	,Mṁ2d
+ 
+
+ 
+Decomposition
+ 
+-	úfecªDke
+ 
+-	flnÍ2
+ 
+
+ 
+Rate
+ 
+-	Y*e.acC
+ 
+-	Ãu®
+ 
+
+ 
+Blast Furnace
+ 
+-	€cOc 55bª*ae
+ 
+-	Fxø»

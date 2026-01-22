@@ -1,0 +1,229 @@
+Grade: 10
+Subject: Science
+Lesson: Structure and functions of the plant and animal cell
+Source: Sri Lanka Government Textbook
+
+## 6.1 Basic Unit of Life
+
+In 1665, Robert Hooke observed a section of a cork using a microscope and discovered chamber-like structures which he named as "cells".
+
+Schleiden, Schwann, and Rudolf Virchow introduced the cell theory based on observations of different live tissues through the microscope.
+
+### Cell Theory Contents:
+• The structural and functional unit of life is the cell
+• All organisms are made up of one or more cells
+• New cells are formed from pre-existing cells
+
+## 6.2 Concept of the Cell
+
+The cell is the smallest structural unit of the organization of the living body.
+
+**Unicellular organisms:** Organisms composed of a single cell
+**Multicellular organisms:** Organisms composed of many cells
+
+Cells perform different functions in the body:
+- Red blood cells transport oxygen
+- Neurons transmit impulses
+- The smallest bio unit adapted to perform a particular function is the cell
+
+Cells differ from one another in shape, size, and function. Except for a few occasions, cells are not visible to the naked eye and must be observed using a light microscope.
+
+## 6.3 Structure of Cells
+
+### Observation of Plant Cells (Onion Epidermal Cells)
+
+**Procedure:**
+1. Cut an onion and obtain inner fleshy tissue
+2. Remove a peel from the inner or outer surface
+3. Transfer to a watch glass containing water
+4. Put a water drop on a clean glass slide
+5. Transfer the specimen using a paint brush
+6. Cover with cover slip without trapping air bubbles
+7. Observe under microscope
+
+### Observation of Animal Cells (Cheek Cells)
+
+**Procedure:**
+1. Gently scrape the inside of your cheek with a clean cotton swab
+2. Smear on a clean glass slide
+3. Add a drop of water and cover with cover slip
+4. Observe under microscope
+
+### Typical Cell Structure
+
+The small structures present within the cell to perform different functions are known as organelles. The types and number of organelles differ according to the function performed by the cell.
+
+The cell prepared by including all the organelles is known as the typical cell. In the living world, such cells do not exist. But cells with a certain number of organelles of the typical cell can be found in living organisms.
+
+### Comparison: Animal vs Plant Cells
+
+| Feature | Animal Cell | Plant Cell |
+|---------|-------------|------------|
+| Cell wall | Absent | Present (made of cellulose) |
+| Cytoplasm | Large content | Pushed towards periphery |
+| Vacuole | Absent or small | Large central vacuole present |
+| Chloroplasts | Absent | Present |
+| Shape | Round/irregular | Fixed rectangular shape |
+
+## 6.4 Cell Organelles and Structures
+
+### Cell Wall
+- Outer most covering of plant cell
+- Dead structure made mainly of cellulose
+- Also contains hemicellulose and pectin
+- **Functions:** Maintain shape, support, and protection
+
+### Plasma Membrane (Cell Membrane)
+- Present interior to cell wall in plant cells
+- Boundary of animal cell
+- Made up of phospholipids and proteins
+- Semi-permeable membrane
+- **Functions:** Enclose the cell, control entry and exit of materials
+
+### Cytoplasm
+- Gelatinous liquid part of cell excluding organelles
+- Contains inorganic and organic substances
+- **Functions:** Maintain cell shape, bear organelles, carry out metabolic processes
+
+### Nucleus
+- Main organelle in a cell
+- Surrounded by nuclear envelope
+- Contains one or two nucleoli and chromatin body
+- During cell division, chromatin converts to chromosomes
+- **Functions:** Storage of genetic material, control of cell activities
+
+**Chromosome Numbers (Species-specific):**
+- Human: 46 chromosomes
+- Frog: 26 chromosomes
+- Paddy plant: 24 chromosomes
+
+### Mitochondrion
+- Oval or rod-shaped membrane-bounded organelle
+- **Function:** Aerobic respiration, energy production
+- Known as the "powerhouse of the cell"
+
+### Golgi Complex
+- Membrane-bounded sacs stacked with secretory vesicles
+- **Functions:** Production, packaging, and secretion of substances
+
+### Ribosome
+- Small organelles without membrane
+- Made of large and small subunits
+- Found freely in cytoplasm or attached to Endoplasmic Reticulum
+- **Function:** Protein synthesis
+
+### Endoplasmic Reticulum
+- Intermembranous network of flat or tubular sacs
+- Two types:
+  - **Rough ER:** Has ribosomes, transports proteins
+  - **Smooth ER:** No ribosomes, synthesizes lipids and steroids
+
+### Vacuole
+- Large fluid-filled organelle in plant cells
+- Surrounded by membrane called tonoplast
+- Contains cell sap (water, sugar, ions, pigments)
+- **Functions:** Water balance, support, color provision
+
+## 6.5 Cell Growth and Cell Division
+
+### Cell Growth
+Growth is the irreversible increase in size or dry mass of a cell. A cell has a maximum limit to grow. Beyond that level, the cell divides instead of growing further.
+
+### Cell Division
+Cells have the ability to grow and multiply. A cell can divide into two, four, eight cells, etc. New cells are formed by cell division.
+
+### Chromosomes
+Before nucleus division, chromosomes containing genetic material become visible. The number of chromosomes is specific to each species.
+
+**Homologous chromosomes:** A pair containing the same hereditary information (one from father, one from mother)
+
+### Types of Cell Division
+
+#### Mitosis
+- Multiplies cell number while maintaining constant chromosome number
+- First nucleus divides, then cytoplasm
+- Produces two identical daughter cells equal to the mother cell
+
+**Significance:**
+- Growth of multicellular organisms
+- Asexual reproduction
+- Wound healing and cell replacement
+
+#### Meiosis
+- Takes place during gamete formation
+- Halves chromosome number (2n → n)
+- Produces four different daughter cells
+
+**Significance:**
+- Maintains constant chromosome number
+- Creates genetic variations for evolution
+
+### Differences Between Meiosis and Mitosis
+
+| Feature | Meiosis | Mitosis |
+|---------|---------|---------|
+| Number of divisions | Two divisions | One division |
+| Cell types | Diploid cells only | Both diploid and haploid |
+| Genetic variation | Occurs | No variation |
+| Daughter cells | Four | Two |
+| Chromosome number | Half of mother cell | Same as mother cell |
+| Cell similarity | Different from mother cell | Similar to mother cell |
+
+## 6.6 Special Features
+
+### Viruses
+Viruses are acellular entities that cannot be easily classified as living or non-living:
+- Very small (1/1000th of bacteria size)
+- Composed of nucleic acid (DNA or RNA) enclosed by protein capsid
+- No metabolism outside host cells
+- Show living features only inside host cells
+- **Examples:** Influenza, common cold, dengue, AIDS
+
+### Living vs Non-living Characteristics
+Some entities challenge the distinction between living and non-living:
+- Dried bacterial cells (appear non-living but can be revived)
+- Yeast powder (appears non-living but contains living cells)
+- Viruses (show characteristics depending on status)
+
+## Exercise
+
+**1.** What are the three main points of cell theory?
+
+**2.** List four differences between plant and animal cells.
+
+**3.** What is the function of mitochondria?
+
+**4.** Name the process by which gametes are formed.
+
+**5.** Why are viruses considered special in the classification of living organisms?
+
+**6.** Complete the following table:
+
+| Chromosome Number | Organism |
+|-------------------|----------|
+| 46 | ___________ |
+| ___________ | Paddy plant |
+| 26 | ___________ |
+
+## Summary
+
+• The cell is the basic unit of life according to cell theory
+• Cells contain various organelles with specific functions
+• Plant and animal cells have both similarities and differences
+• Cell division occurs through mitosis and meiosis
+• Mitosis maintains chromosome number, meiosis halves it
+• Viruses represent a special case between living and non-living entities
+• Understanding cell structure helps us comprehend life processes
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Cell | සෛලය | seyalaya |
+| Organelle | අවයවය | awayaya |
+| Nucleus | න්‍යෂ්ඨිය | nyashthiya |
+| Mitochondrion | මයිටොකොන්ඩ්‍රියා | mitochondria |
+| Cell division | සෛල බෙදීම | seya bediima |
+| Mitosis | මයිටෝසිස් | mitosis |
+| Meiosis | මයියෝසිස් | meiosis |
+| Chromosome | නියෝක්‍රෝමසය | niyokromaasaya

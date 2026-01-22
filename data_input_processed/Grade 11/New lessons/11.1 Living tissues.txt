@@ -1,0 +1,282 @@
+Grade: 11
+Subject: Science
+Lesson: Living tissues
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+A group of cells with a common origin that has been modified to perform a specific function in the body is known as a tissue. You have studied about tissues as one of the organizational levels of multicellular organisms in Grade 10. In this chapter, you will learn more about tissues.
+
+Living organisms contain different types of cells arranged in specific patterns to form tissues. These tissues work together to perform various functions in the organism's body.
+
+## 1.1 Plant Tissues
+
+Plant tissues can be categorized into different groups based on their ability to divide and their structural characteristics.
+
+### Classification of Plant Tissues
+
+Plant tissues can be divided into two main groups according to their ability of cell division:
+- **Meristematic tissues**
+- **Permanent tissues**
+
+#### Meristematic Tissues
+
+The tissues with cells that divide actively by mitosis to produce new cells are called meristematic tissues. These cells are not differentiated. The growth of plants takes place due to the activity of meristematic tissues.
+
+**Features of meristematic tissues:**
+- This tissue consists of small-sized living cells
+- No intercellular spaces or intercellular spaces are not prominent
+- There is a distinct nucleus in each cell
+- Absence of large central vacuole but small vacuoles may be present
+- Large number of mitochondria are present
+
+**Types of meristematic tissues:**
+
+1. **Apical Meristems**
+   - Found in shoot apex, root apex and axillary buds
+   - Plant increases its height due to the activity of this tissue
+
+2. **Intercalary Meristems**
+   - Found at nodes
+   - The length of internode increases due to the activity of this tissue
+   - Found in plants of grass family
+
+3. **Lateral Meristems**
+   - Present laterally in the stem and roots of plants
+   - Found parallel to the longitudinal axis of plant
+   - The diameter of the plant increases due to the activity of this tissue
+   - Cambium tissue found in dicots is a lateral meristematic tissue
+
+#### Permanent Tissues
+
+A specialized tissue that lost its ability to divide and perform a particular function is known as a permanent tissue. According to the nature of the permanent tissues, it can be grouped into two:
+
+- **Simple Permanent tissues** - One type of cells collected together
+- **Complex Permanent tissues** - Different types of cells collected together
+
+##### Simple Permanent Tissues
+
+The tissue is composed of similar cells. According to the shape of cell and the nature of cell wall, three types of simple permanent tissues can be identified in plants: parenchyma, sclerenchyma, and collenchyma.
+
+**1. Parenchyma**
+
+The tissue that forms the soft parts of the plant body is the parenchyma tissue. This is the most abundant tissue found in the plant.
+
+**Features of Parenchyma tissue:**
+- Parenchyma tissue consists of living cells
+- Cells are isodiametric (spherical) with a large central vacuole
+- Nucleus is present peripherally in the cytoplasm
+- The cell wall is thin and made up of cellulose
+- Intercellular spaces are present
+
+**Locations of parenchyma tissues:**
+- Cortex and pith of plant stem
+- Pith and cortex of roots
+- Fleshy parts of fruits
+- Seeds (endosperm)
+- Leaves (mesophylls)
+
+**Functions of parenchyma:**
+- **Photosynthesis** - Palisade and spongy mesophylls in plant leaves contain chlorophyll within chloroplasts
+- **Food storage** - Food is stored in some parenchyma tissues (E.g.: Potato tuber, Carrot and Sweet potato roots, Papaw and Banana fruits)
+- **Storage of water** - Specially xerophytic plants store water in parenchyma tissue (E.g.: Aloe leaves, Bryophyllum leaves, Cactus cladode)
+- **Providing support** - Herbaceous plants like Balsam absorb water into vacuoles of the parenchyma cells, thereby cells become turgid and provide mechanical support
+
+**2. Collenchyma**
+
+Collenchyma tissue provides mechanical strength and support to the plant body. They are modified parenchyma cells.
+
+**Features of collenchyma tissue:**
+- Collenchyma tissue consists of living cells
+- Cells possess a cytoplasm, nucleus and central vacuole
+- Generally cells are elongated and polygonal in cross section
+- The corners of the cell walls are thickened
+- Intercellular spaces may be present or may not be present
+
+**Locations of collenchyma:**
+- The collenchyma forms a cylindrical tissue inner to the epidermis of herbaceous stems
+- Found in the veins of dicot leaves
+
+**Functions of collenchyma:**
+- **Support** - Collenchyma provides mechanical support to dicot plant stem, before the formation of wood
+- **Photosynthesis** - Chloroplasts are found in the collenchyma of immature dicot stems
+
+**3. Sclerenchyma**
+
+Sclerenchyma tissue helps in providing mechanical strength and support to the plant body. This tissue has two types of cells: sclereids and sclerenchyma fibers.
+
+**Features of sclerenchyma tissue:**
+- Sclerenchyma tissue consists of dead cells
+- Lignin is deposited on the cellulose cell wall
+- Cells are tightly packed. Therefore, no intercellular spaces
+- Cell wall is evenly thickened and forms a central lumen
+
+**Locations of sclerenchyma tissue:**
+- Fibers present in xylem are called xylem fibers and in phloem as phloem fibers
+- Other than above, coconut fibers, agave fibers and cotton wool are made up of fibers
+- Sclereids are found in endocarp of coconut, camphor and mango fruits, the pericarp of guava fruit and in pear fruit and seed coat of coffee and dates
+
+**Functions of sclerenchyma:**
+- Provide support to the plant body
+
+##### Complex Permanent Tissues
+
+Different types of cells together form a complex permanent tissue. Two complex permanent tissues can be identified in plants: xylem and phloem. Xylem and phloem are found in vascular systems of root, stem and leaves of the plant.
+
+**1. Xylem Tissue**
+
+This tissue is composed of four different types of cells:
+- Xylem vessel element
+- Tracheids
+- Fibers
+- Parenchyma cells
+
+**Functions of xylem:**
+- Transportation of water and minerals to the plant body which are absorbed by plant roots
+- Providing mechanical support to plant body
+
+**2. Phloem Tissue**
+
+Phloem tissue is composed of four different types of cells:
+- Sieve tube elements
+- Companion cells
+- Phloem fibers
+- Phloem parenchyma
+
+**Functions of phloem tissue:**
+- The food synthesized in the leaves are transported throughout the plant body by this tissue (Translocation)
+
+## 1.2 Animal Tissues
+
+The animal body is also made up of different types of cells. Example: The human body is made up of about 210 different types of cells. There are groups of cells with common origin to perform a specific function in the multicellular animal body.
+
+Main types of animal tissues:
+- Epithelial tissue
+- Connective tissue
+- Muscle tissue
+- Nervous tissue
+
+### 1.2.1 Epithelial Tissue
+
+This is the tissue that lines up the free surfaces (internal and external) of the vertebrate body. Some of them are composed of single layer of cells and the others are with several cell layers.
+
+**Features of epithelial tissues:**
+- The cells are placed on a basement membrane
+- The cells are tightly packed
+- A nerve supply is present within the tissue but there is no blood supply
+
+**Functions of epithelial tissue:**
+- **Lining up of free surfaces and protection** - Protects the internal organs from pressure, friction and microbes
+- **Absorptive function** - The epithelium of digestive tract absorbs digestive end products
+- **Perception of stimuli** - The epithelium of tongue and nose detect taste and smell senses
+- **Secretory function** - Secretion of mucous by the lining epithelium of respiratory tract
+- **Filtering** - Epithelium of Bowman's capsule in nephrons filters blood
+
+### 1.2.2 Connective Tissue
+
+Connective tissue is composed of different types of cells and fibers. These cells and fibers are embedded in a large matrix. Most connective tissues possess nerve and blood supply. The connective tissues provide connection between tissues and organs and provide support too.
+
+**Blood Tissue**
+
+Blood is a special connective tissue. The specialty is that the matrix (plasma) is not secreted by the blood cells.
+
+**Features of blood tissue:**
+- Blood is composed of a fluid matrix called plasma and cells
+- The matrix contains cells called red blood cells (erythrocytes) and white blood cells (leucocytes) and cellular fragments called platelets
+- Fibers are not found always but during blood clotting they appear
+
+**Functions of blood tissue:**
+- **Transportation of materials** - Nutrients, respiratory gases, excretory materials and hormones are transported to the relevant organs
+- **Protection** - White blood cells destroy foreign bodies (Microbes) by phagocytosis and by producing antibodies
+- **Maintenance of homeostasis**
+
+### 1.2.3 Muscle Tissue
+
+Muscle tissue is one of the main tissues that makes up the human body. Muscle tissue is made up of muscle cells or muscle fibers. These muscle fibers possess contraction and relaxation ability.
+
+Muscle tissue is of three types:
+- Smooth muscle tissue
+- Skeletal muscle tissue
+- Cardiac muscle tissue
+
+**1. Smooth Muscle Tissue**
+
+Smooth muscle tissue is made up of smooth muscle cells. This tissue is found in the walls of organs with cavities.
+
+**Features of smooth muscle cell:**
+- These cells are spindle shaped and present separately. The cells are unbranched
+- These cells have one nucleus at the centre. No striations
+- These cells do not become fatigue quickly. They are controlled involuntarily
+
+**2. Skeletal Muscle Tissue**
+
+Skeletal muscle tissue is made up of skeletal muscle fibers. These are mostly associated with skeletal system. The skeletal muscles help in locomotion and movements of chordates.
+
+**Features of skeletal muscle fibers:**
+- Skeletal muscle fibers are long, cylindrical, unbranched cells
+- They are multinucleate cells with striations. The nuclei present peripherally, and many mitochondria are present in them
+- These cells are voluntarily controlled and become fatigue easily
+
+**3. Cardiac Muscle Tissue**
+
+Cardiac muscle tissue is made up of cardiac muscle cells. It is exclusively found in the vertebrate heart.
+
+**Features of cardiac muscle fibers:**
+- Cardiac muscle cells are uninucleate, striated and short cells
+- Intercalated discs are present among cells
+- They never become fatigue. They contract rhythmically
+- They are involuntarily controlled
+
+### 1.2.4 Nervous Tissue
+
+It is an important tissue found in chordates body. The structural unit of nervous tissue is nerve cell or neuron. Neurons are specialized to transmit impulses.
+
+**Features of neuron:**
+- Neuron is composed of two parts: cell body and nerve fibers
+- Nucleus, mitochondria, golgi body and endoplasmic reticulum are found in the cell body
+- Axon arises from the cell body as a single process. The axon transmits impulses away from the cell body
+- Dendrons branch out to form dendrites. Dendrites receive stimuli and transmit impulses to the cell body
+
+**Functions of neurons:**
+The function of the neuron is to receive the information from the receptors (eye, ear, nose tongue, skin) or another neuron and to transmit them to the effector (muscles) or to another neuron.
+
+According to the function of the neuron, they can be divided into three types:
+- **Sensory neuron** - Transmit impulses from sensory organs to the central nervous system
+- **Inter neuron** - Connects the sensory neuron with motor neuron
+- **Motor neuron** - Transmit impulses from central nervous system to effector (muscles)
+
+## Summary
+
+- Tissues are groups of cells with common origin modified to perform specific functions
+- Plant tissues are classified into meristematic and permanent tissues
+- Permanent tissues include simple (parenchyma, collenchyma, sclerenchyma) and complex (xylem, phloem) types
+- Animal tissues include epithelial, connective, muscle, and nervous tissues
+- Each tissue type has specific functions in maintaining life processes
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Meristematic tissues | Tissues with cells that divide actively by mitosis |
+| Permanent tissues | Specialized tissues that lost ability to divide |
+| Parenchyma | Tissue that forms soft parts of plant body |
+| Collenchyma | Provides mechanical strength to herbaceous plants |
+| Sclerenchyma | Provides mechanical support with dead cells |
+| Xylem | Transports water and minerals in plants |
+| Phloem | Transports food throughout the plant body |
+| Epithelial tissue | Lines free surfaces of animal body |
+| Connective tissue | Connects and supports other tissues |
+| Muscle tissue | Enables movement through contraction |
+| Nervous tissue | Transmits nerve impulses for communication |
+
+## Exercises
+
+1. **Multiple Choice:** Underline the correct answer
+   - Out of the cells and tissues given below which type is of dead cells?
+     1. Fibres 2. Parenchyma 3. Collenchyma 4. Sieve tube element
+   - Which is the complex tissue out of the following?
+     1. Parenchyma 2. Xylem 3. Sclerenchyma 4. Collenchyma
+
+2. **Short Answer:** State two differences between meristematic and permanent tissues.
+
+3. **Matching:** Name the tissues given below based on their descriptions and locations.

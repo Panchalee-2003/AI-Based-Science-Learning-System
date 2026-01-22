@@ -1,0 +1,49 @@
+GRADE 10 SCIENCE - SHORT NOTES
+LESSON 18: WORK, ENERGY AND POWER
+
+=== DEFINITION ===
+Work, energy, and power are fundamental concepts that describe how forces cause motion and how energy is transferred and transformed. Work is done when a force causes an object to move, energy is the capacity to do work, and power is the rate at which work is done or energy is transferred. This concept is important in science because it explains how machines work, how energy flows in natural systems, and how we can calculate efficiency in various processes from simple machines to complex engines.
+
+=== KEY COMPONENTS ===
+1. Work
+   - Work = Force × Distance (when force and displacement are in same direction)
+   - Unit: Joule (J) = Newton-meter (N·m)
+   - Only when force causes displacement in the direction of force
+   - Examples: lifting weights, pushing objects, engines doing work
+
+2. Energy
+   - Capacity to do work or cause change
+   - Forms of energy:
+     * Kinetic Energy: Energy of motion (KE = ½mv²)
+     * Potential Energy: Stored energy due to position (PE = mgh)
+     * Chemical Energy: Stored in chemical bonds
+     * Thermal Energy: Heat energy
+     * Electrical Energy: Energy of moving charges
+
+3. Power
+   - Rate of doing work or transferring energy
+   - Power = Work ÷ Time or Power = Energy ÷ Time
+   - Unit: Watt (W) = Joule per second (J/s)
+   - Examples: 100W light bulb, 1000W microwave, car engine power
+
+4. Conservation of Energy
+   - Energy cannot be created or destroyed, only transformed
+   - Total energy in a closed system remains constant
+   - Energy transformations: potential → kinetic, chemical → thermal, etc.
+
+5. Work-Energy Theorem
+   - Work done on object equals change in its kinetic energy
+   - Explains how forces affect motion and speed
+
+=== REAL-LIFE APPLICATIONS ===
+In natural systems and daily life, work, energy, and power explain how machines function and how we use energy. Cars convert chemical energy in fuel to kinetic energy to move. Hydroelectric power stations convert potential energy of water into electrical energy. Our bodies convert chemical energy from food into mechanical energy for movement. Understanding these concepts helps us design efficient machines, calculate energy consumption, and understand natural phenomena like falling objects and flowing water.
+
+This knowledge is essential for engineering (designing machines and engines), energy management (calculating power consumption), transportation (vehicle efficiency), sports (analyzing athletic performance), and environmental science (understanding energy flows in ecosystems).
+
+=== EXAMPLES ===
+1. Falling Object Example: When a ball falls from height, its potential energy converts to kinetic energy. At the start, it has high potential energy (PE = mgh) and zero kinetic energy. As it falls, potential energy decreases while kinetic energy increases (KE = ½mv²). At impact, all potential energy has become kinetic energy, demonstrating energy conservation.
+
+2. Car Engine Example: A 100,000W (100kW) car engine does work to move the car. If the car travels at constant speed for 10 seconds, the engine does 1,000,000J of work. This energy comes from burning gasoline, converting chemical energy to mechanical energy to overcome friction and air resistance.
+
+=== CONCLUSION ===
+Work, energy, and power are fundamental concepts that govern how forces cause motion and how energy flows through our world. This knowledge enables us to calculate the efficiency of machines, understand natural energy transformations, and design more efficient systems. From the simple act of lifting an object to complex industrial processes, these principles help us understand, predict, and optimize the behavior of physical systems. Understanding work, energy, and power is crucial for engineering applications, energy conservation, and solving practical problems involving motion and force.

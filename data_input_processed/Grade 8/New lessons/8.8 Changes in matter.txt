@@ -1,0 +1,616 @@
+Grade: 8
+Subject: Science
+Lesson: Changes in matter
+Source: Sri Lanka Government Textbook
+
+# 8.8 Changes in Matter
+
+## Introduction
+
+Matter undergoes various changes in our daily life. These changes can be broadly classified into two main categories based on whether the composition of matter changes or not.
+
+## Physical Changes and Chemical Changes
+
+### Understanding the Difference
+
+**Activity: Paper Tear vs Paper Burn**
+1. **Tear paper into small pieces**
+2. **Burn another piece of paper**
+
+**Question:** Can you explain the difference between these two changes?
+
+### Physical Changes
+
+**Definition:** Changes in which the composition of matter does not change, even though its nature of existence changes.
+
+**Key Characteristics:**
+- The substance remains the same
+- No new substances are formed
+- The change is usually reversible
+- Physical properties may change, but chemical composition remains unchanged
+
+**Example:** When paper is torn into pieces, it is still paper. Something which is not paper cannot be formed by tearing the paper.
+
+### Chemical Changes
+
+**Definition:** Changes in which the composition of matter changes, forming new substances.
+
+**Key Characteristics:**
+- New substances are formed
+- The change is usually irreversible
+- Chemical properties change completely
+- Often accompanied by energy changes
+
+**Example:** When paper is burnt, ash and smoke are formed. The composition of paper has changed, and new substances are formed.
+
+### Activity 8.1: Studying Physical Changes
+
+**Materials Needed:**
+- Beaker
+- Water
+- Salt
+- Tripod
+- Spirit lamp/bunsen burner
+
+**Method:**
+1. Take 250 ml beaker and add about 50 ml of water
+2. Add about one teaspoon of powdered salt and dissolve thoroughly
+3. Place beaker on wire gauge over tripod
+4. Heat until water is completely vaporized
+5. Record observations
+
+**Observation:** A residue can be seen at the bottom of the beaker - this is the salt that was previously dissolved in water.
+
+**Conclusion:** The change during dissolving of salt in water is a physical change.
+
+### Activity 8.2: Investigating Chemical Changes
+
+**Materials Needed:**
+- Magnesium ribbon
+- Candle or spirit lamp
+
+**Method:**
+1. Take magnesium ribbon and clean it well
+2. Burn it by holding to the flame
+3. Record observations
+
+**Observations:**
+- Before burning: Magnesium ribbon had metallic lustre
+- When held to flame: It burnt with bright flame, leaving white powder
+
+**Conclusion:** The composition of magnesium has changed, and a new substance (magnesium oxide) has formed. This is a chemical change.
+
+### Classification Exercise
+
+Classify the following changes as physical or chemical:
+- Melting of solid wax
+- Vaporization of water
+- Rusting of iron
+- Melting of ice
+- Burning firewood
+- Breaking granite into pieces
+- Lighting a cracker
+- Burning camphor
+
+## Changes of State as Physical Changes
+
+### Activity 8.3: Understanding Changes of State
+
+**Observations from Activities:**
+
+1. **Wax Heating and Cooling:**
+   - Solid wax melts when heated
+   - Liquid wax turns into solid when cooled
+   - **Process:** Solid → Liquid (melting/fusion), Liquid → Solid (freezing)
+
+2. **Ice to Water to Steam:**
+   - Ice turns into water when heated
+   - Water vaporizes when further heated
+   - Steam condenses back to water droplets on cold surfaces
+   - **Process:** Solid → Liquid (fusion), Liquid → Gas (vaporization), Gas → Liquid (condensation)
+
+3. **Iodine Sublimation:**
+   - Iodine crystals turn directly into gas when heated
+   - Iodine gas turns directly back to solid crystals when cooled
+   - **Process:** Solid → Gas (sublimation), Gas → Solid (deposition)
+
+### State Changes
+
+**Definition:** During a change of state, no new substances are formed by changing the composition. Therefore, changes of state are physical changes.
+
+**State Change Diagram:**
+
+```
+Solid ← Freezing ← Liquid ← Condensation ← Gas
+    ↓ Melting ↑        ↓ Vaporization ↑
+    ↓ Fusion ↑        ↓ Boiling ↑
+    ↓                ↓
+    Gas ← Sublimation ← Solid
+```
+
+### Types of State Changes
+
+1. **Melting (Fusion):** Solid → Liquid
+2. **Freezing:** Liquid → Solid
+3. **Vaporization:** Liquid → Gas
+4. **Condensation:** Gas → Liquid
+5. **Sublimation:** Solid → Gas (direct)
+6. **Deposition:** Gas → Solid (direct)
+
+## Chemical Changes
+
+### Activity 8.4: Heating Lead Nitrate
+
+**Observation:** When white lead nitrate is heated, a brown colored gas is evolved, leaving a red colored powder in the boiling tube.
+
+**Conclusion:** Since the composition of lead nitrate has changed, this is a chemical change.
+
+### Activity 8.5: Iron Nail in Copper Sulphate Solution
+
+**Observation:** When a cleaned iron nail is placed in copper sulphate solution:
+- Blue color of solution decreases
+- Reddish brown substance deposits on nail and at bottom
+- Temperature rises
+
+**Conclusion:** Chemical reaction has occurred.
+
+### Activity 8.6: Copper Sulphate and Sodium Hydroxide
+
+**Observation:** When copper sulphate solution is added to sodium hydroxide solution:
+- Dark blue solution is formed initially
+- On further addition, light blue solid (precipitate) forms
+
+**Conclusion:** Formation of precipitate indicates chemical reaction.
+
+### Activity 8.7: Zinc and Hydrochloric Acid
+
+**Observation:** When zinc granule is added to hydrochloric acid:
+- Zinc dissolves
+- Gas is liberated
+
+**Conclusion:** Chemical reaction has occurred.
+
+### Evidence for Chemical Changes
+
+Based on the above activities, the following evidence supports the occurrence of chemical reactions:
+
+1. **Evolution of gases**
+2. **Change in color**
+3. **Change in temperature (heat exchange)**
+4. **Formation of precipitates**
+5. **Production of sound/light**
+6. **Production of an odor**
+
+### Chemical Reaction Definition
+
+**Definition:** The formation of a new substance having different composition or several new substances by one or more substances undergoing change is known as a chemical change or chemical reaction.
+
+### Reactants and Products
+
+**Reactants:** The substances that get subjected to change during a chemical reaction
+**Products:** The new substances formed by chemical reactions
+
+**Example - Burning of Magnesium:**
+- Magnesium (metal with silvery lustre) + Oxygen → Magnesium oxide (white powder)
+- **Word equation:** Magnesium + Oxygen → Magnesium oxide
+
+### Examples of Chemical Reactions
+
+- Rusting of iron
+- Tarnishing of metals
+- Combustion of materials
+- Decay of organic matter
+- Ripening of fruits
+- Blast of a cracker
+- Digestion of food by enzymes
+
+## Law of Conservation of Mass
+
+### Question
+What kind of change happens to the total mass of substances subjected to chemical changes?
+
+### Activity 8.8: Iron Wool Burning
+
+**Observation:** Iron wool burns giving reddish sparks, and the side with burnt wool moves down.
+
+**Inference:** When iron wool turns into products of combustion, the mass increases.
+
+### Activity 8.9: Match Head Burning
+
+**Observation:** Mass after reaction is lower than mass before reaction.
+
+### Explanation of Mass Changes
+
+**Problem:** Why increase in mass when iron wool burnt, but decrease when match heads burnt?
+
+**Reason:** In open systems, substances can:
+- Combine with environmental substances (increase mass)
+- Release products to environment (decrease mass)
+
+### System Types
+
+**Open Systems:** Systems where substances can exchange between system and surroundings
+
+**Closed Systems:** Systems where substances cannot exchange with environment
+
+**Conclusion:** To find if mass changes during chemical reactions, experiments should be conducted in closed systems.
+
+### Activity 8.10: Matches in Closed System
+
+**Method:**
+1. Close boiling tube containing matches with balloon
+2. Measure mass
+3. Heat until matches light up
+4. Cool and weigh again
+
+**Observation:** Balloon inflates, but no change in total mass before and after reaction.
+
+### Activity 8.11: Precipitate Formation in Closed System
+
+**Observation:** White precipitate forms, but no change in total mass.
+
+### Law of Conservation of Mass
+
+**Discovery:** French scientist Antoine Lavoisier (1743-1794) showed through experiments that:
+
+**"The total mass of substances taking part in a chemical reaction (reactants) is equal to the total mass of products obtained after the reaction."**
+
+This finding is known as the Law of Conservation of Mass.
+
+## Combustion
+
+### Combustion Reaction
+
+When magnesium burns in air, it reacts with oxygen forming magnesium oxide.
+
+**Key Point:** Oxygen gas in air is essential for combustion.
+
+### Types of Substances
+
+**Combustible Substances:** Substances that can be burnt
+- Examples: Camphor, wax, sulphur, sugar, lacquer, paper, tar, flour, petrol, kerosene
+
+**Non-combustible Substances:** Substances that cannot be burnt
+- Examples: Asbestos, glass, sand, rock
+
+### Definition of Combustion
+
+**Definition:** Combustion is the reaction of a combustible substance with a gas that acts as a supporter of combustion.
+
+**Characteristics:**
+- Chemical change
+- Releases thermal energy and light energy
+- Requires oxygen
+
+### Ignition Temperature
+
+**Definition:** The temperature at which a combustible substance begins combustion in air is called its ignition temperature (ignition point).
+
+**Activity 8.12:** Comparing ignition temperatures of combustible substances shows that substances which ignite early have low ignition temperatures.
+
+### Three Essential Factors for Combustion
+
+1. **Presence of a combustible substance**
+2. **Access to supporter of combustion (Oxygen)**
+3. **Heating to ignition temperature**
+
+### Fire Triangle
+
+The relationship among factors required to create fire is shown in the fire triangle:
+
+```
+        Oxygen
+           /\
+          /  \
+         /    \
+        /      \
+       /        \
+      /          \
+     /__________\
+    Combustible  Heat
+      Substance (Ignition Temp)
+```
+
+### Extinguishing Fire
+
+To extinguish fire, remove one or more factors:
+- Prevent access of oxygen
+- Prevent reaching ignition temperature (remove heat)
+- Remove combustible substance
+
+**Common Methods:**
+- **Water:** Absorbs heat, temperature falls below ignition point
+- **Sand:** Smothers fire, cuts off oxygen
+- **Wet gunnies:** Smothers fire, cools the material
+
+### Special Cases
+
+**Clothes on Fire:**
+- **Do:** Roll on ground to break connection between air and burning material
+- **Don't:** Run (running supplies more oxygen, spreads fire faster)
+
+**Fire Types:** Different fires require different extinguishing methods based on nature of fire.
+
+## Fuels
+
+### Definition
+
+**Fuels:** Substances used to generate heat energy and light energy by combustion.
+
+### Types of Fuels
+
+**Solid Fuels:**
+- Firewood
+- Coconut husks
+- Coconut shells
+- Wax
+
+**Liquid Fuels:**
+- Kerosene
+- Petrol
+- Diesel
+- Coconut oil
+
+**Gaseous Fuels:**
+- Liquid petroleum gas (LP gas)
+- Coal gas
+- Methane (biogas)
+
+**Common Feature:** Almost every fuel contains the elements carbon and hydrogen.
+
+### Activity 8.13: Identifying Combustion Products
+
+**Setup:** Candle burning with U-tube containing anhydrous copper sulphate and lime water
+
+**Observations:**
+- White anhydrous copper sulphate turns blue (water formation)
+- Lime water turns milky (carbon dioxide formation)
+
+**Conclusion:** When candle burns, water and carbon dioxide gas are produced.
+
+## Complete and Incomplete Combustion
+
+### Complete Combustion
+
+**Definition:** Occurs when adequate oxygen is supplied for combustion
+
+**Products:** 
+- Carbon → Carbon dioxide
+- Hydrogen → Water
+- **Advantage:** More heat is produced
+
+### Incomplete Combustion
+
+**Definition:** Occurs when there is inadequate supply of oxygen
+
+**Products:**
+- Carbon dioxide and water (from complete combustion)
+- Carbon monoxide (additional)
+- Unburnt carbon particles (additional)
+- **Disadvantage:** Relatively low heat production
+
+## Candle Flame Structure
+
+### Flame Zones
+
+When a candle is lit:
+1. Solid wax → Liquid wax (through wick)
+2. Liquid wax vaporizes
+3. Wax vapor reacts with oxygen
+4. Produces heat and light
+
+### Three Visible Zones
+
+1. **Inner Zone (Non-luminous):**
+   - Contains wax vapor
+   - Relatively low temperature
+
+2. **Luminous Zone:**
+   - Unburnt carbon particles become incandescent
+   - Emits yellow light
+   - Higher temperature than inner zone
+
+3. **Outer Zone (Blue/Invisible):**
+   - Barely visible
+   - Highest temperature zone
+   - Complete combustion occurs
+
+## Bunsen Flame
+
+### Flame Color and Oxygen Supply
+
+- **Decreased oxygen:** Yellow flame
+- **Adequate oxygen:** Blue flame
+
+### Flame Zones (Blue flame)
+
+1. **Non-luminous Zone:**
+   - Centre of flame
+   - Contains unburnt gas
+
+2. **Dark Blue Zone:**
+   - Outer to non-luminous zone
+
+3. **Light Blue Zone:**
+   - Outer to dark blue zone
+
+4. **Invisible Zone:**
+   - Outermost part
+   - Complete combustion occurs
+
+### Bunsen Burner Parts
+
+- Stem
+- Collar (air regulation)
+- Air pore
+- Gas tube
+- Foot
+
+## Tarnishing of Metals
+
+### Definition
+
+**Tarnishing:** When metals are exposed to air for long periods, their shiny surface (lustre) disappears.
+
+**Most metals tarnish** when exposed to air.
+
+### Iron Rusting
+
+**Rust:** Reddish brown substance formed on iron surface due to tarnishing
+
+**Process:** Called rusting of iron
+
+**Result:** Corrosion of metals occurs
+
+**Classification:** Tarnishing and rusting are chemical changes.
+
+## Rusting of Iron
+
+### Activity 8.14: Factors for Rusting
+
+**Setup:** Three test tubes with iron nails
+- A: Boiled water + oil layer
+- B: Cold water (contains air)
+- C: Open to environment
+
+**Observations:**
+- **Test tube A:** No rust (boiled water has no dissolved air)
+- **Test tube B:** Rusts (water contains air)
+- **Test tube C:** Rusts (receives air from outside)
+
+**Conclusion:** Air is essential for rusting.
+
+### Activity 8.15: Role of Moisture
+
+**Setup:** Iron nails in sealed tube with calcium chloride crystals
+
+**Observations:**
+- Parts outside tube: Rusted
+- Parts inside tube: No rust
+
+**Explanation:**
+- Calcium chloride absorbs moisture
+- Wax seal prevents moisture entry
+- Air inside tube is free from moisture
+
+**Conclusion:** Moisture is also essential for rusting.
+
+### Activity 8.16: Oxygen Consumption
+
+**Setup:** Iron filings in water in inverted tube
+
+**Observations:**
+- Iron filings rust
+- Water rises to about 1/5th of tube height
+
+**Explanation:**
+- 21% of air is oxygen (1/5th)
+- Oxygen consumed during rusting
+- Water level rises to replace consumed oxygen
+
+**Conclusion:** Both oxygen and water vapor/water are essential for rusting.
+
+## Protection of Iron from Rusting
+
+### Principle
+
+Iron objects rust only when they can come in contact with air and water.
+
+### Protection Methods
+
+1. **Painting:**
+   - Applied to grills, gates, bridges
+   - Prevents contact with air and water
+
+2. **Greasing:**
+   - Applied to machinery
+   - Prevents rusting
+
+3. **Galvanizing:**
+   - Zinc coating applied to iron
+   - Iron doesn't rust even if zinc coat is scratched
+   - Examples: Buckets, roofing sheets, iron nails
+
+4. **Tin Coating:**
+   - Used for food containers (sardines, milk powder)
+   - Called 'tins' but made of iron with tin coating
+   - **Disadvantage:** Rusters quickly when scratched
+
+## Neutralization
+
+### Review of Acids, Bases, and Neutral Substances
+
+### Activity 8.17: Identifying Solutions
+
+**Solution A:**
+- Turns blue litmus to red
+- Doesn't change red litmus
+- pH < 7
+- Colorless with phenolphthalein
+- **Identification:** Acidic
+
+**Solution B:**
+- Doesn't change blue litmus
+- Turns red litmus to blue
+- pH > 7
+- Pink with phenolphthalein
+- **Identification:** Basic
+
+**Solution C:**
+- Doesn't change either litmus
+- pH = 7
+- No color change with phenolphthalein
+- **Identification:** Neutral
+
+### Activity 8.18: Investigating Acid-Base Reaction
+
+**Setup:** Sodium hydroxide solution with phenolphthalein + Acid addition
+
+**Observations:**
+- a. Pink color (sodium hydroxide with phenolphthalein)
+- b. Color fades (partially neutralized)
+- c. Colorless (totally neutralized)
+
+### Neutralization Process
+
+**Definition:** When acid is added to base or base to acid, their acidic and basic properties decrease until they totally disappear.
+
+**Example Reaction:**
+- Sodium hydroxide (base) + Hydrochloric acid (acid) → Sodium chloride + Water
+- **Word equation:** Sodium hydroxide + Hydrochloric acid → Sodium chloride + Water
+
+**Classification:** This is a chemical reaction called neutralization reaction.
+
+### Day-to-Day Applications of Neutralization
+
+1. **Stomach Acidity:**
+   - **Problem:** Excess hydrochloric acid in stomach
+   - **Solution:** Milk of magnesia (magnesium hydroxide - base)
+   - **Result:** Base neutralizes excess acid
+
+2. **Bee Sting:**
+   - **Problem:** Acidic substances injected by bees
+   - **Solution:** Apply lime (base)
+   - **Result:** Base neutralizes acid, pain subsides
+
+3. **Wasp Sting:**
+   - **Problem:** Basic substances injected by wasps
+   - **Solution:** Apply vinegar or lemon juice (acid)
+   - **Result:** Acid neutralizes base, pain relieves
+
+4. **Acidic Soil:**
+   - **Problem:** Acidic soil affects plant growth
+   - **Solution:** Apply lime (base)
+   - **Result:** Base neutralizes acids in soil
+
+## Summary
+
+### Key Concepts
+
+1. **Two Types of Changes:**
+   - **Physical changes:** Composition unchanged, nature of existence changes
+   - **Chemical changes:** Composition changes, new substances formed
+
+2. **Examples:**
+   - **Chemical changes:** Rusting, corrosion, combustion, neutralization
+   - **Physical changes:** State changes (fusion, vaporization, sublimation, condensation

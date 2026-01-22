@@ -1,0 +1,260 @@
+Grade: 10
+Subject: Science
+Lesson: Motion in a straight
+Source: Sri Lanka Government Textbook
+
+## 2.1 Distance and displacement
+
+Distance is a concept familiar to you. When you go from home to school, you have to travel a certain distance. Sometimes, there can be several paths you could use to travel between home and school. Some of them could be shorter and some longer.
+
+Figure 2.1 shows several paths that a child could take, to travel from a point A to another point B.
+
+**Fig. 2.1 – Several paths between points A to B**
+- Path P
+- Path Q
+- Path R
+
+If path P is used, the distance between point A to point B would be 320 m. If path Q is used, this distance would be 200 m. If path R is taken, the travel distance would be 240 m. This shows that the distance depends not only on the starting and the end points, but also on the path used to traverse the distance.
+
+Whichever the path the child uses to reach B after starting from A, the ultimate result is that he has moved a distance of 160 m from A to B on a straight line towards the east. A change of position like this, that occurs from one point to another point in a particular direction is called displacement. The magnitude of the displacement is the shortest distance between the two points.
+
+In the example above, the displacement of the child is 160 m to the east. Although the distance has changed according to the path taken, the displacement has remained the same.
+
+In addition, there is another important difference between distance and displacement. Because we do not take the direction into account when measuring the distance, distance has only a magnitude. It does not have a direction. Therefore, distance is a scalar quantity. However, when measuring the displacement, the direction is important. In other words, the displacement has both a magnitude and a direction. Therefore it is a vector quantity.
+
+Let us understand this concept further with following examples.
+
+### Example (i)
+Figure 2.2 shows the path taken by a child to travel from home to school.
+
+**Fig. 2.2 - Path taken by a child to travel from home to school**
+
+Total distance that the child has travelled between home and school is:
+= AB + BC + CD = 100 m + 400 m + 200 m = 700 m
+
+However, the straight line distance from home to school is 500 m. This means that the magnitude of the displacement is 500 m while its direction is along AD.
+
+### Example (ii)
+Now consider Figure 2.3. A child starts from point A and reaches the point B along the path indicated by the arrows.
+
+**Fig. 2.3 – A path between A and B**
+
+Even though the distance travelled by the child along this path is 400 m, the magnitude of his displacement is 120 m and the direction is along AB.
+
+### Example (iii)
+A 200 m running track used in track events is shown in Figure 2.4.
+
+**Fig. 2.4 – A 200 m running track**
+
+**Fig. 2.5 – Finding the direction of the athlete**
+
+An athlete who runs in this track from A to B reaches the point B after running a distance of 200 m. Then the displacement of the athlete can be indicated by the straight line AB. The magnitude of his displacement is 160 m. Its direction according to Figure 2.5 is 70° from the north to west.
+
+### Example (iv)
+Now consider a situation where a child is walking 60 m from A to B along the straight line path as shown in Figure 2.6.
+
+**Fig. 2.6 – Path of a child walking from A**
+
+The displacement of the child is 60 m along AB. Thereafter, if the child walks another 40 m along the same direction and reaches point C, what would be his total displacement?
+
+When two or more displacements occur along the same direction, they can be either added or subtracted using ordinary arithmetic.
+
+Since the displacements in the above example are in the same direction:
+**Total displacement = 60 m + 40 m = 100 m**
+
+This means that the child is now at a point 100 m away on a straight line from the starting point.
+
+Now suppose that the child walks back 40 m after reaching the point B, as shown in Figure 2.7, instead of walking forward. The displacement corresponding to 40 m is in the opposite direction to that of AB. Therefore, although the distance traversed in this case too is 100 m, his displacement would be 60 m + (-40 m) = 20 m.
+
+**Fig. 2.7 – Walking back 40 m after reaching point B**
+
+If he walked the same distance in the opposite direction after reaching the point B, his displacement would be 60 m + (-60 m) = 0. That is, a zero (0) displacement. From this we know that the child is back at the starting point.
+
+## 2.2 Speed
+
+We frequently hear about accidents caused by vehicles moving at high speeds. Due to this reason, there are different regulatory speed limits assigned to different roadways. We should obey these speed limits in order to prevent accidents, particularly in highways with high speed limits.
+
+What we mean by speed is the rate at which a given distance is traversed. In other words, speed is the distance traversed in a unit time.
+
+**Formula:** speed = distance/time
+
+Vehicles moving in roadways cannot maintain the same speed throughout the travel time. The speedometer of a motor vehicle usually indicates only the speed of the vehicle at a particular instant. When there is heavy traffic, vehicles have to slow down, and when there are pedestrians crossing the road, the vehicles even have to stop. On the other hand, if there are only a few other vehicles in the road, the same speed can be maintained for a fairly long distance.
+
+Let us consider two such instances, one where the same speed is maintained, and the other where the speed changes with time, through the following examples.
+
+**Table 2.1 - Distance traversed by object at different times**
+
+| Time t (s) | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|------------|---|---|---|---|---|---|---|
+| Distance traversed d (m) | 0 | 3 | 6 | 9 | 12 | 15 | 18 |
+
+According to these data:
+- Distance traversed by the object during the first second = (3 - 0) = 3 m
+- Distance traversed during the next second = (6 - 3) = 3 m
+
+Similarly, the distances traversed during each of the third, fourth, fifth and sixth seconds is also 3 m. That is, the object has traversed 3 m during each 1 s time interval. Therefore, in this case we can say that the object has moved at a uniform or constant speed.
+
+Now let us consider the motion of another object described by the following data table.
+
+**Table 2.2 - Distance data for non-uniform motion**
+
+| Time t (s) | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|------------|---|---|---|---|---|---|---|
+| Distance traversed d (m) | 0 | 3 | 5 | 9 | 12 | 16 | 18 |
+
+The distance traversed by this object is 3 m in first second, 2 m in second second and 4 m in third second etc. Therefore the distance traversed by this object during each interval of one second is not the same. That is, this object has not travelled with a uniform speed.
+
+In such instances, where an object does not travel with a uniform speed, it is useful to calculate the mean speed of the object during a given time interval. The mean speed of an object can be calculated by dividing the total distance travelled, by the corresponding time interval. Mean speed is also known as the average speed.
+
+**Formula:** Average speed = Total distance travelled / Total time taken
+
+The total distance travelled by this object during 6 s is 18 m. Therefore, the average distance travelled during a second = 18/6 = 3 m. That is, the mean speed or average speed of the object is 3 m s⁻¹.
+
+As another example, let us consider a vehicle that travelled a distance of 100 km from a location near Colombo to Peradeniya in 2 hours. In such a journey, a vehicle cannot maintain the same speed throughout the whole journey. However we could divide the total distance of 100 km by the total time duration of 2 hours as done above to calculate the average speed, which is 50 kilometers per hour.
+
+## 2.3 Velocity
+
+Because we calculate the speed in terms of distance, we do not consider the direction when we calculate the speed. Therefore, it must be clear to you by now, that the speed is a scalar quantity. The velocity however, is defined as the rate of change of the displacement. Therefore, it is a vector quantity that has both a magnitude and a direction.
+
+**Formula:** velocity = displacement/time
+
+We learnt earlier that sometimes, bodies could move with uniform speeds while at other times they could move with non-uniform speeds. In a similar manner, the velocity of a body too can be uniform during certain time intervals while it can be non-uniform at other intervals.
+
+The table below shows the displacement of a body along a specific direction, at the end of each 1 s time interval, as measured from the starting point.
+
+**Table 2.3 - Displacement data for uniform velocity**
+
+| Time t (s) | 0 | 1 | 2 | 3 | 4 |
+|------------|---|---|---|---|---|
+| Displacement s (m) | 0 | 3 | 5 | 9 | 12 |
+
+Since the increase in the displacement of the body during each second is 3 m, the motion has taken place at a constant or uniform velocity.
+
+When a body is moving at a constant velocity, neither the magnitude nor the direction of its velocity changes with time.
+
+If a body moves along a straight line at a constant velocity of 6 m s⁻¹, then the change in the displacement during each 1 s interval is 6 m. The direction of the motion too remains constant. If the body moves at this constant velocity for 5 s, then its displacement after 5 s = 6 m s⁻¹ × 5 s = 30 m.
+
+That is, for a body moving at a constant velocity, the displacement after a certain time interval can be obtained by multiplying the velocity by the relevant time interval.
+
+**Formula:** Displacement = velocity × time
+
+The following table shows the displacement of another object moving on a straight line, as measured during each 1 s time interval.
+
+**Table 2.4 - Displacement data for non-uniform velocity**
+
+| Time t (s) | 0 | 1 | 2 | 3 | 4 |
+|------------|---|---|---|---|---|
+| Displacement s (m) | 0 | 4 | 7 | 9 | 12 |
+
+The displacement of this object is 4 m in the first second, 3 m in the second second, and 2 m in the third second etc. As the displacement is not the same in every second, the velocity of the object is not uniform. In such occasions we can calculate the mean velocity.
+
+**Mean velocity of the above object:**
+= displacement/time = 12 m/4 s = 3 m s⁻¹
+
+## 2.4 Acceleration
+
+In everyday life we mostly encounter objects that move with non-uniform velocities. Vehicles moving in roadways have to increase or decrease their velocities frequently. Sometimes they have to change their direction. The result of all these changes is the change of velocity.
+
+The following table shows the manner in which the velocity of a body that travelled along a straight line varied with time.
+
+**Table 2.6 - Velocity data showing acceleration**
+
+| Time t (s) | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|------------|---|---|---|---|---|---|---|
+| Velocity v (m s⁻¹) | 0 | 2 | 4 | 6 | 8 | 10 | 12 |
+
+According to the above data, the velocity of the body has changed from 0 m s⁻¹ to 12 m s⁻¹ during a 6 s period.
+
+When we divide the above velocity change (12 m s⁻¹) by the time duration for this change (6 s), we get the rate of change of the velocity. The rate of change of the velocity is known as the acceleration. That is, the change in velocity per unit time is the acceleration.
+
+**Formula:** acceleration = change in velocity/time
+
+We already know that the unit of the velocity is m s⁻¹. Since the acceleration is the velocity change in a second, the acceleration has the unit m s⁻².
+
+Therefore we can calculate the acceleration of the above object in the following manner:
+Acceleration = (12 - 0) m s⁻¹/6 s = 2 m s⁻²
+
+When a body has an acceleration of 2 m s⁻², it means that its velocity changes by 2 m s⁻¹ during each second. If the acceleration has a positive value, it implies that the velocity is increasing. A negative acceleration means a decrease in the velocity.
+
+If the velocity of a body either increases or decreases by the same amount every second, then that body is said to have a uniform acceleration or deceleration.
+
+In order to find the displacement of a body moving at a uniform acceleration, we should find the mean velocity of the body and multiply it by the corresponding time.
+
+**Formula:** Displacement = mean velocity × time
+
+## 2.5 Displacement-time graphs
+
+Graphs that illustrate how the displacement of a body varies with time are known as displacement-time graphs. These graphs are plotted by marking the time on the x-axis and the displacement on the y-axis.
+
+The following table shows the variation of the displacement of a body with time.
+
+**Table 2.8 - Displacement-time data**
+
+| Time t (s) | 0 | 1 | 2 | 3 | 4 | 5 |
+|------------|---|---|---|---|---|---|
+| Displacement s (m) | 0 | 3 | 6 | 9 | 12 | 15 |
+
+**Fig. 2.9 - A displacement-time graph**
+
+Since the velocity is uniform in this case, we get a straight line for the graph. For a body with the non-uniform velocity, we get a curve for the graph. The velocity can be obtained by determining the gradient of the graph.
+
+The gradient of a straight line can be calculated by dividing the difference between the y-coordinates of any two points on that line by the difference between the corresponding x-coordinates of the two points. However, if two distant points are chosen to find the gradient the result will be more accurate.
+
+Since the x-axis represents time, the difference between the x-coordinates of two points is a time interval. The corresponding difference between the y-coordinates is the displacement of the body during that time interval. What we get when the displacement is divided by time is a velocity.
+
+**Formula:** Gradient = displacement/time = velocity
+
+Therefore, the velocity can be calculated by choosing two fairly distant points A and B on the above graph and by calculating the gradient as shown below.
+
+**Example:** Gradient = (15-3)m/(5-1)s = 12m/4s = 3 m s⁻¹
+
+Therefore, the velocity of the motion represented by the above graph is 3 m s⁻¹.
+
+## 2.6 Velocity-time graphs
+
+In order to represent the variation of velocity with time, velocity-time graphs are used. In velocity-time graphs, the time is plotted on the x-axis while the velocity is plotted on the y-axis.
+
+The table below gives the variation of velocity with time for the motion of an object.
+
+**Table 2.9 - Velocity-time data**
+
+| Time t (s) | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|------------|---|---|---|---|---|---|---|
+| Velocity v (m s⁻¹) | 0 | 3 | 6 | 9 | 12 | 15 | 18 |
+
+**Fig. 2.10 - A velocity-time graph**
+
+This graph is a straight line, because the increase in the velocity during each 1 s interval is the same. This represents a motion with a uniform (constant) acceleration.
+
+As mentioned before, the gradient of the straight line can be obtained by dividing the difference between the y-coordinates of any two points on the graph by the difference between the corresponding x-coordinates.
+
+In this graph also, the x-axis represents time. Therefore, the difference between x coordinates gives a time interval. The corresponding difference in the y coordinates gives the velocity difference during this time interval. Velocity difference divided by time gives an acceleration.
+
+**Formula:** Gradient = change in velocity/time = acceleration
+
+For the above graph:
+Acceleration = (18 - 0) m s⁻¹/6 s = 3 m s⁻²
+
+**Fig. 2.11 - Velocity-time graph of a body moving at a constant velocity**
+
+As shown in Figure 2.11, the area under the straight line is calculated by multiplying the length along the x-axis (time) by the length along the y-axis (velocity). This area represents the displacement.
+
+## 2.7 Gravitational acceleration
+
+By experience we know that when a body falls, its velocity increases gradually. That is, the body accelerates. In order to give rise to an acceleration, a force must act on the body. The force that acts on a falling body is the gravitational force exerted by the earth. The acceleration caused by the earth's gravitational attraction is known as the gravitational acceleration. Its symbol is g.
+
+The average value for the gravitational acceleration at sea level is about 9.8 m s⁻².
+
+This means that the velocity of a free falling body increases by 9.8 m s⁻¹ every second.
+
+When a body is moving vertically upwards, the velocity decreases by 9.8 m s⁻¹ every second. Therefore, the gravitational acceleration of a body moving vertically upwards is -9.8 m s⁻².
+
+**Fig. 2.13 - Velocity-time graph of a body falling vertically down**
+
+Suppose that a body falling vertically down after starting from rest takes 4 s to reach the ground. Its velocity change during each second can be stated as follows:
+
+- Initial velocity = 0
+- Velocity at the end of 1 s = 9.8 m s⁻¹
+- Velocity at the end of 2 s = 19.6 m s⁻¹
+- Velocity at the end of 3 s = 29.4 m s⁻¹
+- Velocity at the end of 4 s = 39.2

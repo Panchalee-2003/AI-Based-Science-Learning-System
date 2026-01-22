@@ -1,0 +1,248 @@
+Grade: 8
+Subject: Science
+Lesson: Importance of microorganisms
+Source: Sri Lanka Government Textbook
+
+# 8.1 Importance of Microorganisms
+
+## Introduction
+There are living organisms which are visible and also invisible to the naked eye in our environment. Microorganisms are found everywhere and play crucial roles in our daily lives.
+
+## What are Microorganisms?
+
+The unicellular (single-celled) or multicellular organisms which are invisible to the naked eye when taken individually are called microorganisms.
+
+These microorganisms can be observed clearly through microscopes.
+
+**Key Characteristics:**
+- Found in every habitat on the planet
+- Live and thrive in all environments (atmosphere, water, soil, in and on living organisms)
+- Exist even in hostile environments (glaciers, deserts, hot springs, deep sea, saline environments)
+- Show tremendous biological diversity
+- Differ in morphological characters and feeding mechanisms
+
+**Examples of Microorganisms:**
+- Bacteria
+- Some algae
+- Some fungal species
+- Protozoans like amoeba and paramecium
+
+## Historical Background
+
+The Dutch scientist Antonie van Leeuwenhoek observed microorganisms for the very first time in 1674, using a simple microscope that he invented. Exploration of microorganisms was possible with further developments in microscopy.
+
+## Activity 1.1: Observing Microorganisms
+
+**Objective:** To observe invisible living organisms in coconut water
+
+**Materials Needed:**
+- Sample of coconut water
+- Glass slide
+- Cover slip
+- Light microscope
+
+**Method:**
+1. Put the coconut water into a clean container and keep it for three days
+2. Put a drop of coconut water onto the glass slide and cover it with a cover slip
+3. Observe the prepared slide through the optical microscope under low power
+4. Present your observations through diagrams
+
+**Observation:** The unicellular fungal variety called 'yeast' can be observed mainly in the sample. This organism cannot be examined to the naked eye in isolation, but can be observed through a microscope.
+
+## Effects of Microorganisms on Food
+
+### Food Spoilage
+
+The growth of some microorganisms on food makes the food unsuitable for consumption. Microbial activities change:
+- Color
+- Texture
+- Odor
+- Appearance
+- Taste
+- Nutritional value
+
+Food becomes unfavorable for consumption due to these changes. This is known as spoilage of food. The main reason for food spoilage is the growth of microorganisms on food and release of their byproducts.
+
+### Types of Food Spoilage
+
+Microbial activities depend on the type of food:
+
+**1. Fermentation**
+- Microbial activity on food high in sugars leads to fermentation
+
+**2. Putrefaction**
+- Microbial activity on food high in protein leads to putrefaction
+
+**3. Rancidity**
+- Microbial activity on food high in fats leads to rancidity
+
+### Factors Affecting Microbial Growth
+
+**Key Factors:**
+- **Substrate:** Type of food material
+- **Temperature:** Food spoils rapidly at room temperature (25°C-30°C)
+- **Moisture:** Essential for microbial growth
+- **pH:** Different microbes thrive in different pH ranges
+
+**Control Methods:**
+- Refrigeration controls moisture and temperature
+- Food storage in sugar/honey controls moisture
+- Proper food handling and storage
+
+### Activity 1.3: Studying Microbial Activity
+
+When sugar and yeast are mixed in a solution:
+- The solution bubbles and becomes warm
+- Ethyl alcohol is produced (causing alcohol odor)
+- Carbon dioxide gas is produced (inflating a balloon if covered)
+
+**Applications:**
+- Yeast is a key ingredient in bakery products
+- The activity of yeast forms carbon dioxide and makes dough rise
+- Ethyl alcohol evaporates during the baking process
+
+## Impact of Microorganisms on Humans and Their Activities
+
+Some microorganisms are beneficial to humans while some are harmful.
+
+## Beneficial Effects of Microorganisms
+
+### 1. Industrial Applications
+
+Since ancient times, humans have been using microorganisms in different industries:
+
+**Food Industry:**
+- Producing curd
+- Producing yogurt
+- Producing cheese
+- Bakery products
+
+**Medical Industry:**
+- Producing antibiotics
+- Producing vaccines
+
+**Other Industries:**
+- Producing vinegar and alcohol
+- Food production (mushrooms)
+- Making compost
+- Producing biogas
+- Coir industry
+
+### 2. Environmental Benefits
+
+- **Decomposition:** Microorganisms decompose dead plant and animal matter
+- **Environmental Balance:** Without decomposition, dead matter would accumulate and affect environmental balance
+- **Biological Pest Control:** Used to control pests as a biological control method
+
+## Harmful Effects of Microorganisms
+
+### 1. Food Spoilage
+Microbial activity causes food spoilage, making food unsuitable for consumption.
+
+### 2. Infectious Diseases
+
+**In Humans:**
+- **Virus:** Common cold, dengue, AIDS (Acquired Immuno Deficiency Syndrome)
+- **Bacteria:** Tuberculosis, leprosy, typhoid fever
+- **Protozoa:** Malaria, leishmaniasis, amoebiasis
+- **Fungi:** Pityriasis, skin infections
+
+**In Animals:**
+- Hydrophobia in dogs
+- Foot and mouth disease in cattle
+- Mastitis in cows
+
+**In Plants:**
+- Blight in potato plants
+- Mosaic disease in papaw leaves
+- Leaf curled sickness in chili plants
+
+### 3. Economic Damage
+
+The growth of microorganisms on surfaces causes adverse economic effects:
+- Fungi damage on clothes
+- Fungi growth on walls of buildings
+- Fungi damage on wooden surfaces
+
+## Exercise
+
+### Part A: True or False
+1. Bacteria belong to the category of microorganisms. ( )
+2. A virus causes Tuberculosis. ( )
+3. Refrigerating food helps to control the temperature suitable for microorganisms. ( )
+4. Moisture and warmth are necessary factors for the growth of fungi. ( )
+5. The scientist Antonie van Leeuwenhoek observed microorganisms for the first time. ( )
+
+### Part B: Multiple Choice
+1. A disease not caused by a virus is:
+   a) AIDS
+   b) Measles
+   c) Leprosy
+   d) Hydrophobia
+
+2. The food type that undergoes fermentation in the presence of microorganisms is:
+   a) Food with proteins
+   b) Food with lipids
+   c) Food with sugars
+   d) All three types
+
+3. Environmental conditions suitable for microbial growth are:
+   - Temperature
+   - Moisture
+   - pH
+   
+   Which of the above conditions are controlled by refrigerating food?
+   a) Temperature and moisture
+   b) Temperature and pH
+   c) Moisture and pH
+   d) All three
+
+4. The microbial activity on lipid food such as 'dodol'/'dothal' and 'kavum'/'paniyaram' is known as:
+   a) Fermentation
+   b) Putrefaction
+   c) Rancidity
+   d) All the above
+
+5. A favorable impact for humans by microorganisms:
+   a) Decomposition of dead plant and animal matter
+   b) Cause diseases to humans, animals and crops
+   c) Make food unsuitable for consumption
+   d) Cause economical impact by growing on non-living surfaces
+
+### Part C: Short Answers
+1. Write four examples for microorganisms
+2. Mention two factors required for microbial activity
+3. Name three products in which microorganisms are used
+4. What factor needed for microbial growth is controlled when food is stored in sugar/honey?
+5. Mention two microbial applications in the field of medicine
+
+## Summary
+
+Microorganisms are tiny living organisms that play crucial roles in our environment. They can be both beneficial and harmful to humans:
+
+**Benefits:**
+- Essential for food production (fermentation, baking)
+- Used in medicine (antibiotics, vaccines)
+- Help decompose organic matter
+- Used in various industries
+
+**Harmful Effects:**
+- Cause food spoilage
+- Transmit infectious diseases
+- Cause economic damage to materials
+
+**Control Methods:**
+- Proper storage (refrigeration)
+- Controlling moisture and temperature
+- Good hygiene practices
+
+Understanding microorganisms helps us harness their benefits while protecting ourselves from their harmful effects.
+
+## Key Terms
+
+- **Microorganisms:** Tiny living organisms visible only under microscope
+- **Microscopic:** Visible only through a microscope
+- **Food spoilage:** Process where food becomes unsuitable for consumption due to microbial growth
+- **Microbial degradation:** Breakdown of organic matter by microorganisms
+- **Application of microbes:** Practical uses of microorganisms in various industries
+- **Infectious diseases:** Diseases caused by pathogenic microorganisms

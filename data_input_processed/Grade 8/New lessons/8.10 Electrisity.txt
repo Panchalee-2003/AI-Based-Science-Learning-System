@@ -1,0 +1,545 @@
+Grade: 8
+Subject: Science
+Lesson: Electrisity
+Source: Sri Lanka Government Textbook
+
+# 8.10 Electricity
+
+## Introduction
+
+Electricity plays a vital role in our daily lives. You may have used an electric torch when going out at night. You can get more light when using an electric torch with more cells. You can use a line of bulbs to illuminate the environment in ceremonial occasions. In such occasions, color bulbs can be used to increase the attraction.
+
+## Basic Concepts
+
+**Electric Current:** The bulbs illuminate because an electric source sends a flow of electrical charges through them. Such a flow of electrical charges is known as an electric current.
+
+**Electric Circuit:** The path of an electric current is called an electric circuit.
+
+**Voltage:** A voltage should be supplied to a circuit for the flow of current. Voltage is supplied by an electric source.
+
+**Key Principle:** Electric current flows only when an electrical source is connected in a closed circuit with conductors. A switch can be used to open or close a circuit when necessary.
+
+## Various Methods of Connecting Cells and Bulbs
+
+### Series Cell System
+
+**Activity: Connecting Multiple Cells**
+
+When using several 1.5 V dry cells to illuminate bulbs:
+
+| Occasion | Number of cells connected | Voltmeter reading | Brightness (comparatively) |
+|----------|--------------------------|-------------------|----------------------------|
+| Circuit in Figure 10.1 | 1 | 1.5V | Dim |
+| Circuit in Figure 10.2 | 2 | 3.0V | Medium |
+| Circuit in Figure 10.3 | 3 | 4.5V | Bright |
+
+**Observations:**
+- Brightness of bulb increases when cells are connected in series
+- When number of cells increases, voltage increases
+- Therefore, current also increases
+
+**Series Connection Definition:**
+When two or more cells are connected one after another, it is called series connection.
+
+**Battery:** The connection of two or more cells is known as a battery.
+
+**Connection Method:**
+- Negative terminal of one cell connected to positive terminal of next cell
+- Negative terminal of second cell connected to positive terminal of third cell
+- And so on...
+
+**Use Case:** When the required voltage for electrical equipment cannot be supplied by a single cell.
+
+### Parallel Cell System
+
+**Connection Method:**
+- Positive terminals of all cells connected to one point
+- Negative terminals of all cells connected to another point
+
+**Activity 10.2: Studying Parallel Cell Systems**
+
+**Materials:**
+- Six dry cells (1.5 V)
+- Three identical filament bulbs (2.5 V)
+- Three switches
+- Connecting wires
+
+**Method:**
+1. Connect one dry cell with bulb and switch
+2. Connect cells to bulbs and switches in parallel
+3. Close switches and compare brightness
+
+**Observations:**
+- Bulbs illuminate with more or less same brightness in all instances
+- Current flowing through bulbs is equal
+- Each cell supplies less current, but total current equals current from one cell
+- Bulbs can be lighted for longer time when cells are connected in parallel
+
+**Use Case:** When current should be supplied for a long time to electrical equipment.
+
+## Systems of Bulbs
+
+### Series Bulb System
+
+**Connection:** When bulbs are connected one after another in a circuit
+
+**Activity 10.3: Studying Series Bulb Systems**
+
+**Materials:**
+- Five filament bulbs (2.5 V)
+- Four dry cells
+- Three switches
+- Connecting wires
+
+**Method:**
+1. Connect one bulb with switch and cell
+2. Connect two bulbs with switch and cell
+3. Connect two bulbs in series to switch and two cells
+4. Switch on all circuits simultaneously and observe brightness
+
+**Observations:**
+- Brightness of bulbs decreases with increase of bulbs connected in series
+- Initial brightness can be obtained by increasing number of cells
+- Several low voltage bulbs can be lighted from high voltage supply when connected in series
+
+### Parallel Bulb System
+
+**Connection:** When bulbs are connected side by side in separate branches
+
+**Activity 10.4: Studying Parallel Bulb Systems**
+
+**Materials:**
+- Six filament bulbs (2.5 V)
+- Three dry cells (1.5 V)
+- Three switches
+- Connecting wires
+
+**Method:**
+1. Connect one bulb to cell and switch
+2. Connect two parallel bulbs to switch and cell
+3. Connect three parallel bulbs to switch and cell
+4. Switch on all circuits simultaneously and observe brightness
+
+**Observations:**
+- Brightness does not change even when number of bulbs connected in parallel increases
+- All bulbs light with same brightness
+
+## Simple Electric Circuits
+
+### Electric Torch
+
+**Components:**
+- Dry cells (connected in series)
+- Bulb
+- Metal spring
+- Conducting connectors
+- Switch
+- Plastic cover
+- Reflector
+
+**How it Works:**
+1. When switch is closed, circuit is opened and bulb doesn't light
+2. When switch is pushed forward, gap between conducting connectors is closed
+3. Circuit completes and bulb lights
+
+### Light Decoration
+
+**Activity 10.5:** Making light decorating circuit for ceremonial occasions
+
+## Current Controlling Components
+
+### Switches/Keys
+
+**Purpose:** Let electric current flow when necessary, stop it when unnecessary
+
+**Types:**
+
+#### 1. Tap Key (One-way)
+
+**Structure:**
+- Terminals P and Q connected to circuit
+- Metal strip with B end
+- Spring action
+
+**Operation:**
+- Press B end of metal strip → X and Y ends contact → Circuit completes
+- Release finger → B end lifts up → Circuit disconnects
+- Called one-way tap key because current flows in one direction only
+
+#### 2. Plug Key
+
+**Structure:**
+- Terminals P and Q connected to circuit
+- Metal blocks made of brass with gap between them
+- Plug rod
+
+**Operation:**
+- Insert plug rod into gap → Circuit closes
+- Remove plug rod → Circuit disconnects
+
+### Permanent Resistors
+
+**Definition:** Obstacle to flow of electric current through conductor
+
+**Types of Materials:**
+- **Copper wires:** Very low resistance, used for connections
+- **Nichrome and manganin:** Very high resistance, used to make resistors
+
+**Fixed Resistors:** Resistors made to certain fixed values
+
+**Activity 10.6: Studying Fixed Resistors**
+
+**Materials:**
+- Permanent resistor of 2 Ω
+- Permanent resistor of 5 Ω
+- Filament bulb of 2.5 V
+- Two dry cells
+- Ammeter or milliammeter
+- Switch
+- Connecting wires
+
+**Observations Table:**
+
+| Instance | Brightness of bulb | Ammeter reading |
+|----------|-------------------|-----------------|
+| Without permanent resistor | Bright | High reading |
+| With permanent resistor of 2 Ω | Medium | Medium reading |
+| With permanent resistor of 5 Ω | Dim | Low reading |
+
+**Conclusion:** When extra resistor is connected to circuit, electrical current flowing is reduced. Higher resistance means lower current.
+
+### Variable Resistor
+
+**Definition:** Resistors made by connecting several resistors to vary current flowing through circuit
+
+**Use:** Change current flowing through circuit as needed
+
+**Activity 10.7: Studying Variable Resistors**
+
+**Method:**
+1. Connect bulb, switch, dry cells, milliammeter, and variable resistor
+2. Turn adjustable key to maximum value
+3. Close switch and observe brightness and current
+4. Shift adjustable key to decreasing resistance values
+5. Observe changes in brightness and current
+
+**Observations:** Current flowing through circuit decreases when resistance is increased.
+
+### Rheostat
+
+**Purpose:** Change current to definite value we require
+
+**Structure:**
+- Slider mechanism
+- Nichrome coil
+- Terminals A, B, C
+
+**Connection:** Connected by terminals A and C or B and C
+
+**Adjustment:** Necessary resistance value adjusted by moving slider
+
+**Activity 10.8: Using Rheostat**
+
+**Method:**
+1. Connect bulb, rheostat, switch, milliammeter, and cells
+2. Close switch, observe bulb illumination and current reading
+3. Shift slider to and fro
+4. Observe changes in brightness and current
+5. Adjust slider to selected current values (100 mA, 200 mA, 500 mA)
+
+**Conclusion:** Current flowing through circuit can be changed to our requirement using rheostat.
+
+### Light Dependent Resistor (LDR)
+
+**Definition:** Resistors that change resistance when light falls on them
+
+**Property:** Resistance changes with change of light intensity
+
+**Activity 10.9: Studying LDR**
+
+**Materials:**
+- Light dependent resistor
+- Filament bulb
+- Milliammeter
+- Two dry cells (1.5V)
+- Switch
+- Electric torch
+
+**Method:**
+1. Construct circuit with bulb, milliammeter, LDR, switch, and dry cells
+2. Cover LDR so no light falls on it → Record observations
+3. Remove cover, let environmental light fall on LDR → Record observations
+4. Direct electric torch light on LDR → Record observations
+
+**Observations:**
+- When light falls on LDR, resistance decreases
+- Current flowing through circuit increases
+- Higher light intensity → Lower resistance → Higher current
+
+**Conclusion:** LDR can be used to control electric current flowing through circuit.
+
+## Soldering Tools
+
+**Problem:** When constructing circuits, adhesive tape may not provide proper contact, causing circuits to work improperly.
+
+**Solution:** Soldering joints when assembling circuit components
+
+**Tools:**
+1. **Soldering tool (Electric bouth):** Gets heated when electricity supplied
+2. **Soldering lead:** Applied to joints when heated
+3. **Soldering process:** Joints firmly connected and not disconnected
+
+## Household Electrical Appliances
+
+**Importance:** Electricity is very important for various day-to-day work
+
+**Definition:** Electrically powered equipment that ease our work efficiently and economically
+
+**Uses:**
+
+| Use | Name of appliance | Voltage (V) | Power (W) |
+|-----|------------------|-------------|-----------|
+| Lighting | Bulbs, LED lamps, CFL | Various | Various |
+| Cooking | Rice cooker, electric oven | 240V | 700-2000W |
+| Air conditioning | AC units, fans | 240V | Various |
+| Communication | Phone, radio, TV | Various | Various |
+| Other | Refrigerator, washing machine | 240V | Various |
+
+## Important Facts for Using Electrical Appliances
+
+### 1. Selection of Appliance to Suit Need
+
+**Examples:**
+- **Reading:** Use table lamp with 5W/10W bulb instead of 40W bulb
+- **Cooking rice:** 240V/700W rice cooker for few people, 240V/2000W for groups
+
+**Benefit:** Reduces electrical units used and household electric bill expenses
+
+### 2. Selection of Efficient Appliances
+
+**Efficiency Indicators:** Shown on appliances
+
+**Examples:**
+- CFL 240V/15W gives light intensity equal to filament bulb 240V/60W
+- LED 240V/11W gives equivalent light to 240V/60W filament bulb
+
+**Recommendation:** Use CFL or LED instead of filament bulbs
+
+### 3. Safe Usage of Appliances
+
+**Safety Guidelines:**
+- Keep away from water taps, leaking places, hearths, and fire
+- Test connecting wires for damage before use
+- Avoid wrong practices when connecting plugs
+
+### 4. Preventing Damage to Circuits and Appliances
+
+**Problem:** Overloading household circuits
+
+**Causes:** Connecting several high power appliances to same socket
+
+**Examples:** Electric iron, refrigerator, electric oven, washing machine, grinder
+
+**Consequence:** Large current draws → Heating of wires → Fire hazard
+
+**Prevention:** Distribute high power appliances across different sockets
+
+## Effects of Electric Current
+
+### Heating Effect of Electric Current
+
+**Definition:** When electric current flows through wire, electric energy transforms to heat
+
+**Evidence:** Bulb feels heated after electricity flows for some time
+
+**Activity 10.11: Comparing Heating Effects**
+
+**Materials:**
+- Nichrome wire and copper wire (same length 30 cm, same thickness)
+- Piece of plank
+- Three nails
+- Dry cell
+- Switch
+- Connecting wires
+- Hammer
+
+**Method:**
+1. Fix three nails A, B, C on plank with 30 cm gaps
+2. Tie copper wire between A and B nails
+3. Tie nichrome wire between B and C nails
+4. Connect nails A and C to switch and dry cell
+5. Touch both wires, then close switch for one minute
+6. Touch wires again and compare
+
+**Observations:** Same current flows through both wires, but nichrome wire heats more than copper wire.
+
+**Factors Affecting Heating:**
+- **Resistance:** Higher resistance → More heat generated
+- **Current:** Higher current → More heat generated
+- **Material:** Resistance depends on material, length, and thickness
+
+**Applications:**
+- **Advantage:** Electrical appliances using heating effect (heaters, irons, kettles)
+- **Disadvantage:** Unwanted heat in computers, electronic devices
+
+**Heat Management:**
+- **Cooling fans:** Used to cool computers and appliances
+- **Heat sink:** Used to cool heavy duty semiconductors like transistors
+
+### Light Effect of Electric Current
+
+**Definition:** Part of electric energy emitted as light energy at junction
+
+**Components:** Light Emitting Diodes (LED)
+
+**How LEDs Work:**
+- Part of electric energy emitted as light energy at junction
+- Junction gets illuminated
+- Color depends on compound used to make LED junction
+
+**Types:**
+- **Various colored LEDs:** Different colors available
+- **Multi-color LEDs:** Can emit several colors
+
+**Applications:**
+- Light decorative purposes
+- Indicators showing circuit equipment active mode
+- Energy-efficient lighting (high demand due to energy crisis)
+
+**Connection Requirements:**
+- Positive and negative terminals must be connected correctly
+- Minimum voltage required to light LED
+- Voltage supplied must exceed minimum value
+
+### Magnetic Effect of Electric Current
+
+**Discovery:** Compass indicator deflects when brought closer to current-carrying conductor
+
+**Explanation:** Magnetic field generated by current-carrying conductor
+
+**Activity 10.13: Demonstrating Magnetic Effect**
+
+**Materials:**
+- Compass
+- Piece of plank (20 cm × 5 cm)
+- Two iron nails
+- Copper wire
+- Dry cell
+- Bulb
+- Switch
+
+**Method:**
+1. Fix two iron nails at corners of plank
+2. Stretch and tie copper wire to nails
+3. Connect wire ends to bulb, dry cell, and switch
+4. Place compass under stretched copper wire
+5. Turn wire to north-south direction
+6. Close switch and observe compass deflection
+
+**Conclusion:** Magnetic field generated by current-carrying conductor makes it act like magnet.
+
+### Electromagnets
+
+**Activity 10.14: Making and Testing Electromagnets**
+
+**Materials:**
+- Two iron nails (10 cm length)
+- Enamel plated copper wire
+- Two dry cells
+- Ammeter
+- Switch
+- Some pins
+
+**Method:**
+1. **Step 1:** Wind wire around nail, connect to ammeter, switch, and one dry cell
+2. **Step 2:** Remove iron nail from coil, close switch, bring coil to pins
+3. **Step 3:** Connect two dry cells in series instead of one, close switch
+4. **Step 4:** Add more wire turns to coil, test with same current
+
+**Observations Table:**
+
+| Occasion | Number of pins attracted | Ammeter reading |
+|----------|-------------------------|-----------------|
+| Step 1 (with iron core) | High | Medium |
+| Step 2 (without core) | Low | Medium |
+| Step 3 (higher current) | Very high | High |
+| Step 4 (more turns) | Highest | High |
+
+**Factors Affecting Electromagnet Strength:**
+1. **Type of core:** Increases with conducting medium as core
+2. **Electric current:** Increases with higher current
+3. **Number of turns:** Increases with more turns
+
+**Uses of Electromagnets:**
+- Electric fans
+- Electric bells
+- Electric grinders
+- Electric water pumps
+- Washing machines
+- Automatic switches
+- Separating iron from metal wastes
+
+### Chemical Effect of Electric Current
+
+**Observation:** Gas bubbling around zinc piece dipped in diluted hydrochloric acid
+
+**Explanation:** Chemical reaction between zinc and hydrochloric acid
+
+**Activity 10.15: Demonstrating Chemical Effect**
+
+**Materials:**
+- Beaker of 250 ml
+- Two dry cells
+- Two carbon rods with metal caps
+- 150 ml acidulated water
+- Connecting wires
+
+**Method:**
+1. Clean carbon rods using sand paper
+2. Connect wires to caps of cleaned carbon rods
+3. Connect other wire ends to two dry cells joined in series
+4. Dip carbon rods in beaker of acidulated water
+5. Observe gas bubbling near carbon rods
+
+**Conclusion:** When electric current flows, chemical reaction occurs at electrodes (carbon rods).
+
+### Electroplating
+
+**Definition:** Metal plating on metallic objects using chemical effect of electric current
+
+**Applications:**
+- Plating gold or silver on jewelry
+- Plating chromium or nickel on iron equipment (spoons, forks, knives, bathroom sets)
+- Preventing rusting and giving attractive appearance
+- Plating tin inside iron containers for canning food
+
+**Activity 10.16: Electroplating Process**
+
+**Materials:**
+- Beaker of 250 ml
+- Two dry cells
+- 100 ml concentrated copper sulphate solution
+- Cleaned copper plate (6 cm × 1cm)
+- Iron spoon
+
+**Method:**
+1. Add copper sulphate solution to beaker
+2. Connect wires to copper plate and iron spoon
+3. Connect free ends to two dry cells joined in series
+4. Dip copper plate and spoon in copper sulphate solution simultaneously
+5. Observe after about 10 minutes
+
+**Observation:** Part of spoon dipped in copper sulphate solution turns copper color
+
+**Result:** Thin layer of copper deposited on spoon (electroplating)
+
+## Summary
+
+### Key Concepts
+
+1. **Circuit Connections:** Bulbs and cells can be connected in series or parallel
+2. **Simple Circuits:** Electric torch contains basic circuit components
+3. **Current Control:** Switches and resistors control current flow
+4. **Types of Switches:** Tap key and plug key are two main types
+5. **Resistor Types:** Fixed, variable, rheostat, and LDR are current controlling components
+6. **Electrical Appliances:** Equipment that

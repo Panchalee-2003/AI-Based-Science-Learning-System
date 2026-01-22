@@ -1,0 +1,289 @@
+Grade: 10
+Subject: Science
+Lesson: Hydrostatic pressure and its applications
+Source: Sri Lanka Government Textbook
+
+## 15.1 Introduction to Pressure
+
+**Pressure** is defined as force acting on a unit area.
+
+```
+Pressure = Force / Area
+P = F/A
+```
+
+**Units:**
+- Newton per square meter (N/m²) or Pascal (Pa)
+- 1 Pa = 1 N/m²
+
+### Examples:
+1. **Book on table:** Weight spreads over contact area
+2. **Sharp knife:** Small cutting edge increases pressure
+3. **Broad tires:** Distribute weight over larger area
+
+## 15.2 Hydrostatic Pressure
+
+**Definition:** Pressure exerted by liquids at rest.
+
+### Characteristics of Liquid Pressure:
+
+#### 1. Acts in All Directions
+- Pressure pushes equally in all directions
+- Example: Polythene bag with holes - water sprays out from all sides
+
+#### 2. Same Level = Same Pressure
+- Pressure is equal at the same depth
+- Example: Water exits equally from holes at same level
+
+#### 3. Increases with Depth
+- Pressure increases as depth increases
+- Lower holes in container produce faster water streams
+
+#### 4. Depends on Height, Not Shape
+- Pressure depends only on vertical height of liquid column
+- Shape of container doesn't matter
+
+### Formula for Hydrostatic Pressure:
+```
+P = ρgh
+```
+
+Where:
+- P = Pressure (Pa)
+- ρ = Density of liquid (kg/m³)
+- g = Acceleration due to gravity (10 m/s²)
+- h = Height of liquid column (m)
+
+### Examples:
+1. **Fresh water (ρ = 1000 kg/m³) at 2m depth:**
+   P = 1000 × 10 × 2 = 20,000 Pa
+
+2. **Sea water (ρ = 1050 kg/m³) at 10m depth:**
+   P = 1050 × 10 × 10 = 105,000 Pa
+
+## 15.3 Transmission of Pressure
+
+### Pascal's Principle:
+**Pressure applied to a confined liquid is transmitted equally in all directions.**
+
+### Hydraulic Machines:
+
+#### 1. Hydraulic Press
+- **Working:** Small force on small piston creates large force on large piston
+- **Formula:** F₁/A₁ = F₂/A₂
+- **Applications:** Car lifts, hydraulic brakes, presses
+
+#### 2. Hydraulic Jack
+- **Purpose:** Lifting heavy objects
+- **Mechanism:** Small force on input piston lifts heavy load on output piston
+- **Uses:** Vehicle repair, construction
+
+#### 3. Hydraulic Brakes
+- **Components:** Master cylinder, brake pads, brake fluid
+- **Working:** Pedal force → hydraulic pressure → brake application
+- **Advantage:** Multiplies force for effective braking
+
+## 15.4 Atmospheric Pressure
+
+### Definition:
+Pressure exerted by the weight of air in the atmosphere.
+
+### Measurement:
+**Mercury Barometer (Torricelli's experiment):**
+- Tube filled with mercury, inverted in mercury reservoir
+- Atmospheric pressure supports mercury column
+- Height: approximately 76 cm at sea level
+- **Formula:** P = ρgh = 13600 × 10 × 0.76 = 103,360 Pa
+
+### Conversion:
+- 76 cm Hg = 101.3 kPa = 1 atm
+- 1 atm = 101,325 Pa
+
+### Aneroid Barometer:
+- No liquid required
+- Uses metallic chamber that compresses with pressure changes
+- More portable than mercury barometer
+
+### Applications of Atmospheric Pressure:
+
+#### 1. Drinking with Straw
+- **Process:** Sucking reduces pressure in straw
+- **Result:** Atmospheric pressure pushes liquid up
+- **Condition:** Atmospheric pressure > reduced pressure in straw
+
+#### 2. Siphon Method
+- **Purpose:** Transferring liquid from higher to lower level
+- **Requirements:** Tube filled with liquid initially
+- **Working:** Pressure difference causes flow
+
+#### 3. Rubber Suction Cups
+- **Mechanism:** Removing air creates low pressure
+- **Force:** Atmospheric pressure holds cup to surface
+- **Applications:** Suction hooks, bathroom accessories
+
+## 15.5 Archimedes' Principle
+
+### Statement:
+**A body immersed in a fluid experiences an upthrust equal to the weight of the fluid displaced.**
+
+### Mathematical Expression:
+```
+Upthrust = ρ_fluid × g × V_displaced
+```
+
+### Effects of Upthrust:
+
+#### 1. Apparent Weight Loss
+- **In air:** Weight = mg
+- **In liquid:** Apparent weight = mg - upthrust
+- **Measurement:** Spring balance shows reduced reading
+
+#### 2. Floating and Sinking
+- **Floating:** Upthrust > Weight
+- **Sinking:** Upthrust < Weight
+- **Neutral:** Upthrust = Weight
+
+### Applications:
+
+#### 1. Hydrometer
+- **Purpose:** Measuring density of liquids
+- **Working:** Floats at different depths in different densities
+- **Scale:** Direct reading of density
+
+#### 2. Submarines
+- **Principle:** Adjusting buoyancy by changing water volume
+- **Diving:** Increase weight by taking in water
+- **Surfacing:** Decrease weight by expelling water
+
+#### 3. Ships and Boats
+- **Design:** Hollow structure displaces large volume
+- **Buoyancy:** Weight of displaced water > weight of ship
+- **Safety:** Load limits prevent overloading
+
+## 15.6 Pressure Measurements
+
+### Instruments:
+
+#### 1. Manometer
+- **Types:** Simple and differential
+- **Working:** Liquid column height indicates pressure
+- **Units:** cm of liquid column
+
+#### 2. Bourdon Gauge
+- **Working:** Pressure deforms curved tube
+- **Movement:** Transmitted to pointer
+- **Applications:** Gas cylinders, boilers
+
+#### 3. Pressure Sensors
+- **Electronic:** Convert pressure to electrical signals
+- **Digital display:** Modern measurement systems
+- **Applications:** Industrial monitoring
+
+## 15.7 Practical Applications
+
+### Daily Life:
+
+#### 1. Pressure Cooker
+- **Advantage:** Higher boiling point due to increased pressure
+- **Result:** Faster cooking
+- **Safety:** Pressure release valve prevents overpressure
+
+#### 2. Fountain Pens
+- **Mechanism:** Ink flows due to pressure difference
+- **Air pressure:** Maintains ink flow
+
+#### 3. Medical Applications
+- **Blood pressure measurement:** Sphygmomanometer
+- **Syringes:** Pressure difference draws/pushes liquid
+
+### Industrial Applications:
+
+#### 1. Hydraulic Systems
+- **Heavy machinery:** Excavators, cranes
+- **Manufacturing:** Presses, clamps
+- **Aerospace:** Landing gear, control systems
+
+#### 2. Water Supply Systems
+- **Pumping stations:** Create pressure for distribution
+- **Storage tanks:** Provide hydrostatic pressure
+- **Distribution networks:** Maintain pressure for users
+
+### Safety Considerations:
+
+#### 1. Pressure Vessels
+- **Design codes:** Prevent explosion
+- **Safety valves:** Release excess pressure
+- **Regular inspection:** Ensure integrity
+
+#### 2. Diving Safety
+- **Pressure effects:** On human body at depth
+- **Decompression:** Gradual return to surface
+- **Equipment:** Pressure regulators, diving suits
+
+## 15.8 Problem Solving
+
+### Steps:
+1. **Identify known and unknown quantities**
+2. **Choose appropriate formula**
+3. **Check units and convert if necessary**
+4. **Substitute values and calculate**
+5. **Verify reasonableness of answer**
+
+### Example Problems:
+
+#### Example 1: Hydrostatic Pressure
+**Question:** Find pressure at bottom of water tank 3m deep.
+**Solution:**
+- ρ = 1000 kg/m³, g = 10 m/s², h = 3m
+- P = ρgh = 1000 × 10 × 3 = 30,000 Pa
+
+#### Example 2: Hydraulic Press
+**Question:** Force of 20N on small piston (area 10 cm²) acts on large piston (area 200 cm²). Find output force.
+**Solution:**
+- F₁/A₁ = F₂/A₂
+- 20/10 = F₂/200
+- F₂ = 400 N
+
+#### Example 3: Archimedes' Principle
+**Question:** Object displaces 0.5kg of water. Find upthrust.
+**Solution:**
+- Weight of displaced water = 0.5 × 10 = 5 N
+- Upthrust = 5 N
+
+## Exercise
+
+**1.** Calculate hydrostatic pressure at 5m depth in fresh water.
+
+**2.** A hydraulic press has pistons of areas 5 cm² and 50 cm². If 100N force is applied to the smaller piston, what force is exerted by the larger piston?
+
+**3.** Explain why atmospheric pressure decreases with altitude.
+
+**4.** A metal block weighs 20N in air and 15N when fully submerged in water. Calculate the upthrust.
+
+**5.** Why do deep-sea divers need special equipment?
+
+**6.** What is the principle behind the working of a hydraulic jack?
+
+## Summary
+
+• Pressure = Force/Area and is measured in Pascals
+• Hydrostatic pressure increases with depth (P = ρgh)
+• Pressure in liquid acts equally in all directions
+• Pascal's principle allows pressure multiplication in hydraulic systems
+• Atmospheric pressure supports 76 cm mercury column at sea level
+• Archimedes' principle explains buoyancy and floating
+• Pressure has numerous applications in daily life and industry
+• Understanding pressure is essential for safety in many situations
+
+## Technical Terms
+
+| English | Sinhala | Transliteration |
+|---------|---------|----------------|
+| Hydrostatic pressure | ජල ස්ථිති පීඩනය | jala sthithi peedana |
+| Atmospheric pressure | වායු පීඩනය | vayu peedana |
+| Pascal's principle | පැස්කල් මූලධර්මය | paskal muuladharamantha |
+| Archimedes' principle | අර්කිමීඩිස් මූලධර්මය | arkhimeedis muuladharamantha |
+| Upthrust | උඩුකුරු බලය |udukuru balaya |
+| Buoyancy | පාවෙන හැකියාව | pavena hakkiyava |
+| Hydrometer | ජල ඝනත්වමානය | jala ghanthvamana |
+| Barometer | පීඩන මානකය | peedana manaka |

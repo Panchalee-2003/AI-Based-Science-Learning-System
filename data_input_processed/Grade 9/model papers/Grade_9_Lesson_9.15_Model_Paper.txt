@@ -1,0 +1,108 @@
+================================================================================
+                    GRADE 9 SCIENCE MODEL PAPER
+                    Lesson 9.15: Simple Machines
+================================================================================
+
+SECTION A: MULTIPLE CHOICE QUESTIONS (MCQs)
+--------------------------------------------------------------------------------
+1. A lever has effort, load, and:
+   A) Weight  B) Fulcrum  C) Force  D) Motion
+
+2. The mechanical advantage of a machine is:
+   A) Load/Effort  B) Effort/Load  C) Load×Effort  D) Load+Effort
+
+3. A pulley system with 4 pulleys has mechanical advantage of:
+   A) 1  B) 2  C) 4  D) 8
+
+4. An inclined plane makes work easier by:
+   A) Reducing distance  B) Increasing load  C) Reducing effort  D) Increasing friction
+
+5. Which is NOT a simple machine?
+   A) Lever  B) Pulley  C) Car engine  D) Inclined plane
+
+ANSWERS: 1.B  2.A  3.C  4.C  5.C
+--------------------------------------------------------------------------------
+
+SECTION B: SHORT ANSWER QUESTIONS
+--------------------------------------------------------------------------------
+1. What is a simple machine?
+2. Define mechanical advantage (MA).
+3. What are the three classes of levers? Give one example of each.
+4. How does an inclined plane reduce effort?
+5. What is the principle of a wheel and axle?
+
+ANSWERS:
+1. A simple machine is a basic mechanical device that changes the direction or magnitude of a force, making work easier. Examples: lever, pulley, inclined plane, wheel and axle, wedge, screw.
+
+2. Mechanical advantage is the ratio of load (output force) to effort (input force). MA = Load/Effort. It indicates how many times a machine multiplies the effort.
+
+3. Class 1: Fulcrum between load and effort (seesaw). Class 2: Load between fulcrum and effort (wheelbarrow). Class 3: Effort between fulcrum and load (fishing rod).
+
+4. An inclined plane increases the distance over which force is applied, allowing a smaller effort to lift a load. Less force is needed over a longer distance.
+
+5. The wheel and axle consist of a larger wheel attached to a smaller axle. A small effort on the wheel produces a larger force at the axle (or vice versa). MA = radius of wheel / radius of axle.
+--------------------------------------------------------------------------------
+
+SECTION C: LONG ANSWER/ESSAY QUESTIONS
+--------------------------------------------------------------------------------
+1. Explain the three classes of levers with examples and diagrams.
+2. Describe pulleys and their mechanical advantage.
+3. Explain how an inclined plane works and calculate its mechanical advantage.
+4. Describe the wheel and axle system and its applications.
+5. Explain efficiency of machines and why it is never 100%.
+
+ANSWERS:
+1. Levers: Class 1 - Fulcrum in middle (seesaw, pliers, scissors). Class 2 - Load in middle (wheelbarrow, nutcracker, bottle opener). Class 3 - Effort in middle (fishing rod, broom, tweezers). Each class has different MA characteristics.
+
+2. Pulleys: Single fixed - changes direction, MA=1. Single movable - MA=2. Block and tackle - MA equals number of supporting ropes. More pulleys = higher MA = less effort but more rope pulling.
+
+3. Inclined plane: MA = Length/Height. Longer ramp = more MA = less effort. Trade-off: less effort but more distance. Used in ramps, roads, screws. Example: 4m ramp, 1m high, MA=4.
+
+4. Wheel and axle: Steering wheel (small effort at rim = large force at axle), Doorknob, Screwdriver, Bicycle pedals. MA = wheel radius / axle radius. Larger wheel = greater MA.
+
+5. Efficiency = (Work output / Work input) × 100%. Always less than 100% because of friction, heat loss, sound. Energy is converted to heat by friction. No machine is 100% efficient.
+--------------------------------------------------------------------------------
+
+SECTION D: PROBLEM SOLVING/CASE STUDIES
+--------------------------------------------------------------------------------
+1. A lever lifts 600N load with 200N effort. Calculate MA.
+2. An inclined plane is 5m long and 1m high. What is its MA?
+3. Calculate effort needed to lift 100kg using pulley system with MA=4.
+4. A wheel has radius 30cm and axle has radius 5cm. Calculate MA.
+5. A machine has input work 500J and output work 400J. Calculate efficiency.
+
+ANSWERS:
+1. MA = Load/Effort = 600N/200N = 3.
+
+2. MA = Length/Height = 5m/1m = 5.
+
+3. Load = 100kg × 10 = 1000N. Effort = Load/MA = 1000N/4 = 250N.
+
+4. MA = Wheel radius/Axle radius = 30cm/5cm = 6.
+
+5. Efficiency = (Output/Input) × 100% = (400J/500J) × 100% = 80%.
+--------------------------------------------------------------------------------
+
+SECTION E: PRACTICAL/APPLIED QUESTIONS
+--------------------------------------------------------------------------------
+1. Design an experiment to determine the mechanical advantage of a lever.
+2. How would you demonstrate that pulleys reduce effort?
+3. Build a simple wheel and axle system and explain its working.
+4. Design an inclined plane to move a heavy object into a truck.
+5. List simple machines found in everyday household items.
+
+ANSWERS:
+1. Experiment: Set up lever with fulcrum. Hang known weights as load. Apply effort at different points. Measure effort using spring balance. Calculate MA = Load/Effort for various positions.
+
+2. Pulley demonstration: Set up single and multiple pulley systems. Hang same weight on each. Measure effort using spring balance. Compare efforts. More pulleys = less effort needed.
+
+3. Wheel and axle: Attach large cardboard wheel to pencil (axle). Wind string around axle, attach weight. Rotate wheel with small force. Observe weight lifting with less effort at wheel rim.
+
+4. Inclined plane design: Measure truck height (h). Choose gentle slope (longer = easier). Length = height × MA desired. Example: For 1m height and MA=5, need 5m ramp. Use strong planks.
+
+5. Household examples: Scissors (lever), Door handle (lever), Knife (wedge), Stairs (inclined plane), Light switches (lever), Bottle opener (lever), Wheelbarrow (lever), Jar lid (screw).
+--------------------------------------------------------------------------------
+
+================================================================================
+                           END OF MODEL PAPER
+================================================================================

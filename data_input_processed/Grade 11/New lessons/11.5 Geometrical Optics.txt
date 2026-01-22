@@ -1,0 +1,386 @@
+Grade: 11
+Subject: Science
+Lesson: Geometrical Optics
+Source: Sri Lanka Government Textbook
+
+## Introduction
+
+Geometrical optics deals with the behavior of light as it travels in straight lines and changes direction when it encounters different media or surfaces. We cannot see anything in the dark because light is required to give rise to visual sensation. We would be able to see an object only if light from the object reaches our eyes.
+
+### Types of Objects
+
+**Luminous objects:** Objects that emit light such as a candle flame or a light bulb. We can see them because our eyes receive light from them.
+
+**Non-luminous objects:** Objects that do not emit light. When light from the Sun or some artificial light source falls on such objects they reflect part of the light and when the reflected light reaches our eyes we see the objects.
+
+### Types of Materials
+
+**Transparent objects:** Light passes through these objects completely (e.g., glass, polythene)
+
+**Opaque objects:** Objects through which light does not pass at all (e.g., stones, bricks)
+
+**Translucent materials:** Light passes through with irregular changes of direction, making it impossible to see objects on the other side clearly (e.g., tissue paper, oil paper)
+
+### Light Rays and Beams
+
+**Light ray:** Represented by a straight line with an arrow head to indicate direction
+
+**Beam:** A bundle of rays
+- **Parallel beam:** Bundle of parallel rays
+- **Convergent beam:** Bundle of rays that meet at a certain point
+- **Divergent beam:** Bundle of rays that travel away from a given point
+
+## 5.1 Reflection of Light
+
+The change in the propagation direction of light rays incident on a surface is known as reflection.
+
+### Laws of Reflection
+
+**First Law:** The incident ray, the reflected ray and the normal at the point of incidence lie on the same plane.
+
+**Second Law:** The angle of incidence is equal to the angle of reflection.
+```
+i = r
+```
+
+**Key terms:**
+- **Incident ray:** Ray that strikes the reflecting surface
+- **Reflected ray:** Ray that bounces off the surface
+- **Normal:** Imaginary line perpendicular to the mirror at the point of incidence
+- **Angle of incidence (i):** Angle between incident ray and normal
+- **Angle of reflection (r):** Angle between reflected ray and normal
+
+### Image Formation by Plane Mirrors
+
+When a point object is placed in front of a plane mirror:
+- Multiple rays from the object are reflected by the mirror
+- These reflected rays reach the observer's eye
+- The observer sees these rays as coming from a point behind the mirror
+- This point is where the image is formed
+
+**Characteristics of plane mirror images:**
+- **Virtual images:** No rays actually pass through the image location
+- **Cannot be projected on a screen**
+- **Distance from object to mirror equals distance from image to mirror**
+- **Same size as the object**
+- **Lateral inversion:** Right side appears as left side and vice versa**
+
+## 5.2 Curved (Spherical) Mirrors
+
+Mirrors with curved reflecting surfaces are known as curved mirrors. If the curved surface is a part of a sphere, the mirror is known as a spherical mirror.
+
+### Types of Spherical Mirrors
+
+1. **Concave mirrors:** Reflecting surface curves inward
+2. **Convex mirrors:** Reflecting surface curves outward
+
+### Key Terms for Spherical Mirrors
+
+- **Centre of curvature (C):** Centre of the sphere to which the mirror belongs
+- **Pole (P):** Centre point of the curved mirror
+- **Principal axis:** Line joining the pole and centre of curvature, perpendicular to mirror surface
+- **Focal point (F):** Point where parallel rays converge (concave) or appear to diverge (convex)
+- **Focal length (f):** Distance between pole and focal point
+- **Radius of curvature (r):** Distance between pole and centre of curvature
+- **Relationship:** r = 2f
+
+### 5.2.1 Focal Point of Curved Mirrors
+
+#### Concave Mirror
+- Rays coming parallel to principal axis pass through focal point after reflection
+- If a screen is placed at focal point, a bright spot is visible
+- This demonstrates the focusing property of concave mirrors
+
+#### Convex Mirror
+- Rays coming parallel to principal axis are reflected as a divergent beam
+- These divergent rays appear to come from focal point behind the mirror
+
+### 5.2.2 Reflection from Concave Mirror
+
+**Special Rays:**
+1. **Rays along principal axis:** Reflect back along the same path
+2. **Rays parallel to principal axis:** Pass through focal point after reflection
+3. **Rays through focal point:** Reflect parallel to principal axis
+4. **Rays through centre of curvature:** Reflect back through centre of curvature
+5. **Rays making angle with principal axis:** Reflect with equal angle (i = r)
+
+### Image Formation by Concave Mirrors
+
+**Table 5.1 - Images Formed by Concave Mirror**
+
+| Object Distance | Image Position | Real/Virtual | Upright/Inverted | Size |
+|-----------------|----------------|--------------|------------------|------|
+| Less than focal length | Greater than object distance | Virtual | Upright | Larger than object |
+| At focal length | At infinity | - | - | - |
+| Between F and C | Beyond C | Real | Inverted | Larger than object |
+| At C (2f) | At C (2f) | Real | Inverted | Same size as object |
+| Beyond C (2f) | Between F and C | Real | Inverted | Smaller than object |
+| Very far | At focal point | Real | Inverted | Much smaller than object |
+
+**Detailed Cases:**
+
+1. **Object between mirror and focal point:**
+   - Image is virtual, upright, and larger than object
+   - Cannot be projected on screen
+
+2. **Object at focal point:**
+   - Image formed at infinity
+   - Very large and inverted
+
+3. **Object between F and C:**
+   - Image is real, inverted, larger than object
+   - Formed beyond C
+
+4. **Object at C:**
+   - Image is real, inverted, same size as object
+   - Formed at C
+
+5. **Object beyond C:**
+   - Image is real, inverted, smaller than object
+   - Formed between F and C
+
+6. **Object very far:**
+   - Image is real, inverted, much smaller
+   - Formed at focal point
+
+### 5.2.3 Reflection from Convex Mirror
+
+**Special Rays:**
+1. **Rays along principal axis:** Reflect back along same path
+2. **Rays parallel to principal axis:** Appear to come from focal point
+3. **Rays toward focal point:** Reflect parallel to principal axis
+4. **Rays toward centre of curvature:** Reflect back along same path
+
+**Image Characteristics:**
+- Always virtual, upright, and smaller than object
+- Formed behind the mirror
+- Same characteristics regardless of object distance
+
+## 5.3 Refraction of Light
+
+The bending of light rays upon entering one medium from another medium is known as refraction of light.
+
+### Evidence of Refraction
+
+1. **Pencil in water:** Appears bent when viewed from the side
+2. **Coin at bottom of water:** Appears raised above actual position
+3. **Text under glass block:** Appears raised
+
+### Cause of Refraction
+
+The reason for refraction is the difference in the speed of light from one medium to another. Light travels at 3 × 10⁸ m s⁻¹ in vacuum. When light enters another medium from vacuum, the speed reduces.
+
+**Medium Classifications:**
+- **Denser medium:** Lower speed of light
+- **Rare medium:** Higher speed of light
+
+**Table - Speed of Light in Different Media**
+
+| Medium | Speed (km s⁻¹) |
+|--------|----------------|
+| Air | 300,000 |
+| Water | 225,000 |
+| Glass | 197,000 |
+| Perspex | 201,000 |
+| Diamond | 124,000 |
+
+### Laws of Refraction
+
+**First Law:** The incident ray, the refracted ray and the normal to the surface drawn at the point of incidence lie on the same plane.
+
+**Second Law (Snell's Law):** When light refracts from one medium to another, the ratio of the sine of the incident angle to the sine of the refracted angle is a constant.
+
+**Formula:**
+```
+n = sin i / sin r
+```
+Where n is the refractive index.
+
+**Refraction Rules:**
+- **Rare to dense:** Ray bends toward the normal
+- **Dense to rare:** Ray bends away from the normal
+
+### 5.3.1 Total Internal Reflection and Critical Angle
+
+When light travels from a dense medium to a rare medium:
+- Ray bends away from the normal
+- As incident angle increases, refracted ray bends further away
+- At critical angle (c), refracted ray travels along the interface
+- For angles greater than critical angle, total internal reflection occurs
+
+**Critical Angles:**
+- Water: 49°
+- Glass: 42°
+- Diamond: 24°
+
+### Applications of Total Internal Reflection
+
+#### Optical Fibers
+- Flexible transparent fibers made of glass or plastic
+- Light rays undergo total internal reflection
+- Used in:
+  - Endoscopes (medical imaging)
+  - Telephone communication
+  - Internet connections
+  - Decorations
+
+#### Prisms
+- 90°-45°-45° prisms produce total internal reflection
+- Used in cameras, telescopes, and binoculars
+- Can bend light rays by 90° without loss
+
+## 5.4 Lenses
+
+A lens is an optical device with curved surfaces, made of glass, plastic or any other transparent material. A lens alters the path of light rays that pass through it by refraction.
+
+### Types of Lenses
+
+1. **Bi-convex:** Two convex surfaces
+2. **Plano-convex:** One convex, one plane surface
+3. **Bi-concave:** Two concave surfaces
+4. **Plano-concave:** One concave, one plane surface
+
+### 5.4.1 Convex Lenses
+
+**Key Terms:**
+- **Principal axis:** Line joining centers of curvature of both surfaces
+- **Optical centre:** Midpoint between two surfaces of lens
+- **Focal point (F):** Point where parallel rays converge after refraction
+- **Focal length (f):** Distance from optical centre to focal point
+
+**Special Rays:**
+1. **Ray through optical centre:** Passes straight without bending
+2. **Ray parallel to principal axis:** Passes through focal point after refraction
+3. **Ray through focal point:** Emerges parallel to principal axis
+
+### Image Formation by Convex Lenses
+
+**Table 5.2 - Images Formed by Convex Lens**
+
+| Object Distance | Image Position | Real/Virtual | Upright/Inverted | Size |
+|-----------------|----------------|--------------|------------------|------|
+| Less than f | Same side as object | Virtual | Upright | Larger than object |
+| At f | At infinity | - | - | - |
+| Between f and 2f | Beyond 2f | Real | Inverted | Larger than object |
+| At 2f | At 2f | Real | Inverted | Same size as object |
+| Beyond 2f | Between f and 2f | Real | Inverted | Smaller than object |
+| At infinity | At f | Real | Inverted | Much smaller than object |
+
+**Detailed Cases:**
+
+1. **Object between lens and focal point:**
+   - Image is virtual, upright, and larger
+   - Cannot be projected on screen
+
+2. **Object at focal point:**
+   - Image formed at infinity
+   - Very large
+
+3. **Object between f and 2f:**
+   - Image is real, inverted, magnified
+   - Formed beyond 2f
+
+4. **Object at 2f:**
+   - Image is real, inverted, same size
+   - Formed at 2f
+
+5. **Object beyond 2f:**
+   - Image is real, inverted, diminished
+   - Formed between f and 2f
+
+### 5.4.2 Concave Lenses
+
+**Special Rays:**
+1. **Ray through optical centre:** Passes straight without bending
+2. **Ray parallel to principal axis:** Appears to come from focal point
+
+**Image Characteristics:**
+- Always virtual, upright, and smaller than object
+- Formed on same side as object
+- Same characteristics regardless of object distance
+
+### 5.4.3 Applications of Lenses
+
+#### Hand Lens (Simple Microscope)
+- Convex lens with handle
+- Used to view magnified images of small objects
+- Object placed within focal length
+
+#### Camera
+- Uses convex lenses to form real images on film
+- Adjustable distance between lens and screen
+- Clear images of objects at different distances
+
+#### Compound Microscope
+- Two lenses: objective and eyepiece
+- Very high magnification
+- Used to observe tiny objects not visible to naked eye
+
+## Summary
+
+- Light reflection follows two laws: rays and normal lie in same plane, angle of incidence equals angle of reflection
+- Plane mirrors form virtual, upright, same-size images with lateral inversion
+- Concave mirrors can form real or virtual images depending on object position
+- Convex mirrors always form virtual, upright, diminished images
+- Refraction occurs when light bends entering different media due to speed changes
+- Snell's law: n = sin i / sin r describes refraction
+- Total internal reflection occurs when light travels from dense to rare medium at angles greater than critical angle
+- Convex lenses can form real or virtual images; concave lenses always form virtual images
+- Applications include mirrors, lenses in optical instruments, fiber optics, and various optical devices
+
+## Technical Terms
+
+| English Term | Definition |
+|-------------|------------|
+| Reflection | Bouncing of light rays off a surface |
+| Refraction | Bending of light rays when entering different media |
+| Normal | Line perpendicular to surface at point of incidence |
+| Angle of incidence | Angle between incident ray and normal |
+| Angle of reflection | Angle between reflected ray and normal |
+| Angle of refraction | Angle between refracted ray and normal |
+| Focal point | Point where parallel rays converge (convex) or appear to diverge (concave) |
+| Focal length | Distance from optical centre to focal point |
+| Optical centre | Central point of a lens |
+| Critical angle | Angle of incidence for which refracted ray travels along interface |
+| Total internal reflection | Complete reflection of light when traveling from dense to rare medium |
+| Virtual image | Image formed where rays appear to meet but don't actually pass through |
+| Real image | Image formed where rays actually meet and can be projected on screen |
+| Convergent beam | Rays that meet at a point |
+| Divergent beam | Rays that spread from a point |
+| Refractive index | Ratio of sine of angle of incidence to sine of angle of refraction |
+
+## Exercises
+
+1. **Mirror Types:**
+   - Name two types of mirrors that always produce virtual images
+   - Describe image characteristics for object between mirror and focal point of concave mirror
+
+2. **Refraction:**
+   - Define refraction of light
+   - Draw ray diagrams for refraction from rare to dense and dense to rare media
+   - Identify rays and angles in refraction diagrams
+
+3. **Total Internal Reflection:**
+   - Complete ray diagrams showing critical angle and total internal reflection
+   - Give examples of total internal reflection applications
+
+4. **Lens Applications:**
+   - Draw ray diagram for object beyond 2f from convex lens
+   - Describe how to determine if image is real or virtual
+   - Compare image size to object size
+
+5. **Optical Fibers:**
+   - Draw ray diagram showing light path through optical fiber
+   - Explain speed changes as light travels through fiber
+
+6. **Lens Identification:**
+   - Describe activity to identify different types of lenses
+   - Method to find focal lengths of unlabeled lenses
+
+7. **Applications:**
+   - Complete table about images formed by different optical devices
+   - Eye, projector, magnifying glass characteristics
+
+8. **Calculations:**
+   - Find position and properties of images using ray diagrams
+   - Calculate ratios of image size to object size

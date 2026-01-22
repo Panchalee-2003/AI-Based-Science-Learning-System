@@ -1,0 +1,513 @@
+Grade: 8
+Subject: Science
+Lesson: Properties of matter
+Source: Sri Lanka Government Textbook
+
+# 8.4 Properties of Matter
+
+## Introduction
+
+The environment around us is composed of matter and energy. Matter and energy are fundamental components that make up our universe.
+
+## What is Matter?
+
+**Definition:** Things that require space and have mass are known as matter.
+
+**Examples of Matter:**
+- Air
+- Water  
+- Ball
+- Bulb
+- Table
+- Chair
+- Magnet
+
+**Examples of Energy:**
+- Light
+- Sound
+- Heat
+- Electricity
+
+**Key Difference:** Energy does not occupy space and has no mass, while matter does.
+
+## Evidence for the Discontinuous Nature of Matter
+
+### Historical Background
+
+An acceptable notion about the nature of matter was first put forward by the Greek philosopher **Democritus** (460-370 B.C.). According to him, matter is made of very small particles.
+
+Later, the Greek philosopher **Aristotle** (384-270 B.C.) stated that matter is not composed of particles.
+
+In Athens, Greece, a public debate was held between the proponents of Aristotle and Democritus. The idea that "matter is particulate in nature" became victorious at that debate.
+
+Modern scientists later confirmed experimentally that matter is made up of particles.
+
+### Discontinuous Nature of Matter
+
+**Definition:** The status matter exists as a collection of particles with spaces among them is known as discontinuous nature or particulate nature of matter.
+
+**Conclusion:** All matter (solid, liquid, or gas) is composed of particles and there are spaces among those particles.
+
+## Discontinuous Nature of Different States of Matter
+
+### 1. Discontinuous Nature of Solid Matter
+
+**Activity:** Breaking Chalk
+1. Take a piece of chalk and break it into two pieces
+2. Break one of those pieces again into two pieces
+3. Continue breaking the pieces successively until you obtain the smallest possible particle
+
+**Observation:** The smallest piece of chalk that we obtain without changing the properties of chalk is called a chalk particle.
+
+**Conclusion:** A piece of chalk is formed by the union of a large number of chalk particles. There are spaces among those particles.
+
+**Evidence from Experiment:**
+When chalk is placed on blue/red ink or potassium permanganate solution, the color soaks up through the piece of chalk. This happens because:
+- The piece of chalk consists of a large number of very small particles
+- Each particle has the properties of chalk
+- There are spaces through which colored particles can move
+
+**Real-world Example:**
+When mercury comes into contact with gold, mercury particles can be observed in the gold item. This occurs because mercury particles move through the spaces among gold particles.
+
+### 2. Discontinuous Nature of Liquid Matter
+
+**Activity 4.2: Investigating Liquid Matter**
+
+**Method:**
+1. Fill a beaker halfway with water and put a crystal of potassium permanganate into it
+2. Record observations after about five minutes
+3. Shake the water gently and observe
+4. Add a drop of colored ink to another beaker containing water
+
+**Observations:**
+- The color of potassium permanganate gradually spreads in water
+- When ink is added to water, the water gradually becomes colored
+
+**Explanation:** This happens because:
+- Potassium permanganate particles move into spaces among water particles
+- Ink particles move among water particles
+- Liquid matter has a particulate nature
+
+### 3. Discontinuous Nature of Gaseous Matter
+
+**Activity 4.3: Gas Mixing**
+
+When a gas jar is filled with brown nitrogen dioxide gas and an inverted gas jar containing air is placed over it, mixing of the two gases can be observed.
+
+**Explanation:**
+- Nitrogen dioxide particles move through spaces among air particles
+- This movement occurs because gases are discontinuous
+
+**Other Evidence:**
+- The scent of a lighted joss stick spreads throughout the classroom
+- Perfume diffuses across the room as its particles move through air
+- We can smell these substances because their particles have entered our nose
+
+## Physical Properties of Matter in Relation to Its Particulate Nature
+
+The difference in the organization of particles leads to the variation of specific characteristics of the three states in which matter exists.
+
+### Organization of Particles
+
+#### Solid State
+- **Arrangement:** Particles are orderly arranged
+- **Binding:** Particles are strongly bound to each other
+- **Movement:** Particles do not move relative to one another, but can vibrate in the same positions
+- **Spaces:** Space among particles is less
+
+#### Liquid State
+- **Arrangement:** Particles are not orderly arranged
+- **Binding:** Particles are close to one another, but binding forces are not as strong as in solids
+- **Movement:** Particles can move within the liquid
+- **Spaces:** Space among particles is less, but higher than that of solids
+
+#### Gas State
+- **Arrangement:** Particles are not orderly arranged
+- **Binding:** Binding forces among particles are very weak
+- **Movement:** Particles move freely and randomly
+- **Spaces:** Much space is left among the particles
+
+### Comparison of Properties
+
+| Property | Solid | Liquid | Gas |
+|----------|-------|--------|-----|
+| **Shape** | Has a definite shape | No definite shape (takes shape of container) | No definite shape (takes shape of container) |
+| **Volume** | Has a fixed volume | Has a fixed volume | No fixed volume (spreads throughout container) |
+| **Compressibility** | Cannot be compressed easily | Cannot be compressed easily | Can be compressed easily |
+| **Density** | High density | High density | Low density |
+
+### Why These Differences Exist
+
+**Solids:** Have definite shape because particles are organized in a regular pattern and are strongly bonded.
+
+**Liquids and Gases:** Lack definite shape because their particles are not arranged orderly.
+
+**Volume Differences:**
+- **Solids and liquids:** Have definite volume because particles are closely packed
+- **Gases:** Do not have definite volume because gas particles spread freely and occupy the entire volume of the container
+
+**Compressibility:**
+- **Solids and liquids:** Cannot be compressed easily because particles are closely packed
+- **Gases:** Can be compressed easily because there are wider spaces among particles
+
+## Practical Applications of Matter States
+
+### Uses of Solids
+- Parts of machinery
+- Parts of vehicles
+- Building materials
+- Weapons
+
+### Uses of Liquids
+- Mercury thermometer
+- Hydraulic jack
+- As a medium of transport
+
+### Uses of Gases
+- Inflating tires
+- In pressure cookers
+- In hydrogen balloons
+- In liquid petroleum gas (LP gas) cylinders
+
+## Pure Substances and Non-Pure Substances
+
+### Classification Based on Components
+
+**Pure Substances:** Matter that contains only one component
+**Non-Pure Substances:** Matter that contains two or more components
+
+### Examples from Table
+
+**Pure Substances:**
+- Sugar
+- Pure water
+- A piece of copper
+- Iron
+- Silver
+- Aluminum
+
+**Non-Pure Substances:**
+- Air (contains hydrogen, oxygen, argon, carbon dioxide)
+- Drinking water (contains water, various gases, salts)
+- Salt solution (contains salt, water)
+- Tea (contains tea, water, sugar)
+
+### Pure Substances
+
+**Definition:** Substances having a constant composition, containing only one component with definite properties.
+
+**Characteristics:**
+- Fixed composition
+- Definite properties
+- Cannot be divided further into simpler substances by physical or chemical methods
+
+### Elements
+
+**Definition:** Pure substances with definite properties which cannot be further divided by physical or chemical methods into substances with different properties.
+
+**Current Status:** Scientists have identified nearly 120 elements.
+
+**Examples:** Iron, aluminum, sulphur, carbon, oxygen, nitrogen, mercury, copper, gold, silver, lead, hydrogen, chlorine
+
+### Compounds
+
+**Definition:** Homogeneous, pure substances in which two or more elements are chemically combined in a fixed ratio.
+
+**Characteristics:**
+- Formed by chemical combination of elements
+- Fixed ratio of elements
+- Properties different from constituent elements
+- Millions of compounds exist from 120 elements
+
+**Example: Formation of Iron Sulphide**
+- Iron powder: Greyish black solid
+- Sulphur powder: Yellow colored solid
+- When mixed and heated: Black solid (iron sulphide) forms
+- The compound has different properties from the elements
+
+### Examples of Compounds
+
+**Common Compounds:**
+- Carbon dioxide (used in fire extinguishers)
+- Calcium carbonate
+- Sodium hydroxide
+- Glucose
+
+**Elements in Some Compounds:**
+
+| Compound | Elements Present |
+|----------|------------------|
+| Copper sulphate | Copper, sulphur, oxygen |
+| Sodium chloride | Sodium, chlorine |
+| Sodium hydroxide | Sodium, hydrogen, oxygen |
+| Calcium carbonate | Calcium, carbon, oxygen |
+| Carbon dioxide | Carbon, oxygen |
+| Water | Hydrogen, oxygen |
+
+## Physical Properties of Matter
+
+Different substances have different physical properties that help identify and distinguish them.
+
+### Major Physical Properties
+
+| Property | Definition | Examples/Applications |
+|----------|------------|---------------------|
+| **Lustre** | Shiny surface due to reflection of light | Making jewelry (gold, silver) |
+| **Hardness** | Resistance to wear, tear and scratching | Steel rails (withstanding weight), diamonds (cutting glass) |
+| **Brittleness** | Breaking/crushing into pieces when force applied | Chemical compounds, cereals, granite, egg shells |
+| **Thermal conductivity** | Ability to conduct heat | Cooking pans (aluminum), soldering (lead) |
+| **Electrical conductivity** | Ability to conduct electricity | Copper, aluminum cables |
+| **Sonority** | Emitting lasting sound when struck | Most metals |
+| **Color** | Visual quality of substance | Various dyes and pigments |
+| **Elasticity** | Ability to stretch and return to initial state | Rubber balloons |
+| **Density** | Mass of a unit volume | Determining purity of substances |
+| **Malleability** | Ability to be hammered into sheets | Metal working |
+| **Ductility** | Ability to be drawn into wire | Electrical wiring |
+| **Smell** | Sensation due to volatility | Detecting gas leakages, perfumes |
+| **Expansivity** | Increase in volume with temperature | Mercury/alcohol thermometers |
+| **Texture** | Rough or smooth nature felt to touch | Talcum powder (smooth), sandpaper (rough) |
+| **Melting point** | Temperature for solid to liquid transition | Pure substances have fixed melting points |
+| **Boiling point** | Temperature for liquid to gas transition | Pure substances have fixed boiling points |
+
+## Density as a Physical Property
+
+**Definition:** Density is the mass of a unit volume of a given substance.
+
+**Formula:** Density = Mass/Volume
+
+**Units:** kg/m³ or g/cm³
+
+### Density and Buoyancy
+
+**Observation:** When iron, cork, and candle are put in water:
+- Iron sinks (density > water)
+- Cork and candle float (density < water)
+
+**Reason:** Density determines whether objects float or sink in liquids.
+
+### Purity and Density
+
+**Activity 4.5: Density of Water**
+
+**Method:**
+1. Fill density bottle with different types of water
+2. Weigh using triple beam balance
+3. Compare masses
+
+**Observations:**
+- Distilled water: Constant mass for equal volumes
+- Fresh, brackish, brine water: Different masses for equal volumes
+
+**Conclusion:** Since density of pure water always takes the same value, purity can be identified by measuring density.
+
+### Density Table of Some Pure Substances
+
+| Substance | Density (kg/m³) |
+|-----------|-----------------|
+| Gold | 19,300 |
+| Mercury | 13,600 |
+| Lead | 11,300 |
+| Copper | 8,900 |
+| Iron | 7,700 |
+| Aluminum | 2,700 |
+| Water | 1,000 |
+
+## Melting Point
+
+**Definition:** There is a fixed temperature at which a solid turns into a liquid. This temperature is known as its melting point.
+
+**Characteristic:** Pure substances have a fixed melting point.
+
+### Experiment: Melting Point of Ice
+
+**Observation:** Temperature remains constant at 0°C until all ice melts.
+
+**Conclusion:** The melting point of pure water at normal atmospheric pressure is 0°C.
+
+### Melting Points of Pure Substances
+
+| Substance | Melting Point (°C) |
+|-----------|-------------------|
+| Ice | 0 |
+| Sulphur | 132 |
+| Lead | 317 |
+| Aluminum | 660 |
+| Copper | 1,083 |
+| Iron | 1,539 |
+
+**Application:** Purity of substances can be determined by measuring melting point.
+
+## Boiling Point
+
+**Definition:** There is a definite temperature at which a liquid turns into gaseous state. That temperature is known as its boiling point.
+
+**Characteristic:** Pure substances have a constant boiling point.
+
+### Experiment: Boiling Point of Water
+
+**Observation:** When water is heated, temperature rises gradually until it reaches 100°C, then remains constant while water vaporizes.
+
+**Conclusion:** The boiling point of pure water at standard atmospheric pressure is 100°C.
+
+**Note:** Boiling point depends on surrounding pressure. On high mountains, boiling point of water is lower than 100°C.
+
+### Boiling Points of Some Substances
+
+| Substance | Boiling Point (°C) |
+|-----------|-------------------|
+| Ethyl alcohol | 77 |
+| Water | 100 |
+| Sulphur | 444 |
+| Lead | 1,744 |
+| Iron | 2,900 |
+
+**Application:** Purity can be determined by measuring boiling point.
+
+## Classification of Elements: Metals vs Non-Metals
+
+Based on physical properties, elements can be classified as metals and non-metals.
+
+### Properties of Metals
+
+**Characteristics:**
+- Good conductors of heat
+- Good conductors of electricity
+- Can be drawn into wires (ductility)
+- Can be hammered into sheets (malleability)
+- Sonorous (emit sound when struck)
+- Lustrous (shiny appearance)
+- Generally hard and strong
+
+### Properties of Non-Metals
+
+**Characteristics:**
+- Poor conductors of heat (except carbon)
+- Poor conductors of electricity (except carbon)
+- Break into pieces when struck (brittle)
+- Not lustrous
+- Various physical states at room temperature
+
+### Classification Table
+
+| Element | Metallic/Non-Metallic Nature | Physical State |
+|---------|------------------------------|----------------|
+| Sodium | Metal | Solid |
+| Aluminum | Metal | Solid |
+| Calcium | Metal | Solid |
+| Iron | Metal | Solid |
+| Copper | Metal | Solid |
+| Magnesium | Metal | Solid |
+| Zinc | Metal | Solid |
+| Lead | Metal | Solid |
+| Mercury | Metal | Liquid |
+| Carbon | Non-metal | Solid |
+| Silicon | Non-metal | Solid |
+| Phosphorus | Non-metal | Solid |
+| Sulphur | Non-metal | Solid |
+| Iodine | Non-metal | Solid |
+| Hydrogen | Non-metal | Gas |
+| Nitrogen | Non-metal | Gas |
+| Oxygen | Non-metal | Gas |
+| Chlorine | Non-metal | Gas |
+| Argon | Non-metal | Gas |
+| Bromine | Non-metal | Liquid |
+
+## Day-to-Day Applications of Physical Properties
+
+### Practical Applications
+
+| Physical Property | Application | Substance Used |
+|-------------------|-------------|----------------|
+| **Metallic lustre** | Making jewelry | Gold, silver |
+| **Hardness** | Withstanding weight | Steel rails |
+| | Cutting glass | Diamond stylets |
+| **Compressibility** | Storing gases in cylinders | Oxygen, LP gas |
+| **Odour** | Detecting gas leakages | LP gas |
+| | Spreading scent | Perfumes, sweet smelling smoke |
+| **Thermal conductivity** | Cooking pans | Aluminum |
+| | Soldering | Lead |
+| **Electrical conductivity** | Conducting electricity | Copper, aluminum cables |
+| **Elasticity** | Decoration | Rubber balloons |
+| **Expansivity** | Measuring temperature | Mercury/alcohol thermometers |
+| | Automatic switches | Electrical appliances with bimetallic strip |
+| **Brittleness** | Breaking larger pieces | Chemical compounds, cereals, granite, egg shells |
+| **Texture (smooth)** | Applying talcum powder | Talc (a mineral) |
+| **Texture (rough)** | Smoothing surfaces | Sandpaper |
+
+## Summary of Matter Classification
+
+```
+Matter
+├── Pure Substances
+│   ├── Elements
+│   │   ├── Metals
+│   │   └── Non-metals
+│   └── Compounds
+└── Non-pure Substances (Mixtures)
+```
+
+## Key Concepts
+
+1. **Matter Definition:** Things that have mass and occupy space
+2. **Discontinuous Nature:** Matter is made of particles with spaces among them
+3. **States of Matter:** Solid, liquid, gas - each with different particle arrangements
+4. **Pure Substances:** Contain only one component (elements or compounds)
+5. **Physical Properties:** Characteristics used to identify and classify substances
+6. **Density:** Mass per unit volume - useful for determining purity
+7. **Melting/Boiling Points:** Fixed temperatures for pure substances
+8. **Metals vs Non-metals:** Classified based on physical properties
+
+## Exercise
+
+### Part A: Multiple Choice
+
+1. **Which of the following contains only matter?**
+   a) Air, water and light
+   b) Water, heat and a brick
+   c) A brick, ink and air
+   d) Electricity, a brick and ink
+
+2. **A property common to solids and liquids is:**
+   a) Having a definite shape
+   b) Having a definite volume
+   c) The ability to compress
+   d) The free movement of particles
+
+3. **When ink is added to water, the color spreads because:**
+   a) Water is discontinuous
+   b) Ink is discontinuous
+   c) Water and ink are discontinuous
+   d) Ink is discontinuous and water is continuous
+
+4. **Which of the following is a pure substance?**
+   a) Bottled water
+   b) Fizzy drinks
+   c) Colorless toothpaste
+   d) Crystals of sodium hydroxide
+
+5. **The property of crumbling upon application of force is called:**
+   a) Hardness
+   b) Brittleness
+   c) Elasticity
+   d) Ductility
+
+### Part B: True or False
+
+1. Air does not belong to the category of matter. ( )
+2. All matter has a particulate arrangement. ( )
+3. Gas particles move freely. ( )
+4. Sun contains only energy. ( )
+5. Solids, liquids and gases can be compressed easily. ( )
+6. A liquid has a fixed shape as well as a fixed volume. ( )
+7. Copper is a brittle metal. ( )
+8. Sulphur is an electric conductor and a non-metal. ( )
+9. Sonority is a property seen in most metals. ( )
+10. All metals have malleable and ductile properties. ( )
+
+## Key Terms
+
+- **Discontinuous nature:** Matter made of particles with spaces among them
+- **Physical properties:** Characteristics that can be observed without changing composition
+- **Pure substance:** Matter containing only one component
+- **
